@@ -1,0 +1,20 @@
+/* Only functional additions. The reference's two original style blocks stay in styles.css. */
+/* Windows Georgia lacks Vietnamese glyphs; use a complete serif face to avoid mixed-font syllables. */
+:root{--serif:'Times New Roman','Liberation Serif',serif}
+.app-card .app-bottom{justify-content:flex-end}
+.app-mark.app-logo{background:#fffdf7;border:1px solid #dfc995;border-radius:11px;padding:5px;overflow:hidden;box-shadow:none}
+.app-mark img{display:block;width:100%;height:100%;object-fit:contain}
+.sidebar .heritage-ring{
+  width:360px;height:360px;left:-56px;bottom:-80px;opacity:.15;
+  background:currentColor;
+  mask-image:url('/assets/dong-son-pattern.webp');
+  mask-mode:luminance;mask-size:contain;mask-position:center;mask-repeat:no-repeat;
+}
+@media(min-width:901px){.overview-text{max-width:58%}.overview h2{letter-spacing:0}}
+.sun{width:17px;height:17px}.avatar.person-0{background:#dce8db}.avatar.person-1{background:#f3dacc}.avatar.person-2{background:#dbe5f6}.avatar.person-3{background:#f1e4b9}
+#connection-error{padding:12px 16px;margin-bottom:20px;border:1px solid #d8a89b;border-radius:9px;background:#fff2e9;color:#802019}
+.task-tools{display:flex;gap:3px;flex:none}.task-tools .icon-btn{width:32px;height:36px;min-height:36px;border-color:transparent;background:transparent}.task-tools svg{width:15px;height:15px}.task-body{min-width:0}.task-body .task-note{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.task-status.overdue{background:#f7e5dd;color:#9c392b}
+.detail-toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px}.detail-toolbar .filters{margin:0}.detail-toolbar input{min-height:42px;border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:8px 12px;max-width:100%;font:inherit}.app-management{display:flex;gap:8px;margin-top:16px}.app-list{display:grid;gap:16px}.app-list .app-config{margin:0}.app-list h3{font-family:var(--serif);font-size:21px;color:var(--accent)}
+.settings-section+.settings-section{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}.settings-section h3{font-family:var(--serif);font-size:21px;margin-bottom:10px}.settings-section p{margin:9px 0}.backup-actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.setting-fact{display:flex;gap:16px;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line);font-size:13px}.settings-code{font-family:monospace;font-size:13px;overflow-wrap:anywhere}.unavailable{padding:20px 0;color:var(--muted);line-height:1.7}.unavailable h3{font-family:var(--serif);color:var(--ink);font-size:22px;margin-bottom:10px}.unavailable .secondary{margin-top:18px}
+.dialog-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}.icon-button{width:44px;height:44px;display:inline-flex;justify-content:center;align-items:center;flex:none;border:1px solid var(--line);border-radius:9px;background:var(--paper)}.icon-button svg{width:18px;height:18px}.icon-button:hover{background:var(--soft)}dialog textarea{font:inherit;display:block;width:100%;min-height:90px;resize:vertical;padding:10px 12px;margin-top:7px;border:1px solid #d6c2b6;border-radius:8px;background:white}dialog .field input,dialog .field select{margin-top:7px}.dialog-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:22px}.form-error{font-size:13px;color:var(--accent);margin-top:12px}.form-error:empty{display:none}#confirm-message{font-size:14px;margin-top:14px}button:disabled{cursor:wait;opacity:.6}.task-search-summary{font-size:12px;color:var(--muted);margin-top:16px}#taskProgress{width:0}.task-progress-0{width:0}
+@media(max-width:650px){.task-tools{gap:0}.task-tools .icon-btn{width:28px}.task-status{font-size:10px;padding:4px 5px}.task{gap:5px}.task-body b{font-size:13px}.task-body small{font-size:11px}.app-management{flex-wrap:wrap}.detail-toolbar input{width:100%}.setting-fact{flex-wrap:wrap}.backup-actions{flex-direction:column}.backup-actions>*{width:100%;text-align:center}}

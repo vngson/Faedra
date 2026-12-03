@@ -1,0 +1,5 @@
+{
+  "name": "faedra", "version": "0.1.0", "private": true, "type": "module",
+  "engines": { "node": ">=24.22.0" },
+  "scripts": { "dev": "node server.mjs", "start": "node server.mjs", "dev:all": "node scripts/ecosystem.mjs", "test": "node --test tests/*.test.mjs" }
+}
