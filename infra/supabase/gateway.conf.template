@@ -1,0 +1,52 @@
+worker_processes 1;
+events { worker_connections 128; }
+stream {
+    server {
+        listen 5432;
+        proxy_pass db:5432;
+    }
+}
+http {
+map_hash_bucket_size 256;
+map $http_apikey $allowed_key {
+    default 0;
+    "${ANON_KEY}" 1;
+    "${SERVICE_ROLE_KEY}" 1;
+}
+map $http_authorization $bearer {
+    default $http_authorization;
+    "" "Bearer ${ANON_KEY}";
+}
+server {
+    listen 8001;
+    access_log off;
+    location / { proxy_pass http://mail:8025; }
+}
+server {
+    listen 8000;
+    server_tokens off;
+    access_log off;
+    client_max_body_size 2m;
+    location = /health { return 200 'faedra-local-5a'; }
+    location = /templates/recovery.html { alias /etc/nginx/recovery.html; }
+    location = /auth/v1/verify {
+        proxy_pass http://auth:9999/verify;
+        proxy_set_header Host $host;
+    }
+    location /auth/v1/ {
+        if ($allowed_key = 0) { return 401; }
+        proxy_pass http://auth:9999/;
+        proxy_set_header Authorization $bearer;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+    location /rest/v1/ {
+        if ($allowed_key = 0) { return 401; }
+        proxy_pass http://rest:3000/;
+        proxy_set_header Authorization $bearer;
+        proxy_set_header Host $host;
+    }
+    location / { return 404; }
+}
+}

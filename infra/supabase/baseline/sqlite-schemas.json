@@ -1,0 +1,176 @@
+{
+  "home": {
+    "engine": "3.46.1",
+    "user_version": 0,
+    "objects": [
+      {
+        "type": "table",
+        "name": "apps",
+        "table": "apps",
+        "sql": "CREATE TABLE apps (id TEXT PRIMARY KEY, name TEXT NOT NULL, description TEXT NOT NULL, url TEXT NOT NULL, icon TEXT NOT NULL, createdAt TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "meta",
+        "table": "meta",
+        "sql": "CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "tasks",
+        "table": "tasks",
+        "sql": "CREATE TABLE tasks (id TEXT PRIMARY KEY, title TEXT NOT NULL, note TEXT NOT NULL, due TEXT NOT NULL, done INTEGER NOT NULL, createdAt TEXT NOT NULL)"
+      }
+    ]
+  },
+  "lexora": {
+    "engine": "3.46.1",
+    "user_version": 0,
+    "objects": [
+      {
+        "type": "index",
+        "name": "attempts_profile",
+        "table": "attempts",
+        "sql": "CREATE INDEX attempts_profile ON attempts(profile_id,question_id)"
+      },
+      {
+        "type": "index",
+        "name": "exercises_scope",
+        "table": "exercises",
+        "sql": "CREATE INDEX exercises_scope ON exercises(language,level)"
+      },
+      {
+        "type": "index",
+        "name": "lessons_scope",
+        "table": "lessons",
+        "sql": "CREATE INDEX lessons_scope ON lessons(language,level)"
+      },
+      {
+        "type": "index",
+        "name": "reference_lookup",
+        "table": "reference_entries",
+        "sql": "CREATE INDEX reference_lookup ON reference_entries(source,entry_key)"
+      },
+      {
+        "type": "table",
+        "name": "account_sessions",
+        "table": "account_sessions",
+        "sql": "CREATE TABLE account_sessions(token_hash TEXT PRIMARY KEY,username TEXT NOT NULL REFERENCES accounts(username),expires_at INTEGER NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "accounts",
+        "table": "accounts",
+        "sql": "CREATE TABLE accounts(username TEXT PRIMARY KEY,profile_id TEXT NOT NULL UNIQUE REFERENCES profiles(id),salt TEXT NOT NULL,password_hash TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "attempts",
+        "table": "attempts",
+        "sql": "CREATE TABLE attempts(id TEXT PRIMARY KEY,profile_id TEXT NOT NULL REFERENCES profiles(id),question_id TEXT NOT NULL,correct INTEGER NOT NULL,hinted INTEGER NOT NULL,occurred_on TEXT NOT NULL,response TEXT,import_key TEXT,created_at TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "bookmarks",
+        "table": "bookmarks",
+        "sql": "CREATE TABLE bookmarks(profile_id TEXT NOT NULL REFERENCES profiles(id),question_id TEXT NOT NULL,PRIMARY KEY(profile_id,question_id))"
+      },
+      {
+        "type": "table",
+        "name": "diagnostics",
+        "table": "diagnostics",
+        "sql": "CREATE TABLE diagnostics(id TEXT PRIMARY KEY,profile_id TEXT NOT NULL REFERENCES profiles(id),data TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "examples",
+        "table": "examples",
+        "sql": "CREATE TABLE examples(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "exercises",
+        "table": "exercises",
+        "sql": "CREATE TABLE exercises(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "grammar",
+        "table": "grammar",
+        "sql": "CREATE TABLE grammar(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "legacy_imports",
+        "table": "legacy_imports",
+        "sql": "CREATE TABLE legacy_imports(checksum TEXT PRIMARY KEY,profile_id TEXT NOT NULL REFERENCES profiles(id),raw_data TEXT NOT NULL,report TEXT NOT NULL,created_at TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "lesson_completion",
+        "table": "lesson_completion",
+        "sql": "CREATE TABLE lesson_completion(profile_id TEXT NOT NULL REFERENCES profiles(id),lesson_id TEXT NOT NULL,completed_at TEXT NOT NULL,PRIMARY KEY(profile_id,lesson_id))"
+      },
+      {
+        "type": "table",
+        "name": "lessons",
+        "table": "lessons",
+        "sql": "CREATE TABLE lessons(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "lexemes",
+        "table": "lexemes",
+        "sql": "CREATE TABLE lexemes(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "migrations",
+        "table": "migrations",
+        "sql": "CREATE TABLE migrations(version INTEGER PRIMARY KEY, applied_at TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "objectives",
+        "table": "objectives",
+        "sql": "CREATE TABLE objectives(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "packs",
+        "table": "packs",
+        "sql": "CREATE TABLE packs(id TEXT NOT NULL, version TEXT NOT NULL, checksum TEXT NOT NULL, data TEXT NOT NULL, imported_at TEXT NOT NULL, PRIMARY KEY(id,version))"
+      },
+      {
+        "type": "table",
+        "name": "passages",
+        "table": "passages",
+        "sql": "CREATE TABLE passages(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "profiles",
+        "table": "profiles",
+        "sql": "CREATE TABLE profiles(id TEXT PRIMARY KEY,name TEXT NOT NULL,preferences TEXT NOT NULL,created_at TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "reference_entries",
+        "table": "reference_entries",
+        "sql": "CREATE TABLE reference_entries(source TEXT NOT NULL,entry_key TEXT NOT NULL,data TEXT NOT NULL,PRIMARY KEY(source,entry_key))"
+      },
+      {
+        "type": "table",
+        "name": "reference_imports",
+        "table": "reference_imports",
+        "sql": "CREATE TABLE reference_imports(source TEXT PRIMARY KEY,checksum TEXT NOT NULL,entry_count INTEGER NOT NULL,metadata TEXT NOT NULL)"
+      },
+      {
+        "type": "table",
+        "name": "review_cards",
+        "table": "review_cards",
+        "sql": "CREATE TABLE review_cards(profile_id TEXT NOT NULL REFERENCES profiles(id),question_id TEXT NOT NULL,due TEXT NOT NULL,interval_days INTEGER NOT NULL,repetitions INTEGER NOT NULL,PRIMARY KEY(profile_id,question_id))"
+      }
+    ]
+  }
+}

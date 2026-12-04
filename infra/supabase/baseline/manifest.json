@@ -1,0 +1,1699 @@
+{
+  "captured_utc": "2026-12-04T06:03:34.516417+00:00",
+  "postgres": "17.12",
+  "source": "Perlora read-only catalog; matches phase4 snapshot catalog",
+  "data_rows_exported": 0,
+  "schema_sql_sha256": "c1370cb58bf749e914c99fac0617268c056c4a7d352f5a386794f9672aed76e5",
+  "public_objects": {
+    "tables": [
+      {
+        "schema": "public",
+        "name": "accounts",
+        "kind": "r",
+        "rls": true,
+        "force_rls": false,
+        "owner": "postgres",
+        "acl": [
+          "postgres=arwdDxtm/postgres",
+          "anon=arwdDxtm/postgres",
+          "authenticated=arwdDxtm/postgres",
+          "service_role=arwdDxtm/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "name": "budgets",
+        "kind": "r",
+        "rls": true,
+        "force_rls": false,
+        "owner": "postgres",
+        "acl": [
+          "postgres=arwdDxtm/postgres",
+          "anon=arwdDxtm/postgres",
+          "authenticated=arwdDxtm/postgres",
+          "service_role=arwdDxtm/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "name": "categories",
+        "kind": "r",
+        "rls": true,
+        "force_rls": false,
+        "owner": "postgres",
+        "acl": [
+          "postgres=arwdDxtm/postgres",
+          "anon=arwdDxtm/postgres",
+          "authenticated=arwdDxtm/postgres",
+          "service_role=arwdDxtm/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "name": "profiles",
+        "kind": "r",
+        "rls": true,
+        "force_rls": false,
+        "owner": "postgres",
+        "acl": [
+          "postgres=arwdDxtm/postgres",
+          "anon=arwdDxtm/postgres",
+          "authenticated=arwdDxtm/postgres",
+          "service_role=arwdDxtm/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "name": "recurring_transactions",
+        "kind": "r",
+        "rls": true,
+        "force_rls": false,
+        "owner": "postgres",
+        "acl": [
+          "postgres=arwdDxtm/postgres",
+          "anon=arwdDxtm/postgres",
+          "authenticated=arwdDxtm/postgres",
+          "service_role=arwdDxtm/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "name": "transactions",
+        "kind": "r",
+        "rls": true,
+        "force_rls": false,
+        "owner": "postgres",
+        "acl": [
+          "postgres=arwdDxtm/postgres",
+          "anon=arwdDxtm/postgres",
+          "authenticated=arwdDxtm/postgres",
+          "service_role=arwdDxtm/postgres"
+        ]
+      }
+    ],
+    "policies": [
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "accounts_delete_own",
+        "command": "d",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": null
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "accounts_insert_own",
+        "command": "a",
+        "permissive": true,
+        "roles": null,
+        "using": null,
+        "check": "(auth.uid() = user_id)"
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "accounts_select_own",
+        "command": "r",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": null
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "accounts_update_own",
+        "command": "w",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": "(auth.uid() = user_id)"
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "budgets_delete_own",
+        "command": "d",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": null
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "budgets_insert_own",
+        "command": "a",
+        "permissive": true,
+        "roles": null,
+        "using": null,
+        "check": "(auth.uid() = user_id)"
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "budgets_select_own",
+        "command": "r",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": null
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "budgets_update_own",
+        "command": "w",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": "(auth.uid() = user_id)"
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "categories_delete_own",
+        "command": "d",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": null
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "categories_insert_own",
+        "command": "a",
+        "permissive": true,
+        "roles": null,
+        "using": null,
+        "check": "(auth.uid() = user_id)"
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "categories_select_own",
+        "command": "r",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": null
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "categories_update_own",
+        "command": "w",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": "(auth.uid() = user_id)"
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "profiles_delete_own",
+        "command": "d",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = id)",
+        "check": null
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "profiles_insert_own",
+        "command": "a",
+        "permissive": true,
+        "roles": null,
+        "using": null,
+        "check": "(auth.uid() = id)"
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "profiles_select_own",
+        "command": "r",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = id)",
+        "check": null
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "profiles_update_own",
+        "command": "w",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = id)",
+        "check": "(auth.uid() = id)"
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_delete_own",
+        "command": "d",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": null
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_insert_own",
+        "command": "a",
+        "permissive": true,
+        "roles": null,
+        "using": null,
+        "check": "(auth.uid() = user_id)"
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_select_own",
+        "command": "r",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": null
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_update_own",
+        "command": "w",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": "(auth.uid() = user_id)"
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_delete_own",
+        "command": "d",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": null
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_insert_own",
+        "command": "a",
+        "permissive": true,
+        "roles": null,
+        "using": null,
+        "check": "(auth.uid() = user_id)"
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_select_own",
+        "command": "r",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": null
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_update_own",
+        "command": "w",
+        "permissive": true,
+        "roles": null,
+        "using": "(auth.uid() = user_id)",
+        "check": "(auth.uid() = user_id)"
+      }
+    ],
+    "functions": [
+      {
+        "schema": "public",
+        "signature": "public.apply_transaction_to_balance()",
+        "definition": "CREATE OR REPLACE FUNCTION public.apply_transaction_to_balance()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\ndeclare\n  delta numeric(18, 2);\nbegin\n  if (tg_op = 'INSERT') then\n    if (new.type = 'income') then\n      delta := new.amount;\n    elsif (new.type = 'expense') then\n      delta := -new.amount;\n    elsif (new.type = 'transfer') then\n      -- Legacy row transfer (approach cũ 2-row với type='transfer'): trừ\n      -- amount từ account_id. Approach mới dùng 2 row income+expense,\n      -- không tạo type='transfer' nữa.\n      delta := -new.amount;\n    else\n      return new;\n    end if;\n    update public.accounts\n       set current_balance = current_balance + delta,\n           updated_at = now()\n     where id = new.account_id\n       and user_id = new.user_id;\n    return new;\n\n  elsif (tg_op = 'DELETE') then\n    if (old.type = 'income') then\n      delta := -old.amount;\n    elsif (old.type = 'expense') then\n      delta := old.amount;\n    elsif (old.type = 'transfer') then\n      delta := old.amount;\n    else\n      return old;\n    end if;\n    update public.accounts\n       set current_balance = current_balance + delta,\n           updated_at = now()\n     where id = old.account_id\n       and user_id = old.user_id;\n    return old;\n\n  elsif (tg_op = 'UPDATE') then\n    if (old.type = 'income') then\n      update public.accounts\n         set current_balance = current_balance - old.amount,\n             updated_at = now()\n       where id = old.account_id and user_id = old.user_id;\n    elsif (old.type = 'expense') then\n      update public.accounts\n         set current_balance = current_balance + old.amount,\n             updated_at = now()\n       where id = old.account_id and user_id = old.user_id;\n    elsif (old.type = 'transfer') then\n      update public.accounts\n         set current_balance = current_balance + old.amount,\n             updated_at = now()\n       where id = old.account_id and user_id = old.user_id;\n    end if;\n    if (new.type = 'income') then\n      update public.accounts\n         set current_balance = current_balance + new.amount,\n             updated_at = now()\n       where id = new.account_id and user_id = new.user_id;\n    elsif (new.type = 'expense') then\n      update public.accounts\n         set current_balance = current_balance - new.amount,\n             updated_at = now()\n       where id = new.account_id and user_id = new.user_id;\n    elsif (new.type = 'transfer') then\n      update public.accounts\n         set current_balance = current_balance - new.amount,\n             updated_at = now()\n       where id = new.account_id and user_id = new.user_id;\n    end if;\n    return new;\n  end if;\n  return null;\nend;\n$function$\n",
+        "owner": "postgres",
+        "acl": [
+          "=X/postgres",
+          "postgres=X/postgres",
+          "anon=X/postgres",
+          "authenticated=X/postgres",
+          "service_role=X/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "signature": "public.assert_transaction_operation(uuid,uuid)",
+        "definition": "CREATE OR REPLACE FUNCTION public.assert_transaction_operation(p_user uuid, p_operation uuid)\n RETURNS void\n LANGUAGE plpgsql\n SET search_path TO 'public'\nAS $function$\ndeclare\n  n integer; movements integer; fees integer; kinds integer; dates integer;\n  currencies integer; kind text; net numeric; smallest numeric; largest numeric;\nbegin\n  select count(*), count(*) filter (where operation_role = 'movement'),\n         count(*) filter (where operation_role = 'fee'), count(distinct operation_kind),\n         count(distinct occurred_at), min(operation_kind),\n         coalesce(sum(case when type = 'income' then amount else -amount end)\n           filter (where operation_role = 'movement'), 0),\n         min(amount) filter (where operation_role = 'movement'),\n         max(amount) filter (where operation_role = 'movement')\n  into n, movements, fees, kinds, dates, kind, net, smallest, largest\n  from public.transactions where user_id = p_user and operation_id = p_operation;\n  if n = 0 then return; end if;\n  select count(distinct a.currency_code) into currencies\n  from public.transactions t join public.accounts a on a.id = t.account_id and a.user_id = t.user_id\n  where t.user_id = p_user and t.operation_id = p_operation;\n  if kinds <> 1 or dates <> 1 or currencies <> 1 or net <> 0 or smallest <> largest\n     or (kind = 'transfer' and (movements <> 2 or fees > 1))\n     or (kind = 'withdrawal' and (movements not in (2, 4) or fees > 1))\n     or exists (\n       select 1 from public.transactions t left join public.accounts a\n         on a.id = t.account_id and a.user_id = t.user_id\n       where t.user_id = p_user and t.operation_id = p_operation and a.id is null\n     ) then\n    raise exception 'Invalid transaction operation' using errcode = '23514';\n  end if;\n  if (select count(distinct account_id) from public.transactions\n      where user_id = p_user and operation_id = p_operation and operation_role = 'movement')\n      <> (case when movements = 4 then 3 else 2 end) then\n    raise exception 'Invalid operation accounts' using errcode = '23514';\n  end if;\n  if kind = 'withdrawal' and (\n    (select count(*) from public.transactions t join public.accounts a on a.id = t.account_id\n      where t.user_id = p_user and t.operation_id = p_operation and t.operation_role = 'movement'\n        and a.type = 'cash' and t.type = 'income') <> 1\n    or exists (\n      select 1 from public.transactions t join public.accounts a on a.id = t.account_id\n      where t.user_id = p_user and t.operation_id = p_operation and t.operation_role = 'movement'\n        and a.type = 'cash' and t.type <> 'income'\n    )\n  ) then\n    raise exception 'Withdrawal needs one cash destination' using errcode = '23514';\n  end if;\n  if kind = 'withdrawal' and exists (\n    select 1 from public.transactions t join public.accounts a on a.id = t.account_id\n    where t.user_id = p_user and t.operation_id = p_operation and t.operation_role = 'movement'\n    group by t.account_id, a.type\n    having (count(*) = 2 and sum(case when t.type = 'income' then t.amount else -t.amount end) <> 0)\n        or (count(*) = 1 and a.type <> 'cash' and bool_or(t.type = 'income'))\n  ) then\n    raise exception 'Invalid withdrawal flow' using errcode = '23514';\n  end if;\nend;\n$function$\n",
+        "owner": "postgres",
+        "acl": [
+          "=X/postgres",
+          "postgres=X/postgres",
+          "anon=X/postgres",
+          "authenticated=X/postgres",
+          "service_role=X/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "signature": "public.get_category_spending(date)",
+        "definition": "CREATE OR REPLACE FUNCTION public.get_category_spending(p_month date)\n RETURNS TABLE(category_id uuid, amount numeric, category jsonb)\n LANGUAGE sql\n STABLE\n SET search_path TO 'public'\nAS $function$\n  select c.id, sum(t.amount), jsonb_build_object('id',c.id,'name',c.name,'icon_name',c.icon_name,'color',c.color)\n  from public.transactions t\n  join public.accounts a on a.id=t.account_id and a.user_id=t.user_id\n  left join public.categories c on c.id=t.category_id and c.user_id=t.user_id\n  where t.user_id=auth.uid() and t.type='expense'\n    and (t.operation_role is null or t.operation_role='fee')\n    and t.occurred_at >= date_trunc('month',p_month)\n    and t.occurred_at < date_trunc('month',p_month)+interval '1 month'\n  group by c.id,c.name,c.icon_name,c.color;\n$function$\n",
+        "owner": "postgres",
+        "acl": [
+          "postgres=X/postgres",
+          "anon=X/postgres",
+          "authenticated=X/postgres",
+          "service_role=X/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "signature": "public.get_income_expense_trend(date)",
+        "definition": "CREATE OR REPLACE FUNCTION public.get_income_expense_trend(p_start date)\n RETURNS TABLE(period date, currency_code text, type public.transaction_type, amount numeric)\n LANGUAGE sql\n STABLE\n SET search_path TO 'public'\nAS $function$\n  select date_trunc('month',t.occurred_at)::date, a.currency_code, t.type, sum(t.amount)\n  from public.transactions t join public.accounts a on a.id=t.account_id and a.user_id=t.user_id\n  where t.user_id=auth.uid() and t.type in ('income','expense')\n    and (t.operation_role is null or t.operation_role='fee')\n    and t.occurred_at >= date_trunc('month',p_start)\n    and t.occurred_at < date_trunc('month',current_date)+interval '1 month'\n  group by 1,2,3;\n$function$\n",
+        "owner": "postgres",
+        "acl": [
+          "postgres=X/postgres",
+          "anon=X/postgres",
+          "authenticated=X/postgres",
+          "service_role=X/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "signature": "public.get_month_comparison(date)",
+        "definition": "CREATE OR REPLACE FUNCTION public.get_month_comparison(p_month date)\n RETURNS TABLE(period date, currency_code text, type public.transaction_type, category_id uuid, category_name text, amount numeric)\n LANGUAGE sql\n STABLE\n SET search_path TO 'public'\nAS $function$\n  select date_trunc('month', t.occurred_at)::date, a.currency_code, t.type,\n         t.category_id, c.name, sum(t.amount)\n  from public.transactions t\n  join public.accounts a on a.id = t.account_id and a.user_id = t.user_id\n  left join public.categories c on c.id = t.category_id and c.user_id = t.user_id\n  where t.user_id = auth.uid()\n    and t.occurred_at >= date_trunc('month', p_month) - interval '1 month'\n    and t.occurred_at < date_trunc('month', p_month) + interval '1 month'\n    and t.type in ('income', 'expense')\n    and (t.operation_role is null or t.operation_role = 'fee')\n  group by 1, 2, 3, 4, 5;\n$function$\n",
+        "owner": "postgres",
+        "acl": [
+          "postgres=X/postgres",
+          "anon=X/postgres",
+          "authenticated=X/postgres",
+          "service_role=X/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "signature": "public.get_month_totals(date)",
+        "definition": "CREATE OR REPLACE FUNCTION public.get_month_totals(p_month date)\n RETURNS TABLE(currency_code text, income numeric, expense numeric, posting_count bigint)\n LANGUAGE sql\n STABLE\n SET search_path TO 'public'\nAS $function$\n  select a.currency_code,\n         coalesce(sum(t.amount) filter (where t.type = 'income' and (t.operation_role is null or t.operation_role='fee')), 0),\n         coalesce(sum(t.amount) filter (where t.type = 'expense' and (t.operation_role is null or t.operation_role='fee')), 0),\n         count(distinct (t.operation_id is null, coalesce(t.operation_id,t.id)))\n  from public.transactions t join public.accounts a on a.id=t.account_id and a.user_id=t.user_id\n  where t.user_id=auth.uid()\n    and t.occurred_at >= date_trunc('month',p_month)\n    and t.occurred_at < date_trunc('month',p_month)+interval '1 month'\n  group by a.currency_code;\n$function$\n",
+        "owner": "postgres",
+        "acl": [
+          "postgres=X/postgres",
+          "anon=X/postgres",
+          "authenticated=X/postgres",
+          "service_role=X/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "signature": "public.seed_default_categories_for(uuid)",
+        "definition": "CREATE OR REPLACE FUNCTION public.seed_default_categories_for(p_user_id uuid)\n RETURNS void\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\r\ndeclare\r\n  defaults jsonb := '[\r\n    {\"name\": \"Ăn uống\",            \"type\": \"expense\", \"icon_name\": \"Utensils\",          \"color\": \"#f97316\", \"sort_order\": 10, \"withdrawal_fee\": null},\r\n    {\"name\": \"Cà phê\",             \"type\": \"expense\", \"icon_name\": \"Coffee\",            \"color\": \"#92400e\", \"sort_order\": 20, \"withdrawal_fee\": null},\r\n    {\"name\": \"Di chuyển\",          \"type\": \"expense\", \"icon_name\": \"Car\",               \"color\": \"#3b82f6\", \"sort_order\": 30, \"withdrawal_fee\": null},\r\n    {\"name\": \"Xăng xe\",            \"type\": \"expense\", \"icon_name\": \"Fuel\",              \"color\": \"#ef4444\", \"sort_order\": 40, \"withdrawal_fee\": null},\r\n    {\"name\": \"Mua sắm\",            \"type\": \"expense\", \"icon_name\": \"ShoppingBag\",       \"color\": \"#ec4899\", \"sort_order\": 50, \"withdrawal_fee\": null},\r\n    {\"name\": \"Giải trí\",           \"type\": \"expense\", \"icon_name\": \"Gamepad2\",          \"color\": \"#a855f7\", \"sort_order\": 60, \"withdrawal_fee\": null},\r\n    {\"name\": \"Hóa đơn & điện\",     \"type\": \"expense\", \"icon_name\": \"Receipt\",           \"color\": \"#f59e0b\", \"sort_order\": 70, \"withdrawal_fee\": null},\r\n    {\"name\": \"Thuê nhà\",           \"type\": \"expense\", \"icon_name\": \"Home\",              \"color\": \"#0ea5e9\", \"sort_order\": 80, \"withdrawal_fee\": null},\r\n    {\"name\": \"Sức khỏe\",           \"type\": \"expense\", \"icon_name\": \"HeartPulse\",        \"color\": \"#10b981\", \"sort_order\": 90, \"withdrawal_fee\": null},\r\n    {\"name\": \"Giáo dục\",           \"type\": \"expense\", \"icon_name\": \"GraduationCap\",     \"color\": \"#6366f1\", \"sort_order\": 100, \"withdrawal_fee\": null},\r\n    {\"name\": \"Quà tặng & từ thiện\",\"type\": \"expense\", \"icon_name\": \"Gift\",              \"color\": \"#f43f5e\", \"sort_order\": 110, \"withdrawal_fee\": null},\r\n    {\"name\": \"Chi phí khác\",       \"type\": \"expense\", \"icon_name\": \"MoreHorizontal\",    \"color\": \"#64748b\", \"sort_order\": 200, \"withdrawal_fee\": null},\r\n\r\n    {\"name\": \"Lương\",              \"type\": \"income\",  \"icon_name\": \"Wallet\",            \"color\": \"#16a34a\", \"sort_order\": 10, \"withdrawal_fee\": null},\r\n    {\"name\": \"Thưởng\",             \"type\": \"income\",  \"icon_name\": \"Trophy\",            \"color\": \"#eab308\", \"sort_order\": 20, \"withdrawal_fee\": null},\r\n    {\"name\": \"Thu nhập phụ\",       \"type\": \"income\",  \"icon_name\": \"TrendingUp\",        \"color\": \"#22c55e\", \"sort_order\": 30, \"withdrawal_fee\": null},\r\n    {\"name\": \"Thu nhập khác\",      \"type\": \"income\",  \"icon_name\": \"PlusCircle\",        \"color\": \"#64748b\", \"sort_order\": 90, \"withdrawal_fee\": null}\r\n  ]'::jsonb;\r\n  row jsonb;\r\nbegin\r\n  -- Idempotent: chỉ seed nếu user chưa có category nào\r\n  if exists (select 1 from public.categories where user_id = p_user_id) then\r\n    return;\r\n  end if;\r\n\r\n  for row in select * from jsonb_array_elements(defaults)\r\n  loop\r\n    insert into public.categories (user_id, name, type, icon_name, color, is_default, sort_order, withdrawal_fee)\r\n    values (\r\n      p_user_id,\r\n      row->>'name',\r\n      (row->>'type')::public.category_type,\r\n      row->>'icon_name',\r\n      row->>'color',\r\n      true,\r\n      (row->>'sort_order')::int,\r\n      (row->>'withdrawal_fee')::numeric\r\n    )\r\n    on conflict (user_id, name, type) do nothing;\r\n  end loop;\r\nend;\r\n$function$\n",
+        "owner": "postgres",
+        "acl": [
+          "=X/postgres",
+          "postgres=X/postgres",
+          "anon=X/postgres",
+          "authenticated=X/postgres",
+          "service_role=X/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "signature": "public.touch_updated_at()",
+        "definition": "CREATE OR REPLACE FUNCTION public.touch_updated_at()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nbegin\n  new.updated_at := now();\n  return new;\nend;\n$function$\n",
+        "owner": "postgres",
+        "acl": [
+          "=X/postgres",
+          "postgres=X/postgres",
+          "anon=X/postgres",
+          "authenticated=X/postgres",
+          "service_role=X/postgres"
+        ]
+      },
+      {
+        "schema": "public",
+        "signature": "public.validate_transaction_operation()",
+        "definition": "CREATE OR REPLACE FUNCTION public.validate_transaction_operation()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'public'\nAS $function$\nbegin\n  if tg_op <> 'INSERT' and old.operation_id is not null then\n    perform public.assert_transaction_operation(old.user_id, old.operation_id);\n  end if;\n  if tg_op <> 'DELETE' and new.operation_id is not null then\n    perform public.assert_transaction_operation(new.user_id, new.operation_id);\n  end if;\n  return null;\nend;\n$function$\n",
+        "owner": "postgres",
+        "acl": [
+          "=X/postgres",
+          "postgres=X/postgres",
+          "anon=X/postgres",
+          "authenticated=X/postgres",
+          "service_role=X/postgres"
+        ]
+      }
+    ],
+    "triggers": [
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "trg_accounts_updated_at",
+        "enabled": "O",
+        "definition": "CREATE TRIGGER trg_accounts_updated_at BEFORE UPDATE ON public.accounts FOR EACH ROW EXECUTE FUNCTION public.touch_updated_at()"
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "trg_profiles_updated_at",
+        "enabled": "O",
+        "definition": "CREATE TRIGGER trg_profiles_updated_at BEFORE UPDATE ON public.profiles FOR EACH ROW EXECUTE FUNCTION public.touch_updated_at()"
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "trg_transactions_balance",
+        "enabled": "O",
+        "definition": "CREATE TRIGGER trg_transactions_balance AFTER INSERT OR DELETE OR UPDATE ON public.transactions FOR EACH ROW EXECUTE FUNCTION public.apply_transaction_to_balance()"
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "trg_transactions_operation",
+        "enabled": "O",
+        "definition": "CREATE CONSTRAINT TRIGGER trg_transactions_operation AFTER INSERT OR DELETE OR UPDATE ON public.transactions DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION public.validate_transaction_operation()"
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "trg_transactions_updated_at",
+        "enabled": "O",
+        "definition": "CREATE TRIGGER trg_transactions_updated_at BEFORE UPDATE ON public.transactions FOR EACH ROW EXECUTE FUNCTION public.touch_updated_at()"
+      }
+    ],
+    "columns": [
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "id",
+        "position": 1,
+        "type": "uuid",
+        "not_null": true,
+        "default": "gen_random_uuid()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "user_id",
+        "position": 2,
+        "type": "uuid",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "name",
+        "position": 3,
+        "type": "text",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "type",
+        "position": 4,
+        "type": "public.account_type",
+        "not_null": true,
+        "default": "'cash'::public.account_type",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "currency_code",
+        "position": 5,
+        "type": "text",
+        "not_null": true,
+        "default": "'VND'::text",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "initial_balance",
+        "position": 6,
+        "type": "numeric(18,2)",
+        "not_null": true,
+        "default": "0",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "current_balance",
+        "position": 7,
+        "type": "numeric(18,2)",
+        "not_null": true,
+        "default": "0",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "icon_name",
+        "position": 8,
+        "type": "text",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "color",
+        "position": 9,
+        "type": "text",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "is_archived",
+        "position": 10,
+        "type": "boolean",
+        "not_null": true,
+        "default": "false",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "created_at",
+        "position": 11,
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "default": "now()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "updated_at",
+        "position": 12,
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "default": "now()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "id",
+        "position": 1,
+        "type": "uuid",
+        "not_null": true,
+        "default": "gen_random_uuid()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "user_id",
+        "position": 2,
+        "type": "uuid",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "category_id",
+        "position": 3,
+        "type": "uuid",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "amount",
+        "position": 4,
+        "type": "numeric(18,2)",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "period_month",
+        "position": 5,
+        "type": "date",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "created_at",
+        "position": 6,
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "default": "now()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "id",
+        "position": 1,
+        "type": "uuid",
+        "not_null": true,
+        "default": "gen_random_uuid()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "user_id",
+        "position": 2,
+        "type": "uuid",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "name",
+        "position": 3,
+        "type": "text",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "type",
+        "position": 4,
+        "type": "public.category_type",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "icon_name",
+        "position": 5,
+        "type": "text",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "color",
+        "position": 6,
+        "type": "text",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "is_default",
+        "position": 7,
+        "type": "boolean",
+        "not_null": true,
+        "default": "false",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "sort_order",
+        "position": 8,
+        "type": "integer",
+        "not_null": true,
+        "default": "0",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "created_at",
+        "position": 9,
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "default": "now()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "withdrawal_fee",
+        "position": 10,
+        "type": "numeric(18,2)",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "id",
+        "position": 1,
+        "type": "uuid",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "username",
+        "position": 2,
+        "type": "text",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "full_name",
+        "position": 3,
+        "type": "text",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "avatar_url",
+        "position": 4,
+        "type": "text",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "currency_code",
+        "position": 5,
+        "type": "text",
+        "not_null": true,
+        "default": "'VND'::text",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "locale",
+        "position": 6,
+        "type": "text",
+        "not_null": true,
+        "default": "'vi-VN'::text",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "created_at",
+        "position": 7,
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "default": "now()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "updated_at",
+        "position": 8,
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "default": "now()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "deleted_at",
+        "position": 9,
+        "type": "timestamp with time zone",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "scheduled_purge_at",
+        "position": 10,
+        "type": "timestamp with time zone",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "id",
+        "position": 1,
+        "type": "uuid",
+        "not_null": true,
+        "default": "gen_random_uuid()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "user_id",
+        "position": 2,
+        "type": "uuid",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "account_id",
+        "position": 3,
+        "type": "uuid",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "category_id",
+        "position": 4,
+        "type": "uuid",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "type",
+        "position": 5,
+        "type": "public.transaction_type",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "amount",
+        "position": 6,
+        "type": "numeric(18,2)",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "frequency",
+        "position": 7,
+        "type": "public.recurring_frequency",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "start_date",
+        "position": 8,
+        "type": "date",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "end_date",
+        "position": 9,
+        "type": "date",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "next_run_at",
+        "position": 10,
+        "type": "date",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "note",
+        "position": 11,
+        "type": "text",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "is_active",
+        "position": 12,
+        "type": "boolean",
+        "not_null": true,
+        "default": "true",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "created_at",
+        "position": 13,
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "default": "now()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "interval_days",
+        "position": 14,
+        "type": "integer",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "id",
+        "position": 1,
+        "type": "uuid",
+        "not_null": true,
+        "default": "gen_random_uuid()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "user_id",
+        "position": 2,
+        "type": "uuid",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "account_id",
+        "position": 3,
+        "type": "uuid",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "category_id",
+        "position": 4,
+        "type": "uuid",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "type",
+        "position": 5,
+        "type": "public.transaction_type",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "amount",
+        "position": 6,
+        "type": "numeric(18,2)",
+        "not_null": true,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "occurred_at",
+        "position": 7,
+        "type": "date",
+        "not_null": true,
+        "default": "CURRENT_DATE",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "note",
+        "position": 8,
+        "type": "text",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "receipt_url",
+        "position": 9,
+        "type": "text",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "created_at",
+        "position": 10,
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "default": "now()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "updated_at",
+        "position": 11,
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "default": "now()",
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "operation_id",
+        "position": 12,
+        "type": "uuid",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "operation_kind",
+        "position": 13,
+        "type": "text",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "operation_role",
+        "position": 14,
+        "type": "text",
+        "not_null": false,
+        "default": null,
+        "identity": "",
+        "generated": ""
+      }
+    ],
+    "constraints": [
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "accounts_pkey",
+        "definition": "PRIMARY KEY (id)",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "accounts_user_id_fkey",
+        "definition": "FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "accounts_user_id_name_key",
+        "definition": "UNIQUE (user_id, name)",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "budgets_amount_check",
+        "definition": "CHECK ((amount > (0)::numeric))",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "budgets_category_id_fkey",
+        "definition": "FOREIGN KEY (category_id) REFERENCES public.categories(id) ON DELETE CASCADE",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "budgets_pkey",
+        "definition": "PRIMARY KEY (id)",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "budgets_user_id_category_id_period_month_key",
+        "definition": "UNIQUE (user_id, category_id, period_month)",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "budgets_user_id_fkey",
+        "definition": "FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "categories_pkey",
+        "definition": "PRIMARY KEY (id)",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "categories_user_id_fkey",
+        "definition": "FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "categories_user_id_name_type_key",
+        "definition": "UNIQUE (user_id, name, type)",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "profiles_id_fkey",
+        "definition": "FOREIGN KEY (id) REFERENCES auth.users(id) ON DELETE CASCADE",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "profiles_pkey",
+        "definition": "PRIMARY KEY (id)",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "profiles_username_format",
+        "definition": "CHECK ((username ~ '^[a-z0-9_.]{3,32}$'::text))",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "profiles_username_key",
+        "definition": "UNIQUE (username)",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_no_transfer",
+        "definition": "CHECK ((type <> 'transfer'::public.transaction_type))",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_transactions_account_id_fkey",
+        "definition": "FOREIGN KEY (account_id) REFERENCES public.accounts(id) ON DELETE RESTRICT",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_transactions_amount_check",
+        "definition": "CHECK ((amount > (0)::numeric))",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_transactions_category_id_fkey",
+        "definition": "FOREIGN KEY (category_id) REFERENCES public.categories(id) ON DELETE SET NULL",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_transactions_interval_days_check",
+        "definition": "CHECK (((interval_days IS NULL) OR ((interval_days >= 1) AND (interval_days <= 365))))",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_transactions_pkey",
+        "definition": "PRIMARY KEY (id)",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_transactions_user_id_fkey",
+        "definition": "FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_account_id_fkey",
+        "definition": "FOREIGN KEY (account_id) REFERENCES public.accounts(id) ON DELETE RESTRICT",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_amount_check",
+        "definition": "CHECK ((amount > (0)::numeric))",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_category_id_fkey",
+        "definition": "FOREIGN KEY (category_id) REFERENCES public.categories(id) ON DELETE SET NULL",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_operation_metadata",
+        "definition": "CHECK ((((operation_id IS NULL) AND (operation_kind IS NULL) AND (operation_role IS NULL)) OR ((operation_id IS NOT NULL) AND (operation_kind IS NOT NULL) AND (operation_role IS NOT NULL) AND (operation_kind = ANY (ARRAY['transfer'::text, 'withdrawal'::text])) AND (operation_role = ANY (ARRAY['movement'::text, 'fee'::text])) AND (type = ANY (ARRAY['income'::public.transaction_type, 'expense'::public.transaction_type])) AND ((operation_role <> 'fee'::text) OR (type = 'expense'::public.transaction_type)))))",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_pkey",
+        "definition": "PRIMARY KEY (id)",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_user_id_fkey",
+        "definition": "FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE",
+        "validated": true
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "trg_transactions_operation",
+        "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED",
+        "validated": true
+      }
+    ],
+    "indexes": [
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "accounts_pkey",
+        "definition": "CREATE UNIQUE INDEX accounts_pkey ON public.accounts USING btree (id)"
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "accounts_user_id_name_key",
+        "definition": "CREATE UNIQUE INDEX accounts_user_id_name_key ON public.accounts USING btree (user_id, name)"
+      },
+      {
+        "schema": "public",
+        "table": "accounts",
+        "name": "accounts_user_idx",
+        "definition": "CREATE INDEX accounts_user_idx ON public.accounts USING btree (user_id) WHERE (is_archived = false)"
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "budgets_pkey",
+        "definition": "CREATE UNIQUE INDEX budgets_pkey ON public.budgets USING btree (id)"
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "budgets_user_id_category_id_period_month_key",
+        "definition": "CREATE UNIQUE INDEX budgets_user_id_category_id_period_month_key ON public.budgets USING btree (user_id, category_id, period_month)"
+      },
+      {
+        "schema": "public",
+        "table": "budgets",
+        "name": "budgets_user_period_idx",
+        "definition": "CREATE INDEX budgets_user_period_idx ON public.budgets USING btree (user_id, period_month)"
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "categories_pkey",
+        "definition": "CREATE UNIQUE INDEX categories_pkey ON public.categories USING btree (id)"
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "categories_user_id_name_type_key",
+        "definition": "CREATE UNIQUE INDEX categories_user_id_name_type_key ON public.categories USING btree (user_id, name, type)"
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "categories_user_idx",
+        "definition": "CREATE INDEX categories_user_idx ON public.categories USING btree (user_id, type)"
+      },
+      {
+        "schema": "public",
+        "table": "categories",
+        "name": "categories_withdrawal_fee_idx",
+        "definition": "CREATE INDEX categories_withdrawal_fee_idx ON public.categories USING btree (user_id, type) WHERE (withdrawal_fee IS NOT NULL)"
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "profiles_deleted_at_idx",
+        "definition": "CREATE INDEX profiles_deleted_at_idx ON public.profiles USING btree (deleted_at, scheduled_purge_at) WHERE (deleted_at IS NOT NULL)"
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "profiles_pkey",
+        "definition": "CREATE UNIQUE INDEX profiles_pkey ON public.profiles USING btree (id)"
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "profiles_username_idx",
+        "definition": "CREATE INDEX profiles_username_idx ON public.profiles USING btree (username)"
+      },
+      {
+        "schema": "public",
+        "table": "profiles",
+        "name": "profiles_username_key",
+        "definition": "CREATE UNIQUE INDEX profiles_username_key ON public.profiles USING btree (username)"
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_transactions_pkey",
+        "definition": "CREATE UNIQUE INDEX recurring_transactions_pkey ON public.recurring_transactions USING btree (id)"
+      },
+      {
+        "schema": "public",
+        "table": "recurring_transactions",
+        "name": "recurring_user_active_idx",
+        "definition": "CREATE INDEX recurring_user_active_idx ON public.recurring_transactions USING btree (user_id, is_active, next_run_at)"
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_pkey",
+        "definition": "CREATE UNIQUE INDEX transactions_pkey ON public.transactions USING btree (id)"
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_user_account_idx",
+        "definition": "CREATE INDEX transactions_user_account_idx ON public.transactions USING btree (user_id, account_id, occurred_at DESC)"
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_user_category_idx",
+        "definition": "CREATE INDEX transactions_user_category_idx ON public.transactions USING btree (user_id, category_id, occurred_at DESC)"
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_user_occurred_idx",
+        "definition": "CREATE INDEX transactions_user_occurred_idx ON public.transactions USING btree (user_id, occurred_at DESC)"
+      },
+      {
+        "schema": "public",
+        "table": "transactions",
+        "name": "transactions_user_operation_idx",
+        "definition": "CREATE INDEX transactions_user_operation_idx ON public.transactions USING btree (user_id, operation_id) WHERE (operation_id IS NOT NULL)"
+      }
+    ],
+    "enums": [
+      {
+        "schema": "public",
+        "name": "account_type",
+        "label": "cash",
+        "position": 1
+      },
+      {
+        "schema": "public",
+        "name": "account_type",
+        "label": "bank",
+        "position": 2
+      },
+      {
+        "schema": "public",
+        "name": "account_type",
+        "label": "credit_card",
+        "position": 3
+      },
+      {
+        "schema": "public",
+        "name": "account_type",
+        "label": "e_wallet",
+        "position": 4
+      },
+      {
+        "schema": "public",
+        "name": "account_type",
+        "label": "savings",
+        "position": 5
+      },
+      {
+        "schema": "public",
+        "name": "account_type",
+        "label": "investment",
+        "position": 6
+      },
+      {
+        "schema": "public",
+        "name": "account_type",
+        "label": "other",
+        "position": 7
+      },
+      {
+        "schema": "public",
+        "name": "category_type",
+        "label": "income",
+        "position": 1
+      },
+      {
+        "schema": "public",
+        "name": "category_type",
+        "label": "expense",
+        "position": 2
+      },
+      {
+        "schema": "public",
+        "name": "recurring_frequency",
+        "label": "daily",
+        "position": 1
+      },
+      {
+        "schema": "public",
+        "name": "recurring_frequency",
+        "label": "weekly",
+        "position": 2
+      },
+      {
+        "schema": "public",
+        "name": "recurring_frequency",
+        "label": "monthly",
+        "position": 3
+      },
+      {
+        "schema": "public",
+        "name": "recurring_frequency",
+        "label": "yearly",
+        "position": 4
+      },
+      {
+        "schema": "public",
+        "name": "recurring_frequency",
+        "label": "every_n_days",
+        "position": 5
+      },
+      {
+        "schema": "public",
+        "name": "transaction_type",
+        "label": "income",
+        "position": 1
+      },
+      {
+        "schema": "public",
+        "name": "transaction_type",
+        "label": "expense",
+        "position": 2
+      },
+      {
+        "schema": "public",
+        "name": "transaction_type",
+        "label": "transfer",
+        "position": 3
+      }
+    ]
+  },
+  "extensions": [
+    {
+      "name": "pg_stat_statements",
+      "version": "1.11",
+      "schema": "extensions"
+    },
+    {
+      "name": "pgcrypto",
+      "version": "1.3",
+      "schema": "extensions"
+    },
+    {
+      "name": "plpgsql",
+      "version": "1.0",
+      "schema": "pg_catalog"
+    },
+    {
+      "name": "supabase_vault",
+      "version": "0.3.2",
+      "schema": "vault"
+    },
+    {
+      "name": "uuid-ossp",
+      "version": "1.1",
+      "schema": "extensions"
+    }
+  ],
+  "drift": {
+    "repo_only_tables": [
+      "consent_records",
+      "data_export_requests"
+    ],
+    "decision": "Preserve live six-table baseline; do not replay unapplied repo migrations. Add these only in a separately reviewed feature migration."
+  },
+  "cron_installed": false,
+  "auth_user_triggers": [],
+  "storage": {
+    "bucket": "receipts",
+    "public": false,
+    "object_count_at_capture": 0,
+    "local_storage_api_enabled": false
+  },
+  "normalization": [
+    "Column position means visible ordinal, excluding physical gaps from dropped columns. ACL entry ordering is immaterial; role/grantor/options are preserved."
+  ]
+}

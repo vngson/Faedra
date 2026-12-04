@@ -1,0 +1,117 @@
+# Local development only. No app is pointed here in phase 5A.
+name: faedra-local-5a
+services:
+  db:
+    image: supabase/postgres:17.12.0.006@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7
+    environment:
+      POSTGRES_PASSWORD: ${LOCAL_DB_PASSWORD:?Run db:local:up first}
+      POSTGRES_DB: postgres
+      POSTGRES_HOST: /var/run/postgresql
+    dns_search: .
+    volumes:
+      - data:/var/lib/postgresql/data
+      - config:/etc/postgresql-custom
+      - ./roles.sql:/docker-entrypoint-initdb.d/init-scripts/99-local-roles.sql:ro
+    command: ["postgres", "-c", "config_file=/etc/postgresql/postgresql.conf", "-c", "max_connections=40", "-c", "shared_buffers=64MB", "-c", "log_statement=none"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+    mem_limit: 512m
+    cpus: 1
+  auth:
+    dns_search: .
+    image: supabase/gotrue:v2.199.0@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      GOTRUE_API_HOST: 0.0.0.0
+      GOTRUE_API_PORT: 9999
+      API_EXTERNAL_URL: http://127.0.0.1:55431/auth/v1
+      GOTRUE_DB_DRIVER: postgres
+      GOTRUE_DB_DATABASE_URL: postgres://supabase_auth_admin:${LOCAL_DB_PASSWORD}@db:5432/postgres
+      GOTRUE_DB_MAX_POOL_SIZE: 5
+      GOTRUE_DB_MAX_IDLE_POOL_SIZE: 2
+      GOTRUE_SITE_URL: http://localhost:8080
+      GOTRUE_URI_ALLOW_LIST: http://localhost:8080/auth/callback
+      GOTRUE_JWT_SECRET: ${LOCAL_JWT_SECRET}
+      GOTRUE_JWT_EXP: 3600
+      GOTRUE_JWT_AUD: authenticated
+      GOTRUE_JWT_DEFAULT_GROUP_NAME: authenticated
+      GOTRUE_JWT_ADMIN_ROLES: service_role
+      GOTRUE_DISABLE_SIGNUP: "false"
+      GOTRUE_EXTERNAL_EMAIL_ENABLED: "true"
+      GOTRUE_EXTERNAL_PHONE_ENABLED: "false"
+      GOTRUE_MAILER_AUTOCONFIRM: "false"
+      GOTRUE_MAILER_OTP_LENGTH: 8
+      GOTRUE_RATE_LIMIT_EMAIL_SENT: 100
+      GOTRUE_SMTP_HOST: mail
+      GOTRUE_SMTP_PORT: 1025
+      GOTRUE_SMTP_MAX_FREQUENCY: 1s
+      GOTRUE_SMTP_ADMIN_EMAIL: auth@faedra.test
+      GOTRUE_SMTP_SENDER_NAME: Faedra local fixtures
+      GOTRUE_MAILER_URLPATHS_CONFIRMATION: /auth/v1/verify
+      GOTRUE_MAILER_URLPATHS_RECOVERY: /auth/v1/verify
+      GOTRUE_MAILER_TEMPLATES_RECOVERY: http://gateway:8000/templates/recovery.html
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://127.0.0.1:9999/health"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+    mem_limit: 192m
+    cpus: 0.5
+  rest:
+    dns_search: .
+    image: postgrest/postgrest@sha256:5ce030c153500fe90ba157da4da8ba99ab51d3bc7b95e071bd0b544b67a632f7
+    depends_on:
+      auth: {condition: service_healthy}
+    environment:
+      PGRST_DB_URI: postgres://authenticator:${LOCAL_DB_PASSWORD}@db:5432/postgres
+      PGRST_DB_SCHEMAS: public,core,lexora,faedra
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_DB_EXTRA_SEARCH_PATH: public,extensions
+      PGRST_DB_POOL: 5
+      PGRST_JWT_SECRET: ${LOCAL_JWT_SECRET}
+      PGRST_SERVER_PORT: 3000
+    mem_limit: 128m
+    cpus: 0.5
+  mail:
+    dns_search: .
+    image: axllent/mailpit@sha256:956d688cbd13dca36c72d8e94c34d6d1cdf4a005aa6aa4ff6edaaac56c34d8df
+    environment:
+      MP_MAX_MESSAGES: 100
+      MP_SMTP_AUTH_ACCEPT_ANY: "true"
+      MP_SMTP_AUTH_ALLOW_INSECURE: "true"
+    mem_limit: 64m
+    cpus: 0.25
+  gateway:
+    dns_search: .
+    networks: [default, entry]
+    image: nginx:1.28-alpine@sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236
+    depends_on:
+      auth: {condition: service_healthy}
+      rest: {condition: service_started}
+    environment:
+      ANON_KEY: ${LOCAL_ANON_KEY}
+      SERVICE_ROLE_KEY: ${LOCAL_SERVICE_ROLE_KEY}
+      NGINX_ENVSUBST_FILTER: ANON_KEY|SERVICE_ROLE_KEY
+      NGINX_ENVSUBST_OUTPUT_DIR: /etc/nginx
+    ports: ["127.0.0.1:55431:8000", "127.0.0.1:55432:5432", "127.0.0.1:55434:8001"]
+    volumes:
+      - ./gateway.conf.template:/etc/nginx/templates/nginx.conf.template:ro
+      - ./templates/recovery.html:/etc/nginx/recovery.html:ro
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://127.0.0.1:8000/health"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    mem_limit: 64m
+    cpus: 0.25
+networks:
+  default:
+    internal: true
+  entry:
+volumes:
+  data:
+  config:
