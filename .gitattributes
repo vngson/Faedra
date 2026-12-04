@@ -1,0 +1,2 @@
+# Preserve the captured function body bytes, including mixed CRLF/LF.
+infra/supabase/baseline/20261204000000_perlora_public.sql -text whitespace=cr-at-eol

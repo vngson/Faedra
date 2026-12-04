@@ -1,6 +1,29 @@
 {
   "apps": [
-    { "id": "perlora", "name": "Perlora", "directory": "../PFM", "port": 3456, "command": ["node", "node_modules/next/dist/bin/next", "dev", "--webpack", "--hostname", "127.0.0.1", "-p", "3456"] },
-    { "id": "lexora", "name": "Lexora", "directory": "../Lexora", "port": 5173, "command": ["node", "server.mjs", "--local"] }
+    {
+      "id": "perlora",
+      "name": "Perlora",
+      "directory": "apps/perlora",
+      "port": 3456,
+      "command": [
+        "node",
+        "node_modules/next/dist/bin/next",
+        "dev",
+        "--webpack",
+        "--hostname",
+        "127.0.0.1"
+      ]
+    },
+    {
+      "id": "lexora",
+      "name": "Lexora",
+      "directory": "apps/lexora",
+      "port": 5173,
+      "command": [
+        "node",
+        "server.ts",
+        "--local"
+      ]
+    }
   ]
 }

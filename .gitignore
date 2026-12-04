@@ -1,5 +1,21 @@
 runtime/
+backups/
 .taste-skill/
 .test-artifacts/
 node_modules/
+.next/
+coverage/
+__pycache__/
+.venv*/
+tmp/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.tsbuildinfo
 .env
+.env.*
+!.env.example
+
+# Reproducible local reports and UI exports
+apps/perlora/reports/
+apps/lexora/mockups/
