@@ -1,0 +1,25 @@
+-- Schema only: retain data from PostgreSQL, never seed or reset progress.
+CREATE TABLE account_sessions(token_hash TEXT PRIMARY KEY,username TEXT NOT NULL REFERENCES accounts(username),expires_at INTEGER NOT NULL);
+CREATE TABLE accounts(username TEXT PRIMARY KEY,profile_id TEXT NOT NULL UNIQUE REFERENCES profiles(id),salt TEXT NOT NULL,password_hash TEXT NOT NULL);
+CREATE TABLE attempts(id TEXT PRIMARY KEY,profile_id TEXT NOT NULL REFERENCES profiles(id),question_id TEXT NOT NULL,correct INTEGER NOT NULL,hinted INTEGER NOT NULL,occurred_on TEXT NOT NULL,response TEXT,import_key TEXT,created_at TEXT NOT NULL);
+CREATE TABLE bookmarks(profile_id TEXT NOT NULL REFERENCES profiles(id),question_id TEXT NOT NULL,PRIMARY KEY(profile_id,question_id));
+CREATE TABLE diagnostics(id TEXT PRIMARY KEY,profile_id TEXT NOT NULL REFERENCES profiles(id),data TEXT NOT NULL);
+CREATE TABLE examples(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL);
+CREATE TABLE exercises(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL);
+CREATE TABLE grammar(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL);
+CREATE TABLE legacy_imports(checksum TEXT PRIMARY KEY,profile_id TEXT NOT NULL REFERENCES profiles(id),raw_data TEXT NOT NULL,report TEXT NOT NULL,created_at TEXT NOT NULL);
+CREATE TABLE lesson_completion(profile_id TEXT NOT NULL REFERENCES profiles(id),lesson_id TEXT NOT NULL,completed_at TEXT NOT NULL,PRIMARY KEY(profile_id,lesson_id));
+CREATE TABLE lessons(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL);
+CREATE TABLE lexemes(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL);
+CREATE TABLE migrations(version INTEGER PRIMARY KEY, applied_at TEXT NOT NULL);
+CREATE TABLE objectives(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL);
+CREATE TABLE packs(id TEXT NOT NULL, version TEXT NOT NULL, checksum TEXT NOT NULL, data TEXT NOT NULL, imported_at TEXT NOT NULL, PRIMARY KEY(id,version));
+CREATE TABLE passages(id TEXT PRIMARY KEY,pack_id TEXT NOT NULL,language TEXT,level TEXT,data TEXT NOT NULL);
+CREATE TABLE profiles(id TEXT PRIMARY KEY,name TEXT NOT NULL,preferences TEXT NOT NULL,created_at TEXT NOT NULL);
+CREATE TABLE reference_entries(source TEXT NOT NULL,entry_key TEXT NOT NULL,data TEXT NOT NULL,PRIMARY KEY(source,entry_key));
+CREATE TABLE reference_imports(source TEXT PRIMARY KEY,checksum TEXT NOT NULL,entry_count INTEGER NOT NULL,metadata TEXT NOT NULL);
+CREATE TABLE review_cards(profile_id TEXT NOT NULL REFERENCES profiles(id),question_id TEXT NOT NULL,due TEXT NOT NULL,interval_days INTEGER NOT NULL,repetitions INTEGER NOT NULL,PRIMARY KEY(profile_id,question_id));
+CREATE INDEX attempts_profile ON attempts(profile_id,question_id);
+CREATE INDEX exercises_scope ON exercises(language,level);
+CREATE INDEX lessons_scope ON lessons(language,level);
+CREATE INDEX reference_lookup ON reference_entries(source,entry_key);
