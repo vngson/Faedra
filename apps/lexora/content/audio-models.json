@@ -1,0 +1,82 @@
+[
+  {
+    "path": "runtime/tts/kokoro-v1.0.int8.onnx",
+    "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.int8.onnx",
+    "version": "model-files-v1.1",
+    "sha256": "ae315a79b623f244700e4afb9246c46a26066782e049ba174bf3ba433970ee9c",
+    "bytes": 114119327,
+    "license": "Apache-2.0 model; kokoro-onnx conversion MIT"
+  },
+  {
+    "path": "runtime/tts/voices-v1.0.bin",
+    "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin",
+    "version": "model-files-v1.1",
+    "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+    "bytes": 28214398,
+    "license": "Apache-2.0 model; kokoro-onnx conversion MIT"
+  },
+  {
+    "path": "runtime/tts/kokoro-v1.1-zh.int8.onnx",
+    "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.1-zh.int8.onnx",
+    "version": "model-files-v1.1",
+    "sha256": "11751c087b4bbeed031e2b687b11dda698bd27ba0509472f960b57f835a999f7",
+    "bytes": 114120125,
+    "license": "Apache-2.0 model; kokoro-onnx conversion MIT"
+  },
+  {
+    "path": "runtime/tts/voices-v1.1-zh.bin",
+    "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.1-zh.bin",
+    "version": "model-files-v1.1",
+    "sha256": "14cb6186c99e4f6016871405f62046c5df863ae27465cbdc4ee08be7dd703acd",
+    "bytes": 53815880,
+    "license": "Apache-2.0 model; kokoro-onnx conversion MIT"
+  },
+  {
+    "path": "runtime/tts/config-zh.json",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh/raw/main/config.json",
+    "version": "snapshot-2026-11-28",
+    "sha256": "bc333efa5ce4ceff433c8c8e5d027a1eca0166001e4e4a62bea2d26ff7a46890",
+    "bytes": 3228,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "licenses/kokoro-onnx-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/thewh1teagle/kokoro-onnx/main/LICENSE",
+    "version": "snapshot-2026-11-28",
+    "sha256": "f61fdd0217de9ece8fa699912848d91187d84879fc2e689f0906d0c1299e955e",
+    "bytes": 1080,
+    "license": "MIT"
+  },
+  {
+    "path": "licenses/kokoro-zh-MODEL-CARD.md",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh/raw/main/README.md",
+    "version": "snapshot-2026-11-28",
+    "sha256": "02ed578bdd24c42f3e4ed0d88d33e923365b41e6a37e86d3a5055f75d456f8e6",
+    "bytes": 6006,
+    "license": "Apache-2.0 model metadata"
+  },
+  {
+    "path": "licenses/kokoro-MODEL-CARD.md",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M/raw/main/README.md",
+    "version": "snapshot-2026-11-28",
+    "sha256": "91dcabced89db6f109b8786642f50402d3ee87450e8189589b6f85520e7f4d78",
+    "bytes": 6348,
+    "license": "Apache-2.0 model metadata"
+  },
+  {
+    "path": "licenses/kokoro-VOICES.md",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M/raw/main/VOICES.md",
+    "version": "snapshot-2026-11-28",
+    "sha256": "ec7e4941ad7e194af61e3455928528a9ff5360c7c505e412efab27d6a69ea106",
+    "bytes": 7625,
+    "license": "Apache-2.0 model metadata"
+  },
+  {
+    "path": "licenses/Apache-2.0.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "version": "snapshot-2026-11-28",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358,
+    "license": "Apache-2.0"
+  }
+]

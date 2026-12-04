@@ -1,0 +1,2736 @@
+{
+  "schemaVersion": 2,
+  "id": "foundation-batch-07",
+  "version": "1.0.0",
+  "provenance": {
+    "author": "Lexora · AI biên soạn và tự đối chiếu, chưa có giáo viên duyệt",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "bc-superlatives",
+      "bc-questions",
+      "cambridge-ed",
+      "bc-dates"
+    ],
+    "createdAt": "2026-11-28",
+    "note": "Bài giảng, ví dụ, đoạn văn và câu hỏi nguyên gốc; các nguồn chỉ dùng đối chiếu quy tắc, không sao chép bài tập."
+  },
+  "objectives": [
+    {
+      "id": "en-found-26",
+      "language": "en",
+      "level": "a1",
+      "title": "So sánh nhất: chọn trong một nhóm",
+      "prerequisites": [
+        "en-found-25"
+      ],
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "assessment": "Dùng -est/most và ngoại lệ; xác định nhóm và tiêu chí thay vì suy chất lượng từ giá.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-27",
+      "language": "en",
+      "level": "a1",
+      "title": "Hỏi đúng thông tin với who, where, when và how",
+      "prerequisites": [
+        "en-found-26"
+      ],
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "assessment": "Tạo câu hỏi với be/do/did/can; phân biệt hỏi chủ ngữ với hỏi tân ngữ.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-28",
+      "language": "en",
+      "level": "a1",
+      "title": "Đọc đuôi -ed và kể việc đã làm",
+      "prerequisites": [
+        "en-found-27"
+      ],
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "assessment": "Phân biệt /t/, /d/, /ɪd/ theo âm cuối của động từ; không thêm âm tiết vào mọi -ed.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-29",
+      "language": "en",
+      "level": "a1",
+      "title": "Tháng, số thứ tự và ngày tháng không mơ hồ",
+      "prerequisites": [
+        "en-found-28"
+      ],
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "assessment": "Đọc tên tháng và số thứ tự đến 31; phân biệt quy ước ngày/tháng khi hẹn lịch.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-30",
+      "language": "en",
+      "level": "a1",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "prerequisites": [
+        "en-found-29"
+      ],
+      "sources": [
+        "british-council-core",
+        "bc-questions",
+        "bc-dates"
+      ],
+      "assessment": "Phối hợp câu hỏi, sở hữu, ngày tháng, so sánh và quá khứ trong tình huống mới.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "en-found-26-w01",
+      "language": "en",
+      "headword": "cheapest",
+      "pronunciation": "/ˈtʃiːpɪst/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "rẻ nhất",
+      "meaningVi": "rẻ nhất",
+      "exampleIds": [
+        "en-found-26-w01-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-cheap-lexical",
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "cheap"
+    },
+    {
+      "id": "en-found-26-w02",
+      "language": "en",
+      "headword": "smallest",
+      "pronunciation": "/ˈsmɔːlɪst/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nhỏ nhất",
+      "meaningVi": "nhỏ nhất",
+      "exampleIds": [
+        "en-found-26-w02-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-small-lexical",
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "small"
+    },
+    {
+      "id": "en-found-26-w03",
+      "language": "en",
+      "headword": "largest",
+      "pronunciation": "/ˈlɑːdʒɪst/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "lớn nhất",
+      "meaningVi": "lớn nhất",
+      "exampleIds": [
+        "en-found-26-w03-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-large-lexical",
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "large"
+    },
+    {
+      "id": "en-found-26-w04",
+      "language": "en",
+      "headword": "heaviest",
+      "pronunciation": "/ˈheviɪst/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nặng nhất",
+      "meaningVi": "nặng nhất",
+      "exampleIds": [
+        "en-found-26-w04-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-heavy-lexical",
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "heavy"
+    },
+    {
+      "id": "en-found-26-w05",
+      "language": "en",
+      "headword": "lightest",
+      "pronunciation": "/ˈlaɪtɪst/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nhẹ nhất",
+      "meaningVi": "nhẹ nhất",
+      "exampleIds": [
+        "en-found-26-w05-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-light-lexical",
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "light"
+    },
+    {
+      "id": "en-found-26-w06",
+      "language": "en",
+      "headword": "best",
+      "pronunciation": "/best/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tốt nhất",
+      "meaningVi": "tốt nhất",
+      "exampleIds": [
+        "en-found-26-w06-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-good-lexical",
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "good"
+    },
+    {
+      "id": "en-found-26-w07",
+      "language": "en",
+      "headword": "worst",
+      "pronunciation": "/wɜːst/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tệ nhất",
+      "meaningVi": "tệ nhất",
+      "exampleIds": [
+        "en-found-26-w07-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-bad-lexical",
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "bad"
+    },
+    {
+      "id": "en-found-26-w08",
+      "language": "en",
+      "headword": "group",
+      "pronunciation": "/ɡruːp/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nhóm",
+      "meaningVi": "nhóm",
+      "exampleIds": [
+        "en-found-26-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-group-lexical",
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-26-w09",
+      "language": "en",
+      "headword": "choose",
+      "pronunciation": "/tʃuːz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chọn",
+      "meaningVi": "chọn",
+      "exampleIds": [
+        "en-found-26-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-choose-lexical",
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-26-w10",
+      "language": "en",
+      "headword": "option",
+      "pronunciation": "/ˈɒpʃən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "lựa chọn; phương án",
+      "meaningVi": "lựa chọn; phương án",
+      "exampleIds": [
+        "en-found-26-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-option-lexical",
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-27-w01",
+      "language": "en",
+      "headword": "who",
+      "pronunciation": "/huː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ai",
+      "meaningVi": "ai",
+      "exampleIds": [
+        "en-found-27-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-who-lexical",
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-27-w02",
+      "language": "en",
+      "headword": "whose",
+      "pronunciation": "/huːz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "của ai",
+      "meaningVi": "của ai",
+      "exampleIds": [
+        "en-found-27-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-whose-interrogative",
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-27-w03",
+      "language": "en",
+      "headword": "where",
+      "pronunciation": "/weə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ở đâu",
+      "meaningVi": "ở đâu",
+      "exampleIds": [
+        "en-found-27-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-where-lexical",
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-27-w04",
+      "language": "en",
+      "headword": "when",
+      "pronunciation": "/wen/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "khi nào",
+      "meaningVi": "khi nào",
+      "exampleIds": [
+        "en-found-27-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-when-lexical",
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-27-w05",
+      "language": "en",
+      "headword": "why",
+      "pronunciation": "/waɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tại sao",
+      "meaningVi": "tại sao",
+      "exampleIds": [
+        "en-found-27-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-why-lexical",
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-27-w06",
+      "language": "en",
+      "headword": "which",
+      "pronunciation": "/wɪtʃ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cái/người nào trong tập đã rõ",
+      "meaningVi": "cái/người nào trong tập đã rõ",
+      "exampleIds": [
+        "en-found-27-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-which-lexical",
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-27-w07",
+      "language": "en",
+      "headword": "how",
+      "pronunciation": "/haʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "thế nào; bằng cách nào",
+      "meaningVi": "thế nào; bằng cách nào",
+      "exampleIds": [
+        "en-found-27-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-how-lexical",
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-27-w08",
+      "language": "en",
+      "headword": "call",
+      "pronunciation": "/kɔːl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "gọi điện; gọi",
+      "meaningVi": "gọi điện; gọi",
+      "exampleIds": [
+        "en-found-27-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-call-lexical",
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-27-w09",
+      "language": "en",
+      "headword": "notebook",
+      "pronunciation": "/ˈnəʊtbʊk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "vở; sổ ghi chép",
+      "meaningVi": "vở; sổ ghi chép",
+      "exampleIds": [
+        "en-found-27-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-notebook-lexical",
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-27-w10",
+      "language": "en",
+      "headword": "reason",
+      "pronunciation": "/ˈriːzən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "lý do",
+      "meaningVi": "lý do",
+      "exampleIds": [
+        "en-found-27-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-reason-lexical",
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-28-w01",
+      "language": "en",
+      "headword": "worked",
+      "pronunciation": "/wɜːkt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đã làm việc",
+      "meaningVi": "đã làm việc",
+      "exampleIds": [
+        "en-found-28-w01-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-work-lexical",
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "work"
+    },
+    {
+      "id": "en-found-28-w02",
+      "language": "en",
+      "headword": "played",
+      "pronunciation": "/pleɪd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đã chơi",
+      "meaningVi": "đã chơi",
+      "exampleIds": [
+        "en-found-28-w02-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-play-lexical",
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "play"
+    },
+    {
+      "id": "en-found-28-w03",
+      "language": "en",
+      "headword": "wanted",
+      "pronunciation": "/ˈwɒntɪd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đã muốn",
+      "meaningVi": "đã muốn",
+      "exampleIds": [
+        "en-found-28-w03-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-want-lexical",
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "want"
+    },
+    {
+      "id": "en-found-28-w04",
+      "language": "en",
+      "headword": "needed",
+      "pronunciation": "/ˈniːdɪd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đã cần",
+      "meaningVi": "đã cần",
+      "exampleIds": [
+        "en-found-28-w04-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-need-lexical",
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "need"
+    },
+    {
+      "id": "en-found-28-w05",
+      "language": "en",
+      "headword": "helped",
+      "pronunciation": "/helpt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đã giúp",
+      "meaningVi": "đã giúp",
+      "exampleIds": [
+        "en-found-28-w05-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-help-lexical",
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "help"
+    },
+    {
+      "id": "en-found-28-w06",
+      "language": "en",
+      "headword": "washed",
+      "pronunciation": "/wɒʃt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đã rửa/giặt",
+      "meaningVi": "đã rửa/giặt",
+      "exampleIds": [
+        "en-found-28-w06-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-wash-lexical",
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "wash"
+    },
+    {
+      "id": "en-found-28-w07",
+      "language": "en",
+      "headword": "watched",
+      "pronunciation": "/wɒtʃt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đã xem",
+      "meaningVi": "đã xem",
+      "exampleIds": [
+        "en-found-28-w07-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-watch-lexical",
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "watch"
+    },
+    {
+      "id": "en-found-28-w08",
+      "language": "en",
+      "headword": "cleaned",
+      "pronunciation": "/kliːnd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đã lau/dọn",
+      "meaningVi": "đã lau/dọn",
+      "exampleIds": [
+        "en-found-28-w08-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-clean-lexical",
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "clean"
+    },
+    {
+      "id": "en-found-28-w09",
+      "language": "en",
+      "headword": "lived",
+      "pronunciation": "/lɪvd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đã sống",
+      "meaningVi": "đã sống",
+      "exampleIds": [
+        "en-found-28-w09-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-live-lexical",
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "live"
+    },
+    {
+      "id": "en-found-28-w10",
+      "language": "en",
+      "headword": "visited",
+      "pronunciation": "/ˈvɪzɪtɪd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đã thăm",
+      "meaningVi": "đã thăm",
+      "exampleIds": [
+        "en-found-28-w10-ex"
+      ],
+      "kind": "inflected-form",
+      "canonicalSenseId": "en-visit-lexical",
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "lemma": "visit"
+    },
+    {
+      "id": "en-found-29-w01",
+      "language": "en",
+      "headword": "January",
+      "pronunciation": "/ˈdʒænjuəri/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tháng một",
+      "meaningVi": "tháng một",
+      "exampleIds": [
+        "en-found-29-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-January-lexical",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-29-w02",
+      "language": "en",
+      "headword": "February",
+      "pronunciation": "/ˈfebruəri/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tháng hai",
+      "meaningVi": "tháng hai",
+      "exampleIds": [
+        "en-found-29-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-February-lexical",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-29-w03",
+      "language": "en",
+      "headword": "March",
+      "pronunciation": "/mɑːtʃ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tháng ba",
+      "meaningVi": "tháng ba",
+      "exampleIds": [
+        "en-found-29-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-March-lexical",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-29-w04",
+      "language": "en",
+      "headword": "April",
+      "pronunciation": "/ˈeɪprəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tháng tư",
+      "meaningVi": "tháng tư",
+      "exampleIds": [
+        "en-found-29-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-April-lexical",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-29-w05",
+      "language": "en",
+      "headword": "May",
+      "pronunciation": "/meɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tháng năm",
+      "meaningVi": "tháng năm",
+      "exampleIds": [
+        "en-found-29-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-May-lexical",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-29-w06",
+      "language": "en",
+      "headword": "June",
+      "pronunciation": "/dʒuːn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tháng sáu",
+      "meaningVi": "tháng sáu",
+      "exampleIds": [
+        "en-found-29-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-June-lexical",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-29-w07",
+      "language": "en",
+      "headword": "July",
+      "pronunciation": "/dʒuˈlaɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tháng bảy",
+      "meaningVi": "tháng bảy",
+      "exampleIds": [
+        "en-found-29-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-July-lexical",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-29-w08",
+      "language": "en",
+      "headword": "August",
+      "pronunciation": "/ˈɔːɡəst/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tháng tám",
+      "meaningVi": "tháng tám",
+      "exampleIds": [
+        "en-found-29-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-August-lexical",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-29-w09",
+      "language": "en",
+      "headword": "September",
+      "pronunciation": "/sepˈtembə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tháng chín",
+      "meaningVi": "tháng chín",
+      "exampleIds": [
+        "en-found-29-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-September-lexical",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-29-w10",
+      "language": "en",
+      "headword": "October",
+      "pronunciation": "/ɒkˈtəʊbə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tháng mười",
+      "meaningVi": "tháng mười",
+      "exampleIds": [
+        "en-found-29-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-October-lexical",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-29-w11",
+      "language": "en",
+      "headword": "November",
+      "pronunciation": "/nəʊˈvembə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tháng mười một",
+      "meaningVi": "tháng mười một",
+      "exampleIds": [
+        "en-found-29-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-November-lexical",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-29-w12",
+      "language": "en",
+      "headword": "December",
+      "pronunciation": "/dɪˈsembə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tháng mười hai",
+      "meaningVi": "tháng mười hai",
+      "exampleIds": [
+        "en-found-29-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-December-lexical",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-30-w01",
+      "language": "en",
+      "headword": "borrow",
+      "pronunciation": "/ˈbɒrəʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "mượn từ người khác",
+      "meaningVi": "mượn từ người khác",
+      "exampleIds": [
+        "en-found-30-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-borrow-lexical",
+      "sources": [
+        "british-council-core",
+        "bc-questions",
+        "bc-dates"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-30-w02",
+      "language": "en",
+      "headword": "lend",
+      "pronunciation": "/lend/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cho người khác mượn",
+      "meaningVi": "cho người khác mượn",
+      "exampleIds": [
+        "en-found-30-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-lend-lexical",
+      "sources": [
+        "british-council-core",
+        "bc-questions",
+        "bc-dates"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-30-w03",
+      "language": "en",
+      "headword": "umbrella",
+      "pronunciation": "/ʌmˈbrelə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ô; dù",
+      "meaningVi": "ô; dù",
+      "exampleIds": [
+        "en-found-30-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-umbrella-lexical",
+      "sources": [
+        "british-council-core",
+        "bc-questions",
+        "bc-dates"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-30-w04",
+      "language": "en",
+      "headword": "rain",
+      "pronunciation": "/reɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "mưa (danh từ)",
+      "meaningVi": "mưa (danh từ)",
+      "exampleIds": [
+        "en-found-30-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-rain-lexical",
+      "sources": [
+        "british-council-core",
+        "bc-questions",
+        "bc-dates"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-30-w05",
+      "language": "en",
+      "headword": "sunny",
+      "pronunciation": "/ˈsʌni/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "có nắng",
+      "meaningVi": "có nắng",
+      "exampleIds": [
+        "en-found-30-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-sunny-lexical",
+      "sources": [
+        "british-council-core",
+        "bc-questions",
+        "bc-dates"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-30-w06",
+      "language": "en",
+      "headword": "windy",
+      "pronunciation": "/ˈwɪndi/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "có gió",
+      "meaningVi": "có gió",
+      "exampleIds": [
+        "en-found-30-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-windy-lexical",
+      "sources": [
+        "british-council-core",
+        "bc-questions",
+        "bc-dates"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-30-w07",
+      "language": "en",
+      "headword": "wet",
+      "pronunciation": "/wet/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ướt",
+      "meaningVi": "ướt",
+      "exampleIds": [
+        "en-found-30-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-wet-lexical",
+      "sources": [
+        "british-council-core",
+        "bc-questions",
+        "bc-dates"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-30-w08",
+      "language": "en",
+      "headword": "dry",
+      "pronunciation": "/draɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "khô",
+      "meaningVi": "khô",
+      "exampleIds": [
+        "en-found-30-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-dry-lexical",
+      "sources": [
+        "british-council-core",
+        "bc-questions",
+        "bc-dates"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "en-found-26-w01-ex",
+      "text": "This is the cheapest ticket.",
+      "translationVi": "Đây là vé rẻ nhất."
+    },
+    {
+      "id": "en-found-26-w02-ex",
+      "text": "This is the smallest room.",
+      "translationVi": "Đây là phòng nhỏ nhất."
+    },
+    {
+      "id": "en-found-26-w03-ex",
+      "text": "That is the largest box.",
+      "translationVi": "Đó là hộp lớn nhất."
+    },
+    {
+      "id": "en-found-26-w04-ex",
+      "text": "Bag A is the heaviest.",
+      "translationVi": "Túi A nặng nhất."
+    },
+    {
+      "id": "en-found-26-w05-ex",
+      "text": "Bag C is the lightest.",
+      "translationVi": "Túi C nhẹ nhất."
+    },
+    {
+      "id": "en-found-26-w06-ex",
+      "text": "This is my best plan.",
+      "translationVi": "Đây là kế hoạch tốt nhất của tôi."
+    },
+    {
+      "id": "en-found-26-w07-ex",
+      "text": "That was the worst day.",
+      "translationVi": "Đó là ngày tệ nhất."
+    },
+    {
+      "id": "en-found-26-w08-ex",
+      "text": "We work in a small group.",
+      "translationVi": "Chúng tôi làm việc trong nhóm nhỏ."
+    },
+    {
+      "id": "en-found-26-w09-ex",
+      "text": "Choose the lightest bag.",
+      "translationVi": "Chọn túi nhẹ nhất."
+    },
+    {
+      "id": "en-found-26-w10-ex",
+      "text": "We have three options.",
+      "translationVi": "Chúng tôi có ba phương án."
+    },
+    {
+      "id": "en-found-27-w01-ex",
+      "text": "Who called Ben?",
+      "translationVi": "Ai đã gọi Ben?"
+    },
+    {
+      "id": "en-found-27-w02-ex",
+      "text": "Whose bag is this?",
+      "translationVi": "Túi này của ai?"
+    },
+    {
+      "id": "en-found-27-w03-ex",
+      "text": "Where does Lan work?",
+      "translationVi": "Lan làm việc ở đâu?"
+    },
+    {
+      "id": "en-found-27-w04-ex",
+      "text": "When can you come?",
+      "translationVi": "Khi nào bạn đến được?"
+    },
+    {
+      "id": "en-found-27-w05-ex",
+      "text": "Why are you late?",
+      "translationVi": "Tại sao bạn đến muộn?"
+    },
+    {
+      "id": "en-found-27-w06-ex",
+      "text": "Which pen is yours?",
+      "translationVi": "Chiếc bút nào của bạn?"
+    },
+    {
+      "id": "en-found-27-w07-ex",
+      "text": "How do you go to school?",
+      "translationVi": "Bạn đến trường bằng cách nào?"
+    },
+    {
+      "id": "en-found-27-w08-ex",
+      "text": "Lan called Ben.",
+      "translationVi": "Lan đã gọi Ben."
+    },
+    {
+      "id": "en-found-27-w09-ex",
+      "text": "I bought a notebook.",
+      "translationVi": "Tôi mua một quyển vở."
+    },
+    {
+      "id": "en-found-27-w10-ex",
+      "text": "What is the reason?",
+      "translationVi": "Lý do là gì?"
+    },
+    {
+      "id": "en-found-28-w01-ex",
+      "text": "I worked at home yesterday.",
+      "translationVi": "Hôm qua tôi làm việc ở nhà."
+    },
+    {
+      "id": "en-found-28-w02-ex",
+      "text": "We played a game.",
+      "translationVi": "Chúng tôi đã chơi một trò chơi."
+    },
+    {
+      "id": "en-found-28-w03-ex",
+      "text": "She wanted a new book.",
+      "translationVi": "Cô ấy đã muốn một quyển sách mới."
+    },
+    {
+      "id": "en-found-28-w04-ex",
+      "text": "We needed two chairs.",
+      "translationVi": "Chúng tôi đã cần hai ghế."
+    },
+    {
+      "id": "en-found-28-w05-ex",
+      "text": "Mai helped me.",
+      "translationVi": "Mai đã giúp tôi."
+    },
+    {
+      "id": "en-found-28-w06-ex",
+      "text": "I washed the cups.",
+      "translationVi": "Tôi đã rửa những chiếc cốc."
+    },
+    {
+      "id": "en-found-28-w07-ex",
+      "text": "We watched a film.",
+      "translationVi": "Chúng tôi đã xem một bộ phim."
+    },
+    {
+      "id": "en-found-28-w08-ex",
+      "text": "He cleaned the room.",
+      "translationVi": "Anh ấy đã dọn phòng."
+    },
+    {
+      "id": "en-found-28-w09-ex",
+      "text": "She lived here last year.",
+      "translationVi": "Năm ngoái cô ấy sống ở đây."
+    },
+    {
+      "id": "en-found-28-w10-ex",
+      "text": "We visited Mai yesterday.",
+      "translationVi": "Hôm qua chúng tôi thăm Mai."
+    },
+    {
+      "id": "en-found-29-w01-ex",
+      "text": "The course starts in January.",
+      "translationVi": "Khóa học bắt đầu trong tháng một."
+    },
+    {
+      "id": "en-found-29-w02-ex",
+      "text": "My birthday is in February.",
+      "translationVi": "Sinh nhật tôi trong tháng hai."
+    },
+    {
+      "id": "en-found-29-w03-ex",
+      "text": "We meet in March.",
+      "translationVi": "Chúng tôi gặp trong tháng ba."
+    },
+    {
+      "id": "en-found-29-w04-ex",
+      "text": "The class is on 5 April.",
+      "translationVi": "Lớp học vào ngày 5 tháng tư."
+    },
+    {
+      "id": "en-found-29-w05-ex",
+      "text": "The trip is in May.",
+      "translationVi": "Chuyến đi trong tháng năm."
+    },
+    {
+      "id": "en-found-29-w06-ex",
+      "text": "School ends in June.",
+      "translationVi": "Trường kết thúc năm học trong tháng sáu."
+    },
+    {
+      "id": "en-found-29-w07-ex",
+      "text": "We travel in July.",
+      "translationVi": "Chúng tôi du lịch trong tháng bảy."
+    },
+    {
+      "id": "en-found-29-w08-ex",
+      "text": "The shop opens in August.",
+      "translationVi": "Cửa hàng mở trong tháng tám."
+    },
+    {
+      "id": "en-found-29-w09-ex",
+      "text": "The new term starts in September.",
+      "translationVi": "Học kỳ mới bắt đầu trong tháng chín."
+    },
+    {
+      "id": "en-found-29-w10-ex",
+      "text": "I moved here in October.",
+      "translationVi": "Tôi chuyển đến đây trong tháng mười."
+    },
+    {
+      "id": "en-found-29-w11-ex",
+      "text": "The meeting is in November.",
+      "translationVi": "Cuộc họp trong tháng mười một."
+    },
+    {
+      "id": "en-found-29-w12-ex",
+      "text": "The year ends in December.",
+      "translationVi": "Năm kết thúc vào tháng mười hai."
+    },
+    {
+      "id": "en-found-30-w01-ex",
+      "text": "Can I borrow your umbrella?",
+      "translationVi": "Tôi mượn ô của bạn được không?"
+    },
+    {
+      "id": "en-found-30-w02-ex",
+      "text": "Can you lend me a pen?",
+      "translationVi": "Bạn cho tôi mượn bút được không?"
+    },
+    {
+      "id": "en-found-30-w03-ex",
+      "text": "My umbrella is blue.",
+      "translationVi": "Ô của tôi màu xanh."
+    },
+    {
+      "id": "en-found-30-w04-ex",
+      "text": "The rain is heavy.",
+      "translationVi": "Mưa lớn."
+    },
+    {
+      "id": "en-found-30-w05-ex",
+      "text": "It is sunny today.",
+      "translationVi": "Hôm nay trời nắng."
+    },
+    {
+      "id": "en-found-30-w06-ex",
+      "text": "It is windy outside.",
+      "translationVi": "Bên ngoài có gió."
+    },
+    {
+      "id": "en-found-30-w07-ex",
+      "text": "The book is wet.",
+      "translationVi": "Quyển sách ướt."
+    },
+    {
+      "id": "en-found-30-w08-ex",
+      "text": "Keep the books dry.",
+      "translationVi": "Giữ sách khô."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-found-26-grammar",
+      "title": "Cực trị trong nhóm",
+      "form": "the + adjective-est / most + adjective; my/your + best + noun",
+      "usage": "Nêu nhóm và tiêu chí rõ. So sánh hơn dùng cho một cặp; so sánh nhất nêu cực trị trong nhóm.",
+      "exceptions": "Good/bad→best/worst; sở hữu thay the: my best friend. Simplest/most simple đều có thể được dùng.",
+      "commonErrorsVi": "Sai: most cheapest, the my best bag. Đúng: the cheapest; my best bag.",
+      "examples": [
+        {
+          "text": "A: Which of these three bags is the lightest?\nB: The green one. It weighs one kilogram.\nA: Is it also the cheapest?\nB: No. The red bag is the cheapest.",
+          "translationVi": "A: Trong ba túi này, túi nào nhẹ nhất?\nB: Túi xanh lá. Nó nặng một ki-lô-gam.\nA: Nó cũng rẻ nhất phải không?\nB: Không. Túi đỏ rẻ nhất."
+        }
+      ]
+    },
+    {
+      "id": "en-found-27-grammar",
+      "title": "Vai trò của từ hỏi",
+      "form": "Wh + be/modal + S ...?; Wh + do/does/did + S + V?; Who + V khi who là chủ ngữ",
+      "usage": "Tìm phần thông tin bị hỏi, sau đó chọn nhóm be/modal/động từ thường.",
+      "exceptions": "Who làm tân ngữ vẫn có trợ động từ; trật tự câu hỏi gián tiếp khác câu hỏi trực tiếp.",
+      "commonErrorsVi": "Sai: What did you bought? Who did called Ben? Đúng: What did you buy? Who called Ben?",
+      "examples": [
+        {
+          "text": "A: Who called Lan yesterday?\nB: Ben called her.\nA: Why did he call?\nB: To ask about the reading club. It meets at the library.",
+          "translationVi": "A: Hôm qua ai đã gọi Lan?\nB: Ben gọi cô ấy.\nA: Tại sao anh ấy gọi?\nB: Để hỏi về câu lạc bộ đọc. Câu lạc bộ họp ở thư viện."
+        }
+      ]
+    },
+    {
+      "id": "en-found-28-grammar",
+      "title": "Quá khứ có quy tắc và âm cuối",
+      "form": "/t,d/ + ed→/ɪd/; voiceless khác /t/→/t/; các âm còn lại ngoài /d/→/d/",
+      "usage": "Phân loại theo âm cuối dạng gốc. Worked/played không thêm âm tiết; wanted/needed thêm âm tiết.",
+      "exceptions": "Động từ bất quy tắc không theo nhóm này; một số tính từ -ed có cách đọc riêng. Phiên âm là broad en-GB.",
+      "commonErrorsVi": "Sai khi đọc mọi -ed như /ɪd/ hoặc bỏ toàn bộ đuôi. Dùng worked /wɜːkt/, played /pleɪd/, wanted /ˈwɒntɪd/ theo nghĩa động từ.",
+      "examples": [
+        {
+          "text": "A: What did you do yesterday?\nB: I worked at home and cleaned my room.\nA: Did you play football?\nB: No. I watched a film in the evening.",
+          "translationVi": "A: Hôm qua bạn làm gì?\nB: Tôi làm việc ở nhà và dọn phòng.\nA: Bạn có chơi bóng đá không?\nB: Không. Tôi xem phim vào buổi tối."
+        }
+      ]
+    },
+    {
+      "id": "en-found-29-grammar",
+      "title": "Ngày, tháng và giờ",
+      "form": "in + month; on + date; at + time; ordinal day + of + month / month + ordinal day",
+      "usage": "Viết tên tháng để tránh nhầm số; hỏi lại quy ước khi ngày/tháng đều không quá12.",
+      "exceptions": "11th/12th/13th khác quy tắc đuôi nhìn chữ số cuối thông thường. BrE/AmE có nhiều cách viết thực tế, không gán mọi người dùng cùng một kiểu.",
+      "commonErrorsVi": "Sai: in 5 April; 12nd; april trong tên tháng giữa câu. Đúng: on 5 April; 12th; April.",
+      "examples": [
+        {
+          "text": "A: The class is on the fifth of April.\nB: Do you mean April fifth, not May fourth?\nA: Yes, April fifth, at nine in the morning.\nB: Thank you. I will write the month in words.",
+          "translationVi": "A: Lớp học vào ngày mùng năm tháng tư.\nB: Ý bạn là ngày 5 tháng tư, không phải ngày 4 tháng năm chứ?\nA: Đúng, ngày 5 tháng tư, lúc chín giờ sáng.\nB: Cảm ơn. Tôi sẽ viết tên tháng bằng chữ."
+        }
+      ]
+    },
+    {
+      "id": "en-found-30-grammar",
+      "title": "Vận dụng trong giao tiếp",
+      "form": "borrow + vật + from + người; lend + người + vật; It is + weather adjective; It is raining",
+      "usage": "Chọn động từ theo người nhận/cho vật, giữ chủ ngữ it trong câu thời tiết và đối chiếu ngày/giờ/người sở hữu.",
+      "exceptions": "Lend→lent bất quy tắc; borrow→borrowed có quy tắc. Một câu đúng trong bài chỉ là bằng chứng trong phạm vi lấy mẫu.",
+      "commonErrorsVi": "Sai khi muốn mượn: Can I lend your pen? Sai câu kể: Is raining. Đúng: Can I borrow your pen? It is raining.",
+      "examples": [
+        {
+          "text": "A: Can I borrow your umbrella?\nB: Yes. Mine is blue. The green one is Lan’s.\nA: When do you need it back?\nB: At six in the evening. Please keep it dry.",
+          "translationVi": "A: Tôi mượn ô của bạn được không?\nB: Được. Ô tôi màu xanh dương. Ô xanh lá của Lan.\nA: Khi nào bạn cần trả lại?\nB: Lúc sáu giờ tối. Hãy giữ nó khô."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "en-found-26-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Which of these three bags is the lightest?\nB: The green one. It weighs one kilogram.\nA: Is it also the cheapest?\nB: No. The red bag is the cheapest.",
+      "translationVi": "A: Trong ba túi này, túi nào nhẹ nhất?\nB: Túi xanh lá. Nó nặng một ki-lô-gam.\nA: Nó cũng rẻ nhất phải không?\nB: Không. Túi đỏ rẻ nhất.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-26-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Bag A is red. It costs £12 and weighs 3 kilograms. Bag B costs £18 and weighs 2 kilograms. Bag C is green. It costs £25 and weighs 1 kilogram. An has £15 and chooses Bag A. Mai wants the lightest bag and chooses Bag C.",
+      "translationVi": "Túi A màu đỏ, giá 12 bảng và nặng 3 ki-lô-gam. Túi B giá 18 bảng và nặng 2 ki-lô-gam. Túi C màu xanh lá, giá 25 bảng và nặng 1 ki-lô-gam. An có 15 bảng và chọn A. Mai muốn túi nhẹ nhất và chọn C.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-27-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Who called Lan yesterday?\nB: Ben called her.\nA: Why did he call?\nB: To ask about the reading club. It meets at the library.",
+      "translationVi": "A: Hôm qua ai đã gọi Lan?\nB: Ben gọi cô ấy.\nA: Tại sao anh ấy gọi?\nB: Để hỏi về câu lạc bộ đọc. Câu lạc bộ họp ở thư viện.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-27-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Yesterday Lan called Mai at four. Mai works at a café. Lan wanted to ask about a book. Today Ben is going to call Lan at six. He wants to ask about the reading club.",
+      "translationVi": "Hôm qua Lan gọi Mai lúc bốn giờ. Mai làm ở quán cà phê. Lan muốn hỏi về một quyển sách. Hôm nay Ben định gọi Lan lúc sáu giờ. Anh ấy muốn hỏi về câu lạc bộ đọc.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-28-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: What did you do yesterday?\nB: I worked at home and cleaned my room.\nA: Did you play football?\nB: No. I watched a film in the evening.",
+      "translationVi": "A: Hôm qua bạn làm gì?\nB: Tôi làm việc ở nhà và dọn phòng.\nA: Bạn có chơi bóng đá không?\nB: Không. Tôi xem phim vào buổi tối.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-28-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Yesterday Mai visited An. They needed two cups, so An washed them. Mai helped An with a game. Later they watched a short film. An wanted to go out, but it rained.",
+      "translationVi": "Hôm qua Mai thăm An. Họ cần hai chiếc cốc nên An rửa chúng. Mai giúp An với một trò chơi. Sau đó họ xem phim ngắn. An muốn ra ngoài nhưng trời mưa.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-29-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: The class is on the fifth of April.\nB: Do you mean April fifth, not May fourth?\nA: Yes, April fifth, at nine in the morning.\nB: Thank you. I will write the month in words.",
+      "translationVi": "A: Lớp học vào ngày mùng năm tháng tư.\nB: Ý bạn là ngày 5 tháng tư, không phải ngày 4 tháng năm chứ?\nA: Đúng, ngày 5 tháng tư, lúc chín giờ sáng.\nB: Cảm ơn. Tôi sẽ viết tên tháng bằng chữ.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-29-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Reading club: 5 April 2027, 9:00 a.m., Room 3. Art club: 4 May 2027, 2:00 p.m., Room 8. Please write the month in words when you invite a friend. The two clubs meet on different dates.",
+      "translationVi": "Câu lạc bộ đọc: ngày 5 tháng 4 năm 2027, 9 giờ sáng, Phòng 3. Câu lạc bộ mỹ thuật: ngày 4 tháng 5 năm 2027, 2 giờ chiều, Phòng 8. Xin viết tháng bằng chữ khi mời bạn. Hai câu lạc bộ họp vào ngày khác nhau.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-30-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Can I borrow your umbrella?\nB: Yes. Mine is blue. The green one is Lan’s.\nA: When do you need it back?\nB: At six in the evening. Please keep it dry.",
+      "translationVi": "A: Tôi mượn ô của bạn được không?\nB: Được. Ô tôi màu xanh dương. Ô xanh lá của Lan.\nA: Khi nào bạn cần trả lại?\nB: Lúc sáu giờ tối. Hãy giữ nó khô.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-30-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Club notice: The meeting is now on 5 May 2027 at 4:30 p.m., not 4 p.m. Please come to Room 7. A small notebook costs £2, a medium one £3 and a large one £5. Lan wants the cheapest notebook. Yesterday Mai lent An a blue umbrella because it rained. An returned it this morning.",
+      "translationVi": "Thông báo câu lạc bộ: Cuộc họp giờ là ngày 5 tháng 5 năm 2027 lúc 4:30 chiều, không phải 4 giờ. Xin đến Phòng 7. Vở nhỏ giá 2 bảng, cỡ vừa 3 bảng, cỡ lớn 5 bảng. Lan muốn vở rẻ nhất. Hôm qua Mai cho An mượn ô xanh dương vì trời mưa. An trả nó sáng nay.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-found-26",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "So sánh nhất: chọn trong một nhóm",
+      "summary": "Dùng -est/most và ngoại lệ; xác định nhóm và tiêu chí thay vì suy chất lượng từ giá.",
+      "objectives": [
+        "en-found-26"
+      ],
+      "prerequisites": [
+        "en-found-25"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "sections": [
+        {
+          "title": "So một cặp hay nhìn cả nhóm",
+          "text": "Cheaper than so hai lựa chọn theo giá; the cheapest in the group chọn mức giá thấp nhất trong nhóm được nêu. This is the cheapest ticket không có nghĩa vé tốt nhất, gần nhất hoặc rẻ nhất mọi nơi trên thế giới. Người nghe cần biết nhóm đang so. Nếu hai vé cùng mức thấp nhất, có thể nói cả hai đều rẻ nhất; bài phải cung cấp dữ kiện đủ rõ để chỉ có một lựa chọn khi yêu cầu chọn một."
+        },
+        {
+          "title": "Dạng và chính tả",
+          "text": "Nhiều tính từ một âm tiết thêm est: small→smallest, cheap→cheapest; tận cùng e thêm st: large→largest. Big→biggest gấp g; heavy→heaviest đổi y thành i. Tính từ dài thường dùng most: the most expensive. Không dùng most cheapest vì đã có đuôi so sánh nhất. Từ hai âm tiết có ngoại lệ như simplest/most simple; khi câu không giới hạn, không chấm một biến thể hợp lệ là sai."
+        },
+        {
+          "title": "Good, bad và từ hạn định",
+          "text": "Good→best, bad→worst; far có farthest/furthest tùy cách dùng. Thường nói the best plan hoặc the tallest student. Nhưng my best friend có my thay the; không nói the my best friend. Có thể gặp tính từ so sánh nhất không có the trong một số vị trí/ngữ cảnh ngoài bài; ở mẫu cơ bản danh từ xác định, học the + superlative + noun và sở hữu + superlative + noun."
+        },
+        {
+          "title": "Đọc số liệu trước khi chọn",
+          "text": "Cho ba túi giá 12, 18, 25 bảng, chiếc 12 bảng rẻ nhất về giá trong ba túi. Nếu trọng lượng tương ứng 3, 2, 1 ki-lô-gam thì túi rẻ nhất lại nặng nhất. Hãy ghi tiêu chí: cheapest, lightest, heaviest. Không suy túi đắt nhất tốt nhất khi không có dữ kiện chất lượng. Nhóm so sánh có thể được nói bằng in the class hoặc of these three bags tùy cụm; không chọn giới từ chỉ từ số lượng một cách máy móc."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-26-w01",
+        "en-found-26-w02",
+        "en-found-26-w03",
+        "en-found-26-w04",
+        "en-found-26-w05",
+        "en-found-26-w06",
+        "en-found-26-w07",
+        "en-found-26-w08",
+        "en-found-26-w09",
+        "en-found-26-w10"
+      ],
+      "grammarIds": [
+        "en-found-26-grammar"
+      ],
+      "listeningIds": [
+        "en-found-26-listening"
+      ],
+      "readingIds": [
+        "en-found-26-reading"
+      ],
+      "exerciseIds": [
+        "en-found-26-q01",
+        "en-found-26-q02",
+        "en-found-26-q03",
+        "en-found-26-q04",
+        "en-found-26-q05",
+        "en-found-26-q06",
+        "en-found-26-q07",
+        "en-found-26-q08"
+      ],
+      "reviewNotes": "Tự đối chiếu nguồn chính thức và đáp án đóng; chưa kiểm định độc lập. Không chứng nhận hoàn thành A1."
+    },
+    {
+      "id": "en-found-27",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Hỏi đúng thông tin với who, where, when và how",
+      "summary": "Tạo câu hỏi với be/do/did/can; phân biệt hỏi chủ ngữ với hỏi tân ngữ.",
+      "objectives": [
+        "en-found-27"
+      ],
+      "prerequisites": [
+        "en-found-26"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "sections": [
+        {
+          "title": "Từ hỏi nêu loại thông tin",
+          "text": "Who hỏi người, where hỏi nơi, when hỏi thời gian, why hỏi lý do, how hỏi cách/tình trạng. What thường hỏi mở; which thường chọn trong tập lựa chọn đã rõ: Which bag, the red one or the blue one? Whose hỏi sở hữu, khác who’s = who is/who has. How many + danh từ số nhiều đếm được; how much dùng lượng không đếm được hoặc giá theo cấu trúc câu."
+        },
+        {
+          "title": "Câu có be hoặc modal",
+          "text": "Where is Lan? đảo be trước chủ ngữ Lan. When can you come? đảo can, giữ come nguyên dạng. Với tiếp diễn: What are you reading? có are trước you; không thêm do vì đã có be làm trợ động từ. Không viết Where Lan is? cho câu hỏi trực tiếp này; trật tự trong câu hỏi gián tiếp có quy tắc khác và chưa là mục tiêu bài."
+        },
+        {
+          "title": "Động từ thường cần trợ động từ khi hỏi tân ngữ",
+          "text": "Where does Lan work? dùng does rồi work nguyên dạng. What did you buy? dùng did rồi buy, không phải bought. Người trả lời có thể nói I bought a notebook: bought hợp câu trả lời, không lắp vào sau did. Chọn do/does theo chủ ngữ và did theo thời gian, không dựa vào danh từ tân ngữ số nhiều đứng sau động từ."
+        },
+        {
+          "title": "Ai là chủ ngữ bị hỏi",
+          "text": "Lan called Ben. Who called Ben? hỏi người gọi, who làm chủ ngữ nên câu trung tính không thêm did. Who did Lan call? hỏi người được Lan gọi, Lan vẫn là chủ ngữ nên cần did. Hai câu cùng có who nhưng hỏi vai trò khác. Không dạy quy tắc tuyệt đối “cứ who thì bỏ trợ động từ”: Who did you see? cần did. Khi chưa rõ, dựng câu trả lời dự kiến để xem phần nào bị thay bằng who."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-27-w01",
+        "en-found-27-w02",
+        "en-found-27-w03",
+        "en-found-27-w04",
+        "en-found-27-w05",
+        "en-found-27-w06",
+        "en-found-27-w07",
+        "en-found-27-w08",
+        "en-found-27-w09",
+        "en-found-27-w10"
+      ],
+      "grammarIds": [
+        "en-found-27-grammar"
+      ],
+      "listeningIds": [
+        "en-found-27-listening"
+      ],
+      "readingIds": [
+        "en-found-27-reading"
+      ],
+      "exerciseIds": [
+        "en-found-27-q01",
+        "en-found-27-q02",
+        "en-found-27-q03",
+        "en-found-27-q04",
+        "en-found-27-q05",
+        "en-found-27-q06",
+        "en-found-27-q07",
+        "en-found-27-q08"
+      ],
+      "reviewNotes": "Tự đối chiếu nguồn chính thức và đáp án đóng; chưa kiểm định độc lập. Không chứng nhận hoàn thành A1."
+    },
+    {
+      "id": "en-found-28",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Đọc đuôi -ed và kể việc đã làm",
+      "summary": "Phân biệt /t/, /d/, /ɪd/ theo âm cuối của động từ; không thêm âm tiết vào mọi -ed.",
+      "objectives": [
+        "en-found-28"
+      ],
+      "prerequisites": [
+        "en-found-27"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "sections": [
+        {
+          "title": "Chọn theo âm cuối của dạng gốc",
+          "text": "Chữ viết -ed có ba cách đọc chính trong động từ quá khứ có quy tắc: /t/, /d/, /ɪd/. Cần nghe/xác định âm cuối của dạng gốc, không nhìn chữ cái cuối đơn thuần. Work kết thúc bằng âm /k/ nên worked /wɜːkt/; live kết thúc bằng /v/ nên lived /lɪvd/, dù chữ viết kết thúc bằng e. Các ký hiệu giữa dấu gạch là âm, không phải tên chữ tiếng Anh."
+        },
+        {
+          "title": "Âm tiết thêm sau /t/ hoặc /d/",
+          "text": "Sau âm /t/ hoặc /d/ của dạng gốc, -ed thường đọc /ɪd/: wanted /ˈwɒntɪd/, needed /ˈniːdɪd/. Mỗi từ thêm một âm tiết so với want/need. Đây là nhóm nên nhận biết trước vì đọc /t/ sát /t/ hoặc /d/ sát /d/ không tạo mẫu quá khứ chuẩn đang học. Một số cách ghi phiên âm có nguyên âm yếu khác đôi chút theo giọng; bài chọn broad en-GB /ɪd/."
+        },
+        {
+          "title": "Hai nhóm còn lại",
+          "text": "Sau phụ âm vô thanh ngoài /t/, -ed thường đọc /t/: /p,k,f,s,ʃ,tʃ,θ/ như helped, worked, laughed, missed, washed, watched. Sau nguyên âm hoặc phụ âm hữu thanh ngoài /d/, thường đọc /d/: played, cleaned, lived. Không thêm “ịt” vào worked/played; vẫn cần giữ âm cuối nghe được. Voice và nhịp nói có thể làm âm cuối ngắn, không có nghĩa được bỏ luôn đuôi quá khứ."
+        },
+        {
+          "title": "Giới hạn và chuyện hôm qua",
+          "text": "Quy tắc này áp dụng động từ quá khứ/phân từ có quy tắc trong nghĩa đã cho. Một số tính từ có -ed có cách đọc cần tra riêng, như learned khi nghĩa uyên bác; không dùng ngoại lệ tính từ để sửa mọi động từ learned. Go→went không thuộc quy tắc -ed. Bài luyện phân loại âm dựa phiên âm/kiến thức và nghe tình huống; chưa phải bài chấm phát âm giọng nói của người dùng."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-28-w01",
+        "en-found-28-w02",
+        "en-found-28-w03",
+        "en-found-28-w04",
+        "en-found-28-w05",
+        "en-found-28-w06",
+        "en-found-28-w07",
+        "en-found-28-w08",
+        "en-found-28-w09",
+        "en-found-28-w10"
+      ],
+      "grammarIds": [
+        "en-found-28-grammar"
+      ],
+      "listeningIds": [
+        "en-found-28-listening"
+      ],
+      "readingIds": [
+        "en-found-28-reading"
+      ],
+      "exerciseIds": [
+        "en-found-28-q01",
+        "en-found-28-q02",
+        "en-found-28-q03",
+        "en-found-28-q04",
+        "en-found-28-q05",
+        "en-found-28-q06",
+        "en-found-28-q07",
+        "en-found-28-q08"
+      ],
+      "reviewNotes": "Tự đối chiếu nguồn chính thức và đáp án đóng; chưa kiểm định độc lập. Không chứng nhận hoàn thành A1."
+    },
+    {
+      "id": "en-found-29",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Tháng, số thứ tự và ngày tháng không mơ hồ",
+      "summary": "Đọc tên tháng và số thứ tự đến 31; phân biệt quy ước ngày/tháng khi hẹn lịch.",
+      "objectives": [
+        "en-found-29"
+      ],
+      "prerequisites": [
+        "en-found-28"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Mười hai tháng và cách viết",
+          "text": "January tháng một, February hai, March ba, April tư, May năm, June sáu, July bảy, August tám, September chín, October mười, November mười một, December mười hai. Tên tháng viết hoa trong tiếng Anh, kể cả giữa câu. March còn có nghĩa hành quân ở nghĩa khác; May có thể là modal may nếu không phải tên tháng. Học theo ngữ cảnh lịch, không gán tên tháng cho mọi cách dùng cùng chữ."
+        },
+        {
+          "title": "Số thứ tự không giống số lượng",
+          "text": "Ngày trong tháng thường đọc bằng số thứ tự: first, second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth; tiếp theo eleventh, twelfth, thirteenth, fourteenth, fifteenth, sixteenth, seventeenth, eighteenth, nineteenth, twentieth. Từ 21 ghép twenty-first…twenty-ninth, rồi thirtieth, thirty-first. Viết 1st/2nd/3rd/4th nhưng 11th/12th/13th, không phải 11st/12nd/13rd."
+        },
+        {
+          "title": "Hai quy ước cần xác nhận",
+          "text": "Theo quy ước Anh thường ngày–tháng: 5 April 2027, đọc the fifth of April. Theo quy ước Mỹ thường tháng–ngày: April 5, 2027, đọc April fifth. Chỉ nhìn 04/05 mà chưa biết quy ước thì có thể là ngày 4 tháng 5 hoặc ngày 5 tháng 4. Đừng tự quyết từ quốc tịch người nghe; cách chắc hơn trong tin nhắn là viết tên tháng và xác nhận lại nếu lịch quan trọng."
+        },
+        {
+          "title": "Giới từ và lời xác nhận",
+          "text": "In April nói trong tháng Tư; on 5 April nói đúng ngày 5 tháng Tư; at nine nói giờ. My birthday is on 5 April khác cuộc hẹn in April chưa có ngày cụ thể. Trong cuộc nói chuyện, hỏi Do you mean the fourth of May? để xác nhận. Bài này dùng năm 2027 như dữ kiện tình huống, không phải lịch sự kiện thật; không tự gán thứ trong tuần khi chưa kiểm lịch."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-29-w01",
+        "en-found-29-w02",
+        "en-found-29-w03",
+        "en-found-29-w04",
+        "en-found-29-w05",
+        "en-found-29-w06",
+        "en-found-29-w07",
+        "en-found-29-w08",
+        "en-found-29-w09",
+        "en-found-29-w10",
+        "en-found-29-w11",
+        "en-found-29-w12"
+      ],
+      "grammarIds": [
+        "en-found-29-grammar"
+      ],
+      "listeningIds": [
+        "en-found-29-listening"
+      ],
+      "readingIds": [
+        "en-found-29-reading"
+      ],
+      "exerciseIds": [
+        "en-found-29-q01",
+        "en-found-29-q02",
+        "en-found-29-q03",
+        "en-found-29-q04",
+        "en-found-29-q05",
+        "en-found-29-q06",
+        "en-found-29-q07",
+        "en-found-29-q08"
+      ],
+      "reviewNotes": "Tự đối chiếu nguồn chính thức và đáp án đóng; chưa kiểm định độc lập. Không chứng nhận hoàn thành A1."
+    },
+    {
+      "id": "en-found-30",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "summary": "Phối hợp câu hỏi, sở hữu, ngày tháng, so sánh và quá khứ trong tình huống mới.",
+      "objectives": [
+        "en-found-30"
+      ],
+      "prerequisites": [
+        "en-found-29"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "british-council-core",
+        "bc-questions",
+        "bc-dates"
+      ],
+      "sections": [
+        {
+          "title": "Mượn và cho mượn là hai góc nhìn",
+          "text": "Borrow là nhận để dùng tạm: Can I borrow your umbrella? Lend là đưa cho người khác dùng tạm: Can you lend me your umbrella? Người sở hữu có thể trả lời Yes, you can borrow it. Không dùng I lend your umbrella khi muốn mượn ô của bạn. Quá khứ của borrow là borrowed; lend có quá khứ lent. Trong tình huống thật cần hỏi rõ vật của ai và thời điểm trả, không suy đồ đặt trên bàn là ai cũng được dùng."
+        },
+        {
+          "title": "Nói thời tiết bằng câu có chủ ngữ",
+          "text": "It is sunny/rainy/windy là các mẫu có it làm chủ ngữ nói thời tiết. It is raining nhấn trời đang mưa; It rained yesterday kể đã mưa hôm qua. Không dịch thành Is raining mà bỏ chủ ngữ trong câu kể đầy đủ cơ bản này. Wet/dry nói vật ướt/khô: The book is wet. Bài chỉ dùng thời tiết như dữ kiện tình huống, không cung cấp dự báo thời tiết thật."
+        },
+        {
+          "title": "Đọc thông báo đổi lịch theo thứ tự",
+          "text": "Xác định ngày/tháng bằng tên tháng, giờ sáng/tối, địa điểm và hành động cần làm. Một thông báo có giờ cũ–mới thì dùng giờ đã xác nhận; một đoạn nghe và một bài đọc khác nhau có thể có giờ khác nhau. Câu hỏi Wh giúp tìm đúng loại thông tin: when/where/whose/how much. Chọn vật rẻ nhất dựa giá, nhẹ nhất dựa khối lượng, không đoán chất lượng khi chưa được mô tả."
+        },
+        {
+          "title": "Ôn độc lập rồi quay lại điểm yếu",
+          "text": "Trước khi kiểm tra, đọc hội thoại và đoạn đọc mới; thử giải thích vì sao các lựa chọn khác không hợp. Nếu nhầm người cho/nhận vật, ôn borrow/lend và đại từ. Nếu nhầm ngày, ôn bài29; âm -ed ôn28; chủ ngữ/tân ngữ câu hỏi ôn27; cực trị trong nhóm ôn26. Bài không bao phủ toàn A1, không chấm phát âm thu âm hoặc tự do viết, và không quy đổi số đúng thành chứng nhận."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-30-w01",
+        "en-found-30-w02",
+        "en-found-30-w03",
+        "en-found-30-w04",
+        "en-found-30-w05",
+        "en-found-30-w06",
+        "en-found-30-w07",
+        "en-found-30-w08"
+      ],
+      "grammarIds": [
+        "en-found-30-grammar"
+      ],
+      "listeningIds": [
+        "en-found-30-listening"
+      ],
+      "readingIds": [
+        "en-found-30-reading"
+      ],
+      "exerciseIds": [
+        "en-found-30-q01",
+        "en-found-30-q02",
+        "en-found-30-q03",
+        "en-found-30-q04",
+        "en-found-30-q05",
+        "en-found-30-q06",
+        "en-found-30-q07",
+        "en-found-30-q08",
+        "en-found-30-q09",
+        "en-found-30-q10"
+      ],
+      "reviewNotes": "Tự đối chiếu nguồn chính thức và đáp án đóng; chưa kiểm định độc lập. Không chứng nhận hoàn thành A1."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-found-26-q01",
+      "lessonId": "en-found-26",
+      "type": "grammar",
+      "format": "typed",
+      "title": "So sánh nhất: chọn trong một nhóm",
+      "prompt": "Viết dạng so sánh nhất của heavy.",
+      "hint": "Chú ý chính tả y thành i",
+      "explanation": "Heavy→heaviest, không phải heavyest.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Which of these three bags is the lightest?",
+      "meaning": "A: Trong ba túi này, túi nào nhẹ nhất?",
+      "acceptedAnswers": [
+        "heaviest"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-26-q02",
+      "lessonId": "en-found-26",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "So sánh nhất: chọn trong một nhóm",
+      "prompt": "This is the ___ plan. (good)",
+      "hint": "Good có dạng bất quy tắc",
+      "explanation": "Best là so sánh nhất; better là so sánh hơn.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Which of these three bags is the lightest?",
+      "meaning": "A: Trong ba túi này, túi nào nhẹ nhất?",
+      "acceptedAnswers": [
+        "best"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-26-q03",
+      "lessonId": "en-found-26",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "So sánh nhất: chọn trong một nhóm",
+      "prompt": "Cụm nào đúng?",
+      "hint": "Sở hữu thay cho the trong mẫu này",
+      "explanation": "My best friend là đúng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Which of these three bags is the lightest?",
+      "meaning": "A: Trong ba túi này, túi nào nhẹ nhất?",
+      "options": [
+        "the my best friend",
+        "my best friend",
+        "my most best friend"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-26-q04",
+      "lessonId": "en-found-26",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "So sánh nhất: chọn trong một nhóm",
+      "prompt": "Sắp xếp “lựa chọn đắt nhất”.",
+      "hint": "Expensive dùng most",
+      "explanation": "The most expensive option không thêm est vào expensive.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Which of these three bags is the lightest?",
+      "meaning": "A: Trong ba túi này, túi nào nhẹ nhất?",
+      "acceptedAnswers": [
+        "the most expensive option"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "option",
+        "the",
+        "expensive",
+        "most"
+      ]
+    },
+    {
+      "id": "en-found-26-q05",
+      "lessonId": "en-found-26",
+      "type": "listen",
+      "format": "typed",
+      "title": "So sánh nhất: chọn trong một nhóm",
+      "prompt": "Túi nhẹ nhất có màu gì? Gõ một từ tiếng Anh.",
+      "hint": "Tìm câu trả lời trực tiếp của B",
+      "explanation": "B nói The green one: chiếc màu xanh lá.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Which of these three bags is the lightest?",
+      "meaning": "A: Trong ba túi này, túi nào nhẹ nhất?",
+      "acceptedAnswers": [
+        "green"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Which of these three bags is the lightest?\nB: The green one. It weighs one kilogram.\nA: Is it also the cheapest?\nB: No. The red bag is the cheapest.",
+      "translation": "A: Trong ba túi này, túi nào nhẹ nhất?\nB: Túi xanh lá. Nó nặng một ki-lô-gam.\nA: Nó cũng rẻ nhất phải không?\nB: Không. Túi đỏ rẻ nhất."
+    },
+    {
+      "id": "en-found-26-q06",
+      "lessonId": "en-found-26",
+      "type": "reading",
+      "format": "typed",
+      "title": "So sánh nhất: chọn trong một nhóm",
+      "prompt": "Túi nào nặng nhất? Gõ A, B hoặc C.",
+      "hint": "So trọng lượng, không so giá",
+      "explanation": "A nặng 3 kg, nhiều nhất trong ba túi.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Which of these three bags is the lightest?",
+      "meaning": "A: Trong ba túi này, túi nào nhẹ nhất?",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Bag A is red. It costs £12 and weighs 3 kilograms. Bag B costs £18 and weighs 2 kilograms. Bag C is green. It costs £25 and weighs 1 kilogram. An has £15 and chooses Bag A. Mai wants the lightest bag and chooses Bag C."
+    },
+    {
+      "id": "en-found-26-q07",
+      "lessonId": "en-found-26",
+      "type": "reading",
+      "format": "typed",
+      "title": "So sánh nhất: chọn trong một nhóm",
+      "prompt": "An có bao nhiêu bảng? Gõ số.",
+      "hint": "Tìm số tiền An đang có",
+      "explanation": "An có 15 bảng; giá túi được chọn là 12 bảng.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Which of these three bags is the lightest?",
+      "meaning": "A: Trong ba túi này, túi nào nhẹ nhất?",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Bag A is red. It costs £12 and weighs 3 kilograms. Bag B costs £18 and weighs 2 kilograms. Bag C is green. It costs £25 and weighs 1 kilogram. An has £15 and chooses Bag A. Mai wants the lightest bag and chooses Bag C."
+    },
+    {
+      "id": "en-found-26-q08",
+      "lessonId": "en-found-26",
+      "type": "reading",
+      "format": "mcq",
+      "title": "So sánh nhất: chọn trong một nhóm",
+      "prompt": "Điều nào chưa có dữ kiện để khẳng định?",
+      "hint": "Giá và trọng lượng không chứng minh chất lượng",
+      "explanation": "Không biết túi C bền nhất hay tốt nhất.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Which of these three bags is the lightest?",
+      "meaning": "A: Trong ba túi này, túi nào nhẹ nhất?",
+      "options": [
+        "C nhẹ nhất",
+        "A rẻ nhất",
+        "C có chất lượng tốt nhất"
+      ],
+      "answer": 2,
+      "passage": "Bag A is red. It costs £12 and weighs 3 kilograms. Bag B costs £18 and weighs 2 kilograms. Bag C is green. It costs £25 and weighs 1 kilogram. An has £15 and chooses Bag A. Mai wants the lightest bag and chooses Bag C."
+    },
+    {
+      "id": "en-found-27-q01",
+      "lessonId": "en-found-27",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Hỏi đúng thông tin với who, where, when và how",
+      "prompt": "Where ___ Mai work?",
+      "hint": "Mai là ngôi ba số ít ở hiện tại đơn",
+      "explanation": "Does đi với work nguyên dạng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Who called Lan yesterday?",
+      "meaning": "A: Hôm qua ai đã gọi Lan?",
+      "acceptedAnswers": [
+        "does"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-27-q02",
+      "lessonId": "en-found-27",
+      "type": "grammar",
+      "format": "typed",
+      "title": "Hỏi đúng thông tin với who, where, when và how",
+      "prompt": "Điền dạng của buy: What did you ___?",
+      "hint": "Did mang dấu quá khứ",
+      "explanation": "Sau did dùng buy, không dùng bought.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Who called Lan yesterday?",
+      "meaning": "A: Hôm qua ai đã gọi Lan?",
+      "acceptedAnswers": [
+        "buy"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-27-q03",
+      "lessonId": "en-found-27",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Hỏi đúng thông tin với who, where, when và how",
+      "prompt": "Lan called Ben. Câu nào hỏi ai gọi Ben?",
+      "hint": "Hỏi chủ ngữ, không phải người nhận cuộc gọi",
+      "explanation": "Who called Ben? hỏi Lan là người gọi.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Who called Lan yesterday?",
+      "meaning": "A: Hôm qua ai đã gọi Lan?",
+      "options": [
+        "Who called Ben?",
+        "Who did Lan call?",
+        "Where did Lan call Ben?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-27-q04",
+      "lessonId": "en-found-27",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Hỏi đúng thông tin với who, where, when và how",
+      "prompt": "Sắp xếp câu hỏi khả năng đến khi nào.",
+      "hint": "Đảo modal trước chủ ngữ",
+      "explanation": "When can you come?",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Who called Lan yesterday?",
+      "meaning": "A: Hôm qua ai đã gọi Lan?",
+      "acceptedAnswers": [
+        "When can you come?"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "come",
+        "you",
+        "When",
+        "can"
+      ]
+    },
+    {
+      "id": "en-found-27-q05",
+      "lessonId": "en-found-27",
+      "type": "listen",
+      "format": "typed",
+      "title": "Hỏi đúng thông tin với who, where, when và how",
+      "prompt": "Trong hội thoại ai gọi Lan hôm qua? Gõ tên.",
+      "hint": "Đừng lấy người gọi của bài đọc",
+      "explanation": "B nói Ben called her.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Who called Lan yesterday?",
+      "meaning": "A: Hôm qua ai đã gọi Lan?",
+      "acceptedAnswers": [
+        "Ben"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Who called Lan yesterday?\nB: Ben called her.\nA: Why did he call?\nB: To ask about the reading club. It meets at the library.",
+      "translation": "A: Hôm qua ai đã gọi Lan?\nB: Ben gọi cô ấy.\nA: Tại sao anh ấy gọi?\nB: Để hỏi về câu lạc bộ đọc. Câu lạc bộ họp ở thư viện."
+    },
+    {
+      "id": "en-found-27-q06",
+      "lessonId": "en-found-27",
+      "type": "reading",
+      "format": "typed",
+      "title": "Hỏi đúng thông tin với who, where, when và how",
+      "prompt": "Trong bài đọc Lan gọi ai hôm qua? Gõ tên.",
+      "hint": "Bài đọc mở đầu Yesterday Lan called Mai",
+      "explanation": "Lan gọi Mai, không phải Ben.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Who called Lan yesterday?",
+      "meaning": "A: Hôm qua ai đã gọi Lan?",
+      "acceptedAnswers": [
+        "Mai"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Yesterday Lan called Mai at four. Mai works at a café. Lan wanted to ask about a book. Today Ben is going to call Lan at six. He wants to ask about the reading club."
+    },
+    {
+      "id": "en-found-27-q07",
+      "lessonId": "en-found-27",
+      "type": "reading",
+      "format": "typed",
+      "title": "Hỏi đúng thông tin với who, where, when và how",
+      "prompt": "Mai làm việc ở đâu? Gõ một từ tiếng Anh, chấp nhận không dấu.",
+      "hint": "Tìm câu Mai works...",
+      "explanation": "Mai làm ở café/cafe.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Who called Lan yesterday?",
+      "meaning": "A: Hôm qua ai đã gọi Lan?",
+      "acceptedAnswers": [
+        "café",
+        "cafe"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Yesterday Lan called Mai at four. Mai works at a café. Lan wanted to ask about a book. Today Ben is going to call Lan at six. He wants to ask about the reading club."
+    },
+    {
+      "id": "en-found-27-q08",
+      "lessonId": "en-found-27",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Hỏi đúng thông tin với who, where, when và how",
+      "prompt": "Whose bag is this? hỏi điều gì?",
+      "hint": "Phân biệt whose và who’s",
+      "explanation": "Whose hỏi người sở hữu túi.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Who called Lan yesterday?",
+      "meaning": "A: Hôm qua ai đã gọi Lan?",
+      "options": [
+        "Ai đang ở đây",
+        "Túi thuộc về ai",
+        "Túi giá bao nhiêu"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-28-q01",
+      "lessonId": "en-found-28",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Đọc đuôi -ed và kể việc đã làm",
+      "prompt": "Đuôi -ed của worked đọc theo nhóm nào?",
+      "hint": "Work kết thúc bằng /k/ vô thanh",
+      "explanation": "Worked có đuôi /t/, không thêm âm tiết.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: What did you do yesterday?",
+      "meaning": "A: Hôm qua bạn làm gì?",
+      "options": [
+        "/t/",
+        "/d/",
+        "/ɪd/"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-28-q02",
+      "lessonId": "en-found-28",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Đọc đuôi -ed và kể việc đã làm",
+      "prompt": "Từ nào thêm một âm tiết do -ed trong cách đọc động từ của bài?",
+      "hint": "Âm gốc kết thúc /t/ hoặc /d/",
+      "explanation": "Needed /ˈniːdɪd/ thêm một âm tiết.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: What did you do yesterday?",
+      "meaning": "A: Hôm qua bạn làm gì?",
+      "options": [
+        "played",
+        "washed",
+        "needed"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-found-28-q03",
+      "lessonId": "en-found-28",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Đọc đuôi -ed và kể việc đã làm",
+      "prompt": "Gõ ký hiệu âm đuôi của played, chỉ nhập t, d hoặc id.",
+      "hint": "Play kết thúc bằng nguyên âm hữu thanh",
+      "explanation": "Played kết thúc /d/. Đề dùng d để nhập giản tiện, không thay hệ IPA trong bài.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: What did you do yesterday?",
+      "meaning": "A: Hôm qua bạn làm gì?",
+      "acceptedAnswers": [
+        "d"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-28-q04",
+      "lessonId": "en-found-28",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Đọc đuôi -ed và kể việc đã làm",
+      "prompt": "Did Mai ___ An yesterday? (visit)",
+      "hint": "Did đã mang quá khứ",
+      "explanation": "Sau did dùng visit nguyên dạng, không dùng visited.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What did you do yesterday?",
+      "meaning": "A: Hôm qua bạn làm gì?",
+      "acceptedAnswers": [
+        "visit"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-28-q05",
+      "lessonId": "en-found-28",
+      "type": "listen",
+      "format": "typed",
+      "title": "Đọc đuôi -ed và kể việc đã làm",
+      "prompt": "B xem gì buổi tối? Gõ một từ tiếng Anh.",
+      "hint": "B phủ định chơi bóng đá",
+      "explanation": "B nói watched a film.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: What did you do yesterday?",
+      "meaning": "A: Hôm qua bạn làm gì?",
+      "acceptedAnswers": [
+        "film"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: What did you do yesterday?\nB: I worked at home and cleaned my room.\nA: Did you play football?\nB: No. I watched a film in the evening.",
+      "translation": "A: Hôm qua bạn làm gì?\nB: Tôi làm việc ở nhà và dọn phòng.\nA: Bạn có chơi bóng đá không?\nB: Không. Tôi xem phim vào buổi tối."
+    },
+    {
+      "id": "en-found-28-q06",
+      "lessonId": "en-found-28",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đọc đuôi -ed và kể việc đã làm",
+      "prompt": "Họ cần mấy chiếc cốc? Gõ số.",
+      "hint": "Tìm needed two cups",
+      "explanation": "Họ cần hai cốc.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: What did you do yesterday?",
+      "meaning": "A: Hôm qua bạn làm gì?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Yesterday Mai visited An. They needed two cups, so An washed them. Mai helped An with a game. Later they watched a short film. An wanted to go out, but it rained."
+    },
+    {
+      "id": "en-found-28-q07",
+      "lessonId": "en-found-28",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đọc đuôi -ed và kể việc đã làm",
+      "prompt": "Ai đã rửa cốc? Gõ tên.",
+      "hint": "So An washed them nêu người rửa",
+      "explanation": "An rửa, Mai là người đến thăm.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: What did you do yesterday?",
+      "meaning": "A: Hôm qua bạn làm gì?",
+      "acceptedAnswers": [
+        "An"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Yesterday Mai visited An. They needed two cups, so An washed them. Mai helped An with a game. Later they watched a short film. An wanted to go out, but it rained."
+    },
+    {
+      "id": "en-found-28-q08",
+      "lessonId": "en-found-28",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Đọc đuôi -ed và kể việc đã làm",
+      "prompt": "Câu nhận xét nào đúng?",
+      "hint": "Phải nhìn âm của dạng gốc và chức năng từ",
+      "explanation": "Worked kết thúc /t/, wanted kết thúc /ɪd/.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: What did you do yesterday?",
+      "meaning": "A: Hôm qua bạn làm gì?",
+      "options": [
+        "Mọi -ed đều thêm âm tiết",
+        "Worked và wanted có cách đọc đuôi khác nhau",
+        "Went kết thúc bằng -ed"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-29-q01",
+      "lessonId": "en-found-29",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Tháng, số thứ tự và ngày tháng không mơ hồ",
+      "prompt": "Viết tên tiếng Anh của tháng mười hai.",
+      "hint": "Tháng cuối cùng của năm",
+      "explanation": "December là tháng mười hai.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: The class is on the fifth of April.",
+      "meaning": "A: Lớp học vào ngày mùng năm tháng tư.",
+      "acceptedAnswers": [
+        "December"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-29-q02",
+      "lessonId": "en-found-29",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Tháng, số thứ tự và ngày tháng không mơ hồ",
+      "prompt": "Viết số thứ tự của 12 bằng chữ tiếng Anh.",
+      "hint": "Chú ý ngoại lệ chính tả",
+      "explanation": "Twelve→twelfth, không phải twelveth.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: The class is on the fifth of April.",
+      "meaning": "A: Lớp học vào ngày mùng năm tháng tư.",
+      "acceptedAnswers": [
+        "twelfth"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-29-q03",
+      "lessonId": "en-found-29",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Tháng, số thứ tự và ngày tháng không mơ hồ",
+      "prompt": "The class is ___ 5 April.",
+      "hint": "Đây là một ngày cụ thể",
+      "explanation": "On 5 April; in April nếu chỉ nói tháng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: The class is on the fifth of April.",
+      "meaning": "A: Lớp học vào ngày mùng năm tháng tư.",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-29-q04",
+      "lessonId": "en-found-29",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Tháng, số thứ tự và ngày tháng không mơ hồ",
+      "prompt": "04/05 chưa nêu quy ước thì kết luận nào phù hợp?",
+      "hint": "Cả ngày và tháng đều có thể không quá12",
+      "explanation": "Cần xác nhận quy ước hoặc viết tên tháng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: The class is on the fifth of April.",
+      "meaning": "A: Lớp học vào ngày mùng năm tháng tư.",
+      "options": [
+        "Chắc chắn ngày 4 tháng 5",
+        "Có thể mơ hồ giữa hai cách ghi",
+        "Chắc chắn ngày 5 tháng 4"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-29-q05",
+      "lessonId": "en-found-29",
+      "type": "listen",
+      "format": "typed",
+      "title": "Tháng, số thứ tự và ngày tháng không mơ hồ",
+      "prompt": "Tháng được A xác nhận là tháng nào? Gõ tên tiếng Anh.",
+      "hint": "B hỏi lại hai khả năng",
+      "explanation": "A xác nhận April fifth, không phải May fourth.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: The class is on the fifth of April.",
+      "meaning": "A: Lớp học vào ngày mùng năm tháng tư.",
+      "acceptedAnswers": [
+        "April"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: The class is on the fifth of April.\nB: Do you mean April fifth, not May fourth?\nA: Yes, April fifth, at nine in the morning.\nB: Thank you. I will write the month in words.",
+      "translation": "A: Lớp học vào ngày mùng năm tháng tư.\nB: Ý bạn là ngày 5 tháng tư, không phải ngày 4 tháng năm chứ?\nA: Đúng, ngày 5 tháng tư, lúc chín giờ sáng.\nB: Cảm ơn. Tôi sẽ viết tên tháng bằng chữ."
+    },
+    {
+      "id": "en-found-29-q06",
+      "lessonId": "en-found-29",
+      "type": "reading",
+      "format": "typed",
+      "title": "Tháng, số thứ tự và ngày tháng không mơ hồ",
+      "prompt": "Art club họp ở phòng số mấy? Gõ số.",
+      "hint": "Đọc dòng Art club",
+      "explanation": "Phòng 8, không phải phòng3 của Reading club.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: The class is on the fifth of April.",
+      "meaning": "A: Lớp học vào ngày mùng năm tháng tư.",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Reading club: 5 April 2027, 9:00 a.m., Room 3. Art club: 4 May 2027, 2:00 p.m., Room 8. Please write the month in words when you invite a friend. The two clubs meet on different dates."
+    },
+    {
+      "id": "en-found-29-q07",
+      "lessonId": "en-found-29",
+      "type": "reading",
+      "format": "typed",
+      "title": "Tháng, số thứ tự và ngày tháng không mơ hồ",
+      "prompt": "Art club bắt đầu lúc mấy giờ? Gõ HH:MM theo 24 giờ.",
+      "hint": "2:00 p.m. là hai giờ chiều",
+      "explanation": "Đáp án 14:00.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: The class is on the fifth of April.",
+      "meaning": "A: Lớp học vào ngày mùng năm tháng tư.",
+      "acceptedAnswers": [
+        "14:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Reading club: 5 April 2027, 9:00 a.m., Room 3. Art club: 4 May 2027, 2:00 p.m., Room 8. Please write the month in words when you invite a friend. The two clubs meet on different dates."
+    },
+    {
+      "id": "en-found-29-q08",
+      "lessonId": "en-found-29",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Tháng, số thứ tự và ngày tháng không mơ hồ",
+      "prompt": "Viết đuôi số thứ tự của 13 đầy đủ bằng chữ số và chữ: ví dụ 4th.",
+      "hint": "Nhóm11–13 dùng th",
+      "explanation": "13th, không phải13rd.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: The class is on the fifth of April.",
+      "meaning": "A: Lớp học vào ngày mùng năm tháng tư.",
+      "acceptedAnswers": [
+        "13th"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-30-q01",
+      "lessonId": "en-found-30",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "prompt": "Bạn muốn nhận ô của bạn mình để dùng tạm. Chọn lời hỏi đúng.",
+      "hint": "Nhìn góc nhìn người mượn",
+      "explanation": "Can I borrow your umbrella? là tôi mượn ô của bạn.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Can I borrow your umbrella?",
+      "meaning": "A: Tôi mượn ô của bạn được không?",
+      "options": [
+        "Can I lend your umbrella?",
+        "Can I borrow your umbrella?",
+        "Can I borrowed your umbrella?"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-30-q02",
+      "lessonId": "en-found-30",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "prompt": "___ is raining. (điền chủ ngữ thời tiết)",
+      "hint": "Câu kể tiếng Anh cần chủ ngữ ở mẫu này",
+      "explanation": "It is raining là trời đang mưa.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Can I borrow your umbrella?",
+      "meaning": "A: Tôi mượn ô của bạn được không?",
+      "acceptedAnswers": [
+        "It"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-30-q03",
+      "lessonId": "en-found-30",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "prompt": "Sắp xếp “Bạn cho tôi mượn bút được không?”",
+      "hint": "Lend có người nhận me và vật a pen",
+      "explanation": "Can you lend me a pen?",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Can I borrow your umbrella?",
+      "meaning": "A: Tôi mượn ô của bạn được không?",
+      "acceptedAnswers": [
+        "Can you lend me a pen?"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "pen",
+        "me",
+        "a",
+        "you",
+        "lend",
+        "Can"
+      ]
+    },
+    {
+      "id": "en-found-30-q04",
+      "lessonId": "en-found-30",
+      "type": "listen",
+      "format": "typed",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "prompt": "Ô xanh lá trong hội thoại của ai? Gõ tên.",
+      "hint": "B nói The green one is Lan’s",
+      "explanation": "Ô xanh lá thuộc Lan, ô của B màu xanh dương.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Can I borrow your umbrella?",
+      "meaning": "A: Tôi mượn ô của bạn được không?",
+      "acceptedAnswers": [
+        "Lan"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Can I borrow your umbrella?\nB: Yes. Mine is blue. The green one is Lan’s.\nA: When do you need it back?\nB: At six in the evening. Please keep it dry.",
+      "translation": "A: Tôi mượn ô của bạn được không?\nB: Được. Ô tôi màu xanh dương. Ô xanh lá của Lan.\nA: Khi nào bạn cần trả lại?\nB: Lúc sáu giờ tối. Hãy giữ nó khô."
+    },
+    {
+      "id": "en-found-30-q05",
+      "lessonId": "en-found-30",
+      "type": "listen",
+      "format": "typed",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "prompt": "Hạn trả ô trong hội thoại là mấy giờ? Gõ HH:MM theo 24 giờ.",
+      "hint": "At six in the evening là sáu giờ tối",
+      "explanation": "Đáp án 18:00.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Can I borrow your umbrella?",
+      "meaning": "A: Tôi mượn ô của bạn được không?",
+      "acceptedAnswers": [
+        "18:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Can I borrow your umbrella?\nB: Yes. Mine is blue. The green one is Lan’s.\nA: When do you need it back?\nB: At six in the evening. Please keep it dry.",
+      "translation": "A: Tôi mượn ô của bạn được không?\nB: Được. Ô tôi màu xanh dương. Ô xanh lá của Lan.\nA: Khi nào bạn cần trả lại?\nB: Lúc sáu giờ tối. Hãy giữ nó khô."
+    },
+    {
+      "id": "en-found-30-q06",
+      "lessonId": "en-found-30",
+      "type": "reading",
+      "format": "typed",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "prompt": "Giờ họp mới trong thông báo là mấy giờ? Gõ HH:MM theo 24 giờ.",
+      "hint": "Now 4:30 p.m., not4p.m. sửa giờ",
+      "explanation": "Giờ mới là 16:30.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow your umbrella?",
+      "meaning": "A: Tôi mượn ô của bạn được không?",
+      "acceptedAnswers": [
+        "16:30"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Club notice: The meeting is now on 5 May 2027 at 4:30 p.m., not 4 p.m. Please come to Room 7. A small notebook costs £2, a medium one £3 and a large one £5. Lan wants the cheapest notebook. Yesterday Mai lent An a blue umbrella because it rained. An returned it this morning."
+    },
+    {
+      "id": "en-found-30-q07",
+      "lessonId": "en-found-30",
+      "type": "reading",
+      "format": "typed",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "prompt": "Ngày họp là ngày nào? Gõ YYYY-MM-DD.",
+      "hint": "Tên tháng May loại nhầm ngày/tháng",
+      "explanation": "5 May2027 là 2027-05-05.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow your umbrella?",
+      "meaning": "A: Tôi mượn ô của bạn được không?",
+      "acceptedAnswers": [
+        "2027-05-05"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Club notice: The meeting is now on 5 May 2027 at 4:30 p.m., not 4 p.m. Please come to Room 7. A small notebook costs £2, a medium one £3 and a large one £5. Lan wants the cheapest notebook. Yesterday Mai lent An a blue umbrella because it rained. An returned it this morning."
+    },
+    {
+      "id": "en-found-30-q08",
+      "lessonId": "en-found-30",
+      "type": "reading",
+      "format": "typed",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "prompt": "Vở rẻ nhất giá bao nhiêu bảng? Gõ số.",
+      "hint": "So ba mức giá2/3/5",
+      "explanation": "Vở nhỏ2bảng rẻ nhất.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow your umbrella?",
+      "meaning": "A: Tôi mượn ô của bạn được không?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Club notice: The meeting is now on 5 May 2027 at 4:30 p.m., not 4 p.m. Please come to Room 7. A small notebook costs £2, a medium one £3 and a large one £5. Lan wants the cheapest notebook. Yesterday Mai lent An a blue umbrella because it rained. An returned it this morning."
+    },
+    {
+      "id": "en-found-30-q09",
+      "lessonId": "en-found-30",
+      "type": "reading",
+      "format": "typed",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "prompt": "Ai cho An mượn ô hôm qua? Gõ tên.",
+      "hint": "Mai lent An nghĩa Mai cho An mượn",
+      "explanation": "Mai là người cho mượn, An là người nhận.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow your umbrella?",
+      "meaning": "A: Tôi mượn ô của bạn được không?",
+      "acceptedAnswers": [
+        "Mai"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Club notice: The meeting is now on 5 May 2027 at 4:30 p.m., not 4 p.m. Please come to Room 7. A small notebook costs £2, a medium one £3 and a large one £5. Lan wants the cheapest notebook. Yesterday Mai lent An a blue umbrella because it rained. An returned it this morning."
+    },
+    {
+      "id": "en-found-30-q10",
+      "lessonId": "en-found-30",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "prompt": "Đuôi -ed của borrowed thuộc nhóm nào trong cách đọc động từ?",
+      "hint": "Borrow kết thúc bằng nguyên âm /əʊ/",
+      "explanation": "Borrowed có đuôi /d/, không thêm âm tiết /ɪd/.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: Can I borrow your umbrella?",
+      "meaning": "A: Tôi mượn ô của bạn được không?",
+      "options": [
+        "/ɪd/",
+        "/t/",
+        "/d/"
+      ],
+      "answer": 2
+    }
+  ]
+}

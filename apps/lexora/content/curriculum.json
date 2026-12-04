@@ -1,0 +1,2971 @@
+{
+  "version": "0.8.0",
+  "levels": [
+    {
+      "language": "en",
+      "id": "pre-a1",
+      "label": "Pre-A1 · Nhập môn",
+      "standard": "CEFR Companion Volume 2020",
+      "track": "core"
+    },
+    {
+      "language": "en",
+      "id": "a1",
+      "label": "A1",
+      "standard": "CEFR Companion Volume 2020",
+      "track": "core"
+    },
+    {
+      "language": "en",
+      "id": "a2",
+      "label": "A2",
+      "standard": "CEFR Companion Volume 2020",
+      "track": "core"
+    },
+    {
+      "language": "en",
+      "id": "b1",
+      "label": "B1",
+      "standard": "CEFR Companion Volume 2020",
+      "track": "core"
+    },
+    {
+      "language": "en",
+      "id": "b2",
+      "label": "B2",
+      "standard": "CEFR Companion Volume 2020",
+      "track": "core"
+    },
+    {
+      "language": "en",
+      "id": "c1",
+      "label": "C1",
+      "standard": "CEFR Companion Volume 2020",
+      "track": "core"
+    },
+    {
+      "language": "en",
+      "id": "c2",
+      "label": "C2",
+      "standard": "CEFR Companion Volume 2020",
+      "track": "core"
+    },
+    {
+      "language": "en",
+      "id": "toeic-part-1",
+      "label": "TOEIC · Part 1",
+      "standard": "ETS TOEIC L&R; original non-official material",
+      "track": "exam"
+    },
+    {
+      "language": "en",
+      "id": "toeic-part-2",
+      "label": "TOEIC · Part 2",
+      "standard": "ETS TOEIC L&R; original non-official material",
+      "track": "exam"
+    },
+    {
+      "language": "en",
+      "id": "toeic-part-3",
+      "label": "TOEIC · Part 3",
+      "standard": "ETS TOEIC L&R; original non-official material",
+      "track": "exam"
+    },
+    {
+      "language": "en",
+      "id": "toeic-part-4",
+      "label": "TOEIC · Part 4",
+      "standard": "ETS TOEIC L&R; original non-official material",
+      "track": "exam"
+    },
+    {
+      "language": "en",
+      "id": "toeic-part-5",
+      "label": "TOEIC · Part 5",
+      "standard": "ETS TOEIC L&R; original non-official material",
+      "track": "exam"
+    },
+    {
+      "language": "en",
+      "id": "toeic-part-6",
+      "label": "TOEIC · Part 6",
+      "standard": "ETS TOEIC L&R; original non-official material",
+      "track": "exam"
+    },
+    {
+      "language": "en",
+      "id": "toeic-part-7",
+      "label": "TOEIC · Part 7",
+      "standard": "ETS TOEIC L&R; original non-official material",
+      "track": "exam"
+    },
+    {
+      "language": "en",
+      "id": "it",
+      "label": "Tiếng Anh IT",
+      "standard": "Lexora internal track",
+      "track": "extension"
+    },
+    {
+      "language": "en",
+      "id": "everyday",
+      "label": "Tiếng Anh đời sống",
+      "standard": "Lexora internal track",
+      "track": "extension"
+    },
+    {
+      "language": "zh",
+      "id": "pinyin-foundation",
+      "label": "Pinyin · Nhập môn",
+      "standard": "Hanyu Pinyin; internal foundation",
+      "track": "core"
+    },
+    {
+      "language": "zh",
+      "id": "gf2021-1",
+      "label": "GF2021 · Bậc 1",
+      "standard": "GF0025-2021; not an exam-level equivalence",
+      "track": "core"
+    },
+    {
+      "language": "zh",
+      "id": "mandarin-foundation",
+      "label": "Mandarin · Giao tiếp nền tảng",
+      "standard": "Mục tiêu nền tảng nội bộ, chưa ánh xạ HSK",
+      "track": "foundation"
+    },
+    {
+      "language": "zh",
+      "id": "gf2021-2",
+      "label": "GF2021 · Bậc 2",
+      "standard": "GF0025-2021; not an exam-level equivalence",
+      "track": "core"
+    },
+    {
+      "language": "zh",
+      "id": "gf2021-3",
+      "label": "GF2021 · Bậc 3",
+      "standard": "GF0025-2021; not an exam-level equivalence",
+      "track": "core"
+    },
+    {
+      "language": "zh",
+      "id": "gf2021-4",
+      "label": "GF2021 · Bậc 4",
+      "standard": "GF0025-2021; not an exam-level equivalence",
+      "track": "core"
+    },
+    {
+      "language": "zh",
+      "id": "gf2021-5",
+      "label": "GF2021 · Bậc 5",
+      "standard": "GF0025-2021; not an exam-level equivalence",
+      "track": "core"
+    },
+    {
+      "language": "zh",
+      "id": "gf2021-6",
+      "label": "GF2021 · Bậc 6",
+      "standard": "GF0025-2021; not an exam-level equivalence",
+      "track": "core"
+    },
+    {
+      "language": "zh",
+      "id": "gf2021-7",
+      "label": "GF2021 · Bậc 7",
+      "standard": "GF0025-2021; not an exam-level equivalence",
+      "track": "core"
+    },
+    {
+      "language": "zh",
+      "id": "gf2021-8",
+      "label": "GF2021 · Bậc 8",
+      "standard": "GF0025-2021; not an exam-level equivalence",
+      "track": "core"
+    },
+    {
+      "language": "zh",
+      "id": "gf2021-9",
+      "label": "GF2021 · Bậc 9",
+      "standard": "GF0025-2021; not an exam-level equivalence",
+      "track": "core"
+    },
+    {
+      "language": "zh",
+      "id": "hsk2-1",
+      "label": "HSK 2.0 · Cấp 1",
+      "standard": "HSK legacy six-level exam track",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk2-2",
+      "label": "HSK 2.0 · Cấp 2",
+      "standard": "HSK legacy six-level exam track",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk2-3",
+      "label": "HSK 2.0 · Cấp 3",
+      "standard": "HSK legacy six-level exam track",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk2-4",
+      "label": "HSK 2.0 · Cấp 4",
+      "standard": "HSK legacy six-level exam track",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk2-5",
+      "label": "HSK 2.0 · Cấp 5",
+      "standard": "HSK legacy six-level exam track",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk2-6",
+      "label": "HSK 2.0 · Cấp 6",
+      "standard": "HSK legacy six-level exam track",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk3-2025-1",
+      "label": "HSK 3.0 (2025) · Cấp 1",
+      "standard": "CTI syllabus 2025; mapping pending verified objective analysis",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk3-2025-2",
+      "label": "HSK 3.0 (2025) · Cấp 2",
+      "standard": "CTI syllabus 2025; mapping pending verified objective analysis",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk3-2025-3",
+      "label": "HSK 3.0 (2025) · Cấp 3",
+      "standard": "CTI syllabus 2025; mapping pending verified objective analysis",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk3-2025-4",
+      "label": "HSK 3.0 (2025) · Cấp 4",
+      "standard": "CTI syllabus 2025; mapping pending verified objective analysis",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk3-2025-5",
+      "label": "HSK 3.0 (2025) · Cấp 5",
+      "standard": "CTI syllabus 2025; mapping pending verified objective analysis",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk3-2025-6",
+      "label": "HSK 3.0 (2025) · Cấp 6",
+      "standard": "CTI syllabus 2025; mapping pending verified objective analysis",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk3-2025-7",
+      "label": "HSK 3.0 (2025) · Cấp 7",
+      "standard": "CTI syllabus 2025; mapping pending verified objective analysis",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk3-2025-8",
+      "label": "HSK 3.0 (2025) · Cấp 8",
+      "standard": "CTI syllabus 2025; mapping pending verified objective analysis",
+      "track": "exam"
+    },
+    {
+      "language": "zh",
+      "id": "hsk3-2025-9",
+      "label": "HSK 3.0 (2025) · Cấp 9",
+      "standard": "CTI syllabus 2025; mapping pending verified objective analysis",
+      "track": "exam"
+    },
+    {
+      "language": "en",
+      "id": "legacy-foundation",
+      "label": "Luyện tập cũ · nền tảng",
+      "standard": "Legacy internal difficulty; no certified mapping",
+      "track": "legacy"
+    },
+    {
+      "language": "en",
+      "id": "legacy-intermediate",
+      "label": "Luyện tập cũ · trung bình",
+      "standard": "Legacy internal difficulty; no certified mapping",
+      "track": "legacy"
+    },
+    {
+      "language": "zh",
+      "id": "legacy-foundation",
+      "label": "Luyện tập cũ · nền tảng",
+      "standard": "Legacy internal difficulty; no certified mapping",
+      "track": "legacy"
+    },
+    {
+      "language": "zh",
+      "id": "legacy-intermediate",
+      "label": "Luyện tập cũ · trung bình",
+      "standard": "Legacy internal difficulty; no certified mapping",
+      "track": "legacy"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "en-found-01",
+      "language": "en",
+      "level": "pre-a1",
+      "title": "Bảng chữ cái và đánh vần tên",
+      "assessment": "Đọc tên chữ cái; phân biệt tên chữ với âm trong từ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-02",
+      "language": "en",
+      "level": "pre-a1",
+      "title": "Phân biệt âm /ɪ/ và /iː/",
+      "assessment": "Nhận biết và dùng các cặp từ ship/sheep, sit/seat",
+      "prerequisites": [
+        "en-found-01"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-03",
+      "language": "en",
+      "level": "pre-a1",
+      "title": "Đại từ chủ ngữ và be",
+      "assessment": "Chọn am/is/are và giới thiệu danh tính",
+      "prerequisites": [
+        "en-found-02"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-04",
+      "language": "en",
+      "level": "pre-a1",
+      "title": "Số 0–10 và số điện thoại",
+      "assessment": "Đọc số rời; phân biệt chữ số và từ chỉ số",
+      "prerequisites": [
+        "en-found-03"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-05",
+      "language": "en",
+      "level": "pre-a1",
+      "title": "Chào hỏi và hỏi thông tin cá nhân",
+      "assessment": "Hỏi tên, nơi đến và yêu cầu nhắc lại",
+      "prerequisites": [
+        "en-found-04"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-06",
+      "language": "en",
+      "level": "a1",
+      "title": "Số 11–100, tuổi và giá",
+      "assessment": "Đọc tuổi, tiền và phân biệt teen/ty",
+      "prerequisites": [
+        "en-found-05"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-07",
+      "language": "en",
+      "level": "a1",
+      "title": "Danh từ số ít/số nhiều và a/an",
+      "assessment": "Chọn mạo từ theo âm, nhận biết số nhiều cơ bản",
+      "prerequisites": [
+        "en-found-06"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-08",
+      "language": "en",
+      "level": "a1",
+      "title": "Sở hữu và gia đình",
+      "assessment": "Dùng my/your/his/her và quan hệ gia đình",
+      "prerequisites": [
+        "en-found-07"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-09",
+      "language": "en",
+      "level": "a1",
+      "title": "Đồ vật và this/that",
+      "assessment": "Chỉ vật gần/xa, hỏi What is this?",
+      "prerequisites": [
+        "en-found-08"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-10",
+      "language": "en",
+      "level": "a1",
+      "title": "There is/are và vị trí",
+      "assessment": "Mô tả đồ vật với giới từ vị trí",
+      "prerequisites": [
+        "en-found-09"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-11",
+      "language": "en",
+      "level": "a1",
+      "title": "Hiện tại đơn khẳng định",
+      "assessment": "Nói thói quen; thêm -s cho ngôi ba",
+      "prerequisites": [
+        "en-found-10"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-12",
+      "language": "en",
+      "level": "a1",
+      "title": "Hiện tại đơn phủ định/câu hỏi",
+      "assessment": "Dùng do/does và động từ nguyên mẫu",
+      "prerequisites": [
+        "en-found-11"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-13",
+      "language": "en",
+      "level": "a1",
+      "title": "Giờ, ngày và tần suất",
+      "assessment": "Đọc giờ; dùng at/on/in trong tình huống cơ bản",
+      "prerequisites": [
+        "en-found-12"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-14",
+      "language": "en",
+      "level": "a1",
+      "title": "Can/cannot và lời đề nghị",
+      "assessment": "Nói khả năng, xin giúp đỡ lịch sự",
+      "prerequisites": [
+        "en-found-13"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-15",
+      "language": "en",
+      "level": "a1",
+      "title": "Đếm được/không đếm được",
+      "assessment": "Dùng some/any, much/many trong mua sắm",
+      "prerequisites": [
+        "en-found-14"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-16",
+      "language": "en",
+      "level": "a1",
+      "title": "Hiện tại tiếp diễn",
+      "assessment": "Nêu hành động đang xảy ra và phân biệt với thói quen",
+      "prerequisites": [
+        "en-found-15"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-17",
+      "language": "en",
+      "level": "a1",
+      "title": "Quá khứ đơn nhập môn",
+      "assessment": "Kể việc đã xong với was/were và động từ thường",
+      "prerequisites": [
+        "en-found-16"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-18",
+      "language": "en",
+      "level": "a1",
+      "title": "Lên kế hoạch với going to",
+      "assessment": "Diễn đạt dự định đơn giản",
+      "prerequisites": [
+        "en-found-17"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-19",
+      "language": "en",
+      "level": "a1",
+      "title": "Đọc thông báo và email ngắn",
+      "assessment": "Tìm người, thời gian, địa điểm và hành động yêu cầu",
+      "prerequisites": [
+        "en-found-18"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-20",
+      "language": "en",
+      "level": "a1",
+      "title": "Ôn tích lũy nền tảng tiếng Anh",
+      "assessment": "Vận dụng độc lập kiến thức của 19 mục tiêu trước",
+      "prerequisites": [
+        "en-found-19"
+      ],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-01",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "title": "Âm tiết, bốn thanh và thanh nhẹ",
+      "assessment": "Phân tích thanh mẫu/vận mẫu/thanh điệu; đọc ma đúng dấu",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-02",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "title": "Bật hơi và không bật hơi",
+      "assessment": "Phân biệt b/p, d/t, g/k mà không đồng nhất với âm hữu thanh tiếng Việt",
+      "prerequisites": [
+        "zh-found-01"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-03",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "title": "Nhóm âm đặc thù và ü",
+      "assessment": "Phân biệt z/c/s, zh/ch/sh, j/q/x và quy tắc viết ü",
+      "prerequisites": [
+        "zh-found-02"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-04",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "title": "Biến điệu thanh ba, 一 và 不",
+      "assessment": "Phân biệt dấu viết chuẩn và cách đọc trong cụm",
+      "prerequisites": [
+        "zh-found-03"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-05",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "title": "Đại từ và câu danh tính với 是",
+      "assessment": "Giới thiệu bản thân; phủ định với 不是",
+      "prerequisites": [
+        "zh-found-04"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-06",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Hỏi với 吗 và từ nghi vấn",
+      "assessment": "Tạo câu hỏi có/không, 什么/谁/哪",
+      "prerequisites": [
+        "zh-found-05"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-07",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Số 0–100 và tuổi",
+      "assessment": "Dùng số, 几/多少 và cách hỏi tuổi phù hợp",
+      "prerequisites": [
+        "zh-found-06"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-08",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Thời gian và trật tự câu",
+      "assessment": "Đặt từ chỉ thời gian trước động từ",
+      "prerequisites": [
+        "zh-found-07"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-09",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Có và sở hữu",
+      "assessment": "Dùng 有/没有 và 的",
+      "prerequisites": [
+        "zh-found-08"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-10",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Lượng từ cơ bản",
+      "assessment": "Dùng 个/本/杯/口/件 đúng ngữ cảnh",
+      "prerequisites": [
+        "zh-found-09"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-11",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Vị trí với 在 và phương hướng",
+      "assessment": "Nói ở đâu, gần/cạnh/trái/phải",
+      "prerequisites": [
+        "zh-found-10"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-12",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Muốn và khả năng",
+      "assessment": "Dùng 想/要/会/能/可以 theo nghĩa",
+      "prerequisites": [
+        "zh-found-11"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-13",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Phủ định 不 và 没",
+      "assessment": "Phân biệt thói quen/phán đoán với chưa xảy ra",
+      "prerequisites": [
+        "zh-found-12"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-14",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Hành động hoàn thành và 了 nhập môn",
+      "assessment": "Không đồng nhất 了 với thì quá khứ",
+      "prerequisites": [
+        "zh-found-13"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-15",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Tính từ và so sánh cơ bản",
+      "assessment": "Dùng 很 và 比; tránh 是 + tính từ cơ bản",
+      "prerequisites": [
+        "zh-found-14"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-16",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Cấu tạo chữ và bộ thủ",
+      "assessment": "Phân biệt chữ/từ/bộ thủ và ví dụ tra cứu",
+      "prerequisites": [
+        "zh-found-15"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-17",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Nét và thứ tự viết chữ cơ bản",
+      "assessment": "Nhận biết nét, thứ tự viết có nguồn đồ họa được phép",
+      "prerequisites": [
+        "zh-found-16"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-18",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Gọi món và mua sắm",
+      "assessment": "Hỏi giá, yêu cầu lượng và phản hồi lịch sự",
+      "prerequisites": [
+        "zh-found-17"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-19",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Đọc tin nhắn, lịch và biển báo",
+      "assessment": "Tìm thông tin trực tiếp trong văn bản ngắn",
+      "prerequisites": [
+        "zh-found-18"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-20",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Ôn tích lũy nền tảng tiếng Trung",
+      "assessment": "Vận dụng độc lập kiến thức của 19 mục tiêu trước",
+      "prerequisites": [
+        "zh-found-19"
+      ],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a1-scope-1",
+      "language": "en",
+      "level": "a1",
+      "title": "A1 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-a1-scope-2",
+      "language": "en",
+      "level": "a1",
+      "title": "A1 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-a1-scope-3",
+      "language": "en",
+      "level": "a1",
+      "title": "A1 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-a1-scope-4",
+      "language": "en",
+      "level": "a1",
+      "title": "A1 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-a2-scope-1",
+      "language": "en",
+      "level": "a2",
+      "title": "A2 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-a2-scope-2",
+      "language": "en",
+      "level": "a2",
+      "title": "A2 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-a2-scope-3",
+      "language": "en",
+      "level": "a2",
+      "title": "A2 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-a2-scope-4",
+      "language": "en",
+      "level": "a2",
+      "title": "A2 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-b1-scope-1",
+      "language": "en",
+      "level": "b1",
+      "title": "B1 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-b1-scope-2",
+      "language": "en",
+      "level": "b1",
+      "title": "B1 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-b1-scope-3",
+      "language": "en",
+      "level": "b1",
+      "title": "B1 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-b1-scope-4",
+      "language": "en",
+      "level": "b1",
+      "title": "B1 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-b2-scope-1",
+      "language": "en",
+      "level": "b2",
+      "title": "B2 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-b2-scope-2",
+      "language": "en",
+      "level": "b2",
+      "title": "B2 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-b2-scope-3",
+      "language": "en",
+      "level": "b2",
+      "title": "B2 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-b2-scope-4",
+      "language": "en",
+      "level": "b2",
+      "title": "B2 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-c1-scope-1",
+      "language": "en",
+      "level": "c1",
+      "title": "C1 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-c1-scope-2",
+      "language": "en",
+      "level": "c1",
+      "title": "C1 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-c1-scope-3",
+      "language": "en",
+      "level": "c1",
+      "title": "C1 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-c1-scope-4",
+      "language": "en",
+      "level": "c1",
+      "title": "C1 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-c2-scope-1",
+      "language": "en",
+      "level": "c2",
+      "title": "C2 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-c2-scope-2",
+      "language": "en",
+      "level": "c2",
+      "title": "C2 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-c2-scope-3",
+      "language": "en",
+      "level": "c2",
+      "title": "C2 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-c2-scope-4",
+      "language": "en",
+      "level": "c2",
+      "title": "C2 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "cefr-2020"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-toeic-part-1-scope-1",
+      "language": "en",
+      "level": "toeic-part-1",
+      "title": "TOEIC · Part 1 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "toeic-format"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-toeic-part-2-scope-1",
+      "language": "en",
+      "level": "toeic-part-2",
+      "title": "TOEIC · Part 2 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "toeic-format"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-toeic-part-3-scope-1",
+      "language": "en",
+      "level": "toeic-part-3",
+      "title": "TOEIC · Part 3 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "toeic-format"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-toeic-part-4-scope-1",
+      "language": "en",
+      "level": "toeic-part-4",
+      "title": "TOEIC · Part 4 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "toeic-format"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-toeic-part-5-scope-1",
+      "language": "en",
+      "level": "toeic-part-5",
+      "title": "TOEIC · Part 5 · nhiệm vụ đặc thù",
+      "assessment": "Đã có 5 objective/bài đầu và 62 câu nguyên gốc, gồm bài ôn 30 câu. Chưa bao phủ toàn Part 5, chưa hiệu chỉnh độ khó và chưa quy đổi điểm.",
+      "prerequisites": [],
+      "sources": [
+        "toeic-format"
+      ],
+      "status": "scope-partial",
+      "mappingStatus": "pending-detailed-inventory",
+      "childObjectiveIds": [
+        "en-toeic5-01",
+        "en-toeic5-02",
+        "en-toeic5-03",
+        "en-toeic5-04",
+        "en-toeic5-05"
+      ]
+    },
+    {
+      "id": "en-toeic-part-6-scope-1",
+      "language": "en",
+      "level": "toeic-part-6",
+      "title": "TOEIC · Part 6 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "toeic-format"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-toeic-part-7-scope-1",
+      "language": "en",
+      "level": "toeic-part-7",
+      "title": "TOEIC · Part 7 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "toeic-format"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-it-scope-1",
+      "language": "en",
+      "level": "it",
+      "title": "Tiếng Anh IT · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "toeic-format"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-everyday-scope-1",
+      "language": "en",
+      "level": "everyday",
+      "title": "Tiếng Anh đời sống · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "toeic-format"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-1-scope-1",
+      "language": "zh",
+      "level": "gf2021-1",
+      "title": "GF2021 · Bậc 1 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-1-scope-2",
+      "language": "zh",
+      "level": "gf2021-1",
+      "title": "GF2021 · Bậc 1 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-1-scope-3",
+      "language": "zh",
+      "level": "gf2021-1",
+      "title": "GF2021 · Bậc 1 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-1-scope-4",
+      "language": "zh",
+      "level": "gf2021-1",
+      "title": "GF2021 · Bậc 1 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-2-scope-1",
+      "language": "zh",
+      "level": "gf2021-2",
+      "title": "GF2021 · Bậc 2 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-2-scope-2",
+      "language": "zh",
+      "level": "gf2021-2",
+      "title": "GF2021 · Bậc 2 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-2-scope-3",
+      "language": "zh",
+      "level": "gf2021-2",
+      "title": "GF2021 · Bậc 2 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-2-scope-4",
+      "language": "zh",
+      "level": "gf2021-2",
+      "title": "GF2021 · Bậc 2 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-3-scope-1",
+      "language": "zh",
+      "level": "gf2021-3",
+      "title": "GF2021 · Bậc 3 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-3-scope-2",
+      "language": "zh",
+      "level": "gf2021-3",
+      "title": "GF2021 · Bậc 3 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-3-scope-3",
+      "language": "zh",
+      "level": "gf2021-3",
+      "title": "GF2021 · Bậc 3 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-3-scope-4",
+      "language": "zh",
+      "level": "gf2021-3",
+      "title": "GF2021 · Bậc 3 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-4-scope-1",
+      "language": "zh",
+      "level": "gf2021-4",
+      "title": "GF2021 · Bậc 4 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-4-scope-2",
+      "language": "zh",
+      "level": "gf2021-4",
+      "title": "GF2021 · Bậc 4 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-4-scope-3",
+      "language": "zh",
+      "level": "gf2021-4",
+      "title": "GF2021 · Bậc 4 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-4-scope-4",
+      "language": "zh",
+      "level": "gf2021-4",
+      "title": "GF2021 · Bậc 4 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-5-scope-1",
+      "language": "zh",
+      "level": "gf2021-5",
+      "title": "GF2021 · Bậc 5 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-5-scope-2",
+      "language": "zh",
+      "level": "gf2021-5",
+      "title": "GF2021 · Bậc 5 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-5-scope-3",
+      "language": "zh",
+      "level": "gf2021-5",
+      "title": "GF2021 · Bậc 5 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-5-scope-4",
+      "language": "zh",
+      "level": "gf2021-5",
+      "title": "GF2021 · Bậc 5 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-6-scope-1",
+      "language": "zh",
+      "level": "gf2021-6",
+      "title": "GF2021 · Bậc 6 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-6-scope-2",
+      "language": "zh",
+      "level": "gf2021-6",
+      "title": "GF2021 · Bậc 6 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-6-scope-3",
+      "language": "zh",
+      "level": "gf2021-6",
+      "title": "GF2021 · Bậc 6 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-6-scope-4",
+      "language": "zh",
+      "level": "gf2021-6",
+      "title": "GF2021 · Bậc 6 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-7-scope-1",
+      "language": "zh",
+      "level": "gf2021-7",
+      "title": "GF2021 · Bậc 7 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-7-scope-2",
+      "language": "zh",
+      "level": "gf2021-7",
+      "title": "GF2021 · Bậc 7 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-7-scope-3",
+      "language": "zh",
+      "level": "gf2021-7",
+      "title": "GF2021 · Bậc 7 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-7-scope-4",
+      "language": "zh",
+      "level": "gf2021-7",
+      "title": "GF2021 · Bậc 7 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-8-scope-1",
+      "language": "zh",
+      "level": "gf2021-8",
+      "title": "GF2021 · Bậc 8 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-8-scope-2",
+      "language": "zh",
+      "level": "gf2021-8",
+      "title": "GF2021 · Bậc 8 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-8-scope-3",
+      "language": "zh",
+      "level": "gf2021-8",
+      "title": "GF2021 · Bậc 8 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-8-scope-4",
+      "language": "zh",
+      "level": "gf2021-8",
+      "title": "GF2021 · Bậc 8 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-9-scope-1",
+      "language": "zh",
+      "level": "gf2021-9",
+      "title": "GF2021 · Bậc 9 · nghe",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-9-scope-2",
+      "language": "zh",
+      "level": "gf2021-9",
+      "title": "GF2021 · Bậc 9 · đọc",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-9-scope-3",
+      "language": "zh",
+      "level": "gf2021-9",
+      "title": "GF2021 · Bậc 9 · nói",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-gf2021-9-scope-4",
+      "language": "zh",
+      "level": "gf2021-9",
+      "title": "GF2021 · Bậc 9 · viết",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "gf2021"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk2-1-scope-1",
+      "language": "zh",
+      "level": "hsk2-1",
+      "title": "HSK 2.0 · Cấp 1 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk2-2-scope-1",
+      "language": "zh",
+      "level": "hsk2-2",
+      "title": "HSK 2.0 · Cấp 2 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk2-3-scope-1",
+      "language": "zh",
+      "level": "hsk2-3",
+      "title": "HSK 2.0 · Cấp 3 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk2-4-scope-1",
+      "language": "zh",
+      "level": "hsk2-4",
+      "title": "HSK 2.0 · Cấp 4 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk2-5-scope-1",
+      "language": "zh",
+      "level": "hsk2-5",
+      "title": "HSK 2.0 · Cấp 5 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk2-6-scope-1",
+      "language": "zh",
+      "level": "hsk2-6",
+      "title": "HSK 2.0 · Cấp 6 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk3-2025-1-scope-1",
+      "language": "zh",
+      "level": "hsk3-2025-1",
+      "title": "HSK 3.0 (2025) · Cấp 1 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk3-2025-2-scope-1",
+      "language": "zh",
+      "level": "hsk3-2025-2",
+      "title": "HSK 3.0 (2025) · Cấp 2 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk3-2025-3-scope-1",
+      "language": "zh",
+      "level": "hsk3-2025-3",
+      "title": "HSK 3.0 (2025) · Cấp 3 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk3-2025-4-scope-1",
+      "language": "zh",
+      "level": "hsk3-2025-4",
+      "title": "HSK 3.0 (2025) · Cấp 4 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk3-2025-5-scope-1",
+      "language": "zh",
+      "level": "hsk3-2025-5",
+      "title": "HSK 3.0 (2025) · Cấp 5 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk3-2025-6-scope-1",
+      "language": "zh",
+      "level": "hsk3-2025-6",
+      "title": "HSK 3.0 (2025) · Cấp 6 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk3-2025-7-scope-1",
+      "language": "zh",
+      "level": "hsk3-2025-7",
+      "title": "HSK 3.0 (2025) · Cấp 7 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk3-2025-8-scope-1",
+      "language": "zh",
+      "level": "hsk3-2025-8",
+      "title": "HSK 3.0 (2025) · Cấp 8 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "zh-hsk3-2025-9-scope-1",
+      "language": "zh",
+      "level": "hsk3-2025-9",
+      "title": "HSK 3.0 (2025) · Cấp 9 · nhiệm vụ đặc thù",
+      "assessment": "Chưa phân rã descriptor và bộ đánh giá; phải thẩm định trước khi tuyên bố bao phủ",
+      "prerequisites": [],
+      "sources": [
+        "hsk-official"
+      ],
+      "status": "scope-only",
+      "mappingStatus": "pending-detailed-inventory"
+    },
+    {
+      "id": "en-phonetic-map",
+      "language": "en",
+      "level": "pre-a1",
+      "title": "Bản đồ nguyên âm/phụ âm và IPA broad",
+      "assessment": "Phân biệt ký hiệu/nhóm âm, áp dụng chính tả và đọc dữ kiện có ngữ cảnh",
+      "prerequisites": [
+        "en-found-02"
+      ],
+      "sources": [
+        "british-council-phonics"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-pinyin-map",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "title": "Đủ nhóm thanh mẫu/vận mẫu và chính tả Pinyin",
+      "assessment": "Phân biệt ký hiệu/nhóm âm, áp dụng chính tả và đọc dữ kiện có ngữ cảnh",
+      "prerequisites": [
+        "zh-found-04"
+      ],
+      "sources": [
+        "mit-pinyin"
+      ],
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-21",
+      "language": "en",
+      "level": "a1",
+      "title": "A/an, the và khi không dùng mạo từ",
+      "prerequisites": [
+        "en-found-20"
+      ],
+      "sources": [
+        "bc-articles"
+      ],
+      "assessment": "Chọn mạo từ theo đối tượng người nghe nhận biết; phân biệt nói chung với vật cụ thể.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-22",
+      "language": "en",
+      "level": "a1",
+      "title": "Me, mine: tân ngữ và sở hữu đứng riêng",
+      "prerequisites": [
+        "en-found-21"
+      ],
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "assessment": "Thay người/vật bằng đại từ đúng vị trí; phân biệt my book và mine.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-23",
+      "language": "en",
+      "level": "a1",
+      "title": "Hỏi đường, giới từ và lời chỉ dẫn",
+      "prerequisites": [
+        "en-found-22"
+      ],
+      "sources": [
+        "bc-place"
+      ],
+      "assessment": "Theo tuyến đường ngắn; phân biệt vị trí với hướng đi, dùng mệnh lệnh lịch sự.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-24",
+      "language": "en",
+      "level": "a1",
+      "title": "So sánh hơn và chọn phương án phù hợp",
+      "prerequisites": [
+        "en-found-23"
+      ],
+      "sources": [
+        "bc-comparatives"
+      ],
+      "assessment": "Dùng -er/more, than và ngoại lệ để so hai đồ vật hoặc lựa chọn.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-25",
+      "language": "en",
+      "level": "a1",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "prerequisites": [
+        "en-found-24"
+      ],
+      "sources": [
+        "bc-like"
+      ],
+      "assessment": "Phân biệt thói quen với mong muốn lúc này; tổng hợp mạo từ, đại từ, chỉ đường và so sánh.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-21",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Đã từng với 过: kinh nghiệm và lần cụ thể",
+      "prerequisites": [
+        "zh-found-20"
+      ],
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Hỏi và phủ định kinh nghiệm bằng V过; không đồng nhất 过 với mọi câu quá khứ.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-22",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "正在 và 着: đang làm hay trạng thái duy trì",
+      "prerequisites": [
+        "zh-found-21"
+      ],
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt 正在V với V着; nhận biết 在 chỉ nơi, trợ từ nhẹ và phủ định. ",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-23",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Nghe hiểu, làm xong: bổ ngữ kết quả",
+      "prerequisites": [
+        "zh-found-22"
+      ],
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt hành động với kết quả; dùng 听懂/看完/找到 và phủ định 没. ",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-24",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Giờ nào, bao lâu, mấy lần: thời lượng và số lượt",
+      "prerequisites": [
+        "zh-found-23"
+      ],
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt thời điểm với khoảng thời gian và tần suất, dùng đơn vị đúng trong câu. ",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-25",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "prerequisites": [
+        "zh-found-24"
+      ],
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Hiểu chỉ dẫn có mốc rẽ, nguyên nhân và trình tự; phối hợp kinh nghiệm, trạng thái và kết quả. ",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-toeic5-01",
+      "language": "en",
+      "level": "toeic-part-5",
+      "title": "Part 5 · Nhìn cấu trúc trước khi chọn từ loại",
+      "prerequisites": [
+        "en-found-25"
+      ],
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "assessment": "Nhận vị trí danh từ, tính từ, trạng từ và động từ trong câu công việc; giải thích vì sao loại ba đáp án.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-format-practice-not-calibrated"
+    },
+    {
+      "id": "en-toeic5-02",
+      "language": "en",
+      "level": "toeic-part-5",
+      "title": "Part 5 · Chủ ngữ, thì và câu bị động",
+      "prerequisites": [
+        "en-toeic5-01"
+      ],
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "assessment": "Tìm trung tâm chủ ngữ, mốc thời gian và quan hệ người làm/vật nhận; tránh mẹo chọn theo từ gần nhất.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-format-practice-not-calibrated"
+    },
+    {
+      "id": "en-toeic5-03",
+      "language": "en",
+      "level": "toeic-part-5",
+      "title": "Part 5 · Giới từ, liên từ và ranh giới mệnh đề",
+      "prerequisites": [
+        "en-toeic5-02"
+      ],
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "assessment": "Phân biệt cụm danh từ với chủ ngữ–động từ; chọn quan hệ thời gian, nguyên nhân và nhượng bộ theo nghĩa.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-format-practice-not-calibrated"
+    },
+    {
+      "id": "en-toeic5-04",
+      "language": "en",
+      "level": "toeic-part-5",
+      "title": "Part 5 · Đại từ, lượng từ và mệnh đề quan hệ",
+      "prerequisites": [
+        "en-toeic5-03"
+      ],
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "assessment": "Tìm vật/người được thay thế, phân biệt danh từ đếm được và vai trò chủ ngữ trong mệnh đề quan hệ.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-format-practice-not-calibrated"
+    },
+    {
+      "id": "en-toeic5-05",
+      "language": "en",
+      "level": "toeic-part-5",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prerequisites": [
+        "en-toeic5-04"
+      ],
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "assessment": "Tự giải 30 câu nguyên gốc, phân loại lỗi theo cấu trúc và nghĩa; chưa quy đổi điểm thi.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-format-practice-not-calibrated"
+    },
+    {
+      "id": "en-found-26",
+      "language": "en",
+      "level": "a1",
+      "title": "So sánh nhất: chọn trong một nhóm",
+      "prerequisites": [
+        "en-found-25"
+      ],
+      "sources": [
+        "bc-superlatives",
+        "ung-brehe-grammar"
+      ],
+      "assessment": "Dùng -est/most và ngoại lệ; xác định nhóm và tiêu chí thay vì suy chất lượng từ giá.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-27",
+      "language": "en",
+      "level": "a1",
+      "title": "Hỏi đúng thông tin với who, where, when và how",
+      "prerequisites": [
+        "en-found-26"
+      ],
+      "sources": [
+        "bc-questions",
+        "ung-brehe-grammar"
+      ],
+      "assessment": "Tạo câu hỏi với be/do/did/can; phân biệt hỏi chủ ngữ với hỏi tân ngữ.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-28",
+      "language": "en",
+      "level": "a1",
+      "title": "Đọc đuôi -ed và kể việc đã làm",
+      "prerequisites": [
+        "en-found-27"
+      ],
+      "sources": [
+        "cambridge-ed",
+        "bc-ed"
+      ],
+      "assessment": "Phân biệt /t/, /d/, /ɪd/ theo âm cuối của động từ; không thêm âm tiết vào mọi -ed.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-29",
+      "language": "en",
+      "level": "a1",
+      "title": "Tháng, số thứ tự và ngày tháng không mơ hồ",
+      "prerequisites": [
+        "en-found-28"
+      ],
+      "sources": [
+        "bc-dates",
+        "british-council-core"
+      ],
+      "assessment": "Đọc tên tháng và số thứ tự đến 31; phân biệt quy ước ngày/tháng khi hẹn lịch.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-30",
+      "language": "en",
+      "level": "a1",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "prerequisites": [
+        "en-found-29"
+      ],
+      "sources": [
+        "british-council-core",
+        "bc-questions",
+        "bc-dates"
+      ],
+      "assessment": "Phối hợp câu hỏi, sở hữu, ngày tháng, so sánh và quá khứ trong tình huống mới.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "prerequisites": [
+        "zh-found-25"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "So sánh hai vật, diễn đạt không bằng và ngang bằng; đọc số liệu mà không suy đoán chất lượng.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "prerequisites": [
+        "zh-found-26"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt 因为…所以…, 虽然…但是… và 如果…就…; không biến dự kiến thành sự thật.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "prerequisites": [
+        "zh-found-27"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt kết quả thực tế với khả năng đạt kết quả; yêu cầu nói lại khi nghe không rõ.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "prerequisites": [
+        "zh-found-28"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Dùng V得很… để nhận xét cách thực hiện; nhận ra vị trí của ba trợ từ cùng đọc de.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prerequisites": [
+        "zh-found-29"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Kết hợp so sánh, điều kiện, khả năng và nhận xét; phân biệt kế hoạch, sự thật và điều chưa biết.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "prerequisites": [
+        "en-found-30"
+      ],
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "assessment": "Kể bối cảnh bằng was/were + V-ing; phân biệt sự việc xen vào với hai hành động nối tiếp.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "prerequisites": [
+        "en-a2-01"
+      ],
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "assessment": "Đọc đúng bắt buộc, cấm và không bắt buộc; hỏi về quy định bằng do/does với have to.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "prerequisites": [
+        "en-a2-02"
+      ],
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "assessment": "Hỏi từng làm gì, phủ định với never và chuyển sang quá khứ đơn khi nêu thời điểm đã kết thúc.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "prerequisites": [
+        "en-a2-03"
+      ],
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "assessment": "Theo dõi kết quả hiện tại bằng hiện tại hoàn thành; dùng for/since với trạng thái kéo dài.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prerequisites": [
+        "en-a2-04"
+      ],
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "assessment": "Dùng thì theo dòng thời gian, đọc nội quy và theo dõi việc đã làm; không suy quá dữ kiện.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prerequisites": [
+        "en-a2-05"
+      ],
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "assessment": "Dùng will, be going to và hiện tại tiếp diễn có mốc tương lai; nhận ra các dạng có thể chồng nghĩa.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prerequisites": [
+        "en-a2-06"
+      ],
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "assessment": "Dùng if + hiện tại đơn với will/can hoặc lời chỉ dẫn; phân biệt điều kiện, thời gian và sự thật đã xác nhận.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prerequisites": [
+        "en-a2-07"
+      ],
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "assessment": "Chọn lượng theo loại danh từ và nhu cầu; phân biệt một ít còn dùng được với gần như không còn.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prerequisites": [
+        "en-a2-08"
+      ],
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "assessment": "Phân biệt nguyên nhân, kết quả và điều trái dự đoán; tránh ghép because–so hoặc although–but trong cùng một cấu trúc chuẩn.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prerequisites": [
+        "en-a2-09"
+      ],
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "assessment": "Theo dõi lịch hẹn, phương án thời tiết, lượng đồ dùng và lý do thay đổi trong hai tình huống mới.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-11",
+      "language": "en",
+      "level": "a2",
+      "title": "Động từ nối động từ: muốn làm, thích làm và dự định",
+      "prerequisites": [
+        "en-a2-10"
+      ],
+      "sources": [
+        "bc-verb-patterns-2026-12",
+        "bc-relative-defining-2026-12",
+        "bc-passive-2026-12",
+        "bc-reported-statements-2026-12"
+      ],
+      "assessment": "Dùng mẫu want/decide/hope + to V và enjoy/avoid/finish + V-ing; không áp một công thức cho mọi động từ.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-12",
+      "language": "en",
+      "level": "a2",
+      "title": "Nói rõ người nào, vật nào với who, which và that",
+      "prerequisites": [
+        "en-a2-11"
+      ],
+      "sources": [
+        "bc-verb-patterns-2026-12",
+        "bc-relative-defining-2026-12",
+        "bc-passive-2026-12",
+        "bc-reported-statements-2026-12"
+      ],
+      "assessment": "Dùng mệnh đề quan hệ xác định; phân biệt vai trò chủ ngữ/tân ngữ để tránh lặp hoặc bỏ sai từ.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-13",
+      "language": "en",
+      "level": "a2",
+      "title": "Bị động nhập môn: việc gì được làm và lúc nào",
+      "prerequisites": [
+        "en-a2-12"
+      ],
+      "sources": [
+        "bc-verb-patterns-2026-12",
+        "bc-relative-defining-2026-12",
+        "bc-passive-2026-12",
+        "bc-reported-statements-2026-12"
+      ],
+      "assessment": "Đọc be + V3 ở hiện tại đơn/quá khứ đơn; giữ đúng chủ ngữ, thời gian và tác nhân khi chuyển góc nhìn.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-14",
+      "language": "en",
+      "level": "a2",
+      "title": "Kể lại lời nói: ai nói, nói lúc nào và ý còn đúng không",
+      "prerequisites": [
+        "en-a2-13"
+      ],
+      "sources": [
+        "bc-verb-patterns-2026-12",
+        "bc-relative-defining-2026-12",
+        "bc-passive-2026-12",
+        "bc-reported-statements-2026-12"
+      ],
+      "assessment": "Tường thuật câu khẳng định với say/tell; giữ đúng người, mốc thời gian và không coi lùi thì là phủ nhận sự thật hiện tại.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-15",
+      "language": "en",
+      "level": "a2",
+      "title": "Ôn tích lũy: nhận đồ, phân việc và kiểm tin nhắn",
+      "prerequisites": [
+        "en-a2-14"
+      ],
+      "sources": [
+        "bc-verb-patterns-2026-12",
+        "bc-relative-defining-2026-12",
+        "bc-passive-2026-12",
+        "bc-reported-statements-2026-12"
+      ],
+      "assessment": "Kết hợp mẫu động từ, mệnh đề quan hệ, bị động và lời kể lại; tìm việc đã làm và điều chưa được xác nhận.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "prerequisites": [
+        "zh-found-30"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt điểm đầu/cuối với khoảng cách; đọc đúng ki-lô-mét, mét và thời gian đi lại.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "prerequisites": [
+        "zh-found-31"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Xác định người gửi/người nhận, phân biệt tặng–cho mượn–trả; dùng 给 đúng vị trí.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "prerequisites": [
+        "zh-found-32"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Chọn 来/去 theo nơi người nói hoặc điểm nhìn được nêu; phân biệt vào/ra với về phía/ra xa.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prerequisites": [
+        "zh-found-33"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Đưa vật được xác định lên trước động từ; nói nơi đặt, việc làm xong và vị trí phủ định trước 把.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prerequisites": [
+        "zh-found-34"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Kết hợp tuyến đường, vai người nhận, điểm nhìn hướng và kết quả xử lý vật trong nhiệm vụ nhiều bước.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prerequisites": [
+        "en-toeic5-05"
+      ],
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "assessment": "Xác định từ loại, chủ–vị, mốc thì và câu nối trong một email hoàn chỉnh.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-part6-format-not-calibrated"
+    },
+    {
+      "id": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prerequisites": [
+        "en-toeic6-01"
+      ],
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "assessment": "Kết hợp collocation, đối lập, hệ quả và mục đích thay vì chỉ chọn từ cùng chủ đề.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-part6-format-not-calibrated"
+    },
+    {
+      "id": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prerequisites": [
+        "en-toeic6-02"
+      ],
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "assessment": "Chọn câu hoàn chỉnh theo đại từ, điều kiện và bước tiếp theo; không chỉ dựa từ lặp.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-part6-format-not-calibrated"
+    },
+    {
+      "id": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prerequisites": [
+        "en-toeic6-03"
+      ],
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "assessment": "Theo dõi lịch cũ–mới, hạn phản hồi và danh từ được thay thế trong email đổi lịch.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-part6-format-not-calibrated"
+    },
+    {
+      "id": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prerequisites": [
+        "en-toeic6-04"
+      ],
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "assessment": "Áp dụng cấu trúc và liên kết vào bốn văn bản mới; giải thích bằng chứng cho từng lựa chọn.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-part6-format-not-calibrated"
+    },
+    {
+      "id": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "prerequisites": [
+        "zh-found-35"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Đổi góc nhìn cùng một sự việc; phân biệt tác nhân với vật chịu tác động và không tự thêm người làm khi chưa biết.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "prerequisites": [
+        "zh-found-36"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Mô tả thay đổi theo thời gian và quan hệ giữa hai mức độ; không biến quan sát thành quy luật tuyệt đối.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "prerequisites": [
+        "zh-found-37"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt lặp lại được kể đã xảy ra với lần làm thêm còn dự định; nhận biết giới hạn của quy tắc nhập môn.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prerequisites": [
+        "zh-found-38"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Đọc thái độ với thời điểm, phân biệt giờ thực tế và giờ hẹn; không suy sớm/muộn chỉ từ số trên đồng hồ.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prerequisites": [
+        "zh-found-39"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Kết hợp 被/把, xu hướng, lặp lại và kỳ vọng thời gian; trả lời theo dữ kiện cuối cùng thay vì phỏng đoán.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    }
+  ]
+}

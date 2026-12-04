@@ -1,0 +1,3575 @@
+{
+  "schemaVersion": 2,
+  "id": "toeic-part6-batch-01",
+  "version": "1.0.0",
+  "provenance": {
+    "author": "Lexora · AI biên soạn và tự đối chiếu, chưa có người duyệt độc lập",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "iibc-part6-format-2026",
+      "toeic-format",
+      "british-council-core"
+    ],
+    "createdAt": "2026-12-02",
+    "note": "Tình huống, bài giảng và câu hỏi viết mới; nguồn chỉ đối chiếu kiến thức, không sao chép bài tập."
+  },
+  "objectives": [
+    {
+      "id": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prerequisites": [
+        "en-toeic5-05"
+      ],
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "assessment": "Xác định từ loại, chủ–vị, mốc thì và câu nối trong một email hoàn chỉnh.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-part6-format-not-calibrated"
+    },
+    {
+      "id": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prerequisites": [
+        "en-toeic6-01"
+      ],
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "assessment": "Kết hợp collocation, đối lập, hệ quả và mục đích thay vì chỉ chọn từ cùng chủ đề.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-part6-format-not-calibrated"
+    },
+    {
+      "id": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prerequisites": [
+        "en-toeic6-02"
+      ],
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "assessment": "Chọn câu hoàn chỉnh theo đại từ, điều kiện và bước tiếp theo; không chỉ dựa từ lặp.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-part6-format-not-calibrated"
+    },
+    {
+      "id": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prerequisites": [
+        "en-toeic6-03"
+      ],
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "assessment": "Theo dõi lịch cũ–mới, hạn phản hồi và danh từ được thay thế trong email đổi lịch.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-part6-format-not-calibrated"
+    },
+    {
+      "id": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prerequisites": [
+        "en-toeic6-04"
+      ],
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "assessment": "Áp dụng cấu trúc và liên kết vào bốn văn bản mới; giải thích bằng chứng cho từng lựa chọn.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-part6-format-not-calibrated"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "en-toeic6-01-w01",
+      "language": "en",
+      "headword": "briefing",
+      "pronunciation": "/ˈbriːfɪŋ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "buổi phổ biến thông tin ngắn",
+      "meaningVi": "buổi phổ biến thông tin ngắn",
+      "exampleIds": [
+        "en-toeic6-01-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-briefing-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-01-w02",
+      "language": "en",
+      "headword": "confirm",
+      "pronunciation": "/kənˈfɜːm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "xác nhận",
+      "meaningVi": "xác nhận",
+      "exampleIds": [
+        "en-toeic6-01-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-confirm-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-01-w03",
+      "language": "en",
+      "headword": "schedule",
+      "pronunciation": "/ˈʃedjuːl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "lịch trình",
+      "meaningVi": "lịch trình",
+      "exampleIds": [
+        "en-toeic6-01-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-schedule-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-01-w04",
+      "language": "en",
+      "headword": "attend",
+      "pronunciation": "/əˈtend/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tham dự",
+      "meaningVi": "tham dự",
+      "exampleIds": [
+        "en-toeic6-01-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-attend-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-01-w05",
+      "language": "en",
+      "headword": "prepare",
+      "pronunciation": "/prɪˈpeə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chuẩn bị",
+      "meaningVi": "chuẩn bị",
+      "exampleIds": [
+        "en-toeic6-01-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-prepare-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-01-w06",
+      "language": "en",
+      "headword": "entrance",
+      "pronunciation": "/ˈentrəns/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "lối vào",
+      "meaningVi": "lối vào",
+      "exampleIds": [
+        "en-toeic6-01-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-entrance-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-01-w07",
+      "language": "en",
+      "headword": "badge",
+      "pronunciation": "/bædʒ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "thẻ tên/thẻ nhân viên",
+      "meaningVi": "thẻ tên/thẻ nhân viên",
+      "exampleIds": [
+        "en-toeic6-01-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-badge-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-01-w08",
+      "language": "en",
+      "headword": "in advance",
+      "pronunciation": "/ɪn ədˈvɑːns/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trước; từ trước",
+      "meaningVi": "trước; từ trước",
+      "exampleIds": [
+        "en-toeic6-01-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-in advance-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-01-w09",
+      "language": "en",
+      "headword": "department",
+      "pronunciation": "/dɪˈpɑːtmənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "phòng ban",
+      "meaningVi": "phòng ban",
+      "exampleIds": [
+        "en-toeic6-01-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-department-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-01-w10",
+      "language": "en",
+      "headword": "reply",
+      "pronunciation": "/rɪˈplaɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trả lời bằng tin nhắn/thư",
+      "meaningVi": "trả lời bằng tin nhắn/thư",
+      "exampleIds": [
+        "en-toeic6-01-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-reply-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-02-w01",
+      "language": "en",
+      "headword": "refund",
+      "pronunciation": "/ˈriːfʌnd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "khoản hoàn tiền",
+      "meaningVi": "khoản hoàn tiền",
+      "exampleIds": [
+        "en-toeic6-02-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-refund-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-02-w02",
+      "language": "en",
+      "headword": "issue",
+      "pronunciation": "/ˈɪʃuː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cấp; thực hiện khoản thanh toán chính thức",
+      "meaningVi": "cấp; thực hiện khoản thanh toán chính thức",
+      "exampleIds": [
+        "en-toeic6-02-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-issue-refund-verb",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-02-w03",
+      "language": "en",
+      "headword": "available",
+      "pronunciation": "/əˈveɪləbəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "có sẵn",
+      "meaningVi": "có sẵn",
+      "exampleIds": [
+        "en-toeic6-02-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-available-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-02-w04",
+      "language": "en",
+      "headword": "replacement",
+      "pronunciation": "/rɪˈpleɪsmənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "vật thay thế",
+      "meaningVi": "vật thay thế",
+      "exampleIds": [
+        "en-toeic6-02-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-replacement-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-02-w05",
+      "language": "en",
+      "headword": "warehouse",
+      "pronunciation": "/ˈweəhaʊs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "kho hàng",
+      "meaningVi": "kho hàng",
+      "exampleIds": [
+        "en-toeic6-02-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-warehouse-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-02-w06",
+      "language": "en",
+      "headword": "return label",
+      "pronunciation": "/rɪˈtɜːn ˌleɪbəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nhãn gửi trả hàng",
+      "meaningVi": "nhãn gửi trả hàng",
+      "exampleIds": [
+        "en-toeic6-02-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-return label-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-02-w07",
+      "language": "en",
+      "headword": "working day",
+      "pronunciation": "/ˈwɜːkɪŋ deɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ngày làm việc",
+      "meaningVi": "ngày làm việc",
+      "exampleIds": [
+        "en-toeic6-02-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-working day-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-02-w08",
+      "language": "en",
+      "headword": "request",
+      "pronunciation": "/rɪˈkwest/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "yêu cầu",
+      "meaningVi": "yêu cầu",
+      "exampleIds": [
+        "en-toeic6-02-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-request-noun",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-02-w09",
+      "language": "en",
+      "headword": "however",
+      "pronunciation": "/haʊˈevə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tuy nhiên",
+      "meaningVi": "tuy nhiên",
+      "exampleIds": [
+        "en-toeic6-02-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-however-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-02-w10",
+      "language": "en",
+      "headword": "therefore",
+      "pronunciation": "/ˈðeəfɔː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "vì vậy; do đó",
+      "meaningVi": "vì vậy; do đó",
+      "exampleIds": [
+        "en-toeic6-02-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-therefore-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-03-w01",
+      "language": "en",
+      "headword": "renovation",
+      "pronunciation": "/ˌrenəˈveɪʃən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "việc sửa sang",
+      "meaningVi": "việc sửa sang",
+      "exampleIds": [
+        "en-toeic6-03-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-renovation-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-03-w02",
+      "language": "en",
+      "headword": "temporary",
+      "pronunciation": "/ˈtempərəri/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tạm thời",
+      "meaningVi": "tạm thời",
+      "exampleIds": [
+        "en-toeic6-03-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-temporary-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-03-w03",
+      "language": "en",
+      "headword": "arrangement",
+      "pronunciation": "/əˈreɪndʒmənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cách sắp xếp; bố trí",
+      "meaningVi": "cách sắp xếp; bố trí",
+      "exampleIds": [
+        "en-toeic6-03-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-arrangement-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-03-w04",
+      "language": "en",
+      "headword": "collect",
+      "pronunciation": "/kəˈlekt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đến nhận; lấy",
+      "meaningVi": "đến nhận; lấy",
+      "exampleIds": [
+        "en-toeic6-03-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-collect-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-03-w05",
+      "language": "en",
+      "headword": "document",
+      "pronunciation": "/ˈdɒkjəmənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tài liệu; giấy tờ",
+      "meaningVi": "tài liệu; giấy tờ",
+      "exampleIds": [
+        "en-toeic6-03-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-document-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-03-w06",
+      "language": "en",
+      "headword": "appointment",
+      "pronunciation": "/əˈpɔɪntmənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cuộc hẹn",
+      "meaningVi": "cuộc hẹn",
+      "exampleIds": [
+        "en-toeic6-03-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-appointment-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-03-w07",
+      "language": "en",
+      "headword": "request",
+      "pronunciation": "/rɪˈkwest/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "yêu cầu",
+      "meaningVi": "yêu cầu",
+      "exampleIds": [
+        "en-toeic6-03-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-request-noun",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-03-w08",
+      "language": "en",
+      "headword": "equipment",
+      "pronunciation": "/ɪˈkwɪpmənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "thiết bị; danh từ không đếm được",
+      "meaningVi": "thiết bị; danh từ không đếm được",
+      "exampleIds": [
+        "en-toeic6-03-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-equipment-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-03-w09",
+      "language": "en",
+      "headword": "instead",
+      "pronunciation": "/ɪnˈsted/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "thay vào đó",
+      "meaningVi": "thay vào đó",
+      "exampleIds": [
+        "en-toeic6-03-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-instead-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-03-w10",
+      "language": "en",
+      "headword": "until",
+      "pronunciation": "/ənˈtɪl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cho tới; giới hạn trạng thái kéo dài",
+      "meaningVi": "cho tới; giới hạn trạng thái kéo dài",
+      "exampleIds": [
+        "en-toeic6-03-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-until-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-04-w01",
+      "language": "en",
+      "headword": "reschedule",
+      "pronunciation": "/ˌriːˈʃedjuːl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đổi lịch",
+      "meaningVi": "đổi lịch",
+      "exampleIds": [
+        "en-toeic6-04-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-reschedule-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-04-w02",
+      "language": "en",
+      "headword": "session",
+      "pronunciation": "/ˈseʃən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "buổi; phiên",
+      "meaningVi": "buổi; phiên",
+      "exampleIds": [
+        "en-toeic6-04-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-session-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-04-w03",
+      "language": "en",
+      "headword": "speaker",
+      "pronunciation": "/ˈspiːkə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "người trình bày; diễn giả",
+      "meaningVi": "người trình bày; diễn giả",
+      "exampleIds": [
+        "en-toeic6-04-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-speaker-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-04-w04",
+      "language": "en",
+      "headword": "participant",
+      "pronunciation": "/pɑːˈtɪsɪpənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "người tham gia",
+      "meaningVi": "người tham gia",
+      "exampleIds": [
+        "en-toeic6-04-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-participant-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-04-w05",
+      "language": "en",
+      "headword": "deadline",
+      "pronunciation": "/ˈdedlaɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hạn chót",
+      "meaningVi": "hạn chót",
+      "exampleIds": [
+        "en-toeic6-04-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-deadline-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-04-w06",
+      "language": "en",
+      "headword": "inform",
+      "pronunciation": "/ɪnˈfɔːm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "thông báo cho",
+      "meaningVi": "thông báo cho",
+      "exampleIds": [
+        "en-toeic6-04-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-inform-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-04-w07",
+      "language": "en",
+      "headword": "remain",
+      "pronunciation": "/rɪˈmeɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "vẫn; giữ nguyên trạng thái",
+      "meaningVi": "vẫn; giữ nguyên trạng thái",
+      "exampleIds": [
+        "en-toeic6-04-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-remain-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-04-w08",
+      "language": "en",
+      "headword": "update",
+      "pronunciation": "/ˈʌpdeɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "bản cập nhật thông tin",
+      "meaningVi": "bản cập nhật thông tin",
+      "exampleIds": [
+        "en-toeic6-04-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-update-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-04-w09",
+      "language": "en",
+      "headword": "print",
+      "pronunciation": "/prɪnt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "in",
+      "meaningVi": "in",
+      "exampleIds": [
+        "en-toeic6-04-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-print-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-04-w10",
+      "language": "en",
+      "headword": "correct",
+      "pronunciation": "/kəˈrekt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đúng; chính xác",
+      "meaningVi": "đúng; chính xác",
+      "exampleIds": [
+        "en-toeic6-04-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-correct-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-05-w01",
+      "language": "en",
+      "headword": "borrower",
+      "pronunciation": "/ˈbɒrəʊə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "người mượn",
+      "meaningVi": "người mượn",
+      "exampleIds": [
+        "en-toeic6-05-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-borrower-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-05-w02",
+      "language": "en",
+      "headword": "valid",
+      "pronunciation": "/ˈvælɪd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "còn hiệu lực; hợp lệ",
+      "meaningVi": "còn hiệu lực; hợp lệ",
+      "exampleIds": [
+        "en-toeic6-05-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-valid-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-05-w03",
+      "language": "en",
+      "headword": "fee",
+      "pronunciation": "/fiː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "khoản phí",
+      "meaningVi": "khoản phí",
+      "exampleIds": [
+        "en-toeic6-05-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-fee-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-05-w04",
+      "language": "en",
+      "headword": "resume",
+      "pronunciation": "/rɪˈzjuːm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tiếp tục sau gián đoạn",
+      "meaningVi": "tiếp tục sau gián đoạn",
+      "exampleIds": [
+        "en-toeic6-05-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-resume-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-05-w05",
+      "language": "en",
+      "headword": "closure",
+      "pronunciation": "/ˈkləʊʒə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "việc/thời gian đóng cửa",
+      "meaningVi": "việc/thời gian đóng cửa",
+      "exampleIds": [
+        "en-toeic6-05-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-closure-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-05-w06",
+      "language": "en",
+      "headword": "patience",
+      "pronunciation": "/ˈpeɪʃəns/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "sự kiên nhẫn",
+      "meaningVi": "sự kiên nhẫn",
+      "exampleIds": [
+        "en-toeic6-05-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-patience-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-05-w07",
+      "language": "en",
+      "headword": "package",
+      "pronunciation": "/ˈpækɪdʒ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "kiện hàng",
+      "meaningVi": "kiện hàng",
+      "exampleIds": [
+        "en-toeic6-05-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-package-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-05-w08",
+      "language": "en",
+      "headword": "damage",
+      "pronunciation": "/ˈdæmɪdʒ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hư hại; danh từ không đếm được",
+      "meaningVi": "hư hại; danh từ không đếm được",
+      "exampleIds": [
+        "en-toeic6-05-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-damage-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-05-w09",
+      "language": "en",
+      "headword": "volunteer",
+      "pronunciation": "/ˌvɒlənˈtɪə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tình nguyện viên",
+      "meaningVi": "tình nguyện viên",
+      "exampleIds": [
+        "en-toeic6-05-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-volunteer-lexical",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic6-05-w10",
+      "language": "en",
+      "headword": "register",
+      "pronunciation": "/ˈredʒɪstə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đăng ký",
+      "meaningVi": "đăng ký",
+      "exampleIds": [
+        "en-toeic6-05-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-register-sign-up-verb",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "en-toeic6-01-w01-ex",
+      "text": "The briefing starts at nine.",
+      "translationVi": "Buổi phổ biến bắt đầu lúc chín giờ."
+    },
+    {
+      "id": "en-toeic6-01-w02-ex",
+      "text": "Please confirm the schedule.",
+      "translationVi": "Xin xác nhận lịch."
+    },
+    {
+      "id": "en-toeic6-01-w03-ex",
+      "text": "The schedule is attached.",
+      "translationVi": "Lịch trình được đính kèm."
+    },
+    {
+      "id": "en-toeic6-01-w04-ex",
+      "text": "All staff can attend.",
+      "translationVi": "Tất cả nhân viên có thể tham dự."
+    },
+    {
+      "id": "en-toeic6-01-w05-ex",
+      "text": "Please prepare your questions.",
+      "translationVi": "Xin chuẩn bị câu hỏi."
+    },
+    {
+      "id": "en-toeic6-01-w06-ex",
+      "text": "Meet us at the entrance.",
+      "translationVi": "Gặp chúng tôi ở lối vào."
+    },
+    {
+      "id": "en-toeic6-01-w07-ex",
+      "text": "Bring your staff badge.",
+      "translationVi": "Mang thẻ nhân viên của bạn."
+    },
+    {
+      "id": "en-toeic6-01-w08-ex",
+      "text": "Register in advance.",
+      "translationVi": "Đăng ký trước."
+    },
+    {
+      "id": "en-toeic6-01-w09-ex",
+      "text": "Every department has a contact person.",
+      "translationVi": "Mỗi phòng ban có một người liên hệ."
+    },
+    {
+      "id": "en-toeic6-01-w10-ex",
+      "text": "Please reply by Wednesday.",
+      "translationVi": "Xin trả lời chậm nhất vào thứ Tư."
+    },
+    {
+      "id": "en-toeic6-02-w01-ex",
+      "text": "The refund is still pending.",
+      "translationVi": "Khoản hoàn tiền vẫn đang chờ xử lý."
+    },
+    {
+      "id": "en-toeic6-02-w02-ex",
+      "text": "We will issue a refund.",
+      "translationVi": "Chúng tôi sẽ thực hiện hoàn tiền."
+    },
+    {
+      "id": "en-toeic6-02-w03-ex",
+      "text": "A smaller model is available.",
+      "translationVi": "Có sẵn một mẫu nhỏ hơn."
+    },
+    {
+      "id": "en-toeic6-02-w04-ex",
+      "text": "We can send a replacement.",
+      "translationVi": "Chúng tôi có thể gửi một món thay thế."
+    },
+    {
+      "id": "en-toeic6-02-w05-ex",
+      "text": "The item is in our warehouse.",
+      "translationVi": "Món hàng ở trong kho của chúng tôi."
+    },
+    {
+      "id": "en-toeic6-02-w06-ex",
+      "text": "Use the return label.",
+      "translationVi": "Dùng nhãn gửi trả hàng."
+    },
+    {
+      "id": "en-toeic6-02-w07-ex",
+      "text": "It takes two working days.",
+      "translationVi": "Việc đó mất hai ngày làm việc."
+    },
+    {
+      "id": "en-toeic6-02-w08-ex",
+      "text": "We received your request.",
+      "translationVi": "Chúng tôi đã nhận yêu cầu của bạn."
+    },
+    {
+      "id": "en-toeic6-02-w09-ex",
+      "text": "The large model is sold out. However, a small one is available.",
+      "translationVi": "Mẫu lớn hết hàng. Tuy nhiên, còn mẫu nhỏ."
+    },
+    {
+      "id": "en-toeic6-02-w10-ex",
+      "text": "The item is damaged. Therefore, we cannot sell it.",
+      "translationVi": "Món hàng bị hỏng. Vì vậy chúng tôi không thể bán nó."
+    },
+    {
+      "id": "en-toeic6-03-w01-ex",
+      "text": "The office is closed for renovation.",
+      "translationVi": "Văn phòng đóng cửa để sửa sang."
+    },
+    {
+      "id": "en-toeic6-03-w02-ex",
+      "text": "This is a temporary arrangement.",
+      "translationVi": "Đây là một cách bố trí tạm thời."
+    },
+    {
+      "id": "en-toeic6-03-w03-ex",
+      "text": "The arrangement will last a week.",
+      "translationVi": "Cách bố trí này sẽ kéo dài một tuần."
+    },
+    {
+      "id": "en-toeic6-03-w04-ex",
+      "text": "Please collect your documents.",
+      "translationVi": "Xin đến nhận giấy tờ."
+    },
+    {
+      "id": "en-toeic6-03-w05-ex",
+      "text": "Your documents are ready.",
+      "translationVi": "Giấy tờ của bạn đã sẵn sàng."
+    },
+    {
+      "id": "en-toeic6-03-w06-ex",
+      "text": "You need an appointment.",
+      "translationVi": "Bạn cần một cuộc hẹn."
+    },
+    {
+      "id": "en-toeic6-03-w07-ex",
+      "text": "We will confirm your request.",
+      "translationVi": "Chúng tôi sẽ xác nhận yêu cầu của bạn."
+    },
+    {
+      "id": "en-toeic6-03-w08-ex",
+      "text": "The equipment is upstairs.",
+      "translationVi": "Thiết bị ở tầng trên."
+    },
+    {
+      "id": "en-toeic6-03-w09-ex",
+      "text": "Please use the side entrance instead.",
+      "translationVi": "Xin dùng lối vào bên hông thay vào đó."
+    },
+    {
+      "id": "en-toeic6-03-w10-ex",
+      "text": "The desk is open until five.",
+      "translationVi": "Quầy mở tới năm giờ."
+    },
+    {
+      "id": "en-toeic6-04-w01-ex",
+      "text": "We need to reschedule the session.",
+      "translationVi": "Chúng ta cần đổi lịch buổi học."
+    },
+    {
+      "id": "en-toeic6-04-w02-ex",
+      "text": "The session starts at ten.",
+      "translationVi": "Buổi đó bắt đầu lúc mười giờ."
+    },
+    {
+      "id": "en-toeic6-04-w03-ex",
+      "text": "The speakers have been informed.",
+      "translationVi": "Các diễn giả đã được thông báo."
+    },
+    {
+      "id": "en-toeic6-04-w04-ex",
+      "text": "Each participant needs a badge.",
+      "translationVi": "Mỗi người tham gia cần một thẻ."
+    },
+    {
+      "id": "en-toeic6-04-w05-ex",
+      "text": "The deadline is 10 June.",
+      "translationVi": "Hạn chót là ngày 10 tháng Sáu."
+    },
+    {
+      "id": "en-toeic6-04-w06-ex",
+      "text": "Please inform the team.",
+      "translationVi": "Xin thông báo cho nhóm."
+    },
+    {
+      "id": "en-toeic6-04-w07-ex",
+      "text": "The room will remain the same.",
+      "translationVi": "Phòng sẽ giữ nguyên."
+    },
+    {
+      "id": "en-toeic6-04-w08-ex",
+      "text": "I sent an update to the team.",
+      "translationVi": "Tôi gửi thông tin cập nhật cho nhóm."
+    },
+    {
+      "id": "en-toeic6-04-w09-ex",
+      "text": "We have not printed the badges.",
+      "translationVi": "Chúng tôi chưa in thẻ."
+    },
+    {
+      "id": "en-toeic6-04-w10-ex",
+      "text": "We need the correct number.",
+      "translationVi": "Chúng tôi cần con số chính xác."
+    },
+    {
+      "id": "en-toeic6-05-w01-ex",
+      "text": "Each borrower signs a form.",
+      "translationVi": "Mỗi người mượn ký một mẫu."
+    },
+    {
+      "id": "en-toeic6-05-w02-ex",
+      "text": "You need a valid card.",
+      "translationVi": "Bạn cần thẻ hợp lệ."
+    },
+    {
+      "id": "en-toeic6-05-w03-ex",
+      "text": "A late fee may apply.",
+      "translationVi": "Có thể có phí trả trễ."
+    },
+    {
+      "id": "en-toeic6-05-w04-ex",
+      "text": "Service will resume tomorrow.",
+      "translationVi": "Dịch vụ sẽ tiếp tục ngày mai."
+    },
+    {
+      "id": "en-toeic6-05-w05-ex",
+      "text": "Orders must be placed before the closure.",
+      "translationVi": "Phải đặt đơn trước giờ đóng cửa."
+    },
+    {
+      "id": "en-toeic6-05-w06-ex",
+      "text": "Thank you for your patience.",
+      "translationVi": "Cảm ơn sự kiên nhẫn của bạn."
+    },
+    {
+      "id": "en-toeic6-05-w07-ex",
+      "text": "The package contains three lamps.",
+      "translationVi": "Kiện hàng chứa ba chiếc đèn."
+    },
+    {
+      "id": "en-toeic6-05-w08-ex",
+      "text": "Please report any damage.",
+      "translationVi": "Xin báo mọi hư hại."
+    },
+    {
+      "id": "en-toeic6-05-w09-ex",
+      "text": "The volunteers need more chairs.",
+      "translationVi": "Các tình nguyện viên cần thêm ghế."
+    },
+    {
+      "id": "en-toeic6-05-w10-ex",
+      "text": "More people have registered.",
+      "translationVi": "Có thêm người đã đăng ký."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-toeic6-01-grammar",
+      "title": "Khung câu và liên kết email",
+      "form": "has + V3; a/an + adjective + noun; will + V; by + deadline",
+      "usage": "Ghép cấu trúc tại chỗ với mục đích và dữ kiện toàn email.",
+      "exceptions": "By đặt hạn muộn nhất; until thường nhấn mạnh trạng thái kéo dài. Chỉ thì không đủ chọn một từ đúng nghĩa.",
+      "commonErrorsVi": "Không chọn confirming chỉ vì sự kiện chưa diễn ra; phân biệt việc đã xác nhận và việc sẽ tham dự.",
+      "examples": [
+        {
+          "text": "A: Has the training schedule been confirmed?\nB: Yes. The briefing is at nine on Friday morning.\nA: Should we arrive at nine?\nB: Please arrive at eight forty-five and bring your staff badge.",
+          "translationVi": "A: Lịch tập huấn đã được xác nhận chưa?\nB: Rồi. Buổi phổ biến lúc chín giờ sáng thứ Sáu.\nA: Chúng ta nên đến lúc chín giờ à?\nB: Xin đến lúc tám giờ bốn mươi lăm và mang thẻ nhân viên."
+        }
+      ]
+    },
+    {
+      "id": "en-toeic6-02-grammar",
+      "title": "Từ nối và cụm dịch vụ",
+      "form": "issue a refund; once + present clause; however/therefore + clause",
+      "usage": "Phân biệt đối lập với hệ quả và việc sẽ làm sau điều kiện.",
+      "exceptions": "Once còn nghĩa một lần; working days không tự bằng calendar days. Không khẳng định một collocation là cách diễn đạt duy nhất.",
+      "commonErrorsVi": "Không chọn therefore chỉ vì hai câu cùng chủ đề; không biến will be issued thành đã hoàn tiền.",
+      "examples": [
+        {
+          "text": "A: Has the shop sent the refund?\nB: Not yet. They need to receive the damaged lamp first.\nA: Can we send it back today?\nB: Yes. The return label is in the email.",
+          "translationVi": "A: Cửa hàng đã gửi tiền hoàn chưa?\nB: Chưa. Họ cần nhận chiếc đèn bị hỏng trước.\nA: Hôm nay chúng ta gửi trả được không?\nB: Được. Nhãn gửi trả nằm trong email."
+        }
+      ]
+    },
+    {
+      "id": "en-toeic6-03-grammar",
+      "title": "Liên kết câu",
+      "form": "this + noun; it/they/them; before/after/once/until + clause or phrase",
+      "usage": "Xác định đối tượng được nhắc lại và trình tự của hành động trong toàn đoạn.",
+      "exceptions": "Đối tượng của đại từ không luôn là danh từ gần nhất; equipment thường không đếm được trong nghĩa thiết bị chung.",
+      "commonErrorsVi": "Không thêm s vào equipment trong nghĩa chung; không chọn câu chỉ vì lặp office dù mâu thuẫn địa điểm thay thế.",
+      "examples": [
+        {
+          "text": "A: Can I collect my documents at the main office?\nB: No. It is being renovated. Use the desk in the library this week.\nA: Do I need an appointment?\nB: Yes. Email us before you visit.",
+          "translationVi": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?\nB: Không. Văn phòng đang được sửa. Tuần này dùng quầy trong thư viện.\nA: Tôi có cần cuộc hẹn không?\nB: Có. Gửi email cho chúng tôi trước khi đến."
+        }
+      ]
+    },
+    {
+      "id": "en-toeic6-04-grammar",
+      "title": "Theo dõi lịch và đối tượng",
+      "form": "rescheduled from A to B; have already + V3; not…yet; inform + person",
+      "usage": "Tách giờ sự kiện, hạn phản hồi và trạng thái công việc; tìm đối tượng đại từ theo số và nghĩa.",
+      "exceptions": "Không suy thứ trong tuần nếu thiếu năm; planned không nói sự kiện đã diễn ra.",
+      "commonErrorsVi": "Không coi ngày mới của buổi họp là hạn phản hồi; không luôn nối them với danh từ gần nhất.",
+      "examples": [
+        {
+          "text": "A: Is the session still on 12 June?\nB: No, it has moved to 14 June. The time is still ten in the morning.\nA: When should I confirm?\nB: By 10 June, please. We need time to print the badges.",
+          "translationVi": "A: Buổi đó vẫn ngày 12 tháng Sáu à?\nB: Không, chuyển sang ngày 14 tháng Sáu. Giờ vẫn mười giờ sáng.\nA: Tôi nên xác nhận khi nào?\nB: Chậm nhất ngày 10 tháng Sáu. Chúng tôi cần thời gian in thẻ."
+        }
+      ]
+    },
+    {
+      "id": "en-toeic6-05-grammar",
+      "title": "Ôn cấu trúc và mạch văn",
+      "form": "must + V; equipment is; look forward to + V-ing; their + plural noun",
+      "usage": "Đọc từng văn bản theo bối cảnh và chọn đáp án nối được ý trước–sau.",
+      "exceptions": "Expected không xác nhận đã xảy ra; miễn phí dịch vụ gốc không loại trừ phí theo điều kiện.",
+      "commonErrorsVi": "Không dùng equipments are ở nghĩa chung; to trong look forward to là giới từ nên theo sau bằng seeing, không phải see.",
+      "examples": [
+        {
+          "text": "A: Can I borrow a laptop until four this afternoon?\nB: Yes. It is a two-hour loan. If you collect it at two, return it by four.\nA: Is there a charge?\nB: No, unless you return it late. Please bring a valid membership card.",
+          "translationVi": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?\nB: Được. Thời hạn mượn là hai giờ. Nếu nhận lúc hai giờ thì trả chậm nhất bốn giờ.\nA: Có phí không?\nB: Không, trừ khi bạn trả muộn. Xin mang thẻ hội viên hợp lệ."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "en-toeic6-01-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Has the training schedule been confirmed?\nB: Yes. The briefing is at nine on Friday morning.\nA: Should we arrive at nine?\nB: Please arrive at eight forty-five and bring your staff badge.",
+      "translationVi": "A: Lịch tập huấn đã được xác nhận chưa?\nB: Rồi. Buổi phổ biến lúc chín giờ sáng thứ Sáu.\nA: Chúng ta nên đến lúc chín giờ à?\nB: Xin đến lúc tám giờ bốn mươi lăm và mang thẻ nhân viên.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-toeic6-01-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "To: All staff\nSubject: Friday training\nOur training manager has [1] the schedule for Friday. We will meet in Room 4 at 9:00 for a short [2]. Please arrive fifteen minutes early. [3] Bring your staff badge so that reception can check your name. If you plan to attend, [4] to this email by Wednesday. We need the final number of participants before we print the materials.",
+      "translationVi": "Gửi: toàn thể nhân viên\nChủ đề: Tập huấn thứ Sáu\nQuản lý tập huấn của chúng ta đã [1] lịch cho thứ Sáu. Chúng ta sẽ gặp ở phòng 4 lúc 9:00 để có một [2] ngắn. Xin đến sớm mười lăm phút. [3] Mang thẻ nhân viên để lễ tân có thể kiểm tra tên. Nếu dự định tham dự, hãy [4] email này chậm nhất thứ Tư. Chúng tôi cần số người tham gia cuối cùng trước khi in tài liệu.",
+      "audioStatus": "not-applicable-gapped-exam-reading",
+      "audioId": null
+    },
+    {
+      "id": "en-toeic6-02-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Has the shop sent the refund?\nB: Not yet. They need to receive the damaged lamp first.\nA: Can we send it back today?\nB: Yes. The return label is in the email.",
+      "translationVi": "A: Cửa hàng đã gửi tiền hoàn chưa?\nB: Chưa. Họ cần nhận chiếc đèn bị hỏng trước.\nA: Hôm nay chúng ta gửi trả được không?\nB: Được. Nhãn gửi trả nằm trong email.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-toeic6-02-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Dear Ms Tran,\nThank you for your request. The large desk lamp you ordered is no longer [1]. However, a smaller model is still in our warehouse. [2] Please tell us which option you prefer. If you return the damaged lamp, use the label attached to this email. A full refund will be [3] once we receive it. We cannot process the refund before the lamp arrives. [4], please keep the delivery receipt until you hear from us.\nCustomer Support",
+      "translationVi": "Kính gửi bà Trần,\nCảm ơn yêu cầu của bà. Mẫu đèn bàn lớn bà đặt không còn [1]. Tuy nhiên, kho vẫn còn mẫu nhỏ hơn. [2] Xin cho chúng tôi biết bà muốn lựa chọn nào. Nếu gửi trả chiếc đèn bị hỏng, hãy dùng nhãn đính kèm email. Khoản hoàn tiền đầy đủ sẽ được [3] sau khi chúng tôi nhận nó. Chúng tôi không thể xử lý hoàn tiền trước khi đèn tới. [4], xin giữ biên lai giao hàng cho tới khi nhận tin từ chúng tôi.\nBộ phận hỗ trợ khách hàng",
+      "audioStatus": "not-applicable-gapped-exam-reading",
+      "audioId": null
+    },
+    {
+      "id": "en-toeic6-03-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Can I collect my documents at the main office?\nB: No. It is being renovated. Use the desk in the library this week.\nA: Do I need an appointment?\nB: Yes. Email us before you visit.",
+      "translationVi": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?\nB: Không. Văn phòng đang được sửa. Tuần này dùng quầy trong thư viện.\nA: Tôi có cần cuộc hẹn không?\nB: Có. Gửi email cho chúng tôi trước khi đến.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-toeic6-03-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Notice to members\nThe main office will be closed for renovation from Monday to Friday. [1] This temporary arrangement will allow members to collect documents as usual. Please email the team before visiting so that we can prepare [2] documents. Once we have confirmed your appointment, [3] your membership card to the library desk. The desk will remain open [4] 5:00 p.m. each weekday.",
+      "translationVi": "Thông báo cho hội viên\nVăn phòng chính sẽ đóng cửa để sửa từ thứ Hai tới thứ Sáu. [1] Cách bố trí tạm thời này sẽ giúp hội viên nhận giấy tờ như thường lệ. Xin email cho nhóm trước khi đến để chúng tôi chuẩn bị giấy tờ của [2]. Sau khi chúng tôi xác nhận cuộc hẹn, hãy [3] thẻ hội viên tới quầy thư viện. Quầy sẽ mở [4] 5 giờ chiều mỗi ngày trong tuần làm việc.",
+      "audioStatus": "not-applicable-gapped-exam-reading",
+      "audioId": null
+    },
+    {
+      "id": "en-toeic6-04-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Is the session still on 12 June?\nB: No, it has moved to 14 June. The time is still ten in the morning.\nA: When should I confirm?\nB: By 10 June, please. We need time to print the badges.",
+      "translationVi": "A: Buổi đó vẫn ngày 12 tháng Sáu à?\nB: Không, chuyển sang ngày 14 tháng Sáu. Giờ vẫn mười giờ sáng.\nA: Tôi nên xác nhận khi nào?\nB: Chậm nhất ngày 10 tháng Sáu. Chúng tôi cần thời gian in thẻ.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-toeic6-04-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "To: Workshop participants\nThe customer service session has been rescheduled from 12 June [1] 14 June. It will still begin at 10:00 a.m. in Room 8. We have already informed the speakers and sent [2] the updated programme. We have not printed the name badges [3]. [4] This will help us print the correct number of badges before the session. Thank you for replying by 10 June.",
+      "translationVi": "Gửi: người tham gia workshop\nBuổi dịch vụ khách hàng đã chuyển từ ngày 12 tháng Sáu [1] ngày 14 tháng Sáu. Buổi đó vẫn bắt đầu 10 giờ sáng tại phòng 8. Chúng tôi đã báo diễn giả và gửi cho [2] chương trình cập nhật. Chúng tôi [3] in thẻ tên. [4] Việc này giúp chúng tôi in đúng số thẻ trước buổi đó. Cảm ơn đã trả lời chậm nhất ngày 10 tháng Sáu.",
+      "audioStatus": "not-applicable-gapped-exam-reading",
+      "audioId": null
+    },
+    {
+      "id": "en-toeic6-05-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Can I borrow a laptop until four this afternoon?\nB: Yes. It is a two-hour loan. If you collect it at two, return it by four.\nA: Is there a charge?\nB: No, unless you return it late. Please bring a valid membership card.",
+      "translationVi": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?\nB: Được. Thời hạn mượn là hai giờ. Nếu nhận lúc hai giờ thì trả chậm nhất bốn giờ.\nA: Có phí không?\nB: Không, trừ khi bạn trả muộn. Xin mang thẻ hội viên hợp lệ.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-toeic6-05-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "translationVi": "VĂN BẢN A — Mượn thiết bị\nTừ thứ Hai, hội viên có thể mượn laptop trong hai giờ. Mỗi người mượn phải [1] thẻ hội viên hợp lệ. Thiết bị [2] kiểm tra trước mỗi lượt mượn. [3] Xin báo mọi vấn đề trước khi rời quầy. Mượn không mất phí. [4], trả muộn sẽ bị tính phí.\n\nVĂN BẢN B — Thông báo quán cà phê\nChúng tôi đóng cửa lúc 15:00 ngày 8 tháng Tám để sửa sàn bếp. Phục vụ bình thường sẽ [5] lúc 7 giờ sáng hôm sau. Khách vẫn có thể nhận đơn đặt [6] giờ đóng cửa. Không thể đặt đơn mới trong lúc chúng tôi đóng cửa. [7] Xin lỗi vì sự bất tiện và cảm ơn sự [8] của quý khách.\n\nVĂN BẢN C — Cập nhật giao hàng\nĐơn hàng rời kho hôm qua. Dự kiến tới [9] hai ngày làm việc. Kiện hàng có ba chiếc đèn. Xin kiểm tra [10] trước khi ký biên bản giao. [11] Nếu thấy hư hỏng, liên hệ ngay và đính kèm ảnh. Sau đó chúng tôi sẽ xem xét [12] xin đổi món thay thế của bạn.\n\nVĂN BẢN D — Họp tình nguyện viên\nChúng tôi chuyển họp từ phòng 2 sang phòng 6 vì có thêm tình nguyện viên [13]. Ngày giờ không đổi: 20 tháng Chín lúc 18:00. [14] Việc này giúp xếp đủ ghế. Người không dự được nên gửi ý kiến của [15] qua email. Chúng tôi mong [16] bạn.",
+      "audioStatus": "not-applicable-gapped-exam-reading",
+      "audioId": null
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "track": "exam",
+      "order": 111,
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "summary": "Xác định từ loại, chủ–vị, mốc thì và câu nối trong một email hoàn chỉnh.",
+      "objectives": [
+        "en-toeic6-01"
+      ],
+      "prerequisites": [
+        "en-toeic5-05"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Đọc mục đích trước khi điền",
+          "text": "Part 6 yêu cầu hoàn thành văn bản, không chỉ ghép một câu lẻ. Theo định dạng IIBC hiện hành, phần này có 16 câu, bốn câu cho mỗi văn bản, mỗi câu bốn phương án có thể là từ, cụm từ hoặc cả câu. Bài Lexora này viết mới một email có bốn chỗ trống; các câu luyện ngoài bốn chỗ đó là bài hỗ trợ kỹ năng, không cộng thành một đề thi đủ 16 câu. Trước tiên xác định người gửi, người nhận và việc họ cần làm."
+        },
+        {
+          "title": "Khung cú pháp giới hạn lựa chọn",
+          "text": "Trong has ___ the schedule, vị trí sau has và trước tân ngữ thường cần phân từ quá khứ của động từ ở cấu trúc hoàn thành: confirmed. Sau a short ___, nếu chưa có danh từ chính thì cần một danh từ như briefing. Đừng chọn chỉ vì thấy đuôi ed hoặc ing quen mắt; kiểm tra cả động từ chính, tân ngữ và cụm danh từ. Một từ đúng loại vẫn có thể sai nghĩa nếu không phù hợp việc đang được thông báo."
+        },
+        {
+          "title": "Nối các mốc thời gian",
+          "text": "Email có thể nhắc lịch đã xác nhận, giờ gặp tương lai và việc người đọc phải làm trước hạn. Không lấy một thì áp cho tất cả các câu. Has confirmed báo kết quả hiện có; will meet nói việc sắp tới; by Wednesday đặt hạn muộn nhất trong phạm vi được nêu. Tên thứ không tự cho biết ngày/tháng khi văn bản không ghi. Khi cần trả lời giờ, phân biệt giờ bắt đầu với giờ có mặt sớm."
+        },
+        {
+          "title": "Chọn câu dựa trên hai phía",
+          "text": "Với chỗ trống cả câu, đọc câu trước để biết thông tin đang nói và câu sau để xem cần chuyển sang ý nào. Một câu về chuẩn bị giấy tờ có thể phù hợp trước chỉ dẫn mang giấy tờ; câu về món ăn tuy đúng ngữ pháp vẫn lạc chủ đề. Sau khi chọn, đọc lại toàn đoạn: đại từ phải có đối tượng, trình tự phải hợp lý và không được tạo mâu thuẫn. Giải được bốn chỗ trong một email chưa chứng minh đã bao phủ mọi văn bản Part 6."
+        }
+      ],
+      "reviewNotes": "Bài và câu hỏi nguyên gốc, không phải đề ETS. AI tự đối chiếu; chưa hiệu chỉnh độ khó/điểm thi. Bài nghe là ngữ cảnh hỗ trợ học từ, KHÔNG phải phần thi Part 6.",
+      "lexemeIds": [
+        "en-toeic6-01-w01",
+        "en-toeic6-01-w02",
+        "en-toeic6-01-w03",
+        "en-toeic6-01-w04",
+        "en-toeic6-01-w05",
+        "en-toeic6-01-w06",
+        "en-toeic6-01-w07",
+        "en-toeic6-01-w08",
+        "en-toeic6-01-w09",
+        "en-toeic6-01-w10"
+      ],
+      "grammarIds": [
+        "en-toeic6-01-grammar"
+      ],
+      "listeningIds": [
+        "en-toeic6-01-listening"
+      ],
+      "readingIds": [
+        "en-toeic6-01-reading"
+      ],
+      "exerciseIds": [
+        "en-toeic6-01-q01",
+        "en-toeic6-01-q02",
+        "en-toeic6-01-q03",
+        "en-toeic6-01-q04",
+        "en-toeic6-01-q05",
+        "en-toeic6-01-q06",
+        "en-toeic6-01-q07",
+        "en-toeic6-01-q08",
+        "en-toeic6-01-q09",
+        "en-toeic6-01-q10",
+        "en-toeic6-01-q11",
+        "en-toeic6-01-q12"
+      ]
+    },
+    {
+      "id": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "track": "exam",
+      "order": 112,
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "summary": "Kết hợp collocation, đối lập, hệ quả và mục đích thay vì chỉ chọn từ cùng chủ đề.",
+      "objectives": [
+        "en-toeic6-02"
+      ],
+      "prerequisites": [
+        "en-toeic6-01"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Từ cùng chủ đề chưa chắc thay nhau được",
+          "text": "Make a reservation, place an order, issue a refund là những cụm thường dùng; biết cả cụm giúp nhận ra quan hệ giữa động từ và danh từ. Nhưng cụm đúng vẫn phải phù hợp quy trình: đã nhận hàng không đồng nghĩa đã chấp nhận hoàn tiền. Trong email dịch vụ, tìm ai đang yêu cầu, ai xác nhận và hành động nào chưa hoàn tất. Đừng tự dựa trên chính sách cửa hàng ngoài đời để thay thông tin đã ghi trong bài."
+        },
+        {
+          "title": "Dấu hiệu đối lập và hệ quả",
+          "text": "However báo một ý trái hướng mong đợi; therefore nối hệ quả được suy ra từ ý trước; for example mở minh họa. Cả ba có thể đứng đầu câu và đi với dấu phẩy, nên dấu câu không đủ quyết định. Nếu kho hết mẫu lớn nhưng vẫn còn mẫu nhỏ, however hợp lý hơn therefore khi chuyển sang tin còn lựa chọn. Đọc cả hai mệnh đề thay vì mặc định thấy hết hàng thì chọn một từ nối cố định."
+        },
+        {
+          "title": "Chính sách có điều kiện",
+          "text": "A full refund will be issued once we receive the returned item nói hoàn tiền sẽ xảy ra sau khi cửa hàng nhận món trả. Không rút ngắn thành đã hoàn tiền. Once có nghĩa khi/một khi trong cấu trúc này, khác once là một lần. Within five working days nói thời gian trong vòng năm ngày làm việc tính từ mốc văn bản chỉ rõ; không tự đếm thứ Bảy/Chủ nhật nếu chính sách chưa cho lịch làm việc."
+        },
+        {
+          "title": "Câu thêm phải có chức năng",
+          "text": "Một câu chèn đúng có thể nêu lựa chọn thay thế, giải thích vì sao cần xác nhận hoặc hướng dẫn bước tiếp. Trong bài này, đọc câu trước để xác định vấn đề và câu sau để biết người đọc cần chọn gì. Tránh câu chỉ lặp cùng từ nhưng làm sai quan hệ, chẳng hạn bảo đã gửi hàng trước khi khách xác nhận mẫu. Sau khi điền hãy tự diễn đạt quy trình bằng tiếng Việt, giữ đúng các bước đã và chưa làm."
+        }
+      ],
+      "reviewNotes": "Bài và câu hỏi nguyên gốc, không phải đề ETS. AI tự đối chiếu; chưa hiệu chỉnh độ khó/điểm thi. Bài nghe là ngữ cảnh hỗ trợ học từ, KHÔNG phải phần thi Part 6.",
+      "lexemeIds": [
+        "en-toeic6-02-w01",
+        "en-toeic6-02-w02",
+        "en-toeic6-02-w03",
+        "en-toeic6-02-w04",
+        "en-toeic6-02-w05",
+        "en-toeic6-02-w06",
+        "en-toeic6-02-w07",
+        "en-toeic6-02-w08",
+        "en-toeic6-02-w09",
+        "en-toeic6-02-w10"
+      ],
+      "grammarIds": [
+        "en-toeic6-02-grammar"
+      ],
+      "listeningIds": [
+        "en-toeic6-02-listening"
+      ],
+      "readingIds": [
+        "en-toeic6-02-reading"
+      ],
+      "exerciseIds": [
+        "en-toeic6-02-q01",
+        "en-toeic6-02-q02",
+        "en-toeic6-02-q03",
+        "en-toeic6-02-q04",
+        "en-toeic6-02-q05",
+        "en-toeic6-02-q06",
+        "en-toeic6-02-q07",
+        "en-toeic6-02-q08",
+        "en-toeic6-02-q09",
+        "en-toeic6-02-q10",
+        "en-toeic6-02-q11",
+        "en-toeic6-02-q12"
+      ]
+    },
+    {
+      "id": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "track": "exam",
+      "order": 113,
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "summary": "Chọn câu hoàn chỉnh theo đại từ, điều kiện và bước tiếp theo; không chỉ dựa từ lặp.",
+      "objectives": [
+        "en-toeic6-03"
+      ],
+      "prerequisites": [
+        "en-toeic6-02"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Khoảng trống một câu là một mắt xích",
+          "text": "Khi bốn lựa chọn đều là câu hoàn chỉnh, kiểm ngữ pháp từng câu không đủ. Hỏi câu đó làm gì: giới thiệu đối tượng, giải thích lý do, nối sang quy trình hay kết thúc yêu cầu? Sau đó đọc hai phía của chỗ trống. Nếu câu sau bắt đầu This temporary arrangement, câu chọn phải tạo ra một phương án tạm thời, không chỉ nhắc một căn phòng bất kỳ có cùng từ khóa."
+        },
+        {
+          "title": "Đại từ phải có đối tượng phù hợp",
+          "text": "It thường quay lại một danh từ số ít hoặc sự việc được hiểu rõ; they/them có thể quay lại nhóm người/vật số nhiều. Không luôn chọn danh từ gần nhất: xét nghĩa và vai trò. Trong Please collect them before Friday, nếu trước đó vừa nhắc documents và Monday, them hợp documents về số và nghĩa, không thể nhận Monday làm đối tượng chỉ vì cùng gần. Những câu không có đối tượng rõ làm đoạn văn thiếu liên kết."
+        },
+        {
+          "title": "Quy trình có thứ tự",
+          "text": "Before, after, once, until cho biết thứ tự và giới hạn. Một hướng dẫn đặt cuộc hẹn phải đứng trước việc tới bàn nhận hàng nếu email yêu cầu báo trước. Một phương án nghe hợp nghề nghiệp vẫn sai khi làm người đọc hành động trái quy trình đã nêu. Tuy nhiên đừng tự suy các bước không ghi: đã nộp đơn không luôn đồng nghĩa đã được duyệt. Chỉ dùng bằng chứng trong văn bản để chọn câu."
+        },
+        {
+          "title": "Thử phản chứng",
+          "text": "Với mỗi lựa chọn, tự hỏi nó có khiến câu sau vô lý, lặp thừa hoặc mâu thuẫn không. Một câu nói văn phòng mở như thường lệ sẽ không hợp trước thông báo dùng địa điểm thay thế vì văn phòng đang sửa. Câu gây bất ngờ có thể đúng nếu văn bản chủ động chuyển ý, nên phải nhìn dấu hiệu nối. Bài này chưa hiệu chỉnh độ khó như đề thật; tập giải thích chức năng của câu giúp học sâu hơn mẹo chọn theo từ giống nhau."
+        }
+      ],
+      "reviewNotes": "Bài và câu hỏi nguyên gốc, không phải đề ETS. AI tự đối chiếu; chưa hiệu chỉnh độ khó/điểm thi. Bài nghe là ngữ cảnh hỗ trợ học từ, KHÔNG phải phần thi Part 6.",
+      "lexemeIds": [
+        "en-toeic6-03-w01",
+        "en-toeic6-03-w02",
+        "en-toeic6-03-w03",
+        "en-toeic6-03-w04",
+        "en-toeic6-03-w05",
+        "en-toeic6-03-w06",
+        "en-toeic6-03-w07",
+        "en-toeic6-03-w08",
+        "en-toeic6-03-w09",
+        "en-toeic6-03-w10"
+      ],
+      "grammarIds": [
+        "en-toeic6-03-grammar"
+      ],
+      "listeningIds": [
+        "en-toeic6-03-listening"
+      ],
+      "readingIds": [
+        "en-toeic6-03-reading"
+      ],
+      "exerciseIds": [
+        "en-toeic6-03-q01",
+        "en-toeic6-03-q02",
+        "en-toeic6-03-q03",
+        "en-toeic6-03-q04",
+        "en-toeic6-03-q05",
+        "en-toeic6-03-q06",
+        "en-toeic6-03-q07",
+        "en-toeic6-03-q08",
+        "en-toeic6-03-q09",
+        "en-toeic6-03-q10",
+        "en-toeic6-03-q11",
+        "en-toeic6-03-q12"
+      ]
+    },
+    {
+      "id": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "track": "exam",
+      "order": 114,
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "summary": "Theo dõi lịch cũ–mới, hạn phản hồi và danh từ được thay thế trong email đổi lịch.",
+      "objectives": [
+        "en-toeic6-04"
+      ],
+      "prerequisites": [
+        "en-toeic6-03"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Dòng thời gian có ba việc khác nhau",
+          "text": "Một email có thể chứa ngày gửi, ngày sự kiện cũ, ngày mới và hạn xác nhận. Đánh nhãn từng mốc trước khi chọn thì hoặc giới từ. Rescheduled from 12 June to 14 June nói chuyển sự kiện, không nói hạn trả lời cũng thành 14 June. Một giờ dành cho họp và một giờ dành cho nhận phòng không được gộp. Nếu năm không cho, không tự đoán thứ dựa trên lịch của năm đang sống."
+        },
+        {
+          "title": "Already và yet giữ trạng thái công việc",
+          "text": "We have already informed the speakers xác nhận đã báo người trình bày. We have not printed the badges yet xác nhận chưa in thẻ tính đến lúc gửi. Thấy sự kiện còn tương lai không có nghĩa mọi việc chuẩn bị đều chưa làm. Trong bài thiếu từ, tìm trợ động từ have/has hoặc will rồi kiểm tra phân từ hay động từ gốc. Nội dung chưa hoàn tất có thể vẫn hoàn tất trước sự kiện; không suy quá thời điểm email."
+        },
+        {
+          "title": "Them, these và người nhận",
+          "text": "Speakers, participants và badges đều có thể là số nhiều, nhưng đại từ phải hợp hành động: send them an update thường gửi thông tin cho người, print them thường in vật liệu. Xét chủ ngữ và động từ, không đơn giản chọn danh từ gần nhất. These changes có thể gom nhiều thay đổi giờ/phòng vào một cụm; không nhất thiết chỉ một danh từ ở ngay trước. Nếu một phương án gây mơ hồ không có dữ kiện giải được, đề cần sửa chứ không bắt người học đoán ý tác giả."
+        },
+        {
+          "title": "Câu nối cần giữ cam kết đúng",
+          "text": "Câu chèn có thể giải thích vì sao phải phản hồi sớm hoặc báo phần không đổi. Nếu câu sau nói This will help us print the correct number of badges, câu trước cần hành động cung cấp số người tham gia, không phải chọn màu rèm. Chú ý mức chắc chắn: scheduled/planned không khẳng định sự kiện đã diễn ra. Khi tự kiểm, viết lại một lịch bốn dòng bằng tiếng Việt rồi đối chiếu từng câu trả lời với đúng mốc."
+        }
+      ],
+      "reviewNotes": "Bài và câu hỏi nguyên gốc, không phải đề ETS. AI tự đối chiếu; chưa hiệu chỉnh độ khó/điểm thi. Bài nghe là ngữ cảnh hỗ trợ học từ, KHÔNG phải phần thi Part 6.",
+      "lexemeIds": [
+        "en-toeic6-04-w01",
+        "en-toeic6-04-w02",
+        "en-toeic6-04-w03",
+        "en-toeic6-04-w04",
+        "en-toeic6-04-w05",
+        "en-toeic6-04-w06",
+        "en-toeic6-04-w07",
+        "en-toeic6-04-w08",
+        "en-toeic6-04-w09",
+        "en-toeic6-04-w10"
+      ],
+      "grammarIds": [
+        "en-toeic6-04-grammar"
+      ],
+      "listeningIds": [
+        "en-toeic6-04-listening"
+      ],
+      "readingIds": [
+        "en-toeic6-04-reading"
+      ],
+      "exerciseIds": [
+        "en-toeic6-04-q01",
+        "en-toeic6-04-q02",
+        "en-toeic6-04-q03",
+        "en-toeic6-04-q04",
+        "en-toeic6-04-q05",
+        "en-toeic6-04-q06",
+        "en-toeic6-04-q07",
+        "en-toeic6-04-q08",
+        "en-toeic6-04-q09",
+        "en-toeic6-04-q10",
+        "en-toeic6-04-q11",
+        "en-toeic6-04-q12"
+      ]
+    },
+    {
+      "id": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "track": "exam",
+      "order": 115,
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "summary": "Áp dụng cấu trúc và liên kết vào bốn văn bản mới; giải thích bằng chứng cho từng lựa chọn.",
+      "objectives": [
+        "en-toeic6-05"
+      ],
+      "prerequisites": [
+        "en-toeic6-04"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "iibc-part6-format-2026",
+        "toeic-format",
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Cách làm bài ôn",
+          "text": "Bài ôn này có bốn văn bản mới, mỗi văn bản bốn chỗ trống và mỗi chỗ bốn lựa chọn. Đó là cấu trúc luyện theo dạng Part 6, không phải bản sao câu hỏi ETS hay đề đã được hiệu chỉnh độ khó. Các câu nghe/đọc bổ trợ được ghi riêng và không nằm trong mười sáu chỗ thi thử. Làm một lượt trước khi mở gợi ý; sau đó đọc giải thích để tìm loại lỗi: cấu trúc, từ nghĩa, đại từ, thời gian hay câu nối."
+        },
+        {
+          "title": "Đọc một văn bản như một đơn vị",
+          "text": "Mỗi thông báo có bối cảnh riêng: quầy mượn thiết bị, quán cà phê sửa sàn, kiện hàng đang giao và họp tình nguyện viên. Không mang giờ hoặc điều kiện của văn bản này sang văn bản khác. Hãy nhận dạng hành động người đọc cần làm trong từng đoạn trước khi điền. Đại từ số nhiều như them có thể quay lại vật trong kiện hàng, còn their comments nêu sở hữu của nhóm người; số nhiều một mình chưa đủ, phải kiểm tra nghĩa."
+        },
+        {
+          "title": "Từ nối và điều kiện trong quy trình",
+          "text": "Miễn phí mượn không bảo đảm không có phí trả trễ, nên một câu sau có thể đối lập bằng however. Expected to arrive là dự kiến tới, chưa phải đã giao xong; within two working days chưa đủ tự tính một ngày lịch khi không biết ngày gửi/lịch làm việc. Hướng dẫn kiểm tra trước ký nhận không cho phép kết luận hàng đã bị hỏng. Giữ các khác biệt này khi chọn câu thay vì dựa kinh nghiệm mua hàng ngoài đời."
+        },
+        {
+          "title": "Sau khi xem lời giải",
+          "text": "Đọc lại bản hoàn chỉnh bằng cách ghép các đáp án vào chỗ trống, rồi tự giải thích chức năng từng câu. Nếu đúng vì đoán, vẫn đánh dấu cần ôn. Tỷ lệ đúng ở đây chỉ mô tả tập câu nguyên gốc này, không được quy đổi điểm TOEIC. Batch này mới dạy một số chiến lược/vốn từ của Part 6; còn cần nhiều kiểu văn bản, collocation, độ dài và dữ liệu học thật để đánh giá độ bao phủ hay hiệu quả."
+        }
+      ],
+      "reviewNotes": "Bài và câu hỏi nguyên gốc, không phải đề ETS. AI tự đối chiếu; chưa hiệu chỉnh độ khó/điểm thi. Bài nghe là ngữ cảnh hỗ trợ học từ, KHÔNG phải phần thi Part 6.",
+      "lexemeIds": [
+        "en-toeic6-05-w01",
+        "en-toeic6-05-w02",
+        "en-toeic6-05-w03",
+        "en-toeic6-05-w04",
+        "en-toeic6-05-w05",
+        "en-toeic6-05-w06",
+        "en-toeic6-05-w07",
+        "en-toeic6-05-w08",
+        "en-toeic6-05-w09",
+        "en-toeic6-05-w10"
+      ],
+      "grammarIds": [
+        "en-toeic6-05-grammar"
+      ],
+      "listeningIds": [
+        "en-toeic6-05-listening"
+      ],
+      "readingIds": [
+        "en-toeic6-05-reading"
+      ],
+      "exerciseIds": [
+        "en-toeic6-05-q01",
+        "en-toeic6-05-q02",
+        "en-toeic6-05-q03",
+        "en-toeic6-05-q04",
+        "en-toeic6-05-q05",
+        "en-toeic6-05-q06",
+        "en-toeic6-05-q07",
+        "en-toeic6-05-q08",
+        "en-toeic6-05-q09",
+        "en-toeic6-05-q10",
+        "en-toeic6-05-q11",
+        "en-toeic6-05-q12",
+        "en-toeic6-05-q13",
+        "en-toeic6-05-q14",
+        "en-toeic6-05-q15",
+        "en-toeic6-05-q16",
+        "en-toeic6-05-q17",
+        "en-toeic6-05-q18",
+        "en-toeic6-05-q19",
+        "en-toeic6-05-q20"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-toeic6-01-q01",
+      "lessonId": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [1].",
+      "hint": "Has cần phân từ quá khứ trong cấu trúc hoàn thành.",
+      "explanation": "Has confirmed là đã xác nhận; confirmation là danh từ, confirming không hoàn tất cấu trúc has + V3.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Has the training schedule been confirmed?",
+      "meaning": "A: Lịch tập huấn đã được xác nhận chưa?",
+      "options": [
+        "confirm",
+        "confirmed",
+        "confirmation",
+        "confirming"
+      ],
+      "answer": 1,
+      "passage": "To: All staff\nSubject: Friday training\nOur training manager has [1] the schedule for Friday. We will meet in Room 4 at 9:00 for a short [2]. Please arrive fifteen minutes early. [3] Bring your staff badge so that reception can check your name. If you plan to attend, [4] to this email by Wednesday. We need the final number of participants before we print the materials.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-01-q02",
+      "lessonId": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [2].",
+      "hint": "A short cần danh từ chỉ một buổi thông tin.",
+      "explanation": "A short briefing là một buổi phổ biến ngắn; briefly là trạng từ, briefed là dạng động từ.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Has the training schedule been confirmed?",
+      "meaning": "A: Lịch tập huấn đã được xác nhận chưa?",
+      "options": [
+        "briefings",
+        "briefly",
+        "briefed",
+        "briefing"
+      ],
+      "answer": 3,
+      "passage": "To: All staff\nSubject: Friday training\nOur training manager has [1] the schedule for Friday. We will meet in Room 4 at 9:00 for a short [2]. Please arrive fifteen minutes early. [3] Bring your staff badge so that reception can check your name. If you plan to attend, [4] to this email by Wednesday. We need the final number of participants before we print the materials.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-01-q03",
+      "lessonId": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [3].",
+      "hint": "Câu tiếp theo yêu cầu mang thẻ để kiểm tên.",
+      "explanation": "Câu về xác nhận danh tính dẫn hợp lý đến mang thẻ; các câu khác không nối yêu cầu hoặc nêu sự kiện khác.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Has the training schedule been confirmed?",
+      "meaning": "A: Lịch tập huấn đã được xác nhận chưa?",
+      "options": [
+        "You will need to identify yourself when you arrive.",
+        "The cafeteria is closed every Sunday.",
+        "Our new printer uses less paper.",
+        "The training was cancelled last month."
+      ],
+      "answer": 0,
+      "passage": "To: All staff\nSubject: Friday training\nOur training manager has [1] the schedule for Friday. We will meet in Room 4 at 9:00 for a short [2]. Please arrive fifteen minutes early. [3] Bring your staff badge so that reception can check your name. If you plan to attend, [4] to this email by Wednesday. We need the final number of participants before we print the materials.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-01-q04",
+      "lessonId": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [4].",
+      "hint": "Động từ mệnh lệnh và cụm reply to an email.",
+      "explanation": "Reply to this email là trả lời email này; response là danh từ, returning sai cấu trúc, repair sai nghĩa.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Has the training schedule been confirmed?",
+      "meaning": "A: Lịch tập huấn đã được xác nhận chưa?",
+      "options": [
+        "repair",
+        "returning",
+        "reply",
+        "response"
+      ],
+      "answer": 2,
+      "passage": "To: All staff\nSubject: Friday training\nOur training manager has [1] the schedule for Friday. We will meet in Room 4 at 9:00 for a short [2]. Please arrive fifteen minutes early. [3] Bring your staff badge so that reception can check your name. If you plan to attend, [4] to this email by Wednesday. We need the final number of participants before we print the materials.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-01-q05",
+      "lessonId": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prompt": "Bổ trợ: điền by hoặc until: Please reply ___ Wednesday at the latest.",
+      "hint": "At the latest nêu hạn muộn nhất.",
+      "explanation": "By Wednesday đặt hạn trả lời; until thường chỉ trạng thái/hành động kéo dài, không hợp yêu cầu gửi một phản hồi trước hạn này.",
+      "goal": "exam",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Has the training schedule been confirmed?",
+      "meaning": "A: Lịch tập huấn đã được xác nhận chưa?",
+      "acceptedAnswers": [
+        "by"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-toeic6-01-q06",
+      "lessonId": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prompt": "Bổ trợ: sắp xếp yêu cầu mang thẻ.",
+      "hint": "Please có thể ở đầu hoặc cuối lời nhờ.",
+      "explanation": "Please bring your staff badge.",
+      "goal": "exam",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Has the training schedule been confirmed?",
+      "meaning": "A: Lịch tập huấn đã được xác nhận chưa?",
+      "acceptedAnswers": [
+        "Please bring your staff badge",
+        "Bring your staff badge please"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "badge",
+        "staff",
+        "Please",
+        "your",
+        "bring"
+      ]
+    },
+    {
+      "id": "en-toeic6-01-q07",
+      "lessonId": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prompt": "Bổ trợ: in advance nghĩa là gì?",
+      "hint": "Xét việc chuẩn bị trước thời điểm diễn ra.",
+      "explanation": "In advance là trước, không phải muộn hay tại cổng.",
+      "goal": "exam",
+      "skill": "Từ vựng",
+      "phrase": "A: Has the training schedule been confirmed?",
+      "meaning": "A: Lịch tập huấn đã được xác nhận chưa?",
+      "options": [
+        "Trễ hơn",
+        "Từ trước",
+        "Ở bên ngoài",
+        "Cùng lúc"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-toeic6-01-q08",
+      "lessonId": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "vocab",
+      "format": "cloze",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prompt": "Bổ trợ: a staff ___ là thẻ nhân viên. Gõ từ trong bài.",
+      "hint": "Vật mang theo để nhận diện.",
+      "explanation": "Staff badge là thẻ nhân viên.",
+      "goal": "exam",
+      "skill": "Từ vựng",
+      "phrase": "A: Has the training schedule been confirmed?",
+      "meaning": "A: Lịch tập huấn đã được xác nhận chưa?",
+      "acceptedAnswers": [
+        "badge"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-toeic6-01-q09",
+      "lessonId": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "listen",
+      "format": "typed",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prompt": "Nghe bổ trợ: B nhờ đến lúc mấy giờ? Gõ HH:MM.",
+      "hint": "Không lấy giờ bắt đầu buổi phổ biến.",
+      "explanation": "Eight forty-five là 08:45; briefing bắt đầu 09:00.",
+      "goal": "exam",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Has the training schedule been confirmed?",
+      "meaning": "A: Lịch tập huấn đã được xác nhận chưa?",
+      "acceptedAnswers": [
+        "08:45"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Has the training schedule been confirmed?\nB: Yes. The briefing is at nine on Friday morning.\nA: Should we arrive at nine?\nB: Please arrive at eight forty-five and bring your staff badge.",
+      "translation": "A: Lịch tập huấn đã được xác nhận chưa?\nB: Rồi. Buổi phổ biến lúc chín giờ sáng thứ Sáu.\nA: Chúng ta nên đến lúc chín giờ à?\nB: Xin đến lúc tám giờ bốn mươi lăm và mang thẻ nhân viên."
+    },
+    {
+      "id": "en-toeic6-01-q10",
+      "lessonId": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "listen",
+      "format": "typed",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prompt": "Nghe bổ trợ: tập huấn vào thứ nào? Gõ tên thứ tiếng Anh.",
+      "hint": "Nghe lịch được xác nhận.",
+      "explanation": "B nói on Friday.",
+      "goal": "exam",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Has the training schedule been confirmed?",
+      "meaning": "A: Lịch tập huấn đã được xác nhận chưa?",
+      "acceptedAnswers": [
+        "Friday"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Has the training schedule been confirmed?\nB: Yes. The briefing is at nine on Friday morning.\nA: Should we arrive at nine?\nB: Please arrive at eight forty-five and bring your staff badge.",
+      "translation": "A: Lịch tập huấn đã được xác nhận chưa?\nB: Rồi. Buổi phổ biến lúc chín giờ sáng thứ Sáu.\nA: Chúng ta nên đến lúc chín giờ à?\nB: Xin đến lúc tám giờ bốn mươi lăm và mang thẻ nhân viên."
+    },
+    {
+      "id": "en-toeic6-01-q11",
+      "lessonId": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "typed",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prompt": "Đọc bổ trợ: phòng họp mang số mấy? Gõ số.",
+      "hint": "Subject không phải số phòng.",
+      "explanation": "Room 4.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Has the training schedule been confirmed?",
+      "meaning": "A: Lịch tập huấn đã được xác nhận chưa?",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "To: All staff\nSubject: Friday training\nOur training manager has [1] the schedule for Friday. We will meet in Room 4 at 9:00 for a short [2]. Please arrive fifteen minutes early. [3] Bring your staff badge so that reception can check your name. If you plan to attend, [4] to this email by Wednesday. We need the final number of participants before we print the materials."
+    },
+    {
+      "id": "en-toeic6-01-q12",
+      "lessonId": "en-toeic6-01",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "prompt": "Đọc bổ trợ: vì sao cần số người tham gia cuối cùng?",
+      "hint": "Đọc câu cuối.",
+      "explanation": "Họ cần số người trước khi in tài liệu; không nói cần đặt đồ ăn.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Has the training schedule been confirmed?",
+      "meaning": "A: Lịch tập huấn đã được xác nhận chưa?",
+      "options": [
+        "Để chọn nhà hàng",
+        "Để đổi thứ trong tuần",
+        "Để in tài liệu",
+        "Để bán thẻ nhân viên"
+      ],
+      "answer": 2,
+      "passage": "To: All staff\nSubject: Friday training\nOur training manager has [1] the schedule for Friday. We will meet in Room 4 at 9:00 for a short [2]. Please arrive fifteen minutes early. [3] Bring your staff badge so that reception can check your name. If you plan to attend, [4] to this email by Wednesday. We need the final number of participants before we print the materials."
+    },
+    {
+      "id": "en-toeic6-02-q01",
+      "lessonId": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [1].",
+      "hint": "No longer đứng trước tính từ mô tả trạng thái của món hàng.",
+      "explanation": "Available là có sẵn; availability là danh từ không phù hợp cấu trúc no longer available.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Has the shop sent the refund?",
+      "meaning": "A: Cửa hàng đã gửi tiền hoàn chưa?",
+      "options": [
+        "availability",
+        "availably",
+        "available",
+        "availing"
+      ],
+      "answer": 2,
+      "passage": "Dear Ms Tran,\nThank you for your request. The large desk lamp you ordered is no longer [1]. However, a smaller model is still in our warehouse. [2] Please tell us which option you prefer. If you return the damaged lamp, use the label attached to this email. A full refund will be [3] once we receive it. We cannot process the refund before the lamp arrives. [4], please keep the delivery receipt until you hear from us.\nCustomer Support",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-02-q02",
+      "lessonId": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [2].",
+      "hint": "Please tell us which option cần câu trước nêu các lựa chọn.",
+      "explanation": "Câu về chọn mẫu nhỏ hoặc yêu cầu hoàn tiền tạo tiền đề rõ cho which option; ba câu khác mâu thuẫn hoặc lạc chức năng.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Has the shop sent the refund?",
+      "meaning": "A: Cửa hàng đã gửi tiền hoàn chưa?",
+      "options": [
+        "The warehouse closed permanently ten years ago.",
+        "You may choose the smaller lamp or request a refund.",
+        "All refunds were sent before you placed an order.",
+        "Please ignore every message from our support team."
+      ],
+      "answer": 1,
+      "passage": "Dear Ms Tran,\nThank you for your request. The large desk lamp you ordered is no longer [1]. However, a smaller model is still in our warehouse. [2] Please tell us which option you prefer. If you return the damaged lamp, use the label attached to this email. A full refund will be [3] once we receive it. We cannot process the refund before the lamp arrives. [4], please keep the delivery receipt until you hear from us.\nCustomer Support",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-02-q03",
+      "lessonId": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [3].",
+      "hint": "Will be + V3 tạo bị động.",
+      "explanation": "Will be issued là sẽ được thực hiện; refund là thứ được hoàn, không phải chủ thể tự thực hiện.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Has the shop sent the refund?",
+      "meaning": "A: Cửa hàng đã gửi tiền hoàn chưa?",
+      "options": [
+        "issuing",
+        "issue",
+        "issues",
+        "issued"
+      ],
+      "answer": 3,
+      "passage": "Dear Ms Tran,\nThank you for your request. The large desk lamp you ordered is no longer [1]. However, a smaller model is still in our warehouse. [2] Please tell us which option you prefer. If you return the damaged lamp, use the label attached to this email. A full refund will be [3] once we receive it. We cannot process the refund before the lamp arrives. [4], please keep the delivery receipt until you hear from us.\nCustomer Support",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-02-q04",
+      "lessonId": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [4].",
+      "hint": "Yêu cầu giữ biên lai là hệ quả của việc phải đợi nhận đèn.",
+      "explanation": "Therefore nêu hệ quả/hướng dẫn phát sinh; không phải ví dụ, việc trước đây hay lựa chọn thay thế.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Has the shop sent the refund?",
+      "meaning": "A: Cửa hàng đã gửi tiền hoàn chưa?",
+      "options": [
+        "Therefore",
+        "For example",
+        "Previously",
+        "Instead"
+      ],
+      "answer": 0,
+      "passage": "Dear Ms Tran,\nThank you for your request. The large desk lamp you ordered is no longer [1]. However, a smaller model is still in our warehouse. [2] Please tell us which option you prefer. If you return the damaged lamp, use the label attached to this email. A full refund will be [3] once we receive it. We cannot process the refund before the lamp arrives. [4], please keep the delivery receipt until you hear from us.\nCustomer Support",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-02-q05",
+      "lessonId": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prompt": "Bổ trợ: điền arrive hoặc arrives: Once the lamp ___, we will review the request.",
+      "hint": "Once mở mệnh đề thời gian tương lai, dùng hiện tại đơn.",
+      "explanation": "Once the lamp arrives dùng arrives với the lamp; will review ở vế chính.",
+      "goal": "exam",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Has the shop sent the refund?",
+      "meaning": "A: Cửa hàng đã gửi tiền hoàn chưa?",
+      "acceptedAnswers": [
+        "arrives"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-toeic6-02-q06",
+      "lessonId": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prompt": "Bổ trợ: sắp xếp “Xin giữ biên lai”.",
+      "hint": "Please có thể ở đầu hoặc cuối yêu cầu.",
+      "explanation": "Please keep the receipt.",
+      "goal": "exam",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Has the shop sent the refund?",
+      "meaning": "A: Cửa hàng đã gửi tiền hoàn chưa?",
+      "acceptedAnswers": [
+        "Please keep the receipt",
+        "Keep the receipt please"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "receipt",
+        "Please",
+        "the",
+        "keep"
+      ]
+    },
+    {
+      "id": "en-toeic6-02-q07",
+      "lessonId": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prompt": "Bổ trợ: working days chắc chắn đồng nghĩa với calendar days không?",
+      "hint": "Ngày làm việc phụ thuộc lịch của đơn vị.",
+      "explanation": "Không tự coi chúng là một; cần lịch làm việc nếu phải tính ngày chính xác.",
+      "goal": "exam",
+      "skill": "Từ vựng",
+      "phrase": "A: Has the shop sent the refund?",
+      "meaning": "A: Cửa hàng đã gửi tiền hoàn chưa?",
+      "options": [
+        "Luôn bằng nhau",
+        "Không thể mặc định bằng nhau",
+        "Luôn chỉ thứ Hai",
+        "Luôn gồm mọi ngày lễ"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-toeic6-02-q08",
+      "lessonId": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "vocab",
+      "format": "cloze",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prompt": "Bổ trợ: điền từ trong bài: issue a ___ (thực hiện hoàn tiền).",
+      "hint": "Danh từ chỉ khoản tiền hoàn.",
+      "explanation": "Issue a refund là cụm dịch vụ được dùng trong bài.",
+      "goal": "exam",
+      "skill": "Từ vựng",
+      "phrase": "A: Has the shop sent the refund?",
+      "meaning": "A: Cửa hàng đã gửi tiền hoàn chưa?",
+      "acceptedAnswers": [
+        "refund"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-toeic6-02-q09",
+      "lessonId": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prompt": "Nghe bổ trợ: tiền hoàn đã gửi chưa?",
+      "hint": "B mở đầu Not yet.",
+      "explanation": "Chưa gửi; họ chờ nhận lại đèn.",
+      "goal": "exam",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Has the shop sent the refund?",
+      "meaning": "A: Cửa hàng đã gửi tiền hoàn chưa?",
+      "options": [
+        "Đã gửi hôm qua",
+        "Đã gửi hai lần",
+        "Chưa gửi",
+        "Không có thông tin"
+      ],
+      "answer": 2,
+      "audio": "A: Has the shop sent the refund?\nB: Not yet. They need to receive the damaged lamp first.\nA: Can we send it back today?\nB: Yes. The return label is in the email.",
+      "translation": "A: Cửa hàng đã gửi tiền hoàn chưa?\nB: Chưa. Họ cần nhận chiếc đèn bị hỏng trước.\nA: Hôm nay chúng ta gửi trả được không?\nB: Được. Nhãn gửi trả nằm trong email."
+    },
+    {
+      "id": "en-toeic6-02-q10",
+      "lessonId": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "listen",
+      "format": "typed",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prompt": "Nghe bổ trợ: nhãn gửi trả nằm trong đâu? Gõ từ tiếng Anh.",
+      "hint": "Tìm return label.",
+      "explanation": "The return label is in the email.",
+      "goal": "exam",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Has the shop sent the refund?",
+      "meaning": "A: Cửa hàng đã gửi tiền hoàn chưa?",
+      "acceptedAnswers": [
+        "email"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Has the shop sent the refund?\nB: Not yet. They need to receive the damaged lamp first.\nA: Can we send it back today?\nB: Yes. The return label is in the email.",
+      "translation": "A: Cửa hàng đã gửi tiền hoàn chưa?\nB: Chưa. Họ cần nhận chiếc đèn bị hỏng trước.\nA: Hôm nay chúng ta gửi trả được không?\nB: Được. Nhãn gửi trả nằm trong email."
+    },
+    {
+      "id": "en-toeic6-02-q11",
+      "lessonId": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prompt": "Đọc bổ trợ: điều gì phải xảy ra trước khi xử lý hoàn tiền?",
+      "hint": "Câu We cannot process…before… nêu điều kiện rõ.",
+      "explanation": "Cửa hàng phải nhận chiếc đèn trả; không chỉ nhận email.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Has the shop sent the refund?",
+      "meaning": "A: Cửa hàng đã gửi tiền hoàn chưa?",
+      "options": [
+        "Khách phải mua mẫu nhỏ",
+        "Kho phải đóng cửa",
+        "Khách phải đổi tên",
+        "Cửa hàng phải nhận đèn"
+      ],
+      "answer": 3,
+      "passage": "Dear Ms Tran,\nThank you for your request. The large desk lamp you ordered is no longer [1]. However, a smaller model is still in our warehouse. [2] Please tell us which option you prefer. If you return the damaged lamp, use the label attached to this email. A full refund will be [3] once we receive it. We cannot process the refund before the lamp arrives. [4], please keep the delivery receipt until you hear from us.\nCustomer Support"
+    },
+    {
+      "id": "en-toeic6-02-q12",
+      "lessonId": "en-toeic6-02",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "prompt": "Đọc bổ trợ: món nào còn trong kho?",
+      "hint": "However nêu ngoại lệ sau mẫu lớn hết hàng.",
+      "explanation": "Mẫu đèn nhỏ còn trong kho.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Has the shop sent the refund?",
+      "meaning": "A: Cửa hàng đã gửi tiền hoàn chưa?",
+      "options": [
+        "Mẫu đèn nhỏ",
+        "Mọi mẫu đèn lớn",
+        "Chỉ nhãn gửi trả",
+        "Không còn bất cứ món gì"
+      ],
+      "answer": 0,
+      "passage": "Dear Ms Tran,\nThank you for your request. The large desk lamp you ordered is no longer [1]. However, a smaller model is still in our warehouse. [2] Please tell us which option you prefer. If you return the damaged lamp, use the label attached to this email. A full refund will be [3] once we receive it. We cannot process the refund before the lamp arrives. [4], please keep the delivery receipt until you hear from us.\nCustomer Support"
+    },
+    {
+      "id": "en-toeic6-03-q01",
+      "lessonId": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [1].",
+      "hint": "This temporary arrangement cần một bố trí thay thế mới được giới thiệu.",
+      "explanation": "Quầy nhận tại thư viện là bố trí tạm thay văn phòng; câu khác phủ nhận đóng cửa, đổi chủ đề hoặc không tạo arrangement phù hợp.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I collect my documents at the main office?",
+      "meaning": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?",
+      "options": [
+        "The main office will be open at its usual address all week.",
+        "Members no longer need any documents.",
+        "A collection desk will operate in the library during that period.",
+        "The team bought new paint last year."
+      ],
+      "answer": 2,
+      "passage": "Notice to members\nThe main office will be closed for renovation from Monday to Friday. [1] This temporary arrangement will allow members to collect documents as usual. Please email the team before visiting so that we can prepare [2] documents. Once we have confirmed your appointment, [3] your membership card to the library desk. The desk will remain open [4] 5:00 p.m. each weekday.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-03-q02",
+      "lessonId": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [2].",
+      "hint": "Documents cần từ hạn định sở hữu đứng trước.",
+      "explanation": "Your documents là giấy tờ của bạn; yours đứng riêng chứ không trực tiếp trước documents.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I collect my documents at the main office?",
+      "meaning": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?",
+      "options": [
+        "you",
+        "your",
+        "yours",
+        "yourself"
+      ],
+      "answer": 1,
+      "passage": "Notice to members\nThe main office will be closed for renovation from Monday to Friday. [1] This temporary arrangement will allow members to collect documents as usual. Please email the team before visiting so that we can prepare [2] documents. Once we have confirmed your appointment, [3] your membership card to the library desk. The desk will remain open [4] 5:00 p.m. each weekday.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-03-q03",
+      "lessonId": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [3].",
+      "hint": "Vế chính là yêu cầu mệnh lệnh.",
+      "explanation": "Bring your membership card là mang thẻ tới; các dạng chia khác không tạo mệnh lệnh này.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I collect my documents at the main office?",
+      "meaning": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?",
+      "options": [
+        "bring",
+        "bringing",
+        "brought",
+        "brings"
+      ],
+      "answer": 0,
+      "passage": "Notice to members\nThe main office will be closed for renovation from Monday to Friday. [1] This temporary arrangement will allow members to collect documents as usual. Please email the team before visiting so that we can prepare [2] documents. Once we have confirmed your appointment, [3] your membership card to the library desk. The desk will remain open [4] 5:00 p.m. each weekday.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-03-q04",
+      "lessonId": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [4].",
+      "hint": "Remain open mô tả trạng thái kéo dài tới mốc kết thúc.",
+      "explanation": "Until 5:00 p.m. là mở cho tới 17:00; by nhấn hạn hoàn tất việc, không hợp nghĩa trạng thái mở ở đây.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I collect my documents at the main office?",
+      "meaning": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?",
+      "options": [
+        "by",
+        "since",
+        "during",
+        "until"
+      ],
+      "answer": 3,
+      "passage": "Notice to members\nThe main office will be closed for renovation from Monday to Friday. [1] This temporary arrangement will allow members to collect documents as usual. Please email the team before visiting so that we can prepare [2] documents. Once we have confirmed your appointment, [3] your membership card to the library desk. The desk will remain open [4] 5:00 p.m. each weekday.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-03-q05",
+      "lessonId": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prompt": "Bổ trợ: điền it hoặc them: The documents are ready. Please collect ___.",
+      "hint": "Documents là số nhiều.",
+      "explanation": "Them thay nhóm giấy tờ.",
+      "goal": "exam",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Can I collect my documents at the main office?",
+      "meaning": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?",
+      "acceptedAnswers": [
+        "them"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-toeic6-03-q06",
+      "lessonId": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prompt": "Bổ trợ: sắp xếp yêu cầu mang thẻ.",
+      "hint": "Mệnh lệnh dùng động từ nguyên mẫu.",
+      "explanation": "Bring your membership card.",
+      "goal": "exam",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Can I collect my documents at the main office?",
+      "meaning": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?",
+      "acceptedAnswers": [
+        "Bring your membership card"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "card",
+        "your",
+        "Bring",
+        "membership"
+      ]
+    },
+    {
+      "id": "en-toeic6-03-q07",
+      "lessonId": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prompt": "Bổ trợ: temporary có nghĩa gì?",
+      "hint": "Đối lập với một bố trí vĩnh viễn.",
+      "explanation": "Temporary là tạm thời.",
+      "goal": "exam",
+      "skill": "Từ vựng",
+      "phrase": "A: Can I collect my documents at the main office?",
+      "meaning": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?",
+      "options": [
+        "Vĩnh viễn",
+        "Bí mật",
+        "Miễn phí",
+        "Tạm thời"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "en-toeic6-03-q08",
+      "lessonId": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "vocab",
+      "format": "cloze",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prompt": "Bổ trợ: chọn equipment hoặc equipments: The ___ is ready.",
+      "hint": "Nghĩa thiết bị chung là danh từ không đếm được.",
+      "explanation": "Equipment đi với is trong mẫu này, không thêm s.",
+      "goal": "exam",
+      "skill": "Từ vựng",
+      "phrase": "A: Can I collect my documents at the main office?",
+      "meaning": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?",
+      "acceptedAnswers": [
+        "equipment"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-toeic6-03-q09",
+      "lessonId": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "listen",
+      "format": "typed",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prompt": "Nghe bổ trợ: quầy thay thế ở đâu? Gõ một từ tiếng Anh.",
+      "hint": "Không lấy địa điểm đang sửa.",
+      "explanation": "Use the desk in the library.",
+      "goal": "exam",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Can I collect my documents at the main office?",
+      "meaning": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?",
+      "acceptedAnswers": [
+        "library"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Can I collect my documents at the main office?\nB: No. It is being renovated. Use the desk in the library this week.\nA: Do I need an appointment?\nB: Yes. Email us before you visit.",
+      "translation": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?\nB: Không. Văn phòng đang được sửa. Tuần này dùng quầy trong thư viện.\nA: Tôi có cần cuộc hẹn không?\nB: Có. Gửi email cho chúng tôi trước khi đến."
+    },
+    {
+      "id": "en-toeic6-03-q10",
+      "lessonId": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prompt": "Nghe bổ trợ: cần làm gì trước khi đến?",
+      "hint": "B nói email us before you visit.",
+      "explanation": "Cần gửi email trước để hẹn.",
+      "goal": "exam",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Can I collect my documents at the main office?",
+      "meaning": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?",
+      "options": [
+        "Gửi email",
+        "Tới thẳng văn phòng chính",
+        "Mua sơn",
+        "Gửi thẻ qua bưu điện"
+      ],
+      "answer": 0,
+      "audio": "A: Can I collect my documents at the main office?\nB: No. It is being renovated. Use the desk in the library this week.\nA: Do I need an appointment?\nB: Yes. Email us before you visit.",
+      "translation": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?\nB: Không. Văn phòng đang được sửa. Tuần này dùng quầy trong thư viện.\nA: Tôi có cần cuộc hẹn không?\nB: Có. Gửi email cho chúng tôi trước khi đến."
+    },
+    {
+      "id": "en-toeic6-03-q11",
+      "lessonId": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "typed",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prompt": "Đọc bổ trợ: quầy mở tới mấy giờ chiều? Gõ HH:MM theo24 giờ.",
+      "hint": "5:00 p.m. là 17 giờ.",
+      "explanation": "Until 5:00 p.m. mỗi ngày làm việc.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I collect my documents at the main office?",
+      "meaning": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?",
+      "acceptedAnswers": [
+        "17:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Notice to members\nThe main office will be closed for renovation from Monday to Friday. [1] This temporary arrangement will allow members to collect documents as usual. Please email the team before visiting so that we can prepare [2] documents. Once we have confirmed your appointment, [3] your membership card to the library desk. The desk will remain open [4] 5:00 p.m. each weekday."
+    },
+    {
+      "id": "en-toeic6-03-q12",
+      "lessonId": "en-toeic6-03",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "prompt": "Đọc bổ trợ: văn phòng chính sửa vào khoảng nào?",
+      "hint": "Đọc from…to….",
+      "explanation": "Từ thứ Hai tới thứ Sáu.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I collect my documents at the main office?",
+      "meaning": "A: Tôi có thể nhận giấy tờ tại văn phòng chính không?",
+      "options": [
+        "Chỉ Chủ nhật",
+        "Thứ Hai đến thứ Sáu",
+        "Cả năm",
+        "Chỉ tối thứ Bảy"
+      ],
+      "answer": 1,
+      "passage": "Notice to members\nThe main office will be closed for renovation from Monday to Friday. [1] This temporary arrangement will allow members to collect documents as usual. Please email the team before visiting so that we can prepare [2] documents. Once we have confirmed your appointment, [3] your membership card to the library desk. The desk will remain open [4] 5:00 p.m. each weekday."
+    },
+    {
+      "id": "en-toeic6-04-q01",
+      "lessonId": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [1].",
+      "hint": "From A to B là cặp chỉ thay đổi từ mốc cũ sang mốc mới.",
+      "explanation": "Rescheduled from 12 June to 14 June.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is the session still on 12 June?",
+      "meaning": "A: Buổi đó vẫn ngày 12 tháng Sáu à?",
+      "options": [
+        "at",
+        "to",
+        "on",
+        "for"
+      ],
+      "answer": 1,
+      "passage": "To: Workshop participants\nThe customer service session has been rescheduled from 12 June [1] 14 June. It will still begin at 10:00 a.m. in Room 8. We have already informed the speakers and sent [2] the updated programme. We have not printed the name badges [3]. [4] This will help us print the correct number of badges before the session. Thank you for replying by 10 June.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-04-q02",
+      "lessonId": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [2].",
+      "hint": "Sent + người nhận + vật được gửi.",
+      "explanation": "Them thay the speakers, những người được gửi updated programme; their cần danh từ sau nó.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is the session still on 12 June?",
+      "meaning": "A: Buổi đó vẫn ngày 12 tháng Sáu à?",
+      "options": [
+        "their",
+        "theirs",
+        "them",
+        "themselves"
+      ],
+      "answer": 2,
+      "passage": "To: Workshop participants\nThe customer service session has been rescheduled from 12 June [1] 14 June. It will still begin at 10:00 a.m. in Room 8. We have already informed the speakers and sent [2] the updated programme. We have not printed the name badges [3]. [4] This will help us print the correct number of badges before the session. Thank you for replying by 10 June.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-04-q03",
+      "lessonId": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [3].",
+      "hint": "Câu phủ định hoàn thành báo việc chưa xong đến hiện tại.",
+      "explanation": "Have not printed…yet là chưa in; already không phải lựa chọn trung tính phù hợp mạch chưa chốt số người.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is the session still on 12 June?",
+      "meaning": "A: Buổi đó vẫn ngày 12 tháng Sáu à?",
+      "options": [
+        "yet",
+        "already",
+        "ever",
+        "ago"
+      ],
+      "answer": 0,
+      "passage": "To: Workshop participants\nThe customer service session has been rescheduled from 12 June [1] 14 June. It will still begin at 10:00 a.m. in Room 8. We have already informed the speakers and sent [2] the updated programme. We have not printed the name badges [3]. [4] This will help us print the correct number of badges before the session. Thank you for replying by 10 June.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-04-q04",
+      "lessonId": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [4].",
+      "hint": "This will help us print the correct number cần một hành động xác nhận số người.",
+      "explanation": "Yêu cầu xác nhận tham dự cung cấp số thẻ cần in và nối với hạn phản hồi ở câu sau.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is the session still on 12 June?",
+      "meaning": "A: Buổi đó vẫn ngày 12 tháng Sáu à?",
+      "options": [
+        "The session ended on 12 June.",
+        "Every participant has already cancelled.",
+        "The printers are located in a different city.",
+        "Please confirm whether you will attend."
+      ],
+      "answer": 3,
+      "passage": "To: Workshop participants\nThe customer service session has been rescheduled from 12 June [1] 14 June. It will still begin at 10:00 a.m. in Room 8. We have already informed the speakers and sent [2] the updated programme. We have not printed the name badges [3]. [4] This will help us print the correct number of badges before the session. Thank you for replying by 10 June.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-04-q05",
+      "lessonId": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prompt": "Bổ trợ: điền have hoặc has: The speakers ___ already received the new programme.",
+      "hint": "The speakers là chủ ngữ số nhiều.",
+      "explanation": "The speakers have received; mốc sự kiện tương lai không ngăn việc thông báo đã hoàn tất.",
+      "goal": "exam",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is the session still on 12 June?",
+      "meaning": "A: Buổi đó vẫn ngày 12 tháng Sáu à?",
+      "acceptedAnswers": [
+        "have"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-toeic6-04-q06",
+      "lessonId": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prompt": "Bổ trợ: sắp xếp “Chúng tôi đã báo cho họ”.",
+      "hint": "Have + already + V3, tân ngữ cuối.",
+      "explanation": "We have already informed them.",
+      "goal": "exam",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is the session still on 12 June?",
+      "meaning": "A: Buổi đó vẫn ngày 12 tháng Sáu à?",
+      "acceptedAnswers": [
+        "We have already informed them"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "them",
+        "informed",
+        "We",
+        "already",
+        "have"
+      ]
+    },
+    {
+      "id": "en-toeic6-04-q07",
+      "lessonId": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prompt": "Bổ trợ: deadline là gì?",
+      "hint": "Mốc muộn nhất để hoàn tất yêu cầu.",
+      "explanation": "Deadline là hạn chót, khác ngày sự kiện nếu văn bản tách hai mốc.",
+      "goal": "exam",
+      "skill": "Từ vựng",
+      "phrase": "A: Is the session still on 12 June?",
+      "meaning": "A: Buổi đó vẫn ngày 12 tháng Sáu à?",
+      "options": [
+        "Địa chỉ phòng",
+        "Hạn chót",
+        "Tên diễn giả",
+        "Danh sách món ăn"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-toeic6-04-q08",
+      "lessonId": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "vocab",
+      "format": "cloze",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prompt": "Bổ trợ: người tham gia cần name ___ để nhận diện. Gõ danh từ số nhiều trong bài.",
+      "hint": "Plural của badge.",
+      "explanation": "Name badges là thẻ tên.",
+      "goal": "exam",
+      "skill": "Từ vựng",
+      "phrase": "A: Is the session still on 12 June?",
+      "meaning": "A: Buổi đó vẫn ngày 12 tháng Sáu à?",
+      "acceptedAnswers": [
+        "badges"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-toeic6-04-q09",
+      "lessonId": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "listen",
+      "format": "typed",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prompt": "Nghe bổ trợ: ngày mới trong tháng Sáu là ngày mấy? Gõ số.",
+      "hint": "Đừng lấy ngày cũ hoặc hạn xác nhận.",
+      "explanation": "Buổi đó chuyển sang 14 June.",
+      "goal": "exam",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Is the session still on 12 June?",
+      "meaning": "A: Buổi đó vẫn ngày 12 tháng Sáu à?",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Is the session still on 12 June?\nB: No, it has moved to 14 June. The time is still ten in the morning.\nA: When should I confirm?\nB: By 10 June, please. We need time to print the badges.",
+      "translation": "A: Buổi đó vẫn ngày 12 tháng Sáu à?\nB: Không, chuyển sang ngày 14 tháng Sáu. Giờ vẫn mười giờ sáng.\nA: Tôi nên xác nhận khi nào?\nB: Chậm nhất ngày 10 tháng Sáu. Chúng tôi cần thời gian in thẻ."
+    },
+    {
+      "id": "en-toeic6-04-q10",
+      "lessonId": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "listen",
+      "format": "typed",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prompt": "Nghe bổ trợ: giờ bắt đầu có đổi không? Gõ yes hoặc no.",
+      "hint": "B nói still ten in the morning.",
+      "explanation": "Giờ vẫn 10:00 sáng nên no.",
+      "goal": "exam",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Is the session still on 12 June?",
+      "meaning": "A: Buổi đó vẫn ngày 12 tháng Sáu à?",
+      "acceptedAnswers": [
+        "no"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Is the session still on 12 June?\nB: No, it has moved to 14 June. The time is still ten in the morning.\nA: When should I confirm?\nB: By 10 June, please. We need time to print the badges.",
+      "translation": "A: Buổi đó vẫn ngày 12 tháng Sáu à?\nB: Không, chuyển sang ngày 14 tháng Sáu. Giờ vẫn mười giờ sáng.\nA: Tôi nên xác nhận khi nào?\nB: Chậm nhất ngày 10 tháng Sáu. Chúng tôi cần thời gian in thẻ."
+    },
+    {
+      "id": "en-toeic6-04-q11",
+      "lessonId": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "typed",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prompt": "Đọc bổ trợ: hạn trả lời là ngày mấy tháng Sáu? Gõ số.",
+      "hint": "Câu cuối nêu replying by.",
+      "explanation": "10 June; không phải ngày diễn ra 14 June.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is the session still on 12 June?",
+      "meaning": "A: Buổi đó vẫn ngày 12 tháng Sáu à?",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "To: Workshop participants\nThe customer service session has been rescheduled from 12 June [1] 14 June. It will still begin at 10:00 a.m. in Room 8. We have already informed the speakers and sent [2] the updated programme. We have not printed the name badges [3]. [4] This will help us print the correct number of badges before the session. Thank you for replying by 10 June."
+    },
+    {
+      "id": "en-toeic6-04-q12",
+      "lessonId": "en-toeic6-04",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "prompt": "Đọc bổ trợ: việc nào đã hoàn tất?",
+      "hint": "Tách already và not…yet.",
+      "explanation": "Họ đã thông báo diễn giả, chưa in thẻ.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is the session still on 12 June?",
+      "meaning": "A: Buổi đó vẫn ngày 12 tháng Sáu à?",
+      "options": [
+        "In thẻ tên",
+        "Tổ chức xong buổi học",
+        "Thông báo diễn giả",
+        "Hủy toàn bộ workshop"
+      ],
+      "answer": 2,
+      "passage": "To: Workshop participants\nThe customer service session has been rescheduled from 12 June [1] 14 June. It will still begin at 10:00 a.m. in Room 8. We have already informed the speakers and sent [2] the updated programme. We have not printed the name badges [3]. [4] This will help us print the correct number of badges before the session. Thank you for replying by 10 June."
+    },
+    {
+      "id": "en-toeic6-05-q01",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [1].",
+      "hint": "Must theo sau bằng động từ nguyên mẫu.",
+      "explanation": "Must present a valid card là phải xuất trình thẻ hợp lệ.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "presented",
+        "present",
+        "presenting",
+        "presents"
+      ],
+      "answer": 1,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q02",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [2].",
+      "hint": "Equipment là danh từ không đếm được trong ngữ cảnh chung.",
+      "explanation": "Equipment is checked mô tả quy trình hiện tại; are/have không hợp số và cấu trúc, were là quá khứ không hợp quy định mới.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "is",
+        "are",
+        "have",
+        "were"
+      ],
+      "answer": 0,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q03",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [3].",
+      "hint": "Câu sau yêu cầu báo vấn đề trước rời quầy.",
+      "explanation": "Kiểm tra khi nhận giúp phát hiện vấn đề để báo trước khi rời quầy; các câu khác lạc đề hoặc trái quy trình mượn.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "The cafe opens tomorrow morning.",
+        "Members must never inspect borrowed items.",
+        "All laptops are sold immediately.",
+        "You should inspect the laptop when you collect it."
+      ],
+      "answer": 3,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q04",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [4].",
+      "hint": "Miễn phí mượn đối lập với có phí trả trễ.",
+      "explanation": "However nối ngoại lệ phí trả muộn; không phải ví dụ cho miễn phí.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "Similarly",
+        "For example",
+        "However",
+        "Previously"
+      ],
+      "answer": 2,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q05",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [5].",
+      "hint": "Will theo sau V nguyên mẫu.",
+      "explanation": "Service will resume là dịch vụ sẽ hoạt động lại.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "resumption",
+        "resumed",
+        "resuming",
+        "resume"
+      ],
+      "answer": 3,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q06",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [6].",
+      "hint": "Placed ___ the closure: đơn đã được đặt trước giờ đóng.",
+      "explanation": "Before the closure phù hợp việc vẫn cho nhận đơn đặt từ trước; during bị loại vì bài nói không thể đặt đơn mới trong lúc đóng cửa.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "during",
+        "before",
+        "unless",
+        "beside"
+      ],
+      "answer": 1,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q07",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [7].",
+      "hint": "Them quay lại orders và cần hướng dẫn cách nhận khi cửa chính đóng.",
+      "explanation": "Chỉ dẫn nhận qua cửa bên nối được việc vẫn nhận đơn; câu khác không giải thích hoặc mâu thuẫn mở lại hôm sau.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "Please use the side door between 3:00 and 4:00 p.m. to collect them.",
+        "The kitchen floor was never repaired in the past.",
+        "Every order has been cancelled without exception.",
+        "Our cafe will remain closed for the entire month."
+      ],
+      "answer": 0,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q08",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [8].",
+      "hint": "Your cần danh từ chỉ sự kiên nhẫn trong lời cảm ơn.",
+      "explanation": "Thank you for your patience là cụm tự nhiên; patients là bệnh nhân.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "patient",
+        "patiently",
+        "patience",
+        "patients"
+      ],
+      "answer": 2,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q09",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [9].",
+      "hint": "Expected to arrive cần khoảng giới hạn dự kiến.",
+      "explanation": "Within two working days là trong vòng hai ngày làm việc; until diễn đạt kéo dài, không hợp một lần đến nơi.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "since",
+        "within",
+        "until",
+        "throughout"
+      ],
+      "answer": 1,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q10",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [10].",
+      "hint": "Check là động từ cần tân ngữ chỉ ba chiếc đèn.",
+      "explanation": "Them quay lại three lamps; their cần danh từ theo sau, they là chủ ngữ.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "their",
+        "themselves",
+        "they",
+        "them"
+      ],
+      "answer": 3,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q11",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [11].",
+      "hint": "Câu trước nhờ kiểm đèn; câu sau báo nếu có hư hỏng.",
+      "explanation": "Kiểm chụp đèn nứt cụ thể hóa thao tác kiểm tra và nối tới việc báo hư hỏng; các câu khác lạc đề hoặc trái chỉ dẫn.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "In particular, make sure that none of the lamp shades is cracked.",
+        "The volunteers meet in Room 6.",
+        "You must sign before opening the package under all circumstances.",
+        "Our company will stop accepting all photographs."
+      ],
+      "answer": 0,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q12",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [12].",
+      "hint": "Your + danh từ, nhắc yêu cầu của một khách.",
+      "explanation": "Review your request for a replacement là xem xét yêu cầu đổi món thay thế; requester là người yêu cầu, không phải chính yêu cầu cần xem xét.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "requested",
+        "requesting",
+        "request",
+        "requester"
+      ],
+      "answer": 2,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q13",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [13].",
+      "hint": "Have cần V3 trong hoàn thành.",
+      "explanation": "More volunteers have registered giải thích vì sao cần phòng khác.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "registration",
+        "registering",
+        "register",
+        "registered"
+      ],
+      "answer": 3,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q14",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [14].",
+      "hint": "This will help us arrange enough chairs cần thông tin số người dự.",
+      "explanation": "Xác nhận dự họp giúp xếp đủ ghế; các câu khác lạc chủ đề hoặc mâu thuẫn lịch tương lai.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "Please bring the damaged lamps to the cafe.",
+        "Please tell us whether you plan to attend.",
+        "All chairs were removed permanently last year.",
+        "The meeting has already ended."
+      ],
+      "answer": 1,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q15",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [15].",
+      "hint": "Comments có danh từ theo sau, cần tính từ sở hữu.",
+      "explanation": "Their comments là ý kiến của những tình nguyện viên không thể dự.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "their",
+        "them",
+        "theirs",
+        "themselves"
+      ],
+      "answer": 0,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q16",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Part 6 · Chọn phương án hoàn thành chỗ [16].",
+      "hint": "To trong look forward to là giới từ.",
+      "explanation": "Look forward to seeing you; không dùng động từ nguyên mẫu see sau giới từ to trong cụm này.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "see",
+        "seen",
+        "seeing",
+        "saw"
+      ],
+      "answer": 2,
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you.",
+      "examFormat": "original-part6-four-options"
+    },
+    {
+      "id": "en-toeic6-05-q17",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "listen",
+      "format": "typed",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Nghe bổ trợ: theo ví dụ của B, nếu nhận lúc hai giờ chiều thì phải trả chậm nhất lúc nào? Gõ HH:MM.",
+      "hint": "Thời hạn hai giờ; phân biệt lúc nhận và hạn trả.",
+      "explanation": "Nếu nhận14:00 thì trả chậm nhất16:00 như B nêu.",
+      "goal": "exam",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "acceptedAnswers": [
+        "16:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Can I borrow a laptop until four this afternoon?\nB: Yes. It is a two-hour loan. If you collect it at two, return it by four.\nA: Is there a charge?\nB: No, unless you return it late. Please bring a valid membership card.",
+      "translation": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?\nB: Được. Thời hạn mượn là hai giờ. Nếu nhận lúc hai giờ thì trả chậm nhất bốn giờ.\nA: Có phí không?\nB: Không, trừ khi bạn trả muộn. Xin mang thẻ hội viên hợp lệ."
+    },
+    {
+      "id": "en-toeic6-05-q18",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Nghe bổ trợ: khi nào có thể bị tính phí?",
+      "hint": "No, unless you return it late nêu ngoại lệ.",
+      "explanation": "Mượn đúng hạn không mất phí; trả muộn thì có thể bị tính phí.",
+      "goal": "exam",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "options": [
+        "Mọi lượt mượn đều có phí",
+        "Chỉ khi có thẻ hội viên",
+        "Khi trả muộn",
+        "Khi nhận lúc hai giờ"
+      ],
+      "answer": 2,
+      "audio": "A: Can I borrow a laptop until four this afternoon?\nB: Yes. It is a two-hour loan. If you collect it at two, return it by four.\nA: Is there a charge?\nB: No, unless you return it late. Please bring a valid membership card.",
+      "translation": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?\nB: Được. Thời hạn mượn là hai giờ. Nếu nhận lúc hai giờ thì trả chậm nhất bốn giờ.\nA: Có phí không?\nB: Không, trừ khi bạn trả muộn. Xin mang thẻ hội viên hợp lệ."
+    },
+    {
+      "id": "en-toeic6-05-q19",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "typed",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Đọc bổ trợ: giờ họp tình nguyện viên là mấy giờ? Gõ HH:MM theo24 giờ.",
+      "hint": "Đọc TEXT D, không lấy giờ của quán.",
+      "explanation": "6:00 p.m. là 18:00.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "acceptedAnswers": [
+        "18:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you."
+    },
+    {
+      "id": "en-toeic6-05-q20",
+      "lessonId": "en-toeic6-05",
+      "language": "en",
+      "level": "toeic-part-6",
+      "type": "reading",
+      "format": "typed",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "prompt": "Đọc bổ trợ: kiện hàng có bao nhiêu đèn? Gõ số.",
+      "hint": "Đọc TEXT C.",
+      "explanation": "Three lamps, không phải số phòng hoặc giờ.",
+      "goal": "exam",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Can I borrow a laptop until four this afternoon?",
+      "meaning": "A: Tôi mượn laptop tới bốn giờ chiều nay được không?",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "TEXT A — Equipment loan\nFrom Monday, members may borrow a laptop for two hours. Each borrower must [1] a valid membership card. The equipment [2] checked before every loan. [3] Please report any problem before leaving the desk. There is no charge for the loan. [4], a fee applies if an item is returned late.\n\nTEXT B — Cafe notice\nWe will close at 3:00 p.m. on 8 August to repair the kitchen floor. Normal service will [5] at 7:00 a.m. the following day. Customers can still collect orders placed [6] the closure. No new orders can be placed while we are closed. [7] We apologise for any inconvenience and thank you for your [8].\n\nTEXT C — Delivery update\nYour order left our warehouse yesterday. It is expected to arrive [9] two working days. The package contains three lamps. Please check [10] before signing the delivery form. [11] If you notice any damage, contact us immediately and attach a photograph. We will then review your [12] for a replacement.\n\nTEXT D — Volunteer meeting\nWe have moved the meeting from Room 2 to Room 6 because more volunteers have [13]. The date and time remain the same: 20 September at 6:00 p.m. [14] This will help us arrange enough chairs. Volunteers who cannot attend should send [15] comments by email. We look forward to [16] you."
+    }
+  ]
+}

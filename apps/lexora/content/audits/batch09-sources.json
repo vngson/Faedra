@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-02",
+  "proposedSources": [],
+  "reusedSourceIds": ["oxford-grammar-advanced", "mit-learning-chinese-2011"],
+  "checks": [
+    {
+      "id": "oxford-grammar-advanced",
+      "url": "https://www.ctcfl.ox.ac.uk/materials_lang-work_grammar-database_grammar-database1/",
+      "scopeRead": ["离 distance", "Directional Verb Complements", "The 把 sentence construction"],
+      "licenseDecision": "Reference only; no open redistribution license assumed; original Lexora explanations and exercises",
+      "assetsImported": false,
+      "sha256": null
+    },
+    {
+      "id": "mit-learning-chinese-2011",
+      "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/resources/mitres_21g_003s11_unit04/",
+      "scopeRead": ["Resource page; existing original supplementary course retained, not newly re-read in full"],
+      "licenseDecision": "Previously acquired original course retains CC-BY-NC-SA-4.0 attribution; no new assets/translation imported in batch09",
+      "assetsImported": false,
+      "sha256": null
+    }
+  ]
+}

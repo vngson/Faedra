@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "status": "ai-checked-g2p-output-not-human-audio-reviewed",
+  "sources": ["cc-cedict", "mit-foundation-grammar"],
+  "note": "Lexora pronunciation choices for exact phrases. 多长时间 means duration, 长 is cháng. Experience suffix 过 in the listed verbs uses neutral guo in the teaching convention; full-tone guò may occur in other varieties or emphasis. Never replace 过 globally, including 过马路/经过.",
+  "phrases": [
+    {"text":"多长时间","pinyin":["duō","cháng","shí","jiān"],"tag":"r"},
+    {"text":"去过","pinyin":["qù","guo"],"tag":"v"},
+    {"text":"吃过","pinyin":["chī","guo"],"tag":"v"},
+    {"text":"来过","pinyin":["lái","guo"],"tag":"v"},
+    {"text":"看过","pinyin":["kàn","guo"],"tag":"v"},
+    {"text":"学过","pinyin":["xué","guo"],"tag":"v"},
+    {"text":"做过","pinyin":["zuò","guo"],"tag":"v"},
+    {"text":"过马路","pinyin":["guò","mǎ","lù"],"tag":"v"},
+    {"text":"经过","pinyin":["jīng","guò"],"tag":"v"}
+  ]
+}

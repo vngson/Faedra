@@ -1,0 +1,455 @@
+{
+  "date": "2026-11-30",
+  "reviewer": "Codex AI source/text cross-check, not an independent teacher",
+  "versions": [
+    {
+      "id": "foundation-batch-01",
+      "version": "1.0.2",
+      "checksum": "c559e134e101a2ea683e54d3f7c6c66ff77187e3e894c11732b25d5ba6ba5140"
+    },
+    {
+      "id": "foundation-batch-02",
+      "version": "1.0.3",
+      "checksum": "e8b8841b756708e3c4bf8c32125ba3f0acdd6e2c4d4be765c9347ee447abe457"
+    },
+    {
+      "id": "foundation-batch-03",
+      "version": "1.0.3",
+      "checksum": "c5c061135bb7075879affa3ffb0e778db2e3d56068063891b96d675859111f29"
+    },
+    {
+      "id": "foundation-batch-04",
+      "version": "1.0.2",
+      "checksum": "91a3102fa5dd8be351db7faffe5ec5f0a33090854b9b6e5a65a78ab529070dbb"
+    },
+    {
+      "id": "foundation-batch-05",
+      "version": "1.0.0",
+      "checksum": "4a45be5e42d71a31424cb9195e00738b49b681507dfe09553b49aa5ebd564631"
+    },
+    {
+      "id": "foundation-batch-06",
+      "version": "1.0.1",
+      "checksum": "c5aefbb8f3e14bec2db0586991f348a5cdce2e649c5a97e64e5139e93ef7bb05"
+    },
+    {
+      "id": "foundation-batch-07",
+      "version": "1.0.0",
+      "checksum": "82933d0460062e20207e7c6d899254fd1ea0e827d9b8030468887a4b2580faae"
+    },
+    {
+      "id": "lexora-legacy",
+      "version": "1.0.0",
+      "checksum": "46e35330f19ac840b7a58d1d6e8577d2323aa36094d79094b378544c761e2f6a"
+    },
+    {
+      "id": "pronunciation-supplement",
+      "version": "1.0.2",
+      "checksum": "44745e163f54415c5b5b7f6cf389cf02325d9e7145526f201295bab32bba8cf1"
+    },
+    {
+      "id": "toeic-part5-batch-01",
+      "version": "1.0.0",
+      "checksum": "1c10651ff24e088ddcbf0e2a0a625fb65acd7c317bddf9089456a741911bd771"
+    }
+  ],
+  "scope": {
+    "modernLessons": 62,
+    "lectureSections": 230,
+    "lexemeOccurrences": 688,
+    "examplePairs": 688,
+    "modernPassages": 124,
+    "modernQuestions": 530,
+    "legacyQuestions": 232
+  },
+  "acousticReview": false,
+  "browserLessons": [
+    "en-found-01",
+    "en-found-02",
+    "zh-found-01",
+    "zh-found-02"
+  ],
+  "lessons": [
+    {
+      "id": "en-found-01",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-02",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-03",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-04",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-05",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-06",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-07",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-08",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-09",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-10",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-11",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-12",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-13",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-14",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-15",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-16",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-17",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-18",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-19",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-20",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-21",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-22",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-23",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-24",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-25",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-26",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-27",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-28",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-29",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-found-30",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-phonetic-map",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-toeic5-01",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-toeic5-02",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-toeic5-03",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-toeic5-04",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "en-toeic5-05",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-01",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-02",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-03",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-04",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-05",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-06",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-07",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-08",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-09",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-10",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-11",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-12",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-13",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-14",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-15",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-16",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-17",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-18",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-19",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-20",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-21",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-22",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-23",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-24",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-found-25",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    },
+    {
+      "id": "zh-pinyin-map",
+      "textAndAnswerKeyRead": true,
+      "distractorsRead": true,
+      "linguisticCertification": false
+    }
+  ],
+  "fixes": [
+    "zh-found-09-q01: accept 没 / 没有",
+    "zh-found-13-q01: accept 没 / 没有",
+    "zh-found-14-q02: accept 没 / 没有",
+    "zh-found-20-q02: accept 没 / 没有",
+    "zh-pinyin-map: passage Pinyin and listening question transcript",
+    "zh-found-06/10: Vietnamese explanatory wording",
+    "zh-found-09/13: explain short 没 rather than an absolute 没有-only rule"
+  ]
+}

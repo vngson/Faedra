@@ -1,0 +1,14 @@
+node_modules/
+.taste-skill/
+__pycache__/
+runtime/
+backups/
+.test-artifacts/
+.venv-audio/
+tmp/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

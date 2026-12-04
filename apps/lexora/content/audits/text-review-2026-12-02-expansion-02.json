@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-02T14:59:04.965Z",
+  "scope": "25 new lessons plus Pinyin-only revisions of six existing packs; independent AI cross-review is not human or acoustic review",
+  "counts": {
+    "lessons": 25,
+    "sections": 100,
+    "vocabularyExamples": 250,
+    "passages": 50,
+    "questions": 294
+  },
+  "versions": [
+    {
+      "id": "a2-batch-02",
+      "version": "1.0.0",
+      "checksum": "971c7d6e1df4c007e8f81a5da0637d69ee218b4b643daa38d2a744a0ddc40293"
+    },
+    {
+      "id": "a2-batch-03",
+      "version": "1.0.0",
+      "checksum": "3d36726af639ff940805fc9d9f98249793180ff758fc5d3220707fe8814f48c2"
+    },
+    {
+      "id": "foundation-batch-09",
+      "version": "1.0.0",
+      "checksum": "fe358dd732b8e8660d39f3c08123de955cdbfa888a74f13d9419c867174ba52d"
+    },
+    {
+      "id": "foundation-batch-10",
+      "version": "1.0.0",
+      "checksum": "b5a83786c05a11ca1724585e11bd16a19782da1fca2b61284c5c04b368705a87"
+    },
+    {
+      "id": "toeic-part6-batch-01",
+      "version": "1.0.0",
+      "checksum": "8dba7edde6c6cb610f7346f0fb0e99948d36121893a7f97bdbbd28a371268747"
+    }
+  ],
+  "reviews": [
+    {
+      "pack": "a2-batch-02",
+      "author": "AI agent",
+      "secondReviewer": "toeic_reading",
+      "textRead": true,
+      "translationsAndNotationRead": true,
+      "optionsAndKeysRead": true,
+      "humanReviewed": false,
+      "acousticReviewed": false
+    },
+    {
+      "pack": "a2-batch-03",
+      "author": "AI agent",
+      "secondReviewer": "toeic_reading",
+      "textRead": true,
+      "translationsAndNotationRead": true,
+      "optionsAndKeysRead": true,
+      "humanReviewed": false,
+      "acousticReviewed": false
+    },
+    {
+      "pack": "foundation-batch-09",
+      "author": "AI agent",
+      "secondReviewer": "toeic_reading",
+      "textRead": true,
+      "translationsAndNotationRead": true,
+      "optionsAndKeysRead": true,
+      "humanReviewed": false,
+      "acousticReviewed": false
+    },
+    {
+      "pack": "foundation-batch-10",
+      "author": "AI agent",
+      "secondReviewer": "english_a2",
+      "textRead": true,
+      "translationsAndNotationRead": true,
+      "optionsAndKeysRead": true,
+      "humanReviewed": false,
+      "acousticReviewed": false
+    },
+    {
+      "pack": "toeic-part6-batch-01",
+      "author": "AI agent",
+      "secondReviewer": "root",
+      "textRead": true,
+      "translationsAndNotationRead": true,
+      "optionsAndKeysRead": true,
+      "humanReviewed": false,
+      "acousticReviewed": false
+    }
+  ],
+  "corrections": [
+    "A2 future ordering variants and explicit afternoon time",
+    "A2 passive heading avoids confusing completed events with perfect tense; pronoun prompt explicit",
+    "Mandarin31 distinguishes rail station from metro stop",
+    "Mandarin32 gift conversation explicitly prospective; weekday copied rather than ambiguous numbering",
+    "Mandarin33 question limited to spatial meaning",
+    "Mandarin39 time-fronted ordering accepted",
+    "Part6 briefings distractor, explicit morning, distinct supplementary drills, real-world supplementary listening",
+    "Part6 gapped reading excluded from TTS; all actual exam items four-option contextual reading"
+  ],
+  "checks": {
+    "automatedAudit": "content/audits/curriculum-audit.json",
+    "tests": {
+      "passed": 56,
+      "failed": 0,
+      "log": ".test-artifacts/expansion-02-tests.log"
+    },
+    "browser": {
+      "environment": "Loopback5180, in-memory DB only",
+      "lessonViews": [
+        "en-toeic6-01",
+        "zh-found-01",
+        "zh-found-40"
+      ],
+      "practice": [
+        {
+          "questionId": "en-toeic6-01-q01",
+          "response": 1,
+          "correct": true
+        }
+      ]
+    }
+  },
+  "remaining": [
+    "B1–C2 course content and full A2 outcome coverage",
+    "Complete TOEIC Parts1–7 and HSK versioned mapping/lessons",
+    "Full independent pronunciation/acoustic review",
+    "Offline audio gaps from manifest; no claim all speech is offline"
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "bc-future-2026-12",
+    "author": "British Council LearnEnglish",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous",
+    "version": "Official reference checked 2026-12-02",
+    "license": "Copyright owner; no open redistribution permission assumed",
+    "decision": "Reference grammar facts only; original Vietnamese instruction, examples and questions. No source assets, exercises or text passages copied.",
+    "checkedAt": "2026-12-02",
+    "sha256": null,
+    "status": "reference-only-not-imported"
+  },
+  {
+    "id": "bc-first-conditional-2026-12",
+    "author": "British Council LearnEnglish",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second",
+    "version": "Official reference checked 2026-12-02",
+    "license": "Copyright owner; no open redistribution permission assumed",
+    "decision": "Reference grammar facts only; original Vietnamese instruction, examples and questions. No source assets, exercises or text passages copied.",
+    "checkedAt": "2026-12-02",
+    "sha256": null,
+    "status": "reference-only-not-imported"
+  },
+  {
+    "id": "bc-quantifiers-2026-12",
+    "author": "British Council LearnEnglish",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/quantifiers-few-a-few-little-a-bit",
+    "version": "Official reference checked 2026-12-02",
+    "license": "Copyright owner; no open redistribution permission assumed",
+    "decision": "Reference grammar facts only; original Vietnamese instruction, examples and questions. No source assets, exercises or text passages copied.",
+    "checkedAt": "2026-12-02",
+    "sha256": null,
+    "status": "reference-only-not-imported"
+  },
+  {
+    "id": "bc-conjunctions-2026-12",
+    "author": "British Council LearnEnglish Teens",
+    "url": "https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/conjunctions-or-so-because-although",
+    "version": "Official reference checked 2026-12-02",
+    "license": "Copyright owner; no open redistribution permission assumed",
+    "decision": "Reference grammar facts only; original Vietnamese instruction, examples and questions. No source assets, exercises or text passages copied.",
+    "checkedAt": "2026-12-02",
+    "sha256": null,
+    "status": "reference-only-not-imported"
+  },
+  {
+    "id": "cambridge-too-enough-2026-12",
+    "author": "Cambridge English Grammar Today",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/adjectives-before-nouns",
+    "version": "Official reference checked 2026-12-02",
+    "license": "Copyright owner; no open redistribution permission assumed",
+    "decision": "Reference grammar facts only; original Vietnamese instruction, examples and questions. No source assets, exercises or text passages copied. Primary Cambridge search results for too and adjective/enough position inspected; full page fetch unavailable.",
+    "checkedAt": "2026-12-02",
+    "sha256": null,
+    "status": "reference-only-not-imported",
+    "additionalUrl": "https://dictionary.cambridge.org/grammar/british-grammar/too"
+  }
+]

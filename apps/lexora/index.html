@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#a32c24">
+  <meta name="description" content="Lexora — học tiếng Anh và tiếng Trung qua bài nghe và những thử thách ngắn mỗi ngày.">
+  <title>Lexora · Học ngoại ngữ mỗi ngày</title>
+  <link rel="icon" href="assets/emblem.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Đến nội dung học</a>
+  <aside class="sidebar" aria-label="Thanh bên">
+    <a href="#home" class="brand" aria-label="Lexora, trang chủ"><img src="assets/emblem.webp" alt="" width="58" height="58"><span class="brand-copy"><span class="brand-name">Lexora</span><span class="brand-caption">Ngôn ngữ &amp; tri thức</span></span></a>
+    <p class="brand-line">Hệ sinh thái Faedra</p>
+    <div class="workspace"><span class="language-mark" id="sidebar-language">EN</span><div><strong id="sidebar-course">Tiếng Anh</strong><small id="sidebar-goal">Giao tiếp & TOEIC</small></div><button class="icon-button" data-action="preferences" aria-label="Đổi ngôn ngữ học" title="Đổi ngôn ngữ học" data-icon="chevrons"></button></div>
+    <nav aria-label="Điều hướng chính">
+      <a href="#home" data-nav="home"><span data-icon="home"></span>Học mỗi ngày</a>
+      <a href="#practice" data-nav="practice"><span data-icon="layers"></span>Luyện tập</a>
+      <a href="#resources" data-nav="resources"><span data-icon="book"></span>Bài học</a>
+      <a href="#notebook" data-nav="notebook"><span data-icon="bookmark"></span>Sổ tay của tôi</a>
+      <a href="#progress" data-nav="progress"><span data-icon="chart"></span>Tiến bộ</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="small-reminder"><span data-icon="book"></span><p>Đọc tài liệu theo chủ đề,<br>rồi luyện để kiểm tra mức hiểu.</p></div>
+      <button class="settings-button" data-action="preferences"><span data-icon="settings"></span>Cài đặt học tập</button>
+      <div class="profile"><span class="avatar">B</span><div><strong>Không gian của bạn</strong><small>Lưu trên thiết bị này</small></div><span class="local-dot" title="Dữ liệu lưu trong trình duyệt"></span></div>
+    </div>
+  </aside>
+  <div class="mobile-header"><a href="#home" aria-label="Lexora, trang chủ"><img src="assets/emblem.webp" alt="" width="42" height="42"><span class="brand-copy"><span class="brand-name">Lexora</span><span class="brand-caption">Ngôn ngữ &amp; tri thức</span></span></a><button class="icon-button" data-action="preferences" data-icon="settings" aria-label="Cài đặt học tập"></button></div>
+  <main id="main" tabindex="-1"></main>
+  <nav class="mobile-nav" aria-label="Điều hướng trên điện thoại">
+    <a href="#home" data-nav="home"><span data-icon="home"></span><span>Học</span></a><a href="#practice" data-nav="practice"><span data-icon="layers"></span><span>Luyện</span></a><a href="#resources" data-nav="resources"><span data-icon="book"></span><span>Bài học</span></a><a href="#notebook" data-nav="notebook"><span data-icon="bookmark"></span><span>Sổ tay</span></a><a href="#progress" data-nav="progress"><span data-icon="chart"></span><span>Tiến bộ</span></a>
+  </nav>
+  <dialog id="preferences" aria-labelledby="preferences-title">
+    <form id="preferences-form">
+      <div class="preferences-header">
+      <div class="section-heading"><h2 id="preferences-title">Cài đặt học tập</h2><button type="button" class="icon-button" data-action="close-preferences" aria-label="Đóng" data-icon="close"></button></div>
+      <p class="muted">Chọn người học, ngôn ngữ và nội dung muốn học. Mỗi người được lưu tiến độ riêng.</p>
+      </div>
+      <div class="preferences-scroll">
+      <div id="profile-field">
+      <label for="profile">Ai đang học?</label><select id="profile" name="profile"></select>
+      </div>
+      <details class="preferences-extra" id="new-profile">
+      <summary>Thêm người học</summary>
+      <label for="profile-name">Tên người học mới</label><input id="profile-name" name="profile-name" maxlength="60" placeholder="Ví dụ: An, Bình, Mẹ"><button type="button" class="text-button" data-action="create-profile">Thêm vào danh sách</button>
+      </details>
+      <label for="language">Bạn muốn học ngôn ngữ nào?</label><select name="language" id="language"><option value="en">Tiếng Anh</option><option value="zh">Tiếng Trung</option></select>
+      <label for="level">Bạn muốn học từ đâu?</label><select name="level" id="level"></select>
+      <p id="level-note" class="form-note"></p>
+      <details class="preferences-extra">
+      <summary>Cách học và sao lưu</summary>
+      <label for="goal">Bạn học để làm gì?</label><select name="goal" id="goal"><option value="both" data-note="Kết hợp tình huống thực tế và kiến thức thi">Giao tiếp và luyện thi</option><option value="communication" data-note="Ưu tiên nghe hiểu và cách diễn đạt">Giao tiếp hằng ngày</option><option value="exam" data-note="Ưu tiên cấu trúc và bài tập theo kỳ thi">Luyện thi</option></select>
+      <p class="form-note">Kết quả thực hành chưa quy đổi sang CEFR, TOEIC hoặc cấp HSK.</p>
+      <div class="summary-actions"><button type="button" class="text-button" data-action="backup">Sao lưu tiến độ</button><button type="button" class="text-button" data-action="restore">Lấy lại tiến độ từ file</button></div>
+      <button type="button" class="text-button" data-action="migration-receipt">Xem dữ liệu từ phiên bản cũ</button><p id="migration-receipt" class="form-note" role="status"></p>
+      <input id="restore-file" type="file" accept="application/json,.json" hidden>
+      </details>
+      </div>
+      <div class="preferences-footer">
+      <p id="preferences-status" role="status" aria-live="polite"></p>
+      <button class="primary full" type="submit">Lưu thay đổi</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

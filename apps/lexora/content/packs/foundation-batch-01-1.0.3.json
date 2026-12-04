@@ -1,0 +1,5553 @@
+{
+  "schemaVersion": 2,
+  "id": "foundation-batch-01",
+  "version": "1.0.3",
+  "provenance": {
+    "author": "Lexora · AI biên soạn, tự đối chiếu; chưa được giáo viên kiểm định độc lập",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "cefr-2020",
+      "mit-pinyin",
+      "mit-tones",
+      "british-council-phonics",
+      "british-council-be",
+      "cambridge-pronunciation"
+    ],
+    "createdAt": "2026-11-28",
+    "note": "Bài giảng và câu hỏi mới; tài liệu tham chiếu không được sao chép. Từ vựng/phiên âm biên soạn riêng, không trích xuất hàng loạt từ từ điển. Bổ sung Pinyin 295 ví dụ cũ qua hai lượt rà AI, không đổi nguyên văn/đáp án/ID.",
+    "updatedAt": "2026-12-02"
+  },
+  "objectives": [],
+  "lexemes": [
+    {
+      "id": "en-found-01-w01",
+      "language": "en",
+      "headword": "A",
+      "sense": "tên chữ A",
+      "meaningVi": "tên chữ A",
+      "pronunciation": "/eɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-01-w01-ex"
+      ],
+      "kind": "letter",
+      "canonicalSenseId": "en-A-letter",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-01-w02",
+      "language": "en",
+      "headword": "E",
+      "sense": "tên chữ E",
+      "meaningVi": "tên chữ E",
+      "pronunciation": "/iː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-01-w02-ex"
+      ],
+      "kind": "letter",
+      "canonicalSenseId": "en-E-letter",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-01-w03",
+      "language": "en",
+      "headword": "I",
+      "sense": "tên chữ I",
+      "meaningVi": "tên chữ I",
+      "pronunciation": "/aɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-01-w03-ex"
+      ],
+      "kind": "letter",
+      "canonicalSenseId": "en-I-letter",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-01-w04",
+      "language": "en",
+      "headword": "G",
+      "sense": "tên chữ G",
+      "meaningVi": "tên chữ G",
+      "pronunciation": "/dʒiː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-01-w04-ex"
+      ],
+      "kind": "letter",
+      "canonicalSenseId": "en-G-letter",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-01-w05",
+      "language": "en",
+      "headword": "J",
+      "sense": "tên chữ J",
+      "meaningVi": "tên chữ J",
+      "pronunciation": "/dʒeɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-01-w05-ex"
+      ],
+      "kind": "letter",
+      "canonicalSenseId": "en-J-letter",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-01-w06",
+      "language": "en",
+      "headword": "name",
+      "sense": "tên",
+      "meaningVi": "tên",
+      "pronunciation": "/neɪm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-01-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-name-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-01-w07",
+      "language": "en",
+      "headword": "spell",
+      "sense": "đánh vần",
+      "meaningVi": "đánh vần",
+      "pronunciation": "/spel/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-01-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-spell-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-01-w08",
+      "language": "en",
+      "headword": "letter",
+      "sense": "chữ cái",
+      "meaningVi": "chữ cái",
+      "pronunciation": "/ˈletə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-01-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-letter-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-01-w09",
+      "language": "en",
+      "headword": "again",
+      "sense": "một lần nữa",
+      "meaningVi": "một lần nữa",
+      "pronunciation": "/əˈɡen/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-01-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-again-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-01-w10",
+      "language": "en",
+      "headword": "slowly",
+      "sense": "chậm rãi",
+      "meaningVi": "chậm rãi",
+      "pronunciation": "/ˈsləʊli/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-01-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-slowly-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-02-w01",
+      "language": "en",
+      "headword": "ship",
+      "sense": "tàu, thuyền lớn",
+      "meaningVi": "tàu, thuyền lớn",
+      "pronunciation": "/ʃɪp/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-02-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-ship-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-02-w02",
+      "language": "en",
+      "headword": "sheep",
+      "sense": "con cừu",
+      "meaningVi": "con cừu",
+      "pronunciation": "/ʃiːp/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-02-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-sheep-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-02-w03",
+      "language": "en",
+      "headword": "sit",
+      "sense": "ngồi",
+      "meaningVi": "ngồi",
+      "pronunciation": "/sɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-02-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-sit-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-02-w04",
+      "language": "en",
+      "headword": "seat",
+      "sense": "ghế, chỗ ngồi",
+      "meaningVi": "ghế, chỗ ngồi",
+      "pronunciation": "/siːt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-02-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-seat-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-02-w05",
+      "language": "en",
+      "headword": "fill",
+      "sense": "làm đầy",
+      "meaningVi": "làm đầy",
+      "pronunciation": "/fɪl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-02-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-fill-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-02-w06",
+      "language": "en",
+      "headword": "feel",
+      "sense": "cảm thấy",
+      "meaningVi": "cảm thấy",
+      "pronunciation": "/fiːl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-02-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-feel-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-02-w07",
+      "language": "en",
+      "headword": "live",
+      "sense": "sống, cư trú",
+      "meaningVi": "sống, cư trú",
+      "pronunciation": "/lɪv/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-02-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-live-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-02-w08",
+      "language": "en",
+      "headword": "leave",
+      "sense": "rời đi",
+      "meaningVi": "rời đi",
+      "pronunciation": "/liːv/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-02-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-leave-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-02-w09",
+      "language": "en",
+      "headword": "bit",
+      "sense": "một chút, một mẩu",
+      "meaningVi": "một chút, một mẩu",
+      "pronunciation": "/bɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-02-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-bit-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-02-w10",
+      "language": "en",
+      "headword": "beat",
+      "sense": "đánh bại; đánh theo nhịp",
+      "meaningVi": "đánh bại; đánh theo nhịp",
+      "pronunciation": "/biːt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-02-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-beat-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-03-w01",
+      "language": "en",
+      "headword": "I",
+      "sense": "tôi",
+      "meaningVi": "tôi",
+      "pronunciation": "/aɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-03-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-I-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-03-w02",
+      "language": "en",
+      "headword": "you",
+      "sense": "bạn; các bạn",
+      "meaningVi": "bạn; các bạn",
+      "pronunciation": "/juː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-03-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-you-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-03-w03",
+      "language": "en",
+      "headword": "he",
+      "sense": "anh ấy",
+      "meaningVi": "anh ấy",
+      "pronunciation": "/hiː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-03-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-he-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-03-w04",
+      "language": "en",
+      "headword": "she",
+      "sense": "cô ấy",
+      "meaningVi": "cô ấy",
+      "pronunciation": "/ʃiː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-03-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-she-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-03-w05",
+      "language": "en",
+      "headword": "it",
+      "sense": "nó; vật/đối tượng số ít",
+      "meaningVi": "nó; vật/đối tượng số ít",
+      "pronunciation": "/ɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-03-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-it-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-03-w06",
+      "language": "en",
+      "headword": "we",
+      "sense": "chúng tôi; chúng ta",
+      "meaningVi": "chúng tôi; chúng ta",
+      "pronunciation": "/wiː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-03-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-we-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-03-w07",
+      "language": "en",
+      "headword": "they",
+      "sense": "họ; chúng",
+      "meaningVi": "họ; chúng",
+      "pronunciation": "/ðeɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-03-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-they-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-03-w08",
+      "language": "en",
+      "headword": "student",
+      "sense": "học sinh; sinh viên",
+      "meaningVi": "học sinh; sinh viên",
+      "pronunciation": "/ˈstjuːdənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-03-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-student-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-03-w09",
+      "language": "en",
+      "headword": "teacher",
+      "sense": "giáo viên",
+      "meaningVi": "giáo viên",
+      "pronunciation": "/ˈtiːtʃə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-03-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-teacher-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-03-w10",
+      "language": "en",
+      "headword": "friend",
+      "sense": "người bạn",
+      "meaningVi": "người bạn",
+      "pronunciation": "/frend/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-03-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-friend-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-03-w11",
+      "language": "en",
+      "headword": "Vietnamese",
+      "sense": "thuộc Việt Nam; người Việt",
+      "meaningVi": "thuộc Việt Nam; người Việt",
+      "pronunciation": "/ˌvjetnəˈmiːz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-03-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-Vietnamese-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-04-w01",
+      "language": "en",
+      "headword": "zero",
+      "sense": "số không",
+      "meaningVi": "số không",
+      "pronunciation": "/ˈzɪərəʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-04-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-zero-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-04-w02",
+      "language": "en",
+      "headword": "one",
+      "sense": "số một",
+      "meaningVi": "số một",
+      "pronunciation": "/wʌn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-04-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-one-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-04-w03",
+      "language": "en",
+      "headword": "two",
+      "sense": "số hai",
+      "meaningVi": "số hai",
+      "pronunciation": "/tuː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-04-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-two-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-04-w04",
+      "language": "en",
+      "headword": "three",
+      "sense": "số ba",
+      "meaningVi": "số ba",
+      "pronunciation": "/θriː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-04-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-three-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-04-w05",
+      "language": "en",
+      "headword": "four",
+      "sense": "số bốn",
+      "meaningVi": "số bốn",
+      "pronunciation": "/fɔː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-04-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-four-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-04-w06",
+      "language": "en",
+      "headword": "five",
+      "sense": "số năm",
+      "meaningVi": "số năm",
+      "pronunciation": "/faɪv/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-04-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-five-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-04-w07",
+      "language": "en",
+      "headword": "six",
+      "sense": "số sáu",
+      "meaningVi": "số sáu",
+      "pronunciation": "/sɪks/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-04-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-six-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-04-w08",
+      "language": "en",
+      "headword": "seven",
+      "sense": "số bảy",
+      "meaningVi": "số bảy",
+      "pronunciation": "/ˈsevən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-04-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-seven-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-04-w09",
+      "language": "en",
+      "headword": "eight",
+      "sense": "số tám",
+      "meaningVi": "số tám",
+      "pronunciation": "/eɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-04-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-eight-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-04-w10",
+      "language": "en",
+      "headword": "nine",
+      "sense": "số chín",
+      "meaningVi": "số chín",
+      "pronunciation": "/naɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-04-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-nine-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-04-w11",
+      "language": "en",
+      "headword": "ten",
+      "sense": "số mười",
+      "meaningVi": "số mười",
+      "pronunciation": "/ten/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-04-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-ten-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-05-w01",
+      "language": "en",
+      "headword": "hello",
+      "sense": "xin chào",
+      "meaningVi": "xin chào",
+      "pronunciation": "/həˈləʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-05-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-hello-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-05-w02",
+      "language": "en",
+      "headword": "goodbye",
+      "sense": "tạm biệt",
+      "meaningVi": "tạm biệt",
+      "pronunciation": "/ˌɡʊdˈbaɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-05-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-goodbye-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-05-w03",
+      "language": "en",
+      "headword": "please",
+      "sense": "làm ơn; xin",
+      "meaningVi": "làm ơn; xin",
+      "pronunciation": "/pliːz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-05-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-please-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-05-w04",
+      "language": "en",
+      "headword": "thanks",
+      "sense": "cảm ơn (thân mật)",
+      "meaningVi": "cảm ơn (thân mật)",
+      "pronunciation": "/θæŋks/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-05-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-thanks-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-05-w05",
+      "language": "en",
+      "headword": "sorry",
+      "sense": "xin lỗi; xin nhắc lại",
+      "meaningVi": "xin lỗi; xin nhắc lại",
+      "pronunciation": "/ˈsɒri/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-05-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-sorry-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-05-w06",
+      "language": "en",
+      "headword": "first name",
+      "sense": "tên gọi (không phải họ)",
+      "meaningVi": "tên gọi (không phải họ)",
+      "pronunciation": "/ˈfɜːst neɪm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-05-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-first name-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-05-w07",
+      "language": "en",
+      "headword": "last name",
+      "sense": "họ",
+      "meaningVi": "họ",
+      "pronunciation": "/ˈlɑːst neɪm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-05-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-last name-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-05-w08",
+      "language": "en",
+      "headword": "from",
+      "sense": "từ; đến từ",
+      "meaningVi": "từ; đến từ",
+      "pronunciation": "/frɒm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-05-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-from-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-05-w09",
+      "language": "en",
+      "headword": "Vietnam",
+      "sense": "Việt Nam",
+      "meaningVi": "Việt Nam",
+      "pronunciation": "/ˌvjetˈnæm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-05-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-Vietnam-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-05-w10",
+      "language": "en",
+      "headword": "meet",
+      "sense": "gặp",
+      "meaningVi": "gặp",
+      "pronunciation": "/miːt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-05-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-meet-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-05-w11",
+      "language": "en",
+      "headword": "welcome",
+      "sense": "được chào đón; trong lời đáp cảm ơn",
+      "meaningVi": "được chào đón; trong lời đáp cảm ơn",
+      "pronunciation": "/ˈwelkəm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-05-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-welcome-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-05-w12",
+      "language": "en",
+      "headword": "morning",
+      "sense": "buổi sáng",
+      "meaningVi": "buổi sáng",
+      "pronunciation": "/ˈmɔːnɪŋ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-05-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-morning-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-01-w01",
+      "language": "zh",
+      "headword": "妈",
+      "sense": "mẹ (từ đơn)",
+      "meaningVi": "mẹ (từ đơn)",
+      "pronunciation": "mā",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-01-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-妈-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-01-w02",
+      "language": "zh",
+      "headword": "麻",
+      "sense": "tê (một nghĩa của 麻)",
+      "meaningVi": "tê (một nghĩa của 麻)",
+      "pronunciation": "má",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-01-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-麻-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-01-w03",
+      "language": "zh",
+      "headword": "马",
+      "sense": "ngựa",
+      "meaningVi": "ngựa",
+      "pronunciation": "mǎ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-01-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-马-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-01-w04",
+      "language": "zh",
+      "headword": "骂",
+      "sense": "mắng",
+      "meaningVi": "mắng",
+      "pronunciation": "mà",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-01-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-骂-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-01-w05",
+      "language": "zh",
+      "headword": "吗",
+      "sense": "trợ từ hỏi có/không",
+      "meaningVi": "trợ từ hỏi có/không",
+      "pronunciation": "ma",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-01-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-吗-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-01-w06",
+      "language": "zh",
+      "headword": "妈妈",
+      "sense": "mẹ (cách gọi thông dụng)",
+      "meaningVi": "mẹ (cách gọi thông dụng)",
+      "pronunciation": "māma",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-01-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-妈妈-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-01-w07",
+      "language": "zh",
+      "headword": "你好",
+      "sense": "xin chào (thanh gốc)",
+      "meaningVi": "xin chào (thanh gốc)",
+      "pronunciation": "nǐ hǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-01-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-你好-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-01-w08",
+      "language": "zh",
+      "headword": "好",
+      "sense": "tốt; khỏe",
+      "meaningVi": "tốt; khỏe",
+      "pronunciation": "hǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-01-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-好-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-02-w01",
+      "language": "zh",
+      "headword": "八",
+      "sense": "tám",
+      "meaningVi": "tám",
+      "pronunciation": "bā",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-02-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-八-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-02-w02",
+      "language": "zh",
+      "headword": "爸爸",
+      "sense": "bố",
+      "meaningVi": "bố",
+      "pronunciation": "bàba",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-02-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-爸爸-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-02-w03",
+      "language": "zh",
+      "headword": "怕",
+      "sense": "sợ",
+      "meaningVi": "sợ",
+      "pronunciation": "pà",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-02-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-怕-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-02-w04",
+      "language": "zh",
+      "headword": "大",
+      "sense": "to; lớn",
+      "meaningVi": "to; lớn",
+      "pronunciation": "dà",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-02-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-大-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-02-w05",
+      "language": "zh",
+      "headword": "他",
+      "sense": "anh ấy",
+      "meaningVi": "anh ấy",
+      "pronunciation": "tā",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-02-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-他-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-02-w06",
+      "language": "zh",
+      "headword": "哥哥",
+      "sense": "anh trai",
+      "meaningVi": "anh trai",
+      "pronunciation": "gēge",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-02-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-哥哥-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-02-w07",
+      "language": "zh",
+      "headword": "客人",
+      "sense": "khách",
+      "meaningVi": "khách",
+      "pronunciation": "kèrén",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-02-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-客人-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-02-w08",
+      "language": "zh",
+      "headword": "不",
+      "sense": "không (dạng thanh gốc)",
+      "meaningVi": "không (dạng thanh gốc)",
+      "pronunciation": "bù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-02-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-不-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-02-w09",
+      "language": "zh",
+      "headword": "妈妈",
+      "sense": "mẹ",
+      "meaningVi": "mẹ",
+      "pronunciation": "māma",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-02-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-妈妈-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-02-w10",
+      "language": "zh",
+      "headword": "你",
+      "sense": "bạn",
+      "meaningVi": "bạn",
+      "pronunciation": "nǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-02-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-你-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-03-w01",
+      "language": "zh",
+      "headword": "早",
+      "sense": "sớm; chào buổi sáng dạng ngắn",
+      "meaningVi": "sớm; chào buổi sáng dạng ngắn",
+      "pronunciation": "zǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-03-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-早-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-03-w02",
+      "language": "zh",
+      "headword": "菜",
+      "sense": "món ăn; rau",
+      "meaningVi": "món ăn; rau",
+      "pronunciation": "cài",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-03-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-菜-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-03-w03",
+      "language": "zh",
+      "headword": "三",
+      "sense": "ba",
+      "meaningVi": "ba",
+      "pronunciation": "sān",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-03-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-三-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-03-w04",
+      "language": "zh",
+      "headword": "这",
+      "sense": "này; đây",
+      "meaningVi": "này; đây",
+      "pronunciation": "zhè",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-03-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-这-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-03-w05",
+      "language": "zh",
+      "headword": "车",
+      "sense": "xe",
+      "meaningVi": "xe",
+      "pronunciation": "chē",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-03-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-车-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-03-w06",
+      "language": "zh",
+      "headword": "书",
+      "sense": "sách",
+      "meaningVi": "sách",
+      "pronunciation": "shū",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-03-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-书-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-03-w07",
+      "language": "zh",
+      "headword": "鸡",
+      "sense": "gà",
+      "meaningVi": "gà",
+      "pronunciation": "jī",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-03-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-鸡-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-03-w08",
+      "language": "zh",
+      "headword": "七",
+      "sense": "bảy",
+      "meaningVi": "bảy",
+      "pronunciation": "qī",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-03-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-七-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-03-w09",
+      "language": "zh",
+      "headword": "西",
+      "sense": "phía tây",
+      "meaningVi": "phía tây",
+      "pronunciation": "xī",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-03-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-西-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-03-w10",
+      "language": "zh",
+      "headword": "女",
+      "sense": "nữ",
+      "meaningVi": "nữ",
+      "pronunciation": "nǚ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-03-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-女-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-03-w11",
+      "language": "zh",
+      "headword": "绿",
+      "sense": "màu xanh lá",
+      "meaningVi": "màu xanh lá",
+      "pronunciation": "lǜ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-03-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-绿-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-04-w01",
+      "language": "zh",
+      "headword": "一",
+      "sense": "một; thanh gốc",
+      "meaningVi": "một; thanh gốc",
+      "pronunciation": "yī",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-04-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-一-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-04-w02",
+      "language": "zh",
+      "headword": "一个",
+      "sense": "một cái/người; thanh gốc của 一",
+      "meaningVi": "một cái/người; thanh gốc của 一",
+      "pronunciation": "yī ge",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-04-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-一个-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-04-w03",
+      "language": "zh",
+      "headword": "一天",
+      "sense": "một ngày; thanh gốc của 一",
+      "meaningVi": "một ngày; thanh gốc của 一",
+      "pronunciation": "yī tiān",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-04-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-一天-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-04-w04",
+      "language": "zh",
+      "headword": "一起",
+      "sense": "cùng nhau; thanh gốc",
+      "meaningVi": "cùng nhau; thanh gốc",
+      "pronunciation": "yīqǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-04-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-一起-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-04-w05",
+      "language": "zh",
+      "headword": "一样",
+      "sense": "giống nhau; thanh gốc",
+      "meaningVi": "giống nhau; thanh gốc",
+      "pronunciation": "yīyàng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-04-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-一样-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-04-w06",
+      "language": "zh",
+      "headword": "不",
+      "sense": "không; thanh gốc",
+      "meaningVi": "không; thanh gốc",
+      "pronunciation": "bù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-04-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-不-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-04-w07",
+      "language": "zh",
+      "headword": "不要",
+      "sense": "đừng; không muốn; thanh gốc",
+      "meaningVi": "đừng; không muốn; thanh gốc",
+      "pronunciation": "bù yào",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-04-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-不要-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-04-w08",
+      "language": "zh",
+      "headword": "你好",
+      "sense": "xin chào; thanh gốc",
+      "meaningVi": "xin chào; thanh gốc",
+      "pronunciation": "nǐ hǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-04-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-你好-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-04-w09",
+      "language": "zh",
+      "headword": "很好",
+      "sense": "rất tốt; thanh gốc",
+      "meaningVi": "rất tốt; thanh gốc",
+      "pronunciation": "hěn hǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-04-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-很好-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-04-w10",
+      "language": "zh",
+      "headword": "谢谢",
+      "sense": "cảm ơn",
+      "meaningVi": "cảm ơn",
+      "pronunciation": "xièxie",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-04-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-谢谢-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-05-w01",
+      "language": "zh",
+      "headword": "我",
+      "sense": "tôi",
+      "meaningVi": "tôi",
+      "pronunciation": "wǒ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-05-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-我-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-05-w02",
+      "language": "zh",
+      "headword": "你",
+      "sense": "bạn",
+      "meaningVi": "bạn",
+      "pronunciation": "nǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-05-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-你-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-05-w03",
+      "language": "zh",
+      "headword": "他",
+      "sense": "anh ấy",
+      "meaningVi": "anh ấy",
+      "pronunciation": "tā",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-05-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-他-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-05-w04",
+      "language": "zh",
+      "headword": "她",
+      "sense": "cô ấy",
+      "meaningVi": "cô ấy",
+      "pronunciation": "tā",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-05-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-她-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-05-w05",
+      "language": "zh",
+      "headword": "我们",
+      "sense": "chúng tôi; chúng ta",
+      "meaningVi": "chúng tôi; chúng ta",
+      "pronunciation": "wǒmen",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-05-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-我们-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-05-w06",
+      "language": "zh",
+      "headword": "你们",
+      "sense": "các bạn",
+      "meaningVi": "các bạn",
+      "pronunciation": "nǐmen",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-05-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-你们-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-05-w07",
+      "language": "zh",
+      "headword": "是",
+      "sense": "là (nối danh tính/phân loại)",
+      "meaningVi": "là (nối danh tính/phân loại)",
+      "pronunciation": "shì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-05-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-是-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-05-w08",
+      "language": "zh",
+      "headword": "人",
+      "sense": "người",
+      "meaningVi": "người",
+      "pronunciation": "rén",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-05-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-人-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-05-w09",
+      "language": "zh",
+      "headword": "中国",
+      "sense": "Trung Quốc",
+      "meaningVi": "Trung Quốc",
+      "pronunciation": "Zhōngguó",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-05-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-中国-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-05-w10",
+      "language": "zh",
+      "headword": "越南",
+      "sense": "Việt Nam",
+      "meaningVi": "Việt Nam",
+      "pronunciation": "Yuènán",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-05-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-越南-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-05-w11",
+      "language": "zh",
+      "headword": "学生",
+      "sense": "học sinh; sinh viên",
+      "meaningVi": "học sinh; sinh viên",
+      "pronunciation": "xuésheng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-05-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-学生-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-05-w12",
+      "language": "zh",
+      "headword": "老师",
+      "sense": "giáo viên",
+      "meaningVi": "giáo viên",
+      "pronunciation": "lǎoshī",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-05-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-老师-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "en-found-01-w01-ex",
+      "text": "A is the first letter.",
+      "translationVi": "A là chữ cái đầu tiên."
+    },
+    {
+      "id": "en-found-01-w02-ex",
+      "text": "E is in Ben.",
+      "translationVi": "Có chữ E trong Ben."
+    },
+    {
+      "id": "en-found-01-w03-ex",
+      "text": "I is in Linh.",
+      "translationVi": "Có chữ I trong Linh."
+    },
+    {
+      "id": "en-found-01-w04-ex",
+      "text": "G is in Giang.",
+      "translationVi": "Có chữ G trong Giang."
+    },
+    {
+      "id": "en-found-01-w05-ex",
+      "text": "J is in Jane.",
+      "translationVi": "Có chữ J trong Jane."
+    },
+    {
+      "id": "en-found-01-w06-ex",
+      "text": "My name is Lan.",
+      "translationVi": "Tên tôi là Lan."
+    },
+    {
+      "id": "en-found-01-w07-ex",
+      "text": "Can you spell Lan?",
+      "translationVi": "Bạn đánh vần Lan được không?"
+    },
+    {
+      "id": "en-found-01-w08-ex",
+      "text": "L is a letter.",
+      "translationVi": "L là một chữ cái."
+    },
+    {
+      "id": "en-found-01-w09-ex",
+      "text": "Again, please.",
+      "translationVi": "Xin nhắc lại."
+    },
+    {
+      "id": "en-found-01-w10-ex",
+      "text": "Slowly, please.",
+      "translationVi": "Xin nói chậm lại."
+    },
+    {
+      "id": "en-found-02-w01-ex",
+      "text": "The ship is big.",
+      "translationVi": "Con tàu lớn."
+    },
+    {
+      "id": "en-found-02-w02-ex",
+      "text": "The sheep is white.",
+      "translationVi": "Con cừu màu trắng."
+    },
+    {
+      "id": "en-found-02-w03-ex",
+      "text": "Please sit here.",
+      "translationVi": "Mời ngồi đây."
+    },
+    {
+      "id": "en-found-02-w04-ex",
+      "text": "This seat is free.",
+      "translationVi": "Chỗ này còn trống."
+    },
+    {
+      "id": "en-found-02-w05-ex",
+      "text": "Fill the cup, please.",
+      "translationVi": "Làm đầy chiếc cốc giúp tôi."
+    },
+    {
+      "id": "en-found-02-w06-ex",
+      "text": "I feel fine.",
+      "translationVi": "Tôi thấy khỏe."
+    },
+    {
+      "id": "en-found-02-w07-ex",
+      "text": "I live in Hanoi.",
+      "translationVi": "Tôi sống ở Hà Nội."
+    },
+    {
+      "id": "en-found-02-w08-ex",
+      "text": "I leave at six.",
+      "translationVi": "Tôi rời đi lúc sáu giờ."
+    },
+    {
+      "id": "en-found-02-w09-ex",
+      "text": "A little bit, please.",
+      "translationVi": "Một chút thôi, làm ơn."
+    },
+    {
+      "id": "en-found-02-w10-ex",
+      "text": "Beat the drum slowly.",
+      "translationVi": "Đánh trống chậm thôi."
+    },
+    {
+      "id": "en-found-03-w01-ex",
+      "text": "I am Lan.",
+      "translationVi": "Tôi là Lan."
+    },
+    {
+      "id": "en-found-03-w02-ex",
+      "text": "You are a student.",
+      "translationVi": "Bạn là học sinh/sinh viên."
+    },
+    {
+      "id": "en-found-03-w03-ex",
+      "text": "He is a teacher.",
+      "translationVi": "Anh ấy là giáo viên."
+    },
+    {
+      "id": "en-found-03-w04-ex",
+      "text": "She is Vietnamese.",
+      "translationVi": "Cô ấy là người Việt Nam."
+    },
+    {
+      "id": "en-found-03-w05-ex",
+      "text": "It is a book.",
+      "translationVi": "Nó là một quyển sách."
+    },
+    {
+      "id": "en-found-03-w06-ex",
+      "text": "We are friends.",
+      "translationVi": "Chúng tôi là bạn."
+    },
+    {
+      "id": "en-found-03-w07-ex",
+      "text": "They are students.",
+      "translationVi": "Họ là học sinh/sinh viên."
+    },
+    {
+      "id": "en-found-03-w08-ex",
+      "text": "I am a student.",
+      "translationVi": "Tôi là học sinh/sinh viên."
+    },
+    {
+      "id": "en-found-03-w09-ex",
+      "text": "She is a teacher.",
+      "translationVi": "Cô ấy là giáo viên."
+    },
+    {
+      "id": "en-found-03-w10-ex",
+      "text": "He is a friend.",
+      "translationVi": "Anh ấy là một người bạn."
+    },
+    {
+      "id": "en-found-03-w11-ex",
+      "text": "We are Vietnamese.",
+      "translationVi": "Chúng tôi là người Việt Nam."
+    },
+    {
+      "id": "en-found-04-w01-ex",
+      "text": "Zero books.",
+      "translationVi": "Không có quyển sách nào."
+    },
+    {
+      "id": "en-found-04-w02-ex",
+      "text": "One book.",
+      "translationVi": "Một quyển sách."
+    },
+    {
+      "id": "en-found-04-w03-ex",
+      "text": "Two books.",
+      "translationVi": "Hai quyển sách."
+    },
+    {
+      "id": "en-found-04-w04-ex",
+      "text": "Three students.",
+      "translationVi": "Ba sinh viên."
+    },
+    {
+      "id": "en-found-04-w05-ex",
+      "text": "Four chairs.",
+      "translationVi": "Bốn chiếc ghế."
+    },
+    {
+      "id": "en-found-04-w06-ex",
+      "text": "Five pens.",
+      "translationVi": "Năm chiếc bút."
+    },
+    {
+      "id": "en-found-04-w07-ex",
+      "text": "Six books.",
+      "translationVi": "Sáu quyển sách."
+    },
+    {
+      "id": "en-found-04-w08-ex",
+      "text": "Seven days.",
+      "translationVi": "Bảy ngày."
+    },
+    {
+      "id": "en-found-04-w09-ex",
+      "text": "Eight students.",
+      "translationVi": "Tám sinh viên."
+    },
+    {
+      "id": "en-found-04-w10-ex",
+      "text": "Nine pens.",
+      "translationVi": "Chín chiếc bút."
+    },
+    {
+      "id": "en-found-04-w11-ex",
+      "text": "Ten books.",
+      "translationVi": "Mười quyển sách."
+    },
+    {
+      "id": "en-found-05-w01-ex",
+      "text": "Hello, I am Lan.",
+      "translationVi": "Xin chào, tôi là Lan."
+    },
+    {
+      "id": "en-found-05-w02-ex",
+      "text": "Goodbye, Nam.",
+      "translationVi": "Tạm biệt Nam."
+    },
+    {
+      "id": "en-found-05-w03-ex",
+      "text": "Again, please.",
+      "translationVi": "Xin nhắc lại."
+    },
+    {
+      "id": "en-found-05-w04-ex",
+      "text": "Thanks, Lan.",
+      "translationVi": "Cảm ơn Lan."
+    },
+    {
+      "id": "en-found-05-w05-ex",
+      "text": "Sorry?",
+      "translationVi": "Xin nhắc lại được không?"
+    },
+    {
+      "id": "en-found-05-w06-ex",
+      "text": "My first name is Lan.",
+      "translationVi": "Tên gọi của tôi là Lan."
+    },
+    {
+      "id": "en-found-05-w07-ex",
+      "text": "My last name is Nguyen.",
+      "translationVi": "Họ của tôi là Nguyễn."
+    },
+    {
+      "id": "en-found-05-w08-ex",
+      "text": "I am from Vietnam.",
+      "translationVi": "Tôi đến từ Việt Nam."
+    },
+    {
+      "id": "en-found-05-w09-ex",
+      "text": "She is from Vietnam.",
+      "translationVi": "Cô ấy đến từ Việt Nam."
+    },
+    {
+      "id": "en-found-05-w10-ex",
+      "text": "Nice to meet you.",
+      "translationVi": "Rất vui được gặp bạn."
+    },
+    {
+      "id": "en-found-05-w11-ex",
+      "text": "You are welcome.",
+      "translationVi": "Không có gì."
+    },
+    {
+      "id": "en-found-05-w12-ex",
+      "text": "Good morning, Lan.",
+      "translationVi": "Chào buổi sáng Lan."
+    },
+    {
+      "id": "zh-found-01-w01-ex",
+      "text": "妈妈，你好！",
+      "translationVi": "Mẹ ơi, chào mẹ!",
+      "pinyin": "Māma, nǐ hǎo!",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-01-w02-ex",
+      "text": "我的手麻了。",
+      "translationVi": "Tay tôi bị tê rồi.",
+      "pinyin": "Wǒ de shǒu má le.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-01-w03-ex",
+      "text": "这是一匹马。",
+      "translationVi": "Đây là một con ngựa.",
+      "pinyin": "Zhè shì yī pǐ mǎ.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-01-w04-ex",
+      "text": "不要骂人。",
+      "translationVi": "Đừng mắng người khác.",
+      "pinyin": "Bù yào mà rén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-01-w05-ex",
+      "text": "你好吗？",
+      "translationVi": "Bạn khỏe không?",
+      "pinyin": "Nǐ hǎo ma?",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-01-w06-ex",
+      "text": "妈妈在家。",
+      "translationVi": "Mẹ ở nhà.",
+      "pinyin": "Māma zài jiā.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-01-w07-ex",
+      "text": "你好，我是安。",
+      "translationVi": "Xin chào, tôi là An.",
+      "pinyin": "Nǐ hǎo, wǒ shì Ān.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-01-w08-ex",
+      "text": "我很好。",
+      "translationVi": "Tôi rất khỏe.",
+      "pinyin": "Wǒ hěn hǎo.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-02-w01-ex",
+      "text": "八个人。",
+      "translationVi": "Tám người.",
+      "pinyin": "Bā ge rén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-02-w02-ex",
+      "text": "爸爸在家。",
+      "translationVi": "Bố ở nhà.",
+      "pinyin": "Bàba zài jiā.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-02-w03-ex",
+      "text": "我怕狗。",
+      "translationVi": "Tôi sợ chó.",
+      "pinyin": "Wǒ pà gǒu.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-02-w04-ex",
+      "text": "这个字很大。",
+      "translationVi": "Chữ này rất to.",
+      "pinyin": "Zhè ge zì hěn dà.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-02-w05-ex",
+      "text": "他是老师。",
+      "translationVi": "Anh ấy là giáo viên.",
+      "pinyin": "Tā shì lǎoshī.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-02-w06-ex",
+      "text": "哥哥很好。",
+      "translationVi": "Anh trai rất khỏe.",
+      "pinyin": "Gēge hěn hǎo.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-02-w07-ex",
+      "text": "他是客人。",
+      "translationVi": "Anh ấy là khách.",
+      "pinyin": "Tā shì kèrén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-02-w08-ex",
+      "text": "我不怕。",
+      "translationVi": "Tôi không sợ.",
+      "pinyin": "Wǒ bù pà.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-02-w09-ex",
+      "text": "妈妈很好。",
+      "translationVi": "Mẹ rất khỏe.",
+      "pinyin": "Māma hěn hǎo.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-02-w10-ex",
+      "text": "你是学生吗？",
+      "translationVi": "Bạn là học sinh/sinh viên à?",
+      "pinyin": "Nǐ shì xuésheng ma?",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-03-w01-ex",
+      "text": "早！",
+      "translationVi": "Chào buổi sáng!",
+      "pinyin": "Zǎo!",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-03-w02-ex",
+      "text": "这个菜很好。",
+      "translationVi": "Món này rất ngon.",
+      "pinyin": "Zhè ge cài hěn hǎo.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-03-w03-ex",
+      "text": "三个人。",
+      "translationVi": "Ba người.",
+      "pinyin": "Sān ge rén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-03-w04-ex",
+      "text": "这是书。",
+      "translationVi": "Đây là sách.",
+      "pinyin": "Zhè shì shū.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-03-w05-ex",
+      "text": "车在这儿。",
+      "translationVi": "Xe ở đây.",
+      "pinyin": "Chē zài zhèr.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-03-w06-ex",
+      "text": "这是我的书。",
+      "translationVi": "Đây là sách của tôi.",
+      "pinyin": "Zhè shì wǒ de shū.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-03-w07-ex",
+      "text": "这是一只鸡。",
+      "translationVi": "Đây là một con gà.",
+      "pinyin": "Zhè shì yī zhī jī.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-03-w08-ex",
+      "text": "七个人。",
+      "translationVi": "Bảy người.",
+      "pinyin": "Qī ge rén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-03-w09-ex",
+      "text": "学校在西边。",
+      "translationVi": "Trường học ở phía tây.",
+      "pinyin": "Xuéxiào zài xībian.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-03-w10-ex",
+      "text": "她是女老师。",
+      "translationVi": "Cô ấy là giáo viên nữ.",
+      "pinyin": "Tā shì nǚ lǎoshī.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-03-w11-ex",
+      "text": "这件衣服是绿色的。",
+      "translationVi": "Bộ quần áo này màu xanh lá.",
+      "pinyin": "Zhè jiàn yīfu shì lǜsè de.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-04-w01-ex",
+      "text": "一个人。",
+      "translationVi": "Một người.",
+      "pinyin": "Yī ge rén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-04-w02-ex",
+      "text": "一个学生。",
+      "translationVi": "Một học sinh/sinh viên.",
+      "pinyin": "Yī ge xuésheng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-04-w03-ex",
+      "text": "我学了一天。",
+      "translationVi": "Tôi đã học một ngày.",
+      "pinyin": "Wǒ xué le yī tiān.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-04-w04-ex",
+      "text": "我们一起学。",
+      "translationVi": "Chúng ta cùng học.",
+      "pinyin": "Wǒmen yīqǐ xué.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-04-w05-ex",
+      "text": "这两个字一样。",
+      "translationVi": "Hai chữ này giống nhau.",
+      "pinyin": "Zhè liǎng ge zì yīyàng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-04-w06-ex",
+      "text": "我不来。",
+      "translationVi": "Tôi không đến.",
+      "pinyin": "Wǒ bù lái.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-04-w07-ex",
+      "text": "不要怕。",
+      "translationVi": "Đừng sợ.",
+      "pinyin": "Bù yào pà.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-04-w08-ex",
+      "text": "你好，安！",
+      "translationVi": "Xin chào An!",
+      "pinyin": "Nǐ hǎo, Ān!",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-04-w09-ex",
+      "text": "我很好。",
+      "translationVi": "Tôi rất khỏe.",
+      "pinyin": "Wǒ hěn hǎo.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-04-w10-ex",
+      "text": "谢谢你。",
+      "translationVi": "Cảm ơn bạn.",
+      "pinyin": "Xièxie nǐ.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-05-w01-ex",
+      "text": "我是学生。",
+      "translationVi": "Tôi là học sinh/sinh viên.",
+      "pinyin": "Wǒ shì xuésheng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-05-w02-ex",
+      "text": "你是老师吗？",
+      "translationVi": "Bạn là giáo viên à?",
+      "pinyin": "Nǐ shì lǎoshī ma?",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-05-w03-ex",
+      "text": "他是中国人。",
+      "translationVi": "Anh ấy là người Trung Quốc.",
+      "pinyin": "Tā shì Zhōngguó rén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-05-w04-ex",
+      "text": "她是越南人。",
+      "translationVi": "Cô ấy là người Việt Nam.",
+      "pinyin": "Tā shì Yuènán rén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-05-w05-ex",
+      "text": "我们是学生。",
+      "translationVi": "Chúng tôi là học sinh/sinh viên.",
+      "pinyin": "Wǒmen shì xuésheng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-05-w06-ex",
+      "text": "你们好吗？",
+      "translationVi": "Các bạn khỏe không?",
+      "pinyin": "Nǐmen hǎo ma?",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-05-w07-ex",
+      "text": "这是书。",
+      "translationVi": "Đây là sách.",
+      "pinyin": "Zhè shì shū.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-05-w08-ex",
+      "text": "他是中国人。",
+      "translationVi": "Anh ấy là người Trung Quốc.",
+      "pinyin": "Tā shì Zhōngguó rén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-05-w09-ex",
+      "text": "我在中国。",
+      "translationVi": "Tôi ở Trung Quốc.",
+      "pinyin": "Wǒ zài Zhōngguó.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-05-w10-ex",
+      "text": "我在越南。",
+      "translationVi": "Tôi ở Việt Nam.",
+      "pinyin": "Wǒ zài Yuènán.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-05-w11-ex",
+      "text": "她是学生。",
+      "translationVi": "Cô ấy là học sinh/sinh viên.",
+      "pinyin": "Tā shì xuésheng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-05-w12-ex",
+      "text": "他是老师。",
+      "translationVi": "Anh ấy là giáo viên.",
+      "pinyin": "Tā shì lǎoshī.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-found-01-grammar",
+      "title": "Hỏi cách đánh vần",
+      "form": "How do you spell + tên/từ?",
+      "usage": "Dùng tên chữ để trả lời: L–A–N. Please có thể đứng cuối yêu cầu: Again, please. My name is + tên là câu giới thiệu, không phải câu hỏi.",
+      "exceptions": "Tên chữ và âm trong từ khác nhau; cách đọc tên riêng có thể không theo quy tắc từ thông thường.",
+      "commonErrorsVi": "Không đọc I /aɪ/ thành tên chữ E /iː/. Không viết How you spell? trong mẫu câu đang học.",
+      "examples": [
+        {
+          "text": "A: My name is Lan.\nB: How do you spell Lan?\nA: L, A, N.\nB: Again, please.\nA: L, A, N.",
+          "translationVi": "A: Tên tôi là Lan.\nB: Bạn đánh vần Lan thế nào?\nA: L, A, N.\nB: Xin nhắc lại.\nA: L, A, N."
+        }
+      ]
+    },
+    {
+      "id": "en-found-02-grammar",
+      "title": "Từ loại và nghĩa quyết định cách dùng",
+      "form": "Please + động từ nguyên dạng; I + động từ",
+      "usage": "Please sit here là lời mời; seat thường là danh từ trong this seat. I live here diễn tả nơi cư trú. Phần câu mẫu chỉ để nhận biết âm, thì hiện tại sẽ được học có hệ thống sau.",
+      "exceptions": "Live /laɪv/ mang nghĩa trực tiếp là một mục từ nghĩa khác; sheep có dạng số nhiều giống số ít.",
+      "commonErrorsVi": "Không thay sit bằng seat trong Please sit here khi định nói “ngồi”. Không bỏ phụ âm cuối vì có thể làm mất dấu hiệu nhận biết từ.",
+      "examples": [
+        {
+          "text": "A: Please sit here. This seat is free.\nB: Thank you. I live in Hanoi.\nA: I live here too.",
+          "translationVi": "A: Mời ngồi đây. Chỗ này còn trống.\nB: Cảm ơn. Tôi sống ở Hà Nội.\nA: Tôi cũng sống ở đây."
+        }
+      ]
+    },
+    {
+      "id": "en-found-03-grammar",
+      "title": "Be: khẳng định, phủ định và nghi vấn",
+      "form": "S + am/is/are (+ not) + bổ ngữ; Am/Is/Are + S + bổ ngữ?",
+      "usage": "Be nối chủ ngữ với tên, nghề, quốc tịch hay trạng thái. Đảo be để hỏi và trả lời bằng đại từ tương ứng.",
+      "exceptions": "Không rút gọn be ở cuối câu khẳng định ngắn Yes, I am. You luôn dùng are trong mẫu chuẩn này.",
+      "commonErrorsVi": "Sai: I student; She are; Do you are a teacher? Đúng: I am a student; She is; Are you a teacher?",
+      "examples": [
+        {
+          "text": "A: Are you a teacher?\nB: No, I am not. I am a student.\nA: Is Lan a student too?\nB: Yes, she is.",
+          "translationVi": "A: Bạn là giáo viên à?\nB: Không. Tôi là sinh viên.\nA: Lan cũng là sinh viên à?\nB: Đúng vậy."
+        }
+      ]
+    },
+    {
+      "id": "en-found-04-grammar",
+      "title": "Số đếm + danh từ",
+      "form": "one + danh từ số ít; two/three/... + danh từ số nhiều; How many + danh từ đếm được số nhiều?",
+      "usage": "Dùng số đếm để cho biết số lượng. Khi hỏi số lượng sách, dùng How many books?; đáp Two books hoặc Two.",
+      "exceptions": "Zero thường đi với danh từ đếm được số nhiều; danh từ bất quy tắc cần học riêng. Oh có thể biểu thị 0 trong số điện thoại nhưng không thay zero trong mọi ngữ cảnh.",
+      "commonErrorsVi": "Không viết three student hay đọc số điện thoại như một số lượng lớn khi người nghe cần từng chữ số.",
+      "examples": [
+        {
+          "text": "A: What are the three digits?\nB: Zero, nine, two.\nA: Zero, nine, two?\nB: Yes.",
+          "translationVi": "A: Ba chữ số là gì?\nB: Không, chín, hai.\nA: Không, chín, hai phải không?\nB: Đúng."
+        }
+      ]
+    },
+    {
+      "id": "en-found-05-grammar",
+      "title": "Where ... from? và câu giới thiệu",
+      "form": "Where + am/is/are + S + from?; S + am/is/are + from + quốc gia",
+      "usage": "Where are you from? hỏi nguồn gốc/quốc gia trong ngữ cảnh này; I am from Vietnam trả lời. My first name is Lan dùng be nối tên với thông tin.",
+      "exceptions": "First name là tên gọi, không nhất thiết là chữ đứng đầu trong tên theo thứ tự Việt Nam. Good night dùng khi chia tay/đi ngủ, khác good evening.",
+      "commonErrorsVi": "Sai: I from Vietnam; I am from Vietnamese. Đúng: I am from Vietnam hoặc I am Vietnamese.",
+      "examples": [
+        {
+          "text": "A: Hello. My name is Lan.\nB: Hi, Lan. I am Ben. Nice to meet you.\nA: Nice to meet you too. Where are you from?\nB: I am from England.",
+          "translationVi": "A: Xin chào. Tên tôi là Lan.\nB: Chào Lan. Tôi là Ben. Rất vui được gặp bạn.\nA: Tôi cũng rất vui được gặp bạn. Bạn đến từ đâu?\nB: Tôi đến từ Anh."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-01-grammar",
+      "title": "Câu hỏi có 吗",
+      "form": "Câu trần thuật + 吗？",
+      "usage": "你好吗？hỏi bạn có khỏe không. 吗 đứng cuối và thường đọc thanh nhẹ; nó không mang nội dung “mắng” như 骂. Đây là mẫu nhận biết, trật tự câu hỏi sẽ học ở bài tiếp theo.",
+      "exceptions": "Không phải mọi âm tiết cuối câu đều nhẹ. 好 vẫn có thanh gốc 3; cách thực hiện trong chuỗi âm có thể thay đổi.",
+      "commonErrorsVi": "Không gán các dấu sắc/huyền/hỏi của tiếng Việt trực tiếp cho mọi thanh Mandarin. Không viết mǎ khi đề hỏi trợ từ 吗.",
+      "examples": [
+        {
+          "text": "A: 你好！\nB: 你好！\nA: 你好吗？\nB: 我很好。",
+          "translationVi": "A: Xin chào!\nB: Xin chào!\nA: Bạn khỏe không?\nB: Tôi rất khỏe."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-02-grammar",
+      "title": "Phủ định tính chất hoặc hành động bằng 不",
+      "form": "S + 不 + tính từ/động từ (trong các mẫu hiện tại này)",
+      "usage": "我不怕 nghĩa là tôi không sợ; 不 đứng trước 怕. Âm b trong 不 không bật hơi; cách đọc thanh sẽ phụ thuộc âm tiết sau.",
+      "exceptions": "Không dùng 不 cho mọi phủ định: hành động đã xảy ra thường cần 没; bài này chưa dạy quá khứ.",
+      "commonErrorsVi": "Không đọc b như p bật hơi mạnh. Không đặt 不 sau động từ theo thứ tự “tôi sợ không”.",
+      "examples": [
+        {
+          "text": "A: 他是谁？\nB: 他是我哥哥。\nA: 你爸爸在家吗？\nB: 在家。",
+          "translationVi": "A: Anh ấy là ai?\nB: Anh ấy là anh trai tôi.\nA: Bố bạn ở nhà không?\nB: Có, ở nhà."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-03-grammar",
+      "title": "这是... dùng để giới thiệu",
+      "form": "这 + 是 + danh từ",
+      "usage": "这是书 nghĩa là đây là sách; 这是我的书 là đây là sách của tôi. 这 có thể chỉ người/vật ở gần người nói.",
+      "exceptions": "Khi dùng trước lượng từ/danh từ còn có cấu trúc 这 + lượng từ + danh từ ở bài sau. Không dịch mọi “này” thành một chữ 这 mà bỏ cấu trúc cần thiết.",
+      "commonErrorsVi": "Đừng viết nǔ khi muốn ghi 女 nǚ; thiếu hai chấm đổi vận mẫu. Đừng đọc q thành tên chữ Q tiếng Anh.",
+      "examples": [
+        {
+          "text": "A: 这是什么？\nB: 这是书。\nA: 是你的书吗？\nB: 是我的书。",
+          "translationVi": "A: Đây là gì?\nB: Đây là sách.\nA: Là sách của bạn à?\nB: Là sách của tôi."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-04-grammar",
+      "title": "Biến điệu không thay đổi trật tự câu",
+      "form": "3+3 → 2+3 trong một nhóm; 一 trước 4 → 2; 一 trước 1/2/3 → 4; 不 trước 4 → 2",
+      "usage": "Quy tắc mô tả cách phát âm trong lời nói. 你好 vẫn là lời chào dù mục từ nǐ hǎo thường đọc ní hǎo.",
+      "exceptions": "Phân nhóm chi phối chuỗi dài; số thứ tự/từng chữ số giữ yī; âm nhẹ và mẫu A不A cần xử lý riêng. Không coi mọi biến thể ghi Pinyin khác nhau là lỗi.",
+      "commonErrorsVi": "Không đổi 不好 thành bú hǎo vì 好 là thanh 3. Không ghi yì khi đọc số 1 đứng riêng. Đọc thanh 3 thấp khác với biến thành thanh 2.",
+      "examples": [
+        {
+          "text": "A: 你好！\nB: 你好！\nA: 我们一起学，好吗？\nB: 好。谢谢你。",
+          "translationVi": "A: Xin chào!\nB: Xin chào!\nA: Chúng ta cùng học nhé, được không?\nB: Được. Cảm ơn bạn."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-05-grammar",
+      "title": "Câu có 是 và 吗",
+      "form": "S + 是 + danh từ; S + 不 + 是 + danh từ; S + 是 + danh từ + 吗？",
+      "usage": "是 nối danh tính, nghề, quốc tịch. Không chia động từ theo ngôi. Không đảo chủ ngữ và 是 trong câu hỏi dùng 吗.",
+      "exceptions": "Tính từ như 好 không thường đứng sau 是 theo cách dịch từng chữ; 我很好 là mẫu tự nhiên cơ bản. 们 không phải hậu tố số nhiều cho mọi danh từ.",
+      "commonErrorsVi": "Sai: 是你老师吗？ khi muốn theo mẫu bài; 我是很好. Đúng: 你是老师吗？我很好。",
+      "examples": [
+        {
+          "text": "A: 你是中国人吗？\nB: 不是。我是越南人。\nA: 你是学生吗？\nB: 是。我是学生。",
+          "translationVi": "A: Bạn là người Trung Quốc à?\nB: Không. Tôi là người Việt Nam.\nA: Bạn là học sinh/sinh viên à?\nB: Đúng. Tôi là học sinh/sinh viên."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "en-found-01-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: My name is Lan.\nB: How do you spell Lan?\nA: L, A, N.\nB: Again, please.\nA: L, A, N.",
+      "translationVi": "A: Tên tôi là Lan.\nB: Bạn đánh vần Lan thế nào?\nA: L, A, N.\nB: Xin nhắc lại.\nA: L, A, N.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-01-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Name card\nName: Linh\nSpelling: L–I–N–H\nPlease say my name slowly.",
+      "translationVi": "Thẻ tên\nTên: Linh\nĐánh vần: L–I–N–H\nXin đọc tên tôi chậm thôi.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-02-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Please sit here. This seat is free.\nB: Thank you. I live in Hanoi.\nA: I live here too.",
+      "translationVi": "A: Mời ngồi đây. Chỗ này còn trống.\nB: Cảm ơn. Tôi sống ở Hà Nội.\nA: Tôi cũng sống ở đây.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-02-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "I live in Hanoi. I leave at six. My seat is near the door. I feel fine.",
+      "translationVi": "Tôi sống ở Hà Nội. Tôi rời đi lúc sáu giờ. Chỗ ngồi của tôi gần cửa. Tôi thấy khỏe.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-03-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Are you a teacher?\nB: No, I am not. I am a student.\nA: Is Lan a student too?\nB: Yes, she is.",
+      "translationVi": "A: Bạn là giáo viên à?\nB: Không. Tôi là sinh viên.\nA: Lan cũng là sinh viên à?\nB: Đúng vậy.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-03-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "My name is Nam. I am Vietnamese. I am a student. Lan is my friend. She is a teacher. We are not students at the same school.",
+      "translationVi": "Tên tôi là Nam. Tôi là người Việt Nam. Tôi là sinh viên. Lan là bạn tôi. Cô ấy là giáo viên. Chúng tôi không phải là sinh viên cùng một trường.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-04-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: What are the three digits?\nB: Zero, nine, two.\nA: Zero, nine, two?\nB: Yes.",
+      "translationVi": "A: Ba chữ số là gì?\nB: Không, chín, hai.\nA: Không, chín, hai phải không?\nB: Đúng.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-04-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Study group\nThree students: Lan, Nam and An.\nBooks: six. Pens: three.\nPractice code: 092.",
+      "translationVi": "Nhóm học\nBa sinh viên: Lan, Nam và An.\nSách: sáu quyển. Bút: ba chiếc.\nMã luyện tập: 092.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-05-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Hello. My name is Lan.\nB: Hi, Lan. I am Ben. Nice to meet you.\nA: Nice to meet you too. Where are you from?\nB: I am from England.",
+      "translationVi": "A: Xin chào. Tên tôi là Lan.\nB: Chào Lan. Tôi là Ben. Rất vui được gặp bạn.\nA: Tôi cũng rất vui được gặp bạn. Bạn đến từ đâu?\nB: Tôi đến từ Anh.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-05-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Hello! My full name is Nguyen Thi Lan. My first name is Lan. My last name is Nguyen. I am from Vietnam. I am a student. My practice code is 092.",
+      "translationVi": "Xin chào! Họ tên đầy đủ của tôi là Nguyễn Thị Lan. Tên gọi của tôi là Lan. Họ của tôi là Nguyễn. Tôi đến từ Việt Nam. Tôi là sinh viên. Mã luyện tập của tôi là 092.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-found-01-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你好！\nB: 你好！\nA: 你好吗？\nB: 我很好。",
+      "translationVi": "A: Xin chào!\nB: Xin chào!\nA: Bạn khỏe không?\nB: Tôi rất khỏe.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Nǐ hǎo!\nB: Nǐ hǎo!\nA: Nǐ hǎo ma?\nB: Wǒ hěn hǎo.",
+      "pinyinConvention": "Thanh gốc để tra cứu; trừ dòng Shuōhuà ghi cách đọc bề mặt. Áp biến điệu theo bài 4 khi nói."
+    },
+    {
+      "id": "zh-found-01-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "妈：mā。马：mǎ。吗：ma。\n“妈妈”的第二个音节是轻声。",
+      "translationVi": "妈 đọc mā. 马 đọc mǎ. 吗 đọc ma.\nÂm tiết thứ hai trong 妈妈 là thanh nhẹ.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Mā. Mǎ. Ma.\n“Māma” de dì èr ge yīnjié shì qīngshēng.",
+      "pinyinConvention": "Thanh gốc để tra cứu; trừ dòng Shuōhuà ghi cách đọc bề mặt. Áp biến điệu theo bài 4 khi nói."
+    },
+    {
+      "id": "zh-found-02-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 他是谁？\nB: 他是我哥哥。\nA: 你爸爸在家吗？\nB: 在家。",
+      "translationVi": "A: Anh ấy là ai?\nB: Anh ấy là anh trai tôi.\nA: Bố bạn ở nhà không?\nB: Có, ở nhà.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Tā shì shéi?\nB: Tā shì wǒ gēge.\nA: Nǐ bàba zài jiā ma?\nB: Zài jiā.",
+      "pinyinConvention": "Thanh gốc để tra cứu; trừ dòng Shuōhuà ghi cách đọc bề mặt. Áp biến điệu theo bài 4 khi nói."
+    },
+    {
+      "id": "zh-found-02-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "爸爸在家。妈妈也在家。他是我哥哥。哥哥不怕狗。",
+      "translationVi": "Bố ở nhà. Mẹ cũng ở nhà. Anh ấy là anh trai tôi. Anh trai không sợ chó.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Bàba zài jiā. Māma yě zài jiā. Tā shì wǒ gēge. Gēge bù pà gǒu.",
+      "pinyinConvention": "Thanh gốc để tra cứu; trừ dòng Shuōhuà ghi cách đọc bề mặt. Áp biến điệu theo bài 4 khi nói."
+    },
+    {
+      "id": "zh-found-03-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 这是什么？\nB: 这是书。\nA: 是你的书吗？\nB: 是我的书。",
+      "translationVi": "A: Đây là gì?\nB: Đây là sách.\nA: Là sách của bạn à?\nB: Là sách của tôi.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Zhè shì shénme?\nB: Zhè shì shū.\nA: Shì nǐ de shū ma?\nB: Shì wǒ de shū.",
+      "pinyinConvention": "Thanh gốc để tra cứu; trừ dòng Shuōhuà ghi cách đọc bề mặt. Áp biến điệu theo bài 4 khi nói."
+    },
+    {
+      "id": "zh-found-03-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "这是我的书。书是绿色的。车在这儿。学校在西边。",
+      "translationVi": "Đây là sách của tôi. Sách có màu xanh lá. Xe ở đây. Trường ở phía tây.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Zhè shì wǒ de shū. Shū shì lǜsè de. Chē zài zhèr. Xuéxiào zài xībian.",
+      "pinyinConvention": "Thanh gốc để tra cứu; trừ dòng Shuōhuà ghi cách đọc bề mặt. Áp biến điệu theo bài 4 khi nói."
+    },
+    {
+      "id": "zh-found-04-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你好！\nB: 你好！\nA: 我们一起学，好吗？\nB: 好。谢谢你。",
+      "translationVi": "A: Xin chào!\nB: Xin chào!\nA: Chúng ta cùng học nhé, được không?\nB: Được. Cảm ơn bạn.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Nǐ hǎo!\nB: Nǐ hǎo!\nA: Wǒmen yīqǐ xué, hǎo ma?\nB: Hǎo. Xièxie nǐ.",
+      "pinyinConvention": "Thanh gốc để tra cứu; trừ dòng Shuōhuà ghi cách đọc bề mặt. Áp biến điệu theo bài 4 khi nói."
+    },
+    {
+      "id": "zh-found-04-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "词典：一 yī，不 bù，你好 nǐ hǎo。\n说话：一天 yì tiān，不要 bú yào，你好 ní hǎo。",
+      "translationVi": "Từ điển: 一 yī, 不 bù, 你好 nǐ hǎo.\nTrong lời nói: 一天 yì tiān, 不要 bú yào, 你好 ní hǎo.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Cídiǎn: yī, bù, nǐ hǎo.\nShuōhuà: yì tiān, bú yào, ní hǎo.",
+      "pinyinConvention": "Thanh gốc để tra cứu; trừ dòng Shuōhuà ghi cách đọc bề mặt. Áp biến điệu theo bài 4 khi nói."
+    },
+    {
+      "id": "zh-found-05-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你是中国人吗？\nB: 不是。我是越南人。\nA: 你是学生吗？\nB: 是。我是学生。",
+      "translationVi": "A: Bạn là người Trung Quốc à?\nB: Không. Tôi là người Việt Nam.\nA: Bạn là học sinh/sinh viên à?\nB: Đúng. Tôi là học sinh/sinh viên.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Nǐ shì Zhōngguó rén ma?\nB: Bù shì. Wǒ shì Yuènán rén.\nA: Nǐ shì xuésheng ma?\nB: Shì. Wǒ shì xuésheng.",
+      "pinyinConvention": "Thanh gốc để tra cứu; trừ dòng Shuōhuà ghi cách đọc bề mặt. Áp biến điệu theo bài 4 khi nói."
+    },
+    {
+      "id": "zh-found-05-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "她是安。她是越南人。她是学生。他是李老师。他是中国人。我们一起学中文。",
+      "translationVi": "Cô ấy là An. Cô ấy là người Việt Nam. Cô ấy là học sinh/sinh viên. Anh ấy là thầy Lý. Anh ấy là người Trung Quốc. Chúng tôi cùng học tiếng Trung.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Tā shì Ān. Tā shì Yuènán rén. Tā shì xuésheng. Tā shì Lǐ lǎoshī. Tā shì Zhōngguó rén. Wǒmen yīqǐ xué Zhōngwén.",
+      "pinyinConvention": "Thanh gốc để tra cứu; trừ dòng Shuōhuà ghi cách đọc bề mặt. Áp biến điệu theo bài 4 khi nói."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-found-01",
+      "language": "en",
+      "level": "pre-a1",
+      "track": "foundation",
+      "title": "Bảng chữ cái và cách hỏi đánh vần",
+      "summary": "Phân biệt tên chữ với âm; đọc tên và đánh vần thông tin cá nhân.",
+      "objectives": [
+        "en-found-01"
+      ],
+      "prerequisites": [],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "sections": [
+        {
+          "title": "Tên chữ không phải âm của từ",
+          "text": "Tiếng Anh có 26 chữ cái nhưng không có quan hệ một chữ–một âm cố định. Tên A là /eɪ/; trong cat, a thường biểu thị /æ/. Khi đánh vần tên riêng, dùng tên chữ; khi đọc từ, ghép các âm của từ. Không đọc cat thành tên ba chữ C–A–T. IPA đặt giữa / / biểu thị âm, không phải cách viết tiếng Việt."
+        },
+        {
+          "title": "26 tên chữ để tra cứu",
+          "text": "A /eɪ/, B /biː/, C /siː/, D /diː/, E /iː/, F /ef/, G /dʒiː/, H /eɪtʃ/, I /aɪ/, J /dʒeɪ/, K /keɪ/, L /el/, M /em/, N /en/, O /əʊ/, P /piː/, Q /kjuː/, R /ɑː/, S /es/, T /tiː/, U /juː/, V /viː/, W /ˈdʌbəljuː/, X /eks/, Y /waɪ/, Z /zed/. Đây là tên chữ theo Anh–Anh; Z /ziː/ và R /ɑr/ thường gặp ở Anh–Mỹ. Cả hai biến thể tên Z đều hợp lệ."
+        },
+        {
+          "title": "Hỏi lại một cách lịch sự",
+          "text": "How do you spell your name? = Bạn đánh vần tên mình thế nào? My name is Lan. L–A–N. Nếu chưa nghe rõ: Again, please. Hoặc: Slowly, please. Can you spell that, please? là cách hỏi tự nhiên khác. Không cần đổi tên Việt sang tên tiếng Anh. Dấu trong tên Việt có thể cần giải thích riêng; hệ thống đánh vần A–Z không biểu diễn đủ dấu tiếng Việt."
+        },
+        {
+          "title": "Tự luyện và giới hạn nghe",
+          "text": "Viết tên mình rồi đọc từng tên chữ. So sánh G /dʒiː/ với J /dʒeɪ/, E /iː/ với I /aɪ/, B với P. B có tiếng hữu thanh, P kết thúc bằng âm /iː/ trong tên chữ nhưng phụ âm đầu khác. Bài nhập đáp án chấm chuỗi chữ; chưa thể chấm phát âm của bạn. Giọng đọc máy có thể đọc một dãy chữ thành từ, vì vậy bảng IPA và lời thoại là tài liệu chính khi máy đọc sai."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-01-w01",
+        "en-found-01-w02",
+        "en-found-01-w03",
+        "en-found-01-w04",
+        "en-found-01-w05",
+        "en-found-01-w06",
+        "en-found-01-w07",
+        "en-found-01-w08",
+        "en-found-01-w09",
+        "en-found-01-w10"
+      ],
+      "grammarIds": [
+        "en-found-01-grammar"
+      ],
+      "listeningIds": [
+        "en-found-01-listening"
+      ],
+      "readingIds": [
+        "en-found-01-reading"
+      ],
+      "exerciseIds": [
+        "en-found-01-q01",
+        "en-found-01-q02",
+        "en-found-01-q03",
+        "en-found-01-q04",
+        "en-found-01-q05",
+        "en-found-01-q06",
+        "en-found-01-q07",
+        "en-found-01-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "en-found-02",
+      "language": "en",
+      "level": "pre-a1",
+      "track": "foundation",
+      "title": "Nghe và đọc /ɪ/ – /iː/",
+      "summary": "Phân biệt âm trong ship/sheep bằng chất lượng nguyên âm, không chỉ kéo dài.",
+      "objectives": [
+        "en-found-02"
+      ],
+      "prerequisites": [
+        "en-found-01"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "sections": [
+        {
+          "title": "Hai âm và vị trí miệng",
+          "text": "/ɪ/ trong ship là nguyên âm ngắn, miệng thả lỏng hơn; /iː/ trong sheep thường dài hơn và lưỡi ở vị trí cao hơn, gần phía trước. Cần nghe cả chất lượng âm lẫn độ dài. Không biến /iː/ thành hai âm “i–i” và không coi /ɪ/ chỉ là /iː/ đọc nhanh. Ký hiệu ː biểu thị độ dài trong hệ phiên âm này."
+        },
+        {
+          "title": "Năm cặp tối thiểu",
+          "text": "ship /ʃɪp/ – sheep /ʃiːp/: tàu – cừu; sit /sɪt/ – seat /siːt/: ngồi – ghế/chỗ ngồi; fill /fɪl/ – feel /fiːl/: làm đầy – cảm thấy; live /lɪv/ – leave /liːv/: sống – rời đi; bit /bɪt/ – beat /biːt/: mẩu nhỏ – đánh/nhịp. Đây là từ khác nghĩa; thay nguyên âm có thể đổi từ."
+        },
+        {
+          "title": "Chính tả không đủ để đoán âm",
+          "text": "ee thường là /iː/ trong sheep nhưng không phải mọi chữ e đều đọc như vậy. Seat và leave có ea đọc /iː/. Live khi là động từ “sống” đọc /lɪv/; live khi là tính từ “trực tiếp” đọc /laɪv/. Ở bài này chỉ học nghĩa động từ. Hãy học từ kèm nghĩa và âm, không học quy tắc chính tả tuyệt đối."
+        },
+        {
+          "title": "Luyện nhận biết có ngữ cảnh",
+          "text": "Đọc I live here rồi I leave at six; sau đó đọc ship–sheep xen kẽ. Giữ phụ âm cuối /p, t, l, v/ rõ, không thêm nguyên âm “ơ” sau phụ âm. Máy đọc có thể chọn sai nghĩa của live nếu thiếu ngữ cảnh; bài nghe dùng câu đầy đủ. Không có đánh giá phát âm tự động; bạn tự ghi âm ở thiết bị nếu muốn và đối chiếu người nói đáng tin cậy."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-02-w01",
+        "en-found-02-w02",
+        "en-found-02-w03",
+        "en-found-02-w04",
+        "en-found-02-w05",
+        "en-found-02-w06",
+        "en-found-02-w07",
+        "en-found-02-w08",
+        "en-found-02-w09",
+        "en-found-02-w10"
+      ],
+      "grammarIds": [
+        "en-found-02-grammar"
+      ],
+      "listeningIds": [
+        "en-found-02-listening"
+      ],
+      "readingIds": [
+        "en-found-02-reading"
+      ],
+      "exerciseIds": [
+        "en-found-02-q01",
+        "en-found-02-q02",
+        "en-found-02-q03",
+        "en-found-02-q04",
+        "en-found-02-q05",
+        "en-found-02-q06",
+        "en-found-02-q07",
+        "en-found-02-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "en-found-03",
+      "language": "en",
+      "level": "pre-a1",
+      "track": "foundation",
+      "title": "Đại từ và động từ be",
+      "summary": "Dùng I am, you/we/they are, he/she/it is; giới thiệu và phủ định.",
+      "objectives": [
+        "en-found-03"
+      ],
+      "prerequisites": [
+        "en-found-02"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "sections": [
+        {
+          "title": "Chủ ngữ và be phải đi cùng nhau",
+          "text": "I = tôi; you = bạn/các bạn; he = anh ấy; she = cô ấy; it = nó/đối tượng số ít; we = chúng tôi/chúng ta; they = họ/chúng. Dùng I am; he/she/it is; you/we/they are. You dùng are dù chỉ một người. Tiếng Việt có thể nói “Tôi người Việt”; tiếng Anh cần I am Vietnamese, không bỏ am."
+        },
+        {
+          "title": "Khẳng định và phủ định",
+          "text": "I am a student. She is a teacher. We are friends. Thêm not sau be: I am not a teacher; She is not a student. Dạng rút gọn thông dụng: I’m, you’re, he’s, she’s, it’s, we’re, they’re; is not = isn’t; are not = aren’t. I am not thường là I’m not. Không dùng I amn’t trong mẫu tiếng Anh chuẩn đang học."
+        },
+        {
+          "title": "Đặt câu hỏi bằng be",
+          "text": "Đưa be lên trước chủ ngữ: Are you a student? Yes, I am. / No, I’m not. Is she Vietnamese? Yes, she is. Khi trả lời khẳng định ngắn, giữ be ở dạng đầy đủ: Yes, I am; không viết Yes, I’m đứng riêng. Câu hỏi be không cần do/does."
+        },
+        {
+          "title": "Danh từ và quốc tịch",
+          "text": "A/an đứng trước danh từ đếm được số ít chỉ nghề/vai trò: a student, a teacher. Tính từ quốc tịch không có a: I am Vietnamese. Vietnamese viết hoa. We are students có s số nhiều; friends cũng vậy. Chưa suy rộng quy tắc thêm s cho mọi danh từ vì có dạng bất quy tắc ở bài sau. He/she phụ thuộc người được nói đến, không phụ thuộc người đang nói."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-03-w01",
+        "en-found-03-w02",
+        "en-found-03-w03",
+        "en-found-03-w04",
+        "en-found-03-w05",
+        "en-found-03-w06",
+        "en-found-03-w07",
+        "en-found-03-w08",
+        "en-found-03-w09",
+        "en-found-03-w10",
+        "en-found-03-w11"
+      ],
+      "grammarIds": [
+        "en-found-03-grammar"
+      ],
+      "listeningIds": [
+        "en-found-03-listening"
+      ],
+      "readingIds": [
+        "en-found-03-reading"
+      ],
+      "exerciseIds": [
+        "en-found-03-q01",
+        "en-found-03-q02",
+        "en-found-03-q03",
+        "en-found-03-q04",
+        "en-found-03-q05",
+        "en-found-03-q06",
+        "en-found-03-q07",
+        "en-found-03-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "en-found-04",
+      "language": "en",
+      "level": "pre-a1",
+      "track": "foundation",
+      "title": "Số 0–10 và số điện thoại",
+      "summary": "Đếm đồ vật; đọc từng chữ số trong một số điện thoại.",
+      "objectives": [
+        "en-found-04"
+      ],
+      "prerequisites": [
+        "en-found-03"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "sections": [
+        {
+          "title": "Đếm và đọc chữ số",
+          "text": "0 zero /ˈzɪərəʊ/; 1 one /wʌn/; 2 two /tuː/; 3 three /θriː/; 4 four /fɔː/; 5 five /faɪv/; 6 six /sɪks/; 7 seven /ˈsevən/; 8 eight /eɪt/; 9 nine /naɪn/; 10 ten /ten/. Học cách viết cùng cách đọc: two có w không phát âm, eight không đọc từng chữ cái."
+        },
+        {
+          "title": "Số điện thoại là chuỗi chữ số",
+          "text": "Một số điện thoại thường được đọc từng chữ số: 090 → zero nine zero. Người nói cũng có thể dùng oh cho 0; trong bài dùng zero để rõ nghĩa. Có thể nghe double two cho 22, nhưng hiện tại hãy đọc two two. Số 10 khi đếm là ten; dãy chữ số 1–0 trong số điện thoại có thể đọc one zero. Hai ngữ cảnh khác nhau."
+        },
+        {
+          "title": "How many và số nhiều",
+          "text": "How many books? — Two books. How many students? — Ten students. One book nhưng two books. Zero books thường dùng số nhiều; không viết two book. Đây là ví dụ số nhiều có s, chưa bao gồm children, people hoặc danh từ không đếm được. Có thể đáp gọn Two. khi danh từ đã rõ."
+        },
+        {
+          "title": "Phụ âm dễ mất với người Việt",
+          "text": "Three bắt đầu bằng /θ/: đầu lưỡi chạm nhẹ giữa hai hàm răng, thổi hơi; không thay hẳn bằng /t/ hay /s/. Five có /v/ cuối; six có /ks/ cuối. Khi nghe số điện thoại, chia thành nhóm nhỏ rồi nhắc lại để kiểm tra. Các số trong bài là chuỗi ngắn giả định phục vụ luyện tập, không phải số liên hệ thật."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-04-w01",
+        "en-found-04-w02",
+        "en-found-04-w03",
+        "en-found-04-w04",
+        "en-found-04-w05",
+        "en-found-04-w06",
+        "en-found-04-w07",
+        "en-found-04-w08",
+        "en-found-04-w09",
+        "en-found-04-w10",
+        "en-found-04-w11"
+      ],
+      "grammarIds": [
+        "en-found-04-grammar"
+      ],
+      "listeningIds": [
+        "en-found-04-listening"
+      ],
+      "readingIds": [
+        "en-found-04-reading"
+      ],
+      "exerciseIds": [
+        "en-found-04-q01",
+        "en-found-04-q02",
+        "en-found-04-q03",
+        "en-found-04-q04",
+        "en-found-04-q05",
+        "en-found-04-q06",
+        "en-found-04-q07",
+        "en-found-04-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "en-found-05",
+      "language": "en",
+      "level": "pre-a1",
+      "track": "foundation",
+      "title": "Chào hỏi và giới thiệu bản thân",
+      "summary": "Trao đổi tên, quốc gia, xin nhắc lại; ôn be và đánh vần.",
+      "objectives": [
+        "en-found-05"
+      ],
+      "prerequisites": [
+        "en-found-04"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "sections": [
+        {
+          "title": "Mở và kết thúc cuộc gặp",
+          "text": "Hello và hi dùng khi chào; hi thân mật hơn. Good morning dùng buổi sáng, good afternoon buổi chiều, good evening buổi tối lúc gặp. Good night thường là lời chào khi đi ngủ hoặc tạm biệt muộn, không thay good evening ở đầu cuộc gặp. Goodbye hoặc bye để kết thúc."
+        },
+        {
+          "title": "Tên và quốc gia",
+          "text": "What is your name? — My name is Lan. Có thể nói I’m Lan. Where are you from? — I’m from Vietnam. From + tên nước; Vietnamese là tính từ quốc tịch: I’m Vietnamese. Vietnam và Vietnamese không thay thế cho nhau sau from. Tên nước, quốc tịch và đại từ I viết hoa."
+        },
+        {
+          "title": "Lịch sự và sửa hiểu nhầm",
+          "text": "Nice to meet you. — Nice to meet you too. Thank you. — You’re welcome. Sorry? hoặc Could you say that again, please? khi không nghe rõ. Sorry còn dùng để xin lỗi khi mắc lỗi. Please giúp yêu cầu lịch sự nhưng không tự biến mọi câu thành phù hợp; chú ý giọng điệu và ngữ cảnh."
+        },
+        {
+          "title": "Tổng hợp bốn bài trước",
+          "text": "Giới thiệu I am + tên/quốc tịch; hỏi Are you + quốc tịch?; đánh vần khi được hỏi; nhắc lại số mã từng chữ số. Hội thoại mẫu không phải khuôn bắt buộc cho mọi cuộc gặp. Tránh hỏi thông tin nhạy cảm như số điện thoại nếu chưa có lý do; bài luyện dùng dữ liệu giả. Chỉ chấm đáp án đóng, không chấm mức lịch sự hoặc hội thoại tự do."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-05-w01",
+        "en-found-05-w02",
+        "en-found-05-w03",
+        "en-found-05-w04",
+        "en-found-05-w05",
+        "en-found-05-w06",
+        "en-found-05-w07",
+        "en-found-05-w08",
+        "en-found-05-w09",
+        "en-found-05-w10",
+        "en-found-05-w11",
+        "en-found-05-w12"
+      ],
+      "grammarIds": [
+        "en-found-05-grammar"
+      ],
+      "listeningIds": [
+        "en-found-05-listening"
+      ],
+      "readingIds": [
+        "en-found-05-reading"
+      ],
+      "exerciseIds": [
+        "en-found-05-q01",
+        "en-found-05-q02",
+        "en-found-05-q03",
+        "en-found-05-q04",
+        "en-found-05-q05",
+        "en-found-05-q06",
+        "en-found-05-q07",
+        "en-found-05-q08",
+        "en-found-05-q09"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "zh-found-01",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "track": "foundation",
+      "title": "Âm tiết Pinyin và năm cách đọc ma",
+      "summary": "Đọc cấu trúc âm tiết, bốn thanh và thanh nhẹ; gõ đúng dấu thanh.",
+      "objectives": [
+        "zh-found-01"
+      ],
+      "prerequisites": [],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.3",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "sections": [
+        {
+          "title": "Pinyin là hệ ghi âm, không phải chữ Hán",
+          "text": "Một âm tiết thường gồm thanh mẫu (phụ âm đầu), vận mẫu (phần còn lại) và thanh điệu. Trong mā, m là thanh mẫu, a là vận mẫu và dấu ngang biểu thị thanh 1. Có âm tiết không có phụ âm đầu, như ā. Một chữ Hán thường tương ứng một âm tiết trong lời nói, nhưng có chữ đa âm và âm tiết giống nhau có nhiều chữ khác nhau. Pinyin giúp học âm; không thể thay hoàn toàn việc học chữ và nghĩa."
+        },
+        {
+          "title": "Bốn thanh và thanh nhẹ",
+          "text": "Thanh 1 mā: cao và tương đối bằng; thanh 2 má: đi lên; thanh 3 mǎ: thấp, trong phát âm tách riêng có thể hạ rồi lên; thanh 4 mà: từ cao hạ nhanh; thanh nhẹ ma: ngắn, không có dấu thanh, cao độ phụ thuộc âm tiết trước. Không gọi thanh nhẹ là “thanh ngang”. Chuỗi số 55, 35, 214, 51 là mô tả cao độ tương đối thường dùng, không phải mức tần số cố định cho mọi người."
+        },
+        {
+          "title": "Nghĩa đổi khi đổi thanh",
+          "text": "妈 mā là mẹ; 麻 má có thể nghĩa cây gai hoặc tê (bài này học “tê”); 马 mǎ là ngựa; 骂 mà là mắng; 吗 ma là trợ từ nghi vấn. Không suy rằng mọi âm đọc ma đều cùng một từ. 妈妈 thường đọc māma, âm tiết sau nhẹ. Trong bài ghi từ đơn theo thanh từ điển; bài biến điệu sẽ giải thích cách đọc trong cụm."
+        },
+        {
+          "title": "Đặt và gõ dấu thanh",
+          "text": "Ưu tiên đặt dấu trên a, nếu không có a thì trên o hoặc e; iu và ui đặt trên nguyên âm thứ hai: liù, guì. Với i có dấu, bỏ chấm i. Chữ ü cần giữ hai chấm khi quy tắc chính tả yêu cầu: nǚ. Khi tra cứu có thể thấy ma1, ma2, ma3, ma4, ma5; ô trả lời yêu cầu Pinyin có dấu nếu đề nói rõ. Bài này không có chấm âm thanh của người học. Nghe máy chỉ là hỗ trợ; chưa có audio đã kiểm định."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-01-w01",
+        "zh-found-01-w02",
+        "zh-found-01-w03",
+        "zh-found-01-w04",
+        "zh-found-01-w05",
+        "zh-found-01-w06",
+        "zh-found-01-w07",
+        "zh-found-01-w08"
+      ],
+      "grammarIds": [
+        "zh-found-01-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-01-listening"
+      ],
+      "readingIds": [
+        "zh-found-01-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-01-q01",
+        "zh-found-01-q02",
+        "zh-found-01-q03",
+        "zh-found-01-q04",
+        "zh-found-01-q05",
+        "zh-found-01-q06",
+        "zh-found-01-q07",
+        "zh-found-01-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline. Rà 2026-12-02: bổ sung Pinyin câu ví dụ, hai lượt rà AI; chưa có người duyệt/kiểm âm học."
+    },
+    {
+      "id": "zh-found-02",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "track": "foundation",
+      "title": "Bật hơi: b/p, d/t, g/k",
+      "summary": "Phân biệt cặp phụ âm theo luồng hơi; không áp cách đọc b/d/g tiếng Việt.",
+      "objectives": [
+        "zh-found-02"
+      ],
+      "prerequisites": [
+        "zh-found-01"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.3",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "sections": [
+        {
+          "title": "Điều phân biệt chính là bật hơi",
+          "text": "Trong Pinyin, b/p, d/t, g/k là các cặp âm tắc không bật hơi/bật hơi. b gần [p], p gần [pʰ]; d gần [t], t gần [tʰ]; g gần [k], k gần [kʰ]. Đừng hiểu b/d/g luôn là âm hữu thanh như thói quen đọc chữ Việt. Phụ âm cần ghép với vận mẫu: bā/pā, dā/tā, gē/kē. Ký hiệu IPA trong ngoặc vuông ở đây giải thích cơ chế, còn phần từ vựng dùng Pinyin."
+        },
+        {
+          "title": "Tự kiểm tra bằng giấy",
+          "text": "Đặt một mảnh giấy mỏng cách miệng một khoảng nhỏ, đọc pā, tā, kā rồi bā, dā, gā. Nhóm bật hơi thường tạo luồng hơi mạnh hơn. Không thổi thêm một âm h riêng sau vận mẫu; hơi bật ra ngay sau phụ âm đầu. Đây chỉ là bài tự quan sát, không thay cho nghe đối chiếu hoặc đánh giá của giáo viên."
+        },
+        {
+          "title": "Giữ cả thanh lẫn phụ âm",
+          "text": "八 bā là tám; 怕 pà là sợ, hai từ khác cả phụ âm đầu lẫn thanh. 大 dà là to; 他 tā là anh ấy. 哥 gē là anh trai; 客 kè là khách. Những cặp từ này minh họa phụ âm trong từ thật, không phải tất cả đều là cặp tối thiểu vì thanh và vận mẫu cũng có thể khác. Khi luyện riêng phụ âm, giữ cùng vận mẫu và thanh: bā/pā."
+        },
+        {
+          "title": "Âm nhẹ và vai trò chữ",
+          "text": "爸爸 bàba, 哥哥 gēge, 妈妈 māma thường có âm tiết sau nhẹ trong cách nói đang học. Không đọc hai âm tiết đều nhấn mạnh như nhau. 你 nǐ có phụ âm n, không thuộc ba cặp bật hơi. 不 bù giữ thanh từ điển ở mục từ, biến điệu trước thanh 4 sẽ học ở bài 4. Không suy biến điệu từ chữ viết tiếng Việt."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-02-w01",
+        "zh-found-02-w02",
+        "zh-found-02-w03",
+        "zh-found-02-w04",
+        "zh-found-02-w05",
+        "zh-found-02-w06",
+        "zh-found-02-w07",
+        "zh-found-02-w08",
+        "zh-found-02-w09",
+        "zh-found-02-w10"
+      ],
+      "grammarIds": [
+        "zh-found-02-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-02-listening"
+      ],
+      "readingIds": [
+        "zh-found-02-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-02-q01",
+        "zh-found-02-q02",
+        "zh-found-02-q03",
+        "zh-found-02-q04",
+        "zh-found-02-q05",
+        "zh-found-02-q06",
+        "zh-found-02-q07",
+        "zh-found-02-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline. Rà 2026-12-02: bổ sung Pinyin câu ví dụ, hai lượt rà AI; chưa có người duyệt/kiểm âm học."
+    },
+    {
+      "id": "zh-found-03",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "track": "foundation",
+      "title": "z/c/s, zh/ch/sh, j/q/x và ü",
+      "summary": "Nhận biết các nhóm âm khó; đọc ü và hiểu khi nào hai chấm bị lược.",
+      "objectives": [
+        "zh-found-03"
+      ],
+      "prerequisites": [
+        "zh-found-02"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.3",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "sections": [
+        {
+          "title": "Ba nhóm cần tách rõ",
+          "text": "z/c/s được tạo ở vùng răng–lợi; zh/ch/sh với đầu lưỡi lùi hơn; j/q/x được tạo bằng phần trước của thân lưỡi gần ngạc cứng và thường đi với i, ü. Trong mỗi cặp z/c, zh/ch, j/q, âm thứ hai bật hơi. Không áp cách đọc z như tiếng Anh /z/; z là âm tắc-xát không bật hơi. Không gộp sh và x thành một âm “x” tiếng Việt duy nhất."
+        },
+        {
+          "title": "Chữ i không có một cách đọc duy nhất",
+          "text": "i trong jī, qī, xī có chất lượng gần nguyên âm i. i trong zī, cī, sī, zhī, chī, shī, rī không đọc như i trong jī; đây là các âm tiết có phần nguyên âm gắn với vị trí lưỡi của phụ âm. Các mô tả IPA khác nhau tồn tại; bài này không áp một phiên âm IPA đơn giản gây hiểu lầm. Học âm tiết trong nhóm và đối chiếu giọng chuẩn."
+        },
+        {
+          "title": "Phân biệt u và ü",
+          "text": "Đọc i rồi giữ lưỡi gần vị trí đó và tròn môi để tạo ü. ü không đồng nhất với u hay “uy” tiếng Việt. Sau n/l, cần giữ hai chấm khi âm là ü: nǚ (nữ), lǜ (xanh). Sau j/q/x và trong yu, ü thường viết u theo quy tắc: jù, qù, xù, yú. Điều này không có nghĩa âm chuyển thành u. Trong lu và lü, hai chấm phân biệt hai vận mẫu khác nhau."
+        },
+        {
+          "title": "Luyện ít nhưng đúng nhóm",
+          "text": "Đọc jī–qī–xī và zhī–chī–shī, sau đó zī–cī–sī; không dùng tên chữ cái để đọc âm tiết. 早 zǎo, 菜 cài, 三 sān minh họa z/c/s; 这 zhè, 车 chē, 书 shū minh họa zh/ch/sh. Chưa yêu cầu đọc mọi tổ hợp; bảng toàn bộ vận mẫu, r và các cặp nghe tối thiểu còn ở backlog. Không dùng giọng máy làm bằng chứng bài phát âm đã được kiểm định."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-03-w01",
+        "zh-found-03-w02",
+        "zh-found-03-w03",
+        "zh-found-03-w04",
+        "zh-found-03-w05",
+        "zh-found-03-w06",
+        "zh-found-03-w07",
+        "zh-found-03-w08",
+        "zh-found-03-w09",
+        "zh-found-03-w10",
+        "zh-found-03-w11"
+      ],
+      "grammarIds": [
+        "zh-found-03-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-03-listening"
+      ],
+      "readingIds": [
+        "zh-found-03-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-03-q01",
+        "zh-found-03-q02",
+        "zh-found-03-q03",
+        "zh-found-03-q04",
+        "zh-found-03-q05",
+        "zh-found-03-q06",
+        "zh-found-03-q07",
+        "zh-found-03-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline. Rà 2026-12-02: bổ sung Pinyin câu ví dụ, hai lượt rà AI; chưa có người duyệt/kiểm âm học."
+    },
+    {
+      "id": "zh-found-04",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "track": "foundation",
+      "title": "Biến điệu: thanh 3, 一 và 不",
+      "summary": "Phân biệt thanh từ điển với cách đọc trong lời nói; tránh áp biến điệu sai.",
+      "objectives": [
+        "zh-found-04"
+      ],
+      "prerequisites": [
+        "zh-found-03"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.3",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "sections": [
+        {
+          "title": "Thanh gốc và thanh khi nói",
+          "text": "Mục từ thường ghi thanh gốc: 你好 nǐ hǎo. Khi hai thanh 3 liền nhau trong một nhóm phát âm, thanh 3 đầu thường đọc gần thanh 2: ní hǎo. Chính tả trong tài liệu có thể giữ thanh gốc; bài này mục từ giữ thanh gốc, phần giải thích ghi cách đọc bề mặt. Không đổi chữ Hán hoặc nghĩa chỉ vì biến điệu."
+        },
+        {
+          "title": "Thanh 3 không phải lúc nào cũng hạ rồi lên",
+          "text": "Trước thanh 1, 2, 4, thanh 3 thường chỉ có phần thấp, không lên đầy đủ. 你来 nǐ lái: nǐ thường là thanh 3 thấp, không biến thành thanh 2 theo quy tắc 3+3. Chuỗi ba thanh 3 phụ thuộc cách chia nhóm, ví dụ 我很好 thường được xử lý theo nhóm 我 / 很好; bài này chưa chấm một đáp án Pinyin bề mặt duy nhất cho mọi chuỗi ba thanh 3. Đừng tự động đổi tất cả thanh 3 trừ âm cuối."
+        },
+        {
+          "title": "一 yī",
+          "text": "一 đứng riêng hoặc đọc từng số giữ yī. Trước thanh 4, thường đọc yí: 一个 yí ge trong cách nói mà 个 nhẹ có thanh gốc gè; 一样 yíyàng. Trước thanh 1, 2, 3 thường đọc yì: 一天 yì tiān, 一年 yì nián, 一起 yìqǐ. Trong số thứ tự như 第一 dì yī, 一 thường giữ yī. 一 trong cấu trúc động từ lặp có thể nhẹ; chưa kiểm tra ngoại lệ đó trong bài này."
+        },
+        {
+          "title": "不 bù",
+          "text": "不 trước thanh 4 thường đọc bú: 不要 bú yào, 不是 bú shì. Trước thanh 1, 2, 3 thường giữ bù: 不喝 bù hē, 不来 bù lái, 不好 bù hǎo. 不 đứng riêng đọc bù. Trong mẫu hỏi A不A có thể đọc nhẹ; không áp máy móc quy tắc thanh 4 cho mọi vị trí. Khi đề yêu cầu “thanh gốc”, dùng dạng từ điển; khi yêu cầu “cách đọc bề mặt”, áp quy tắc được nêu."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-04-w01",
+        "zh-found-04-w02",
+        "zh-found-04-w03",
+        "zh-found-04-w04",
+        "zh-found-04-w05",
+        "zh-found-04-w06",
+        "zh-found-04-w07",
+        "zh-found-04-w08",
+        "zh-found-04-w09",
+        "zh-found-04-w10"
+      ],
+      "grammarIds": [
+        "zh-found-04-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-04-listening"
+      ],
+      "readingIds": [
+        "zh-found-04-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-04-q01",
+        "zh-found-04-q02",
+        "zh-found-04-q03",
+        "zh-found-04-q04",
+        "zh-found-04-q05",
+        "zh-found-04-q06",
+        "zh-found-04-q07",
+        "zh-found-04-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline. Rà 2026-12-02: bổ sung Pinyin câu ví dụ, hai lượt rà AI; chưa có người duyệt/kiểm âm học."
+    },
+    {
+      "id": "zh-found-05",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "track": "foundation",
+      "title": "我、你、他、她 và câu có 是",
+      "summary": "Giới thiệu người, quốc tịch; phủ định 不是; ôn thanh và trợ từ hỏi.",
+      "objectives": [
+        "zh-found-05"
+      ],
+      "prerequisites": [
+        "zh-found-04"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.3",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "sections": [
+        {
+          "title": "Đại từ không chia theo động từ",
+          "text": "我 wǒ = tôi; 你 nǐ = bạn; 他 tā = anh ấy; 她 tā = cô ấy; 我们 wǒmen = chúng tôi/chúng ta; 你们 nǐmen = các bạn; 他们 tāmen = họ (nam hoặc nhóm hỗn hợp); 她们 tāmen = họ (nữ). 他 và 她 cùng phát âm nhưng khác chữ. 们 thường nhẹ, không gắn vào mọi danh từ để tạo số nhiều. 我们 bao gồm người nghe hay không phụ thuộc ngữ cảnh; không tương ứng cứng với một đại từ tiếng Việt duy nhất."
+        },
+        {
+          "title": "是 nối danh tính hoặc phân loại",
+          "text": "我 是 越南人。Tôi là người Việt Nam. 她 是 老师。Cô ấy là giáo viên. 是 không biến đổi theo đại từ hoặc số lượng: 我是, 你是, 我们是. Tiếng Trung không cần a/an trước nghề như tiếng Anh. 越南人 = người Việt Nam, 中国人 = người Trung Quốc; 人 là người. Từ không có khoảng cách trong chính tả Hán nhưng Pinyin có thể tách theo từ."
+        },
+        {
+          "title": "Phủ định và câu hỏi",
+          "text": "我不是老师。Tôi không phải giáo viên. 不 đứng trước 是; 不是 có cách đọc bề mặt bú shì. 你是学生吗？Bạn là học sinh/sinh viên à? 是的 / 是 có thể xác nhận; 不是 có thể phủ định. 吗 đặt cuối câu trần thuật; không đảo 是 lên trước chủ ngữ như câu hỏi be tiếng Anh. Không thêm 吗 vào mọi câu đã có từ hỏi ở bài sau."
+        },
+        {
+          "title": "Không dịch “thì/là” ở mọi câu thành 是",
+          "text": "我很好 = tôi rất khỏe, không phải 我是很好. Với tính từ chỉ tính chất thường có cấu trúc trực tiếp với 很; 很 không phải lúc nào cũng nhấn mạnh “rất” mạnh như bản dịch. Bài này mới phân biệt cơ bản, chưa bao phủ 是...的 hoặc mọi cách dùng 是. 你/您, danh xưng và cách lịch sự sẽ được mở rộng sau; không dùng 你 ở mọi tình huống trang trọng mà không cân nhắc."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-05-w01",
+        "zh-found-05-w02",
+        "zh-found-05-w03",
+        "zh-found-05-w04",
+        "zh-found-05-w05",
+        "zh-found-05-w06",
+        "zh-found-05-w07",
+        "zh-found-05-w08",
+        "zh-found-05-w09",
+        "zh-found-05-w10",
+        "zh-found-05-w11",
+        "zh-found-05-w12"
+      ],
+      "grammarIds": [
+        "zh-found-05-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-05-listening"
+      ],
+      "readingIds": [
+        "zh-found-05-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-05-q01",
+        "zh-found-05-q02",
+        "zh-found-05-q03",
+        "zh-found-05-q04",
+        "zh-found-05-q05",
+        "zh-found-05-q06",
+        "zh-found-05-q07",
+        "zh-found-05-q08",
+        "zh-found-05-q09"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline. Rà 2026-12-02: bổ sung Pinyin câu ví dụ, hai lượt rà AI; chưa có người duyệt/kiểm âm học."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-found-01-q01",
+      "lessonId": "en-found-01",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Bảng chữ cái và cách hỏi đánh vần",
+      "prompt": "Tên chữ E trong cách đọc Anh–Anh là gì?",
+      "hint": "So sánh tên ba chữ A, E, I trong bảng.",
+      "explanation": "E có tên /iː/; /aɪ/ là tên I, /eɪ/ là tên A.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: My name is Lan.",
+      "meaning": "A: Tên tôi là Lan.",
+      "options": [
+        "/iː/",
+        "/aɪ/",
+        "/eɪ/"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-01-q02",
+      "lessonId": "en-found-01",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Bảng chữ cái và cách hỏi đánh vần",
+      "prompt": "Nhập chữ cái có tên /dʒeɪ/.",
+      "hint": "G và J khác phần nguyên âm trong tên chữ.",
+      "explanation": "J là /dʒeɪ/, còn G là /dʒiː/.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: My name is Lan.",
+      "meaning": "A: Tên tôi là Lan.",
+      "acceptedAnswers": [
+        "J"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-01-q03",
+      "lessonId": "en-found-01",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Bảng chữ cái và cách hỏi đánh vần",
+      "prompt": "How do you ___ your name?",
+      "hint": "Từ cần điền chỉ hành động đọc từng tên chữ.",
+      "explanation": "Spell nghĩa là đánh vần, sau do you dùng động từ nguyên dạng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: My name is Lan.",
+      "meaning": "A: Tên tôi là Lan.",
+      "acceptedAnswers": [
+        "spell"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-01-q04",
+      "lessonId": "en-found-01",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Bảng chữ cái và cách hỏi đánh vần",
+      "prompt": "Sắp xếp thành yêu cầu “Xin nhắc lại”.",
+      "hint": "Yêu cầu gồm một từ “lại” và một từ lịch sự.",
+      "explanation": "Again, please là yêu cầu ngắn lịch sự.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: My name is Lan.",
+      "meaning": "A: Tên tôi là Lan.",
+      "acceptedAnswers": [
+        "Again, please."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "please",
+        "Again"
+      ]
+    },
+    {
+      "id": "en-found-01-q05",
+      "lessonId": "en-found-01",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Bảng chữ cái và cách hỏi đánh vần",
+      "prompt": "Người A đánh vần tên nào?",
+      "hint": "Nghe từng chữ cái; chú ý có hay không chữ I.",
+      "explanation": "L, A, N ghép thành Lan, không có chữ I.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: My name is Lan.",
+      "meaning": "A: Tên tôi là Lan.",
+      "options": [
+        "Linh",
+        "Lan",
+        "Nam"
+      ],
+      "answer": 1,
+      "audio": "A: My name is Lan.\nB: How do you spell Lan?\nA: L, A, N.\nB: Again, please.\nA: L, A, N.",
+      "translation": "A: Tên tôi là Lan.\nB: Bạn đánh vần Lan thế nào?\nA: L, A, N.\nB: Xin nhắc lại.\nA: L, A, N."
+    },
+    {
+      "id": "en-found-01-q06",
+      "lessonId": "en-found-01",
+      "type": "reading",
+      "format": "typed",
+      "title": "Bảng chữ cái và cách hỏi đánh vần",
+      "prompt": "Trên thẻ tên, tên người đó là gì?",
+      "hint": "Tìm dòng bắt đầu bằng Name, không phải Spelling.",
+      "explanation": "Thẻ ghi Name: Linh; cách đánh vần là L–I–N–H.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: My name is Lan.",
+      "meaning": "A: Tên tôi là Lan.",
+      "acceptedAnswers": [
+        "Linh"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Name card\nName: Linh\nSpelling: L–I–N–H\nPlease say my name slowly."
+    },
+    {
+      "id": "en-found-01-q07",
+      "lessonId": "en-found-01",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Bảng chữ cái và cách hỏi đánh vần",
+      "prompt": "Phát biểu nào đúng?",
+      "hint": "Nhớ ví dụ chữ a trong tên A và từ cat.",
+      "explanation": "Một chữ có thể biểu thị âm khác nhau; tên chữ không tự cho biết toàn bộ cách đọc từ.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: My name is Lan.",
+      "meaning": "A: Tên tôi là Lan.",
+      "options": [
+        "Mỗi chữ tiếng Anh luôn có đúng một âm.",
+        "Tên A luôn là âm /æ/.",
+        "Tên chữ và âm của chữ trong từ có thể khác nhau."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-found-01-q08",
+      "lessonId": "en-found-01",
+      "type": "listen",
+      "format": "dictation",
+      "title": "Bảng chữ cái và cách hỏi đánh vần",
+      "prompt": "Nghe yêu cầu ngắn rồi gõ lại.",
+      "hint": "Đây là yêu cầu nhắc lại, có từ lịch sự ở cuối.",
+      "explanation": "Again, please là “Xin nhắc lại”. Dấu phẩy và dấu chấm không ảnh hưởng chấm bài.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: My name is Lan.",
+      "meaning": "A: Tên tôi là Lan.",
+      "acceptedAnswers": [
+        "Again, please."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "Again, please.",
+      "translation": "Xin nhắc lại."
+    },
+    {
+      "id": "en-found-02-q01",
+      "lessonId": "en-found-02",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Nghe và đọc /ɪ/ – /iː/",
+      "prompt": "Từ nào có âm /ɪ/?",
+      "hint": "So sánh /ɪ/ với ký hiệu có dấu dài ː.",
+      "explanation": "Ship /ʃɪp/ có /ɪ/; sheep và seat có /iː/.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Please sit here. This seat is free.",
+      "meaning": "A: Mời ngồi đây. Chỗ này còn trống.",
+      "options": [
+        "ship",
+        "sheep",
+        "seat"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-02-q02",
+      "lessonId": "en-found-02",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Nghe và đọc /ɪ/ – /iː/",
+      "prompt": "Gõ từ nghĩa là “con cừu”, có âm /iː/.",
+      "hint": "Đối chiếu hai từ ship và sheep theo nghĩa.",
+      "explanation": "Sheep /ʃiːp/; ship /ʃɪp/ là tàu.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Please sit here. This seat is free.",
+      "meaning": "A: Mời ngồi đây. Chỗ này còn trống.",
+      "acceptedAnswers": [
+        "sheep"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-02-q03",
+      "lessonId": "en-found-02",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Nghe và đọc /ɪ/ – /iː/",
+      "prompt": "Please ___ here. (ngồi)",
+      "hint": "Cần động từ chỉ tư thế ngồi.",
+      "explanation": "Sit là động từ ngồi; seat trong bài này là danh từ chỗ ngồi.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Please sit here. This seat is free.",
+      "meaning": "A: Mời ngồi đây. Chỗ này còn trống.",
+      "acceptedAnswers": [
+        "sit"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-02-q04",
+      "lessonId": "en-found-02",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Nghe và đọc /ɪ/ – /iː/",
+      "prompt": "Sắp xếp: Tôi sống ở Hà Nội.",
+      "hint": "Bắt đầu bằng chủ ngữ I; địa điểm đi sau in.",
+      "explanation": "I + live + in + địa điểm. Live ở đây đọc /lɪv/.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Please sit here. This seat is free.",
+      "meaning": "A: Mời ngồi đây. Chỗ này còn trống.",
+      "acceptedAnswers": [
+        "I live in Hanoi."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "Hanoi",
+        "live",
+        "I",
+        "in"
+      ]
+    },
+    {
+      "id": "en-found-02-q05",
+      "lessonId": "en-found-02",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Nghe và đọc /ɪ/ – /iː/",
+      "prompt": "Người B sống ở đâu?",
+      "hint": "Tìm lời người B nói sau Thank you.",
+      "explanation": "B nói I live in Hanoi, nghĩa là sống ở Hà Nội.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Please sit here. This seat is free.",
+      "meaning": "A: Mời ngồi đây. Chỗ này còn trống.",
+      "options": [
+        "Hue",
+        "Hanoi",
+        "London"
+      ],
+      "answer": 1,
+      "audio": "A: Please sit here. This seat is free.\nB: Thank you. I live in Hanoi.\nA: I live here too.",
+      "translation": "A: Mời ngồi đây. Chỗ này còn trống.\nB: Cảm ơn. Tôi sống ở Hà Nội.\nA: Tôi cũng sống ở đây."
+    },
+    {
+      "id": "en-found-02-q06",
+      "lessonId": "en-found-02",
+      "type": "reading",
+      "format": "typed",
+      "title": "Nghe và đọc /ɪ/ – /iː/",
+      "prompt": "Chép từ chỉ hành động “rời đi” trong đoạn đọc.",
+      "hint": "Tìm động từ đứng trước at six.",
+      "explanation": "Leave at six: rời đi lúc sáu giờ; live là sống.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Please sit here. This seat is free.",
+      "meaning": "A: Mời ngồi đây. Chỗ này còn trống.",
+      "acceptedAnswers": [
+        "leave"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "I live in Hanoi. I leave at six. My seat is near the door. I feel fine."
+    },
+    {
+      "id": "en-found-02-q07",
+      "lessonId": "en-found-02",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Nghe và đọc /ɪ/ – /iː/",
+      "prompt": "Live trong “I live here” đọc thế nào?",
+      "hint": "Xác định live đang nghĩa cư trú hay trực tiếp.",
+      "explanation": "Live là động từ sống nên đọc /lɪv/; nghĩa “trực tiếp” mới đọc /laɪv/.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Please sit here. This seat is free.",
+      "meaning": "A: Mời ngồi đây. Chỗ này còn trống.",
+      "options": [
+        "/lɪv/",
+        "/laɪv/",
+        "/liːv/"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-02-q08",
+      "lessonId": "en-found-02",
+      "type": "listen",
+      "format": "dictation",
+      "title": "Nghe và đọc /ɪ/ – /iː/",
+      "prompt": "Nghe và gõ câu ngắn.",
+      "hint": "Chú ý phụ âm cuối của động từ ngồi.",
+      "explanation": "Please sit here là “Mời ngồi đây”; không dùng seat thay sit trong câu này.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Please sit here. This seat is free.",
+      "meaning": "A: Mời ngồi đây. Chỗ này còn trống.",
+      "acceptedAnswers": [
+        "Please sit here."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "Please sit here.",
+      "translation": "Mời ngồi đây."
+    },
+    {
+      "id": "en-found-03-q01",
+      "lessonId": "en-found-03",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Đại từ và động từ be",
+      "prompt": "Chọn từ: She ___ a teacher.",
+      "hint": "Đối chiếu chủ ngữ she với bảng be.",
+      "explanation": "She là ngôi thứ ba số ít, dùng is.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you a teacher?",
+      "meaning": "A: Bạn là giáo viên à?",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-03-q02",
+      "lessonId": "en-found-03",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Đại từ và động từ be",
+      "prompt": "I ___ not a teacher.",
+      "hint": "Chủ ngữ là I, không phải he hoặc we.",
+      "explanation": "I đi với am; not đứng sau am.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you a teacher?",
+      "meaning": "A: Bạn là giáo viên à?",
+      "acceptedAnswers": [
+        "am"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-03-q03",
+      "lessonId": "en-found-03",
+      "type": "grammar",
+      "format": "typed",
+      "title": "Đại từ và động từ be",
+      "prompt": "Điền be: You ___ Vietnamese.",
+      "hint": "You vẫn dùng cùng dạng be khi chỉ một người.",
+      "explanation": "You luôn đi với are trong cả nghĩa số ít và số nhiều.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you a teacher?",
+      "meaning": "A: Bạn là giáo viên à?",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-03-q04",
+      "lessonId": "en-found-03",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Đại từ và động từ be",
+      "prompt": "Sắp xếp câu hỏi: Bạn là sinh viên à?",
+      "hint": "Câu hỏi be đặt động từ trước chủ ngữ.",
+      "explanation": "Đưa are trước you; danh từ đếm được số ít student cần a.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you a teacher?",
+      "meaning": "A: Bạn là giáo viên à?",
+      "acceptedAnswers": [
+        "Are you a student?"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "student",
+        "you",
+        "a",
+        "Are"
+      ]
+    },
+    {
+      "id": "en-found-03-q05",
+      "lessonId": "en-found-03",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Đại từ và động từ be",
+      "prompt": "Người B là ai?",
+      "hint": "Nghe câu phủ định rồi câu khẳng định của B.",
+      "explanation": "B phủ định teacher và nói I am a student.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Are you a teacher?",
+      "meaning": "A: Bạn là giáo viên à?",
+      "options": [
+        "Sinh viên",
+        "Giáo viên",
+        "Bác sĩ"
+      ],
+      "answer": 0,
+      "audio": "A: Are you a teacher?\nB: No, I am not. I am a student.\nA: Is Lan a student too?\nB: Yes, she is.",
+      "translation": "A: Bạn là giáo viên à?\nB: Không. Tôi là sinh viên.\nA: Lan cũng là sinh viên à?\nB: Đúng vậy."
+    },
+    {
+      "id": "en-found-03-q06",
+      "lessonId": "en-found-03",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đại từ và động từ be",
+      "prompt": "Trong đoạn đọc, ai là giáo viên?",
+      "hint": "Tìm danh từ đứng trước She để xác định người được nói đến.",
+      "explanation": "She thay cho Lan trong câu She is a teacher.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Are you a teacher?",
+      "meaning": "A: Bạn là giáo viên à?",
+      "acceptedAnswers": [
+        "Lan"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "My name is Nam. I am Vietnamese. I am a student. Lan is my friend. She is a teacher. We are not students at the same school."
+    },
+    {
+      "id": "en-found-03-q07",
+      "lessonId": "en-found-03",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Đại từ và động từ be",
+      "prompt": "Câu trả lời ngắn nào chuẩn trong bài?",
+      "hint": "Be ở cuối câu trả lời khẳng định ngắn không rút gọn.",
+      "explanation": "Yes, I am dùng be dạng đầy đủ cuối câu; không dùng Yes, I’m đứng riêng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you a teacher?",
+      "meaning": "A: Bạn là giáo viên à?",
+      "options": [
+        "Yes, I’m.",
+        "Yes, I are.",
+        "Yes, I am."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-found-03-q08",
+      "lessonId": "en-found-03",
+      "type": "listen",
+      "format": "dictation",
+      "title": "Đại từ và động từ be",
+      "prompt": "Nghe rồi viết lại; chấp nhận dạng rút gọn.",
+      "hint": "Nhớ cần mạo từ trước danh từ nghề/vai trò số ít.",
+      "explanation": "I am và I’m cùng nghĩa trong câu đầy đủ này.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Are you a teacher?",
+      "meaning": "A: Bạn là giáo viên à?",
+      "acceptedAnswers": [
+        "I am a student.",
+        "I'm a student."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "I am a student.",
+      "translation": "Tôi là học sinh/sinh viên."
+    },
+    {
+      "id": "en-found-04-q01",
+      "lessonId": "en-found-04",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Số 0–10 và số điện thoại",
+      "prompt": "Viết số 8 bằng một từ tiếng Anh.",
+      "hint": "Tìm cách viết số tám trong bảng số.",
+      "explanation": "Eight viết e-i-g-h-t, đọc /eɪt/.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: What are the three digits?",
+      "meaning": "A: Ba chữ số là gì?",
+      "acceptedAnswers": [
+        "eight"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-04-q02",
+      "lessonId": "en-found-04",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Số 0–10 và số điện thoại",
+      "prompt": "Two ___ (book).",
+      "hint": "Số lượng lớn hơn một cần dạng số nhiều ở ví dụ này.",
+      "explanation": "Số lượng two cần danh từ số nhiều books.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What are the three digits?",
+      "meaning": "A: Ba chữ số là gì?",
+      "acceptedAnswers": [
+        "books"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-04-q03",
+      "lessonId": "en-found-04",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Số 0–10 và số điện thoại",
+      "prompt": "Cách đọc từng chữ số 10 trong một mã là gì?",
+      "hint": "Đề nói mã gồm các chữ số, không nói số lượng mười.",
+      "explanation": "Trong mã, đọc one zero. Ten là cách đọc số lượng mười.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: What are the three digits?",
+      "meaning": "A: Ba chữ số là gì?",
+      "options": [
+        "ten books",
+        "one zero",
+        "one ten"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-04-q04",
+      "lessonId": "en-found-04",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Số 0–10 và số điện thoại",
+      "prompt": "Sắp xếp câu hỏi số lượng sách.",
+      "hint": "How many đi trước danh từ đếm được số nhiều.",
+      "explanation": "How many + danh từ đếm được số nhiều.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What are the three digits?",
+      "meaning": "A: Ba chữ số là gì?",
+      "acceptedAnswers": [
+        "How many books?"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "books",
+        "many",
+        "How"
+      ]
+    },
+    {
+      "id": "en-found-04-q05",
+      "lessonId": "en-found-04",
+      "type": "listen",
+      "format": "typed",
+      "title": "Số 0–10 và số điện thoại",
+      "prompt": "Gõ đúng 3 chữ số nghe được, không có dấu cách.",
+      "hint": "Giữ cả chữ số đầu, dù đó là số không.",
+      "explanation": "Zero, nine, two tương ứng 0, 9, 2. Giữ số 0 ở đầu.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: What are the three digits?",
+      "meaning": "A: Ba chữ số là gì?",
+      "acceptedAnswers": [
+        "092"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: What are the three digits?\nB: Zero, nine, two.\nA: Zero, nine, two?\nB: Yes.",
+      "translation": "A: Ba chữ số là gì?\nB: Không, chín, hai.\nA: Không, chín, hai phải không?\nB: Đúng."
+    },
+    {
+      "id": "en-found-04-q06",
+      "lessonId": "en-found-04",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Số 0–10 và số điện thoại",
+      "prompt": "Nhóm có bao nhiêu quyển sách?",
+      "hint": "Đọc dòng Books; không lấy dòng Pens.",
+      "explanation": "Books: six nghĩa là có sáu quyển sách; three là số sinh viên và số bút.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: What are the three digits?",
+      "meaning": "A: Ba chữ số là gì?",
+      "options": [
+        "Three",
+        "Nine",
+        "Six"
+      ],
+      "answer": 2,
+      "passage": "Study group\nThree students: Lan, Nam and An.\nBooks: six. Pens: three.\nPractice code: 092."
+    },
+    {
+      "id": "en-found-04-q07",
+      "lessonId": "en-found-04",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Số 0–10 và số điện thoại",
+      "prompt": "Phụ âm đầu của three là âm nào?",
+      "hint": "Quan sát vị trí đầu lưỡi khi phát âm three.",
+      "explanation": "Three /θriː/ bắt đầu bằng /θ/, không phải /t/ hay /s/.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: What are the three digits?",
+      "meaning": "A: Ba chữ số là gì?",
+      "options": [
+        "/θ/",
+        "/t/",
+        "/s/"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-04-q08",
+      "lessonId": "en-found-04",
+      "type": "listen",
+      "format": "dictation",
+      "title": "Số 0–10 và số điện thoại",
+      "prompt": "Nghe một số đếm rồi gõ từ.",
+      "hint": "Đây là một từ số đếm, không phải chuỗi chữ số.",
+      "explanation": "Seven là số bảy, không phải six hay ten.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: What are the three digits?",
+      "meaning": "A: Ba chữ số là gì?",
+      "acceptedAnswers": [
+        "seven"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "Seven.",
+      "translation": "Bảy."
+    },
+    {
+      "id": "en-found-05-q01",
+      "lessonId": "en-found-05",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Chào hỏi và giới thiệu bản thân",
+      "prompt": "I am ___ Vietnam.",
+      "hint": "Cần giới từ nối be với tên quốc gia.",
+      "explanation": "From đi với tên nước Vietnam; I am Vietnamese diễn tả quốc tịch theo cách khác.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Hello. My name is Lan.",
+      "meaning": "A: Xin chào. Tên tôi là Lan.",
+      "acceptedAnswers": [
+        "from"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-05-q02",
+      "lessonId": "en-found-05",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Chào hỏi và giới thiệu bản thân",
+      "prompt": "Bạn gặp bạn học vào đầu buổi tối. Lời chào nào phù hợp nhất?",
+      "hint": "Phân biệt chào khi gặp với lời nói trước lúc ngủ.",
+      "explanation": "Good evening chào khi gặp buổi tối; good night thường khi chia tay hoặc đi ngủ.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Hello. My name is Lan.",
+      "meaning": "A: Xin chào. Tên tôi là Lan.",
+      "options": [
+        "Good night.",
+        "Good evening.",
+        "Goodbye."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-05-q03",
+      "lessonId": "en-found-05",
+      "type": "reading",
+      "format": "typed",
+      "title": "Chào hỏi và giới thiệu bản thân",
+      "prompt": "Họ (last name) của người trong đoạn là gì?",
+      "hint": "Tên Việt trong đoạn theo thứ tự họ–đệm–tên.",
+      "explanation": "Nguyen là họ; Lan là first name dù đứng cuối họ tên theo thứ tự Việt Nam.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Hello. My name is Lan.",
+      "meaning": "A: Xin chào. Tên tôi là Lan.",
+      "acceptedAnswers": [
+        "Nguyen"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Hello! My full name is Nguyen Thi Lan. My first name is Lan. My last name is Nguyen. I am from Vietnam. I am a student. My practice code is 092."
+    },
+    {
+      "id": "en-found-05-q04",
+      "lessonId": "en-found-05",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Chào hỏi và giới thiệu bản thân",
+      "prompt": "Sắp xếp: Bạn đến từ đâu?",
+      "hint": "Câu hỏi có be nên đưa are trước chủ ngữ.",
+      "explanation": "Đưa are lên trước you trong câu hỏi có be.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Hello. My name is Lan.",
+      "meaning": "A: Xin chào. Tên tôi là Lan.",
+      "acceptedAnswers": [
+        "Where are you from?"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "from",
+        "you",
+        "Where",
+        "are"
+      ]
+    },
+    {
+      "id": "en-found-05-q05",
+      "lessonId": "en-found-05",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Chào hỏi và giới thiệu bản thân",
+      "prompt": "Ben đến từ đâu?",
+      "hint": "Nghe câu cuối của người B.",
+      "explanation": "Ben nói I am from England.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Hello. My name is Lan.",
+      "meaning": "A: Xin chào. Tên tôi là Lan.",
+      "options": [
+        "Vietnam",
+        "China",
+        "England"
+      ],
+      "answer": 2,
+      "audio": "A: Hello. My name is Lan.\nB: Hi, Lan. I am Ben. Nice to meet you.\nA: Nice to meet you too. Where are you from?\nB: I am from England.",
+      "translation": "A: Xin chào. Tên tôi là Lan.\nB: Chào Lan. Tôi là Ben. Rất vui được gặp bạn.\nA: Tôi cũng rất vui được gặp bạn. Bạn đến từ đâu?\nB: Tôi đến từ Anh."
+    },
+    {
+      "id": "en-found-05-q06",
+      "lessonId": "en-found-05",
+      "type": "grammar",
+      "format": "typed",
+      "title": "Chào hỏi và giới thiệu bản thân",
+      "prompt": "Điền be: ___ you Vietnamese?",
+      "hint": "You đi với một dạng be dùng cho cả số ít/số nhiều.",
+      "explanation": "Chủ ngữ you dùng are; câu hỏi đưa are lên trước chủ ngữ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Hello. My name is Lan.",
+      "meaning": "A: Xin chào. Tên tôi là Lan.",
+      "acceptedAnswers": [
+        "Are"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-05-q07",
+      "lessonId": "en-found-05",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Chào hỏi và giới thiệu bản thân",
+      "prompt": "Khi không nghe rõ, cách nói nào phù hợp?",
+      "hint": "Tìm lời đề nghị người kia nhắc lại câu vừa nói.",
+      "explanation": "Could you say that again, please? yêu cầu nhắc lại lịch sự.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Hello. My name is Lan.",
+      "meaning": "A: Xin chào. Tên tôi là Lan.",
+      "options": [
+        "Could you say that again, please?",
+        "Goodbye, please.",
+        "I am from again."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-05-q08",
+      "lessonId": "en-found-05",
+      "type": "listen",
+      "format": "dictation",
+      "title": "Chào hỏi và giới thiệu bản thân",
+      "prompt": "Nghe và gõ lời chào lịch sự.",
+      "hint": "Đây là lời chào khi mới gặp người khác.",
+      "explanation": "Nice to meet you là lời nói khi mới gặp; khác Nice to see you thường khi gặp lại.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Hello. My name is Lan.",
+      "meaning": "A: Xin chào. Tên tôi là Lan.",
+      "acceptedAnswers": [
+        "Nice to meet you."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "Nice to meet you.",
+      "translation": "Rất vui được gặp bạn."
+    },
+    {
+      "id": "en-found-05-q09",
+      "lessonId": "en-found-05",
+      "type": "reading",
+      "format": "typed",
+      "title": "Chào hỏi và giới thiệu bản thân",
+      "prompt": "Mã luyện tập trong đoạn là gì?",
+      "hint": "Tìm dòng cuối, giữ nguyên số không đầu chuỗi.",
+      "explanation": "Đọc Practice code: 092 và giữ số không đầu chuỗi.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Hello. My name is Lan.",
+      "meaning": "A: Xin chào. Tên tôi là Lan.",
+      "acceptedAnswers": [
+        "092"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Hello! My full name is Nguyen Thi Lan. My first name is Lan. My last name is Nguyen. I am from Vietnam. I am a student. My practice code is 092."
+    },
+    {
+      "id": "zh-found-01-q01",
+      "lessonId": "zh-found-01",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Âm tiết Pinyin và năm cách đọc ma",
+      "prompt": "Chọn cách viết của âm ma mang thanh 2 (giọng đi lên).",
+      "hint": "Nhớ thanh đi lên khác thanh cao bằng và hạ nhanh.",
+      "explanation": "má có dấu sắc (´), là thanh 2: giọng đi lên. mā có gạch ngang (¯), là thanh 1: giọng cao và đều. mǎ có dấu hình chữ v (ˇ), là thanh 3; mà có dấu huyền (`), là thanh 4. Đây là ký hiệu thanh điệu trong Pinyin tiếng Trung.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "options": [
+        "mā",
+        "má",
+        "mà"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-01-q02",
+      "lessonId": "zh-found-01",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Âm tiết Pinyin và năm cách đọc ma",
+      "prompt": "Gõ Pinyin có dấu thanh của chữ 马 (ngựa).",
+      "hint": "Chữ chỉ con ngựa dùng thanh thấp có phần lên khi đọc riêng.",
+      "explanation": "马 (ngựa) viết Pinyin là mǎ, có thanh 3, dấu hình chữ v (ˇ). Không phải mā (thanh 1, gạch ngang) hay má (thanh 2, dấu sắc).",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "acceptedAnswers": [
+        "mǎ"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-01-q03",
+      "lessonId": "zh-found-01",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Âm tiết Pinyin và năm cách đọc ma",
+      "prompt": "Điền chữ Hán cuối câu hỏi: 你好___？",
+      "hint": "Cần trợ từ nghi vấn, không phải chữ chỉ mắng.",
+      "explanation": "吗 là trợ từ hỏi, thường đọc thanh nhẹ ma.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "acceptedAnswers": [
+        "吗"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-01-q04",
+      "lessonId": "zh-found-01",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Âm tiết Pinyin và năm cách đọc ma",
+      "prompt": "Thanh nhẹ được mô tả đúng như thế nào?",
+      "hint": "Thanh nhẹ phụ thuộc âm tiết trước, không có cao độ cố định riêng.",
+      "explanation": "Thanh nhẹ ngắn và có cao độ phụ thuộc âm tiết trước, không phải một thanh ngang cố định.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "options": [
+        "Luôn cao và bằng.",
+        "Luôn là thanh 3 đầy đủ.",
+        "Ngắn; cao độ phụ thuộc ngữ cảnh."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-01-q05",
+      "lessonId": "zh-found-01",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Âm tiết Pinyin và năm cách đọc ma",
+      "prompt": "Người B trả lời mình thế nào?",
+      "hint": "Chú ý cụm sau 我 trong câu cuối.",
+      "explanation": "我很好 nghĩa là tôi rất khỏe/tốt.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "options": [
+        "Rất khỏe",
+        "Tên là Mã",
+        "Đang mắng ai đó"
+      ],
+      "answer": 0,
+      "audio": "A: 你好！\nB: 你好！\nA: 你好吗？\nB: 我很好。",
+      "translation": "A: Xin chào!\nB: Xin chào!\nA: Bạn khỏe không?\nB: Tôi rất khỏe.",
+      "audioPinyin": "A: Nǐ hǎo!\nB: Nǐ hǎo!\nA: Nǐ hǎo ma?\nB: Wǒ hěn hǎo."
+    },
+    {
+      "id": "zh-found-01-q06",
+      "lessonId": "zh-found-01",
+      "type": "reading",
+      "format": "typed",
+      "title": "Âm tiết Pinyin và năm cách đọc ma",
+      "prompt": "Theo đoạn đọc, Pinyin của trợ từ 吗 viết ra sao?",
+      "hint": "Nhớ trợ từ thanh nhẹ được ghi ra sao trong Pinyin.",
+      "explanation": "吗 đọc thanh nhẹ nên ma không có dấu thanh.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "acceptedAnswers": [
+        "ma"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "妈：mā。马：mǎ。吗：ma。\n“妈妈”的第二个音节是轻声。"
+    },
+    {
+      "id": "zh-found-01-q07",
+      "lessonId": "zh-found-01",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Âm tiết Pinyin và năm cách đọc ma",
+      "prompt": "Trong âm mā, phần vần (vận mẫu) là chữ nào?",
+      "hint": "Trong một âm tiết, tách phụ âm đầu khỏi nguyên âm.",
+      "explanation": "a là phần vần (vận mẫu); m là phụ âm đầu. Gạch ngang trên a là dấu thanh 1, không phải phần vần hay phụ âm.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "options": [
+        "m",
+        "a",
+        "Dấu thanh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-01-q08",
+      "lessonId": "zh-found-01",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Âm tiết Pinyin và năm cách đọc ma",
+      "prompt": "Nhập Pinyin của 妈妈, viết liền.",
+      "hint": "Âm tiết sau trong cách gọi mẹ thường không mang dấu thanh.",
+      "explanation": "Âm tiết thứ hai là thanh nhẹ: māma, không viết cả hai thanh 1 trong quy ước bài này.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "acceptedAnswers": [
+        "māma"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-02-q01",
+      "lessonId": "zh-found-02",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Bật hơi: b/p, d/t, g/k",
+      "prompt": "Trong Pinyin, phụ âm nào bật hơi?",
+      "hint": "So sánh luồng hơi trong bā và pā.",
+      "explanation": "p bật hơi, b không bật hơi; không phân biệt đơn thuần như b/p tiếng Việt.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 他是谁？",
+      "meaning": "A: Anh ấy là ai?",
+      "options": [
+        "p",
+        "b",
+        "Cả hai đều luôn hữu thanh"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-02-q02",
+      "lessonId": "zh-found-02",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Bật hơi: b/p, d/t, g/k",
+      "prompt": "Nhập Pinyin từ 爸爸, viết liền.",
+      "hint": "Âm tiết thứ nhất và thứ hai không cùng cách nhấn.",
+      "explanation": "爸爸 thường đọc bàba: âm thứ nhất thanh 4, âm thứ hai nhẹ.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 他是谁？",
+      "meaning": "A: Anh ấy là ai?",
+      "acceptedAnswers": [
+        "bàba"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-02-q03",
+      "lessonId": "zh-found-02",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Bật hơi: b/p, d/t, g/k",
+      "prompt": "Sắp xếp “Tôi không sợ”.",
+      "hint": "Phủ định đứng trước động từ/tính chất được phủ định.",
+      "explanation": "不 đứng trước 怕: 我不怕。 Hệ thống chấp nhận viết liền hoặc có cách giữa các từ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 他是谁？",
+      "meaning": "A: Anh ấy là ai?",
+      "acceptedAnswers": [
+        "我不怕",
+        "我 不 怕"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "怕",
+        "我",
+        "不"
+      ]
+    },
+    {
+      "id": "zh-found-02-q04",
+      "lessonId": "zh-found-02",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Bật hơi: b/p, d/t, g/k",
+      "prompt": "Cặp phụ âm nào đều thuộc nhóm không bật hơi?",
+      "hint": "Nhớ nhóm chữ thứ hai p/t/k mới là bật hơi.",
+      "explanation": "b và g không bật hơi; p,t,k là nhóm bật hơi.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 他是谁？",
+      "meaning": "A: Anh ấy là ai?",
+      "options": [
+        "p và t",
+        "b và g",
+        "d và k"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-02-q05",
+      "lessonId": "zh-found-02",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Bật hơi: b/p, d/t, g/k",
+      "prompt": "Người được giới thiệu đầu tiên là ai?",
+      "hint": "B nói 他是我...; chú ý từ chỉ người thân.",
+      "explanation": "B nói 他是我哥哥: anh ấy là anh trai tôi.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 他是谁？",
+      "meaning": "A: Anh ấy là ai?",
+      "options": [
+        "Bố của B",
+        "Khách",
+        "Anh trai của B"
+      ],
+      "answer": 2,
+      "audio": "A: 他是谁？\nB: 他是我哥哥。\nA: 你爸爸在家吗？\nB: 在家。",
+      "translation": "A: Anh ấy là ai?\nB: Anh ấy là anh trai tôi.\nA: Bố bạn ở nhà không?\nB: Có, ở nhà.",
+      "audioPinyin": "A: Tā shì shéi?\nB: Tā shì wǒ gēge.\nA: Nǐ bàba zài jiā ma?\nB: Zài jiā."
+    },
+    {
+      "id": "zh-found-02-q06",
+      "lessonId": "zh-found-02",
+      "type": "reading",
+      "format": "typed",
+      "title": "Bật hơi: b/p, d/t, g/k",
+      "prompt": "Chép từ hai chữ nghĩa là “anh trai” trong đoạn.",
+      "hint": "Tìm từ lặp hai chữ chỉ người anh.",
+      "explanation": "哥哥 là anh trai; 爸爸 là bố.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 他是谁？",
+      "meaning": "A: Anh ấy là ai?",
+      "acceptedAnswers": [
+        "哥哥"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "爸爸在家。妈妈也在家。他是我哥哥。哥哥不怕狗。"
+    },
+    {
+      "id": "zh-found-02-q07",
+      "lessonId": "zh-found-02",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Bật hơi: b/p, d/t, g/k",
+      "prompt": "Viết Pinyin thanh gốc của 八.",
+      "hint": "Đây là số tám; giữ thanh cao bằng.",
+      "explanation": "八 là bā; b không bật hơi và ā là thanh 1.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 他是谁？",
+      "meaning": "A: Anh ấy là ai?",
+      "acceptedAnswers": [
+        "bā"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-02-q08",
+      "lessonId": "zh-found-02",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Bật hơi: b/p, d/t, g/k",
+      "prompt": "Khi luyện bā/pā để so sánh bật hơi, điều gì được giữ giống nhau?",
+      "hint": "Muốn so sánh chỉ phụ âm đầu, đừng thay các phần còn lại.",
+      "explanation": "Giữ a và thanh 1 giống nhau để tập trung vào phụ âm đầu.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 他是谁？",
+      "meaning": "A: Anh ấy là ai?",
+      "options": [
+        "Vận mẫu và thanh điệu",
+        "Mức bật hơi",
+        "Cả hai đều phải hữu thanh"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-03-q01",
+      "lessonId": "zh-found-03",
+      "type": "vocab",
+      "format": "typed",
+      "title": "z/c/s, zh/ch/sh, j/q/x và ü",
+      "prompt": "Gõ Pinyin có dấu của 女.",
+      "hint": "Sau n, ü vẫn phải giữ hai chấm.",
+      "explanation": "女 là nǚ; sau n phải giữ hai chấm ü.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 这是什么？",
+      "meaning": "A: Đây là gì?",
+      "acceptedAnswers": [
+        "nǚ"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-03-q02",
+      "lessonId": "zh-found-03",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "z/c/s, zh/ch/sh, j/q/x và ü",
+      "prompt": "Âm nào bật hơi trong nhóm j/q?",
+      "hint": "Âm thứ hai trong cặp này tạo luồng hơi mạnh hơn.",
+      "explanation": "q bật hơi; j không bật hơi.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 这是什么？",
+      "meaning": "A: Đây là gì?",
+      "options": [
+        "j",
+        "q",
+        "Không âm nào"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-03-q03",
+      "lessonId": "zh-found-03",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "z/c/s, zh/ch/sh, j/q/x và ü",
+      "prompt": "Pinyin jù viết u vì sao?",
+      "hint": "Nhớ quy tắc chính tả u sau j/q/x.",
+      "explanation": "Sau j/q/x, hai chấm của ü bị lược theo quy tắc, âm không vì thế trở thành u.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 这是什么？",
+      "meaning": "A: Đây là gì?",
+      "options": [
+        "Vì luôn đọc như u tiếng Việt.",
+        "Vì j không đi với nguyên âm.",
+        "Vì quy tắc lược hai chấm của ü."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-03-q04",
+      "lessonId": "zh-found-03",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "z/c/s, zh/ch/sh, j/q/x và ü",
+      "prompt": "Sắp xếp “Đây là sách”.",
+      "hint": "Dùng 这 trước 是 rồi đến danh từ.",
+      "explanation": "这是 + danh từ: 这是书。",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这是什么？",
+      "meaning": "A: Đây là gì?",
+      "acceptedAnswers": [
+        "这是书",
+        "这 是 书"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "书",
+        "这",
+        "是"
+      ]
+    },
+    {
+      "id": "zh-found-03-q05",
+      "lessonId": "zh-found-03",
+      "type": "listen",
+      "format": "mcq",
+      "title": "z/c/s, zh/ch/sh, j/q/x và ü",
+      "prompt": "Quyển sách là của ai?",
+      "hint": "B dùng đại từ 我 khi trả lời người A.",
+      "explanation": "B nói 是我的书: là sách của tôi, tức sách của B.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 这是什么？",
+      "meaning": "A: Đây là gì?",
+      "options": [
+        "Người B",
+        "Người A",
+        "Không ai biết"
+      ],
+      "answer": 0,
+      "audio": "A: 这是什么？\nB: 这是书。\nA: 是你的书吗？\nB: 是我的书。",
+      "translation": "A: Đây là gì?\nB: Đây là sách.\nA: Là sách của bạn à?\nB: Là sách của tôi.",
+      "audioPinyin": "A: Zhè shì shénme?\nB: Zhè shì shū.\nA: Shì nǐ de shū ma?\nB: Shì wǒ de shū."
+    },
+    {
+      "id": "zh-found-03-q06",
+      "lessonId": "zh-found-03",
+      "type": "reading",
+      "format": "typed",
+      "title": "z/c/s, zh/ch/sh, j/q/x và ü",
+      "prompt": "Chép từ Pinyin chỉ “phía tây” được học trong bài.",
+      "hint": "Tìm từ có chữ 西 trong câu cuối.",
+      "explanation": "学校在西边 chứa 西 xī, nghĩa là phía tây.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 这是什么？",
+      "meaning": "A: Đây là gì?",
+      "acceptedAnswers": [
+        "xī"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "这是我的书。书是绿色的。车在这儿。学校在西边。"
+    },
+    {
+      "id": "zh-found-03-q07",
+      "lessonId": "zh-found-03",
+      "type": "vocab",
+      "format": "cloze",
+      "title": "z/c/s, zh/ch/sh, j/q/x và ü",
+      "prompt": "Điền Pinyin có dấu: 绿 = ___.",
+      "hint": "Sau l, ü giữ hai chấm và thêm dấu thanh của từ.",
+      "explanation": "绿 đọc lǜ; giữ ü sau l và thêm thanh 4.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 这是什么？",
+      "meaning": "A: Đây là gì?",
+      "acceptedAnswers": [
+        "lǜ"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-03-q08",
+      "lessonId": "zh-found-03",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "z/c/s, zh/ch/sh, j/q/x và ü",
+      "prompt": "Khẳng định nào đúng?",
+      "hint": "So sánh hai nhóm vị trí lưỡi ở phần i đặc biệt.",
+      "explanation": "i trong shī và jī không có cùng chất lượng nguyên âm, dù viết cùng chữ i.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 这是什么？",
+      "meaning": "A: Đây là gì?",
+      "options": [
+        "Mọi chữ i trong Pinyin đều phát âm giống hệt.",
+        "i trong shī và jī không đọc giống hệt nhau.",
+        "sh và x luôn là cùng một âm."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-04-q01",
+      "lessonId": "zh-found-04",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Biến điệu: thanh 3, 一 và 不",
+      "prompt": "Viết cách đọc bề mặt của 不 trong 不要 (một âm tiết).",
+      "hint": "Xác định thanh của 要 trước khi áp quy tắc 不.",
+      "explanation": "要 yào là thanh 4 nên 不 trước nó thường đọc bú.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "acceptedAnswers": [
+        "bú"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-04-q02",
+      "lessonId": "zh-found-04",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Biến điệu: thanh 3, 一 và 不",
+      "prompt": "Viết cách đọc bề mặt của 一 trong 一天 (một âm tiết).",
+      "hint": "Xác định thanh của 天 rồi chọn cách đọc của 一.",
+      "explanation": "天 tiān thanh 1 nên 一 trước nó đọc yì.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "acceptedAnswers": [
+        "yì"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-04-q03",
+      "lessonId": "zh-found-04",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Biến điệu: thanh 3, 一 và 不",
+      "prompt": "Trong 不好, 不 thường đọc thế nào?",
+      "hint": "Quy tắc đổi 不 chỉ áp trước thanh 4 trong mẫu này.",
+      "explanation": "好 là thanh 3, không kích hoạt 不 → bú; 不 giữ bù.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "options": [
+        "bù",
+        "bú",
+        "bǔ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-04-q04",
+      "lessonId": "zh-found-04",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Biến điệu: thanh 3, 一 và 不",
+      "prompt": "Khi đọc số 1 đứng riêng, dùng cách nào?",
+      "hint": "Đề nói số đứng riêng, không phải 一 trong cụm từ.",
+      "explanation": "一 đứng riêng hoặc đọc từng chữ số giữ thanh gốc yī.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "options": [
+        "yì",
+        "yī",
+        "yí"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-04-q05",
+      "lessonId": "zh-found-04",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Biến điệu: thanh 3, 一 và 不",
+      "prompt": "Người A đề nghị điều gì?",
+      "hint": "Chú ý 我们一起学 trong lời A.",
+      "explanation": "我们一起学 nghĩa là chúng ta cùng học.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "options": [
+        "Đi mua sách",
+        "Mắng ai đó",
+        "Cùng học"
+      ],
+      "answer": 2,
+      "audio": "A: 你好！\nB: 你好！\nA: 我们一起学，好吗？\nB: 好。谢谢你。",
+      "translation": "A: Xin chào!\nB: Xin chào!\nA: Chúng ta cùng học nhé, được không?\nB: Được. Cảm ơn bạn.",
+      "audioPinyin": "A: Nǐ hǎo!\nB: Nǐ hǎo!\nA: Wǒmen yīqǐ xué, hǎo ma?\nB: Hǎo. Xièxie nǐ."
+    },
+    {
+      "id": "zh-found-04-q06",
+      "lessonId": "zh-found-04",
+      "type": "reading",
+      "format": "typed",
+      "title": "Biến điệu: thanh 3, 一 và 不",
+      "prompt": "Theo dòng “说话”, ghi cách đọc bề mặt của 你好, có dấu cách.",
+      "hint": "Dòng 说话 ghi cách đọc bề mặt, khác dòng từ điển.",
+      "explanation": "Trong nhóm hai thanh 3, thanh đầu thường đọc gần thanh 2: ní hǎo.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "acceptedAnswers": [
+        "ní hǎo"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "词典：一 yī，不 bù，你好 nǐ hǎo。\n说话：一天 yì tiān，不要 bú yào，你好 ní hǎo。"
+    },
+    {
+      "id": "zh-found-04-q07",
+      "lessonId": "zh-found-04",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Biến điệu: thanh 3, 一 và 不",
+      "prompt": "Nhận định nào đúng về 我很好?",
+      "hint": "Nhớ vai trò nhóm nghĩa trong chuỗi nhiều thanh 3.",
+      "explanation": "Cách chia nhóm ảnh hưởng chuỗi ba thanh 3; không dùng một luật đổi tất cả trừ âm cuối.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "options": [
+        "Cần xét cách chia nhóm khi mô tả biến điệu.",
+        "Mọi thanh 3 trừ âm cuối luôn thành thanh 2.",
+        "Chỉ cần đọc ba thanh 3 đầy đủ trong mọi tốc độ."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-04-q08",
+      "lessonId": "zh-found-04",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Biến điệu: thanh 3, 一 và 不",
+      "prompt": "Nhập thanh gốc của 一, một âm tiết.",
+      "hint": "Đề yêu cầu thanh từ điển, không phải âm trước thanh 4.",
+      "explanation": "Thanh từ điển là yī; yí/yì là cách đọc bề mặt trong các ngữ cảnh nhất định.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你好！",
+      "meaning": "A: Xin chào!",
+      "acceptedAnswers": [
+        "yī"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-05-q01",
+      "lessonId": "zh-found-05",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "我、你、他、她 và câu có 是",
+      "prompt": "Điền một chữ: 我___学生。",
+      "hint": "Chỗ trống nối đại từ với danh từ chỉ vai trò.",
+      "explanation": "是 nối 我 với danh từ 学生. Không chia 是 theo chủ ngữ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你是中国人吗？",
+      "meaning": "A: Bạn là người Trung Quốc à?",
+      "acceptedAnswers": [
+        "是"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-05-q02",
+      "lessonId": "zh-found-05",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "我、你、他、她 và câu có 是",
+      "prompt": "Sắp xếp “Bạn là giáo viên à?”.",
+      "hint": "Câu hỏi 吗 giữ thứ tự trần thuật, không đảo be như tiếng Anh.",
+      "explanation": "Giữ trật tự trần thuật rồi thêm 吗 cuối câu.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你是中国人吗？",
+      "meaning": "A: Bạn là người Trung Quốc à?",
+      "acceptedAnswers": [
+        "你是老师吗",
+        "你 是 老师 吗"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "吗",
+        "老师",
+        "你",
+        "是"
+      ]
+    },
+    {
+      "id": "zh-found-05-q03",
+      "lessonId": "zh-found-05",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "我、你、他、她 và câu có 是",
+      "prompt": "Hai đại từ nào cùng phát âm tā?",
+      "hint": "Hai chữ khác nhau để phân biệt người nam/người nữ.",
+      "explanation": "他 và 她 đều đọc tā nhưng phân biệt giới tính trong cách viết ở nghĩa đang học.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你是中国人吗？",
+      "meaning": "A: Bạn là người Trung Quốc à?",
+      "options": [
+        "我 và 你",
+        "他 và 她",
+        "我们 và 你们"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-05-q04",
+      "lessonId": "zh-found-05",
+      "type": "listen",
+      "format": "mcq",
+      "title": "我、你、他、她 và câu có 是",
+      "prompt": "Quốc tịch của người B là gì?",
+      "hint": "Nghe cả câu phủ định và câu giới thiệu sau đó.",
+      "explanation": "B phủ định 中国人 và nói 我是越南人.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你是中国人吗？",
+      "meaning": "A: Bạn là người Trung Quốc à?",
+      "options": [
+        "Người Việt Nam",
+        "Người Trung Quốc",
+        "Chưa được nói"
+      ],
+      "answer": 0,
+      "audio": "A: 你是中国人吗？\nB: 不是。我是越南人。\nA: 你是学生吗？\nB: 是。我是学生。",
+      "translation": "A: Bạn là người Trung Quốc à?\nB: Không. Tôi là người Việt Nam.\nA: Bạn là học sinh/sinh viên à?\nB: Đúng. Tôi là học sinh/sinh viên.",
+      "audioPinyin": "A: Nǐ shì Zhōngguó rén ma?\nB: Bù shì. Wǒ shì Yuènán rén.\nA: Nǐ shì xuésheng ma?\nB: Shì. Wǒ shì xuésheng."
+    },
+    {
+      "id": "zh-found-05-q05",
+      "lessonId": "zh-found-05",
+      "type": "reading",
+      "format": "typed",
+      "title": "我、你、他、她 và câu có 是",
+      "prompt": "Chép hai chữ chỉ nghề của người nam trong đoạn đọc.",
+      "hint": "Trong 李老师, tách họ Lý khỏi danh xưng nghề.",
+      "explanation": "他是李老师 cho biết người nam là thầy Lý, giáo viên.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你是中国人吗？",
+      "meaning": "A: Bạn là người Trung Quốc à?",
+      "acceptedAnswers": [
+        "老师"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "她是安。她是越南人。她是学生。他是李老师。他是中国人。我们一起学中文。"
+    },
+    {
+      "id": "zh-found-05-q06",
+      "lessonId": "zh-found-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "我、你、他、她 và câu có 是",
+      "prompt": "Câu nào tự nhiên để nói “Tôi rất khỏe”?",
+      "hint": "Với tính từ 好, xem mẫu dùng 很.",
+      "explanation": "我很好 dùng 很 + tính từ, không chèn 是 theo tiếng Việt.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你是中国人吗？",
+      "meaning": "A: Bạn là người Trung Quốc à?",
+      "options": [
+        "我是很好。",
+        "我是好很。",
+        "我很好。"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-05-q07",
+      "lessonId": "zh-found-05",
+      "type": "vocab",
+      "format": "typed",
+      "title": "我、你、他、她 và câu có 是",
+      "prompt": "Nhập Pinyin của 我们, viết liền.",
+      "hint": "Hậu tố 们 thường thanh nhẹ.",
+      "explanation": "我们 đọc wǒmen; 们 thường thanh nhẹ.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你是中国人吗？",
+      "meaning": "A: Bạn là người Trung Quốc à?",
+      "acceptedAnswers": [
+        "wǒmen"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-05-q08",
+      "lessonId": "zh-found-05",
+      "type": "listen",
+      "format": "dictation",
+      "title": "我、你、他、她 và câu có 是",
+      "prompt": "Nghe rồi gõ chữ Hán, không cần dấu câu.",
+      "hint": "Có đại từ, từ nối danh tính và danh từ sinh viên.",
+      "explanation": "我是学生 nghĩa là tôi là học sinh/sinh viên. Chấp nhận cách giữa các từ của bài sắp xếp.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你是中国人吗？",
+      "meaning": "A: Bạn là người Trung Quốc à?",
+      "acceptedAnswers": [
+        "我是学生",
+        "我 是 学生"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "我是学生。",
+      "translation": "Tôi là học sinh/sinh viên.",
+      "audioPinyin": "Wǒ shì xuésheng."
+    },
+    {
+      "id": "zh-found-05-q09",
+      "lessonId": "zh-found-05",
+      "type": "grammar",
+      "format": "typed",
+      "title": "我、你、他、她 và câu có 是",
+      "prompt": "Điền hai chữ: 我___老师。 (Tôi không phải giáo viên.)",
+      "hint": "Cần phủ định 是; 不 đứng trước từ bị phủ định.",
+      "explanation": "不是 = không phải, đặt trước danh từ 老师; trong lời nói 不 thường thành bú trước shì.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你是中国人吗？",
+      "meaning": "A: Bạn là người Trung Quốc à?",
+      "acceptedAnswers": [
+        "不是"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    }
+  ]
+}

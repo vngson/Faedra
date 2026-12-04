@@ -1,0 +1,5546 @@
+{
+  "schemaVersion": 2,
+  "id": "foundation-batch-02",
+  "version": "1.0.2",
+  "provenance": {
+    "author": "Lexora · AI biên soạn, tự đối chiếu; chưa được giáo viên kiểm định độc lập",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "british-council-core",
+      "mit-foundation-grammar"
+    ],
+    "createdAt": "2026-11-28",
+    "note": "Bài giảng và câu hỏi mới; tài liệu tham chiếu không được sao chép. Từ vựng/phiên âm biên soạn riêng, không trích xuất hàng loạt từ từ điển."
+  },
+  "objectives": [],
+  "lexemes": [
+    {
+      "id": "en-found-06-w01",
+      "language": "en",
+      "headword": "eleven",
+      "sense": "mười một",
+      "meaningVi": "mười một",
+      "pronunciation": "/ɪˈlevən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-06-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-eleven-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-06-w02",
+      "language": "en",
+      "headword": "twelve",
+      "sense": "mười hai",
+      "meaningVi": "mười hai",
+      "pronunciation": "/twelv/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-06-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-twelve-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-06-w03",
+      "language": "en",
+      "headword": "thirteen",
+      "sense": "mười ba",
+      "meaningVi": "mười ba",
+      "pronunciation": "/ˌθɜːˈtiːn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-06-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-thirteen-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-06-w04",
+      "language": "en",
+      "headword": "fifteen",
+      "sense": "mười lăm",
+      "meaningVi": "mười lăm",
+      "pronunciation": "/ˌfɪfˈtiːn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-06-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-fifteen-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-06-w05",
+      "language": "en",
+      "headword": "eighteen",
+      "sense": "mười tám",
+      "meaningVi": "mười tám",
+      "pronunciation": "/ˌeɪˈtiːn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-06-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-eighteen-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-06-w06",
+      "language": "en",
+      "headword": "twenty",
+      "sense": "hai mươi",
+      "meaningVi": "hai mươi",
+      "pronunciation": "/ˈtwenti/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-06-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-twenty-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-06-w07",
+      "language": "en",
+      "headword": "thirty",
+      "sense": "ba mươi",
+      "meaningVi": "ba mươi",
+      "pronunciation": "/ˈθɜːti/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-06-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-thirty-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-06-w08",
+      "language": "en",
+      "headword": "forty",
+      "sense": "bốn mươi",
+      "meaningVi": "bốn mươi",
+      "pronunciation": "/ˈfɔːti/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-06-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-forty-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-06-w09",
+      "language": "en",
+      "headword": "fifty",
+      "sense": "năm mươi",
+      "meaningVi": "năm mươi",
+      "pronunciation": "/ˈfɪfti/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-06-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-fifty-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-06-w10",
+      "language": "en",
+      "headword": "hundred",
+      "sense": "trăm",
+      "meaningVi": "trăm",
+      "pronunciation": "/ˈhʌndrəd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-06-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-hundred-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-06-w11",
+      "language": "en",
+      "headword": "old",
+      "sense": "già; có tuổi trong câu hỏi tuổi",
+      "meaningVi": "già; có tuổi trong câu hỏi tuổi",
+      "pronunciation": "/əʊld/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-06-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-old-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-06-w12",
+      "language": "en",
+      "headword": "pound",
+      "sense": "bảng Anh (đơn vị tiền)",
+      "meaningVi": "bảng Anh (đơn vị tiền)",
+      "pronunciation": "/paʊnd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-06-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-pound-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-07-w01",
+      "language": "en",
+      "headword": "apple",
+      "sense": "quả táo",
+      "meaningVi": "quả táo",
+      "pronunciation": "/ˈæpəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-07-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-apple-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-07-w02",
+      "language": "en",
+      "headword": "hour",
+      "sense": "giờ (khoảng thời gian)",
+      "meaningVi": "giờ (khoảng thời gian)",
+      "pronunciation": "/aʊə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-07-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-hour-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-07-w03",
+      "language": "en",
+      "headword": "university",
+      "sense": "trường đại học",
+      "meaningVi": "trường đại học",
+      "pronunciation": "/ˌjuːnɪˈvɜːsəti/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-07-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-university-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-07-w04",
+      "language": "en",
+      "headword": "book",
+      "sense": "quyển sách",
+      "meaningVi": "quyển sách",
+      "pronunciation": "/bʊk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-07-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-book-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-07-w05",
+      "language": "en",
+      "headword": "box",
+      "sense": "hộp",
+      "meaningVi": "hộp",
+      "pronunciation": "/bɒks/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-07-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-box-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-07-w06",
+      "language": "en",
+      "headword": "bus",
+      "sense": "xe buýt",
+      "meaningVi": "xe buýt",
+      "pronunciation": "/bʌs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-07-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-bus-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-07-w07",
+      "language": "en",
+      "headword": "family",
+      "sense": "gia đình",
+      "meaningVi": "gia đình",
+      "pronunciation": "/ˈfæməli/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-07-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-family-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-07-w08",
+      "language": "en",
+      "headword": "boy",
+      "sense": "bé trai",
+      "meaningVi": "bé trai",
+      "pronunciation": "/bɔɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-07-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-boy-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-07-w09",
+      "language": "en",
+      "headword": "child",
+      "sense": "đứa trẻ",
+      "meaningVi": "đứa trẻ",
+      "pronunciation": "/tʃaɪld/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-07-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-child-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-07-w10",
+      "language": "en",
+      "headword": "person",
+      "sense": "người (số ít)",
+      "meaningVi": "người (số ít)",
+      "pronunciation": "/ˈpɜːsən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-07-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-person-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-07-w11",
+      "language": "en",
+      "headword": "woman",
+      "sense": "phụ nữ (số ít)",
+      "meaningVi": "phụ nữ (số ít)",
+      "pronunciation": "/ˈwʊmən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-07-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-woman-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-07-w12",
+      "language": "en",
+      "headword": "pen",
+      "sense": "bút",
+      "meaningVi": "bút",
+      "pronunciation": "/pen/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-07-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-pen-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-08-w01",
+      "language": "en",
+      "headword": "mother",
+      "sense": "mẹ",
+      "meaningVi": "mẹ",
+      "pronunciation": "/ˈmʌðə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-08-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-mother-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-08-w02",
+      "language": "en",
+      "headword": "father",
+      "sense": "bố",
+      "meaningVi": "bố",
+      "pronunciation": "/ˈfɑːðə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-08-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-father-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-08-w03",
+      "language": "en",
+      "headword": "parent",
+      "sense": "bố hoặc mẹ",
+      "meaningVi": "bố hoặc mẹ",
+      "pronunciation": "/ˈpeərənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-08-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-parent-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-08-w04",
+      "language": "en",
+      "headword": "brother",
+      "sense": "anh/em trai",
+      "meaningVi": "anh/em trai",
+      "pronunciation": "/ˈbrʌðə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-08-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-brother-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-08-w05",
+      "language": "en",
+      "headword": "sister",
+      "sense": "chị/em gái",
+      "meaningVi": "chị/em gái",
+      "pronunciation": "/ˈsɪstə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-08-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-sister-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-08-w06",
+      "language": "en",
+      "headword": "daughter",
+      "sense": "con gái",
+      "meaningVi": "con gái",
+      "pronunciation": "/ˈdɔːtə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-08-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-daughter-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-08-w07",
+      "language": "en",
+      "headword": "son",
+      "sense": "con trai",
+      "meaningVi": "con trai",
+      "pronunciation": "/sʌn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-08-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-son-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-08-w08",
+      "language": "en",
+      "headword": "cousin",
+      "sense": "anh/chị/em họ",
+      "meaningVi": "anh/chị/em họ",
+      "pronunciation": "/ˈkʌzən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-08-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-cousin-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-08-w09",
+      "language": "en",
+      "headword": "husband",
+      "sense": "chồng",
+      "meaningVi": "chồng",
+      "pronunciation": "/ˈhʌzbənd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-08-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-husband-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-08-w10",
+      "language": "en",
+      "headword": "wife",
+      "sense": "vợ",
+      "meaningVi": "vợ",
+      "pronunciation": "/waɪf/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-08-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-wife-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-08-w11",
+      "language": "en",
+      "headword": "older",
+      "sense": "lớn tuổi hơn",
+      "meaningVi": "lớn tuổi hơn",
+      "pronunciation": "/ˈəʊldə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-08-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-older-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-08-w12",
+      "language": "en",
+      "headword": "younger",
+      "sense": "nhỏ tuổi hơn",
+      "meaningVi": "nhỏ tuổi hơn",
+      "pronunciation": "/ˈjʌŋɡə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-08-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-younger-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-09-w01",
+      "language": "en",
+      "headword": "bag",
+      "sense": "túi",
+      "meaningVi": "túi",
+      "pronunciation": "/bæɡ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-09-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-bag-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-09-w02",
+      "language": "en",
+      "headword": "key",
+      "sense": "chìa khóa",
+      "meaningVi": "chìa khóa",
+      "pronunciation": "/kiː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-09-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-key-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-09-w03",
+      "language": "en",
+      "headword": "phone",
+      "sense": "điện thoại",
+      "meaningVi": "điện thoại",
+      "pronunciation": "/fəʊn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-09-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-phone-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-09-w04",
+      "language": "en",
+      "headword": "desk",
+      "sense": "bàn làm việc/học",
+      "meaningVi": "bàn làm việc/học",
+      "pronunciation": "/desk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-09-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-desk-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-09-w05",
+      "language": "en",
+      "headword": "chair",
+      "sense": "ghế",
+      "meaningVi": "ghế",
+      "pronunciation": "/tʃeə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-09-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-chair-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-09-w06",
+      "language": "en",
+      "headword": "window",
+      "sense": "cửa sổ",
+      "meaningVi": "cửa sổ",
+      "pronunciation": "/ˈwɪndəʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-09-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-window-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-09-w07",
+      "language": "en",
+      "headword": "door",
+      "sense": "cửa ra vào",
+      "meaningVi": "cửa ra vào",
+      "pronunciation": "/dɔː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-09-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-door-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-09-w08",
+      "language": "en",
+      "headword": "glasses",
+      "sense": "kính đeo",
+      "meaningVi": "kính đeo",
+      "pronunciation": "/ˈɡlɑːsɪz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-09-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-glasses-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-09-w09",
+      "language": "en",
+      "headword": "new",
+      "sense": "mới",
+      "meaningVi": "mới",
+      "pronunciation": "/njuː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-09-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-new-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-09-w10",
+      "language": "en",
+      "headword": "blue",
+      "sense": "xanh dương",
+      "meaningVi": "xanh dương",
+      "pronunciation": "/bluː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-09-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-blue-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-09-w11",
+      "language": "en",
+      "headword": "near",
+      "sense": "gần",
+      "meaningVi": "gần",
+      "pronunciation": "/nɪə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-09-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-near-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-09-w12",
+      "language": "en",
+      "headword": "far",
+      "sense": "xa",
+      "meaningVi": "xa",
+      "pronunciation": "/fɑː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-09-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-far-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-10-w01",
+      "language": "en",
+      "headword": "room",
+      "sense": "phòng",
+      "meaningVi": "phòng",
+      "pronunciation": "/ruːm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-10-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-room-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-10-w02",
+      "language": "en",
+      "headword": "lamp",
+      "sense": "đèn",
+      "meaningVi": "đèn",
+      "pronunciation": "/læmp/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-10-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-lamp-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-10-w03",
+      "language": "en",
+      "headword": "sofa",
+      "sense": "ghế sô pha",
+      "meaningVi": "ghế sô pha",
+      "pronunciation": "/ˈsəʊfə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-10-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-sofa-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-10-w04",
+      "language": "en",
+      "headword": "shelf",
+      "sense": "kệ",
+      "meaningVi": "kệ",
+      "pronunciation": "/ʃelf/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-10-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-shelf-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-10-w05",
+      "language": "en",
+      "headword": "wall",
+      "sense": "tường",
+      "meaningVi": "tường",
+      "pronunciation": "/wɔːl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-10-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-wall-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-10-w06",
+      "language": "en",
+      "headword": "floor",
+      "sense": "sàn",
+      "meaningVi": "sàn",
+      "pronunciation": "/flɔː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-10-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-floor-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-10-w07",
+      "language": "en",
+      "headword": "under",
+      "sense": "bên dưới",
+      "meaningVi": "bên dưới",
+      "pronunciation": "/ˈʌndə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-10-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-under-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-10-w08",
+      "language": "en",
+      "headword": "behind",
+      "sense": "phía sau",
+      "meaningVi": "phía sau",
+      "pronunciation": "/bɪˈhaɪnd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-10-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-behind-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-10-w09",
+      "language": "en",
+      "headword": "between",
+      "sense": "ở giữa các mốc được nêu",
+      "meaningVi": "ở giữa các mốc được nêu",
+      "pronunciation": "/bɪˈtwiːn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-10-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-between-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-10-w10",
+      "language": "en",
+      "headword": "next to",
+      "sense": "ngay cạnh",
+      "meaningVi": "ngay cạnh",
+      "pronunciation": "/ˈnekst tə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-10-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-next to-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-10-w11",
+      "language": "en",
+      "headword": "in front of",
+      "sense": "phía trước",
+      "meaningVi": "phía trước",
+      "pronunciation": "/ɪn ˈfrʌnt əv/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-10-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-in front of-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-10-w12",
+      "language": "en",
+      "headword": "clock",
+      "sense": "đồng hồ treo/đặt",
+      "meaningVi": "đồng hồ treo/đặt",
+      "pronunciation": "/klɒk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-10-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-clock-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-06-w01",
+      "language": "zh",
+      "headword": "谁",
+      "sense": "ai",
+      "meaningVi": "ai",
+      "pronunciation": "shéi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-06-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-谁-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-06-w02",
+      "language": "zh",
+      "headword": "什么",
+      "sense": "gì",
+      "meaningVi": "gì",
+      "pronunciation": "shénme",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-06-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-什么-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-06-w03",
+      "language": "zh",
+      "headword": "哪",
+      "sense": "nào",
+      "meaningVi": "nào",
+      "pronunciation": "nǎ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-06-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-哪-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-06-w04",
+      "language": "zh",
+      "headword": "哪里",
+      "sense": "ở đâu",
+      "meaningVi": "ở đâu",
+      "pronunciation": "nǎlǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-06-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-哪里-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-06-w05",
+      "language": "zh",
+      "headword": "哪儿",
+      "sense": "ở đâu (biến thể)",
+      "meaningVi": "ở đâu (biến thể)",
+      "pronunciation": "nǎr",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-06-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-哪儿-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-06-w06",
+      "language": "zh",
+      "headword": "呢",
+      "sense": "trợ từ hỏi tiếp theo ngữ cảnh",
+      "meaningVi": "trợ từ hỏi tiếp theo ngữ cảnh",
+      "pronunciation": "ne",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-06-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-呢-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-06-w07",
+      "language": "zh",
+      "headword": "这儿",
+      "sense": "ở đây",
+      "meaningVi": "ở đây",
+      "pronunciation": "zhèr",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-06-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-这儿-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-06-w08",
+      "language": "zh",
+      "headword": "那儿",
+      "sense": "ở đó",
+      "meaningVi": "ở đó",
+      "pronunciation": "nàr",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-06-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-那儿-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-06-w09",
+      "language": "zh",
+      "headword": "看",
+      "sense": "xem; nhìn; đọc trong ngữ cảnh",
+      "meaningVi": "xem; nhìn; đọc trong ngữ cảnh",
+      "pronunciation": "kàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-06-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-看-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-06-w10",
+      "language": "zh",
+      "headword": "叫",
+      "sense": "tên là; được gọi là",
+      "meaningVi": "tên là; được gọi là",
+      "pronunciation": "jiào",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-06-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-叫-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-06-w11",
+      "language": "zh",
+      "headword": "名字",
+      "sense": "tên",
+      "meaningVi": "tên",
+      "pronunciation": "míngzi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-06-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-名字-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-06-w12",
+      "language": "zh",
+      "headword": "忙",
+      "sense": "bận",
+      "meaningVi": "bận",
+      "pronunciation": "máng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-06-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-忙-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-07-w01",
+      "language": "zh",
+      "headword": "零",
+      "sense": "không (số)",
+      "meaningVi": "không (số)",
+      "pronunciation": "líng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-07-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-零-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-07-w02",
+      "language": "zh",
+      "headword": "二",
+      "sense": "hai (đếm/số thứ tự/mã)",
+      "meaningVi": "hai (đếm/số thứ tự/mã)",
+      "pronunciation": "èr",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-07-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-二-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-07-w03",
+      "language": "zh",
+      "headword": "两",
+      "sense": "hai trước nhiều lượng từ",
+      "meaningVi": "hai trước nhiều lượng từ",
+      "pronunciation": "liǎng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-07-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-两-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-07-w04",
+      "language": "zh",
+      "headword": "四",
+      "sense": "bốn",
+      "meaningVi": "bốn",
+      "pronunciation": "sì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-07-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-四-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-07-w05",
+      "language": "zh",
+      "headword": "五",
+      "sense": "năm",
+      "meaningVi": "năm",
+      "pronunciation": "wǔ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-07-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-五-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-07-w06",
+      "language": "zh",
+      "headword": "六",
+      "sense": "sáu",
+      "meaningVi": "sáu",
+      "pronunciation": "liù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-07-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-六-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-07-w07",
+      "language": "zh",
+      "headword": "九",
+      "sense": "chín",
+      "meaningVi": "chín",
+      "pronunciation": "jiǔ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-07-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-九-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-07-w08",
+      "language": "zh",
+      "headword": "十",
+      "sense": "mười",
+      "meaningVi": "mười",
+      "pronunciation": "shí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-07-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-十-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-07-w09",
+      "language": "zh",
+      "headword": "百",
+      "sense": "trăm",
+      "meaningVi": "trăm",
+      "pronunciation": "bǎi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-07-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-百-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-07-w10",
+      "language": "zh",
+      "headword": "元",
+      "sense": "tệ (đơn vị tiền)",
+      "meaningVi": "tệ (đơn vị tiền)",
+      "pronunciation": "yuán",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-07-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-元-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-07-w11",
+      "language": "zh",
+      "headword": "几",
+      "sense": "mấy; bao nhiêu (thường lượng nhỏ)",
+      "meaningVi": "mấy; bao nhiêu (thường lượng nhỏ)",
+      "pronunciation": "jǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-07-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-几-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-07-w12",
+      "language": "zh",
+      "headword": "多少",
+      "sense": "bao nhiêu",
+      "meaningVi": "bao nhiêu",
+      "pronunciation": "duōshao",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-07-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-多少-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-08-w01",
+      "language": "zh",
+      "headword": "今天",
+      "sense": "hôm nay",
+      "meaningVi": "hôm nay",
+      "pronunciation": "jīntiān",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-08-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-今天-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-08-w02",
+      "language": "zh",
+      "headword": "明天",
+      "sense": "ngày mai",
+      "meaningVi": "ngày mai",
+      "pronunciation": "míngtiān",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-08-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-明天-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-08-w03",
+      "language": "zh",
+      "headword": "昨天",
+      "sense": "hôm qua",
+      "meaningVi": "hôm qua",
+      "pronunciation": "zuótiān",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-08-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-昨天-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-08-w04",
+      "language": "zh",
+      "headword": "现在",
+      "sense": "bây giờ",
+      "meaningVi": "bây giờ",
+      "pronunciation": "xiànzài",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-08-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-现在-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-08-w05",
+      "language": "zh",
+      "headword": "点",
+      "sense": "giờ (thời điểm)",
+      "meaningVi": "giờ (thời điểm)",
+      "pronunciation": "diǎn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-08-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-点-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-08-w06",
+      "language": "zh",
+      "headword": "分",
+      "sense": "phút",
+      "meaningVi": "phút",
+      "pronunciation": "fēn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-08-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-分-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-08-w07",
+      "language": "zh",
+      "headword": "半",
+      "sense": "nửa; rưỡi khi đọc giờ",
+      "meaningVi": "nửa; rưỡi khi đọc giờ",
+      "pronunciation": "bàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-08-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-半-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-08-w08",
+      "language": "zh",
+      "headword": "上午",
+      "sense": "buổi sáng",
+      "meaningVi": "buổi sáng",
+      "pronunciation": "shàngwǔ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-08-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-上午-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-08-w09",
+      "language": "zh",
+      "headword": "下午",
+      "sense": "buổi chiều",
+      "meaningVi": "buổi chiều",
+      "pronunciation": "xiàwǔ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-08-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-下午-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-08-w10",
+      "language": "zh",
+      "headword": "晚上",
+      "sense": "buổi tối",
+      "meaningVi": "buổi tối",
+      "pronunciation": "wǎnshang",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-08-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-晚上-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-08-w11",
+      "language": "zh",
+      "headword": "星期",
+      "sense": "tuần; trong cách nói thứ",
+      "meaningVi": "tuần; trong cách nói thứ",
+      "pronunciation": "xīngqī",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-08-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-星期-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-08-w12",
+      "language": "zh",
+      "headword": "上课",
+      "sense": "vào học; học trên lớp",
+      "meaningVi": "vào học; học trên lớp",
+      "pronunciation": "shàng kè",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-08-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-上课-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-09-w01",
+      "language": "zh",
+      "headword": "有",
+      "sense": "có; sở hữu/tồn tại",
+      "meaningVi": "có; sở hữu/tồn tại",
+      "pronunciation": "yǒu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-09-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-有-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-09-w02",
+      "language": "zh",
+      "headword": "没有",
+      "sense": "không có",
+      "meaningVi": "không có",
+      "pronunciation": "méiyǒu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-09-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-没有-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-09-w03",
+      "language": "zh",
+      "headword": "的",
+      "sense": "trợ từ nối định ngữ/sở hữu",
+      "meaningVi": "trợ từ nối định ngữ/sở hữu",
+      "pronunciation": "de",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-09-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-的-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-09-w04",
+      "language": "zh",
+      "headword": "家",
+      "sense": "nhà; gia đình",
+      "meaningVi": "nhà; gia đình",
+      "pronunciation": "jiā",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-09-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-家-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-09-w05",
+      "language": "zh",
+      "headword": "桌子",
+      "sense": "bàn",
+      "meaningVi": "bàn",
+      "pronunciation": "zhuōzi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-09-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-桌子-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-09-w06",
+      "language": "zh",
+      "headword": "椅子",
+      "sense": "ghế",
+      "meaningVi": "ghế",
+      "pronunciation": "yǐzi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-09-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-椅子-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-09-w07",
+      "language": "zh",
+      "headword": "手机",
+      "sense": "điện thoại di động",
+      "meaningVi": "điện thoại di động",
+      "pronunciation": "shǒujī",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-09-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-手机-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-09-w08",
+      "language": "zh",
+      "headword": "朋友",
+      "sense": "bạn bè",
+      "meaningVi": "bạn bè",
+      "pronunciation": "péngyou",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-09-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-朋友-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-09-w09",
+      "language": "zh",
+      "headword": "同学",
+      "sense": "bạn học",
+      "meaningVi": "bạn học",
+      "pronunciation": "tóngxué",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-09-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-同学-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-09-w10",
+      "language": "zh",
+      "headword": "本子",
+      "sense": "vở; sổ",
+      "meaningVi": "vở; sổ",
+      "pronunciation": "běnzi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-09-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-本子-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-09-w11",
+      "language": "zh",
+      "headword": "笔",
+      "sense": "bút",
+      "meaningVi": "bút",
+      "pronunciation": "bǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-09-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-笔-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-09-w12",
+      "language": "zh",
+      "headword": "电脑",
+      "sense": "máy tính",
+      "meaningVi": "máy tính",
+      "pronunciation": "diànnǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-09-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-电脑-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-10-w01",
+      "language": "zh",
+      "headword": "个",
+      "sense": "lượng từ phổ biến",
+      "meaningVi": "lượng từ phổ biến",
+      "pronunciation": "gè",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-10-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-个-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-10-w02",
+      "language": "zh",
+      "headword": "本",
+      "sense": "lượng từ cho sách/vở quyển",
+      "meaningVi": "lượng từ cho sách/vở quyển",
+      "pronunciation": "běn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-10-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-本-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-10-w03",
+      "language": "zh",
+      "headword": "张",
+      "sense": "lượng từ cho nhiều vật phẳng",
+      "meaningVi": "lượng từ cho nhiều vật phẳng",
+      "pronunciation": "zhāng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-10-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-张-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-10-w04",
+      "language": "zh",
+      "headword": "只",
+      "sense": "lượng từ cho nhiều động vật",
+      "meaningVi": "lượng từ cho nhiều động vật",
+      "pronunciation": "zhī",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-10-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-只-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-10-w05",
+      "language": "zh",
+      "headword": "杯",
+      "sense": "cốc; lượng đựng trong cốc",
+      "meaningVi": "cốc; lượng đựng trong cốc",
+      "pronunciation": "bēi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-10-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-杯-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-10-w06",
+      "language": "zh",
+      "headword": "水",
+      "sense": "nước",
+      "meaningVi": "nước",
+      "pronunciation": "shuǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-10-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-水-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-10-w07",
+      "language": "zh",
+      "headword": "纸",
+      "sense": "giấy",
+      "meaningVi": "giấy",
+      "pronunciation": "zhǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-10-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-纸-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-10-w08",
+      "language": "zh",
+      "headword": "票",
+      "sense": "vé",
+      "meaningVi": "vé",
+      "pronunciation": "piào",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-10-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-票-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-10-w09",
+      "language": "zh",
+      "headword": "猫",
+      "sense": "mèo",
+      "meaningVi": "mèo",
+      "pronunciation": "māo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-10-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-猫-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-10-w10",
+      "language": "zh",
+      "headword": "狗",
+      "sense": "chó",
+      "meaningVi": "chó",
+      "pronunciation": "gǒu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-10-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-狗-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-10-w11",
+      "language": "zh",
+      "headword": "杯子",
+      "sense": "cái cốc (vật chứa)",
+      "meaningVi": "cái cốc (vật chứa)",
+      "pronunciation": "bēizi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-10-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-杯子-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-10-w12",
+      "language": "zh",
+      "headword": "苹果",
+      "sense": "quả táo",
+      "meaningVi": "quả táo",
+      "pronunciation": "píngguǒ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-10-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-苹果-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "en-found-06-w01-ex",
+      "text": "I am eleven.",
+      "translationVi": "Tôi mười một tuổi."
+    },
+    {
+      "id": "en-found-06-w02-ex",
+      "text": "Twelve books.",
+      "translationVi": "Mười hai quyển sách."
+    },
+    {
+      "id": "en-found-06-w03-ex",
+      "text": "Thirteen, not thirty.",
+      "translationVi": "Mười ba, không phải ba mươi."
+    },
+    {
+      "id": "en-found-06-w04-ex",
+      "text": "It is fifteen pounds.",
+      "translationVi": "Giá là mười lăm bảng."
+    },
+    {
+      "id": "en-found-06-w05-ex",
+      "text": "She is eighteen.",
+      "translationVi": "Cô ấy mười tám tuổi."
+    },
+    {
+      "id": "en-found-06-w06-ex",
+      "text": "I am twenty.",
+      "translationVi": "Tôi hai mươi tuổi."
+    },
+    {
+      "id": "en-found-06-w07-ex",
+      "text": "Thirty students.",
+      "translationVi": "Ba mươi sinh viên."
+    },
+    {
+      "id": "en-found-06-w08-ex",
+      "text": "It is forty pounds.",
+      "translationVi": "Giá là bốn mươi bảng."
+    },
+    {
+      "id": "en-found-06-w09-ex",
+      "text": "Fifty chairs.",
+      "translationVi": "Năm mươi chiếc ghế."
+    },
+    {
+      "id": "en-found-06-w10-ex",
+      "text": "One hundred books.",
+      "translationVi": "Một trăm quyển sách."
+    },
+    {
+      "id": "en-found-06-w11-ex",
+      "text": "How old are you?",
+      "translationVi": "Bạn bao nhiêu tuổi?"
+    },
+    {
+      "id": "en-found-06-w12-ex",
+      "text": "It is one pound.",
+      "translationVi": "Giá là một bảng Anh."
+    },
+    {
+      "id": "en-found-07-w01-ex",
+      "text": "An apple is on the desk.",
+      "translationVi": "Một quả táo ở trên bàn."
+    },
+    {
+      "id": "en-found-07-w02-ex",
+      "text": "It takes an hour.",
+      "translationVi": "Việc đó mất một giờ."
+    },
+    {
+      "id": "en-found-07-w03-ex",
+      "text": "It is a university.",
+      "translationVi": "Đó là một trường đại học."
+    },
+    {
+      "id": "en-found-07-w04-ex",
+      "text": "I have two books.",
+      "translationVi": "Tôi có hai quyển sách."
+    },
+    {
+      "id": "en-found-07-w05-ex",
+      "text": "Three boxes are here.",
+      "translationVi": "Ba chiếc hộp ở đây."
+    },
+    {
+      "id": "en-found-07-w06-ex",
+      "text": "Two buses are outside.",
+      "translationVi": "Hai xe buýt ở ngoài."
+    },
+    {
+      "id": "en-found-07-w07-ex",
+      "text": "Two families live here.",
+      "translationVi": "Hai gia đình sống ở đây."
+    },
+    {
+      "id": "en-found-07-w08-ex",
+      "text": "The boys are students.",
+      "translationVi": "Các cậu bé là học sinh."
+    },
+    {
+      "id": "en-found-07-w09-ex",
+      "text": "Two children are here.",
+      "translationVi": "Hai đứa trẻ ở đây."
+    },
+    {
+      "id": "en-found-07-w10-ex",
+      "text": "One person is waiting.",
+      "translationVi": "Một người đang chờ."
+    },
+    {
+      "id": "en-found-07-w11-ex",
+      "text": "Two women are teachers.",
+      "translationVi": "Hai người phụ nữ là giáo viên."
+    },
+    {
+      "id": "en-found-07-w12-ex",
+      "text": "I have a pen.",
+      "translationVi": "Tôi có một chiếc bút."
+    },
+    {
+      "id": "en-found-08-w01-ex",
+      "text": "My mother is a teacher.",
+      "translationVi": "Mẹ tôi là giáo viên."
+    },
+    {
+      "id": "en-found-08-w02-ex",
+      "text": "Her father is Nam.",
+      "translationVi": "Bố cô ấy là Nam."
+    },
+    {
+      "id": "en-found-08-w03-ex",
+      "text": "My parents are here.",
+      "translationVi": "Bố mẹ tôi ở đây."
+    },
+    {
+      "id": "en-found-08-w04-ex",
+      "text": "He is my younger brother.",
+      "translationVi": "Cậu ấy là em trai tôi."
+    },
+    {
+      "id": "en-found-08-w05-ex",
+      "text": "She is my older sister.",
+      "translationVi": "Cô ấy là chị gái tôi."
+    },
+    {
+      "id": "en-found-08-w06-ex",
+      "text": "Lan is her daughter.",
+      "translationVi": "Lan là con gái của bà ấy."
+    },
+    {
+      "id": "en-found-08-w07-ex",
+      "text": "Nam is his son.",
+      "translationVi": "Nam là con trai của ông ấy."
+    },
+    {
+      "id": "en-found-08-w08-ex",
+      "text": "An is my cousin.",
+      "translationVi": "An là anh/chị/em họ tôi."
+    },
+    {
+      "id": "en-found-08-w09-ex",
+      "text": "He is her husband.",
+      "translationVi": "Anh ấy là chồng cô ấy."
+    },
+    {
+      "id": "en-found-08-w10-ex",
+      "text": "She is his wife.",
+      "translationVi": "Cô ấy là vợ anh ấy."
+    },
+    {
+      "id": "en-found-08-w11-ex",
+      "text": "My older sister is twenty.",
+      "translationVi": "Chị gái tôi hai mươi tuổi."
+    },
+    {
+      "id": "en-found-08-w12-ex",
+      "text": "My younger brother is ten.",
+      "translationVi": "Em trai tôi mười tuổi."
+    },
+    {
+      "id": "en-found-09-w01-ex",
+      "text": "This is my bag.",
+      "translationVi": "Đây là túi của tôi."
+    },
+    {
+      "id": "en-found-09-w02-ex",
+      "text": "Those are your keys.",
+      "translationVi": "Kia là chìa khóa của bạn."
+    },
+    {
+      "id": "en-found-09-w03-ex",
+      "text": "That is her phone.",
+      "translationVi": "Kia là điện thoại của cô ấy."
+    },
+    {
+      "id": "en-found-09-w04-ex",
+      "text": "This desk is new.",
+      "translationVi": "Chiếc bàn này mới."
+    },
+    {
+      "id": "en-found-09-w05-ex",
+      "text": "These chairs are old.",
+      "translationVi": "Những chiếc ghế này cũ."
+    },
+    {
+      "id": "en-found-09-w06-ex",
+      "text": "That window is open.",
+      "translationVi": "Cửa sổ kia đang mở."
+    },
+    {
+      "id": "en-found-09-w07-ex",
+      "text": "This door is blue.",
+      "translationVi": "Cửa này màu xanh dương."
+    },
+    {
+      "id": "en-found-09-w08-ex",
+      "text": "These are my glasses.",
+      "translationVi": "Đây là kính của tôi."
+    },
+    {
+      "id": "en-found-09-w09-ex",
+      "text": "These books are new.",
+      "translationVi": "Những quyển sách này mới."
+    },
+    {
+      "id": "en-found-09-w10-ex",
+      "text": "My bag is blue.",
+      "translationVi": "Túi tôi màu xanh dương."
+    },
+    {
+      "id": "en-found-09-w11-ex",
+      "text": "The chair is near me.",
+      "translationVi": "Chiếc ghế ở gần tôi."
+    },
+    {
+      "id": "en-found-09-w12-ex",
+      "text": "The door is far from me.",
+      "translationVi": "Cửa ở xa tôi."
+    },
+    {
+      "id": "en-found-10-w01-ex",
+      "text": "There is a desk in the room.",
+      "translationVi": "Trong phòng có một bàn."
+    },
+    {
+      "id": "en-found-10-w02-ex",
+      "text": "The lamp is on the desk.",
+      "translationVi": "Đèn ở trên bàn."
+    },
+    {
+      "id": "en-found-10-w03-ex",
+      "text": "There is not a sofa.",
+      "translationVi": "Không có ghế sô pha."
+    },
+    {
+      "id": "en-found-10-w04-ex",
+      "text": "The books are on the shelf.",
+      "translationVi": "Sách ở trên kệ."
+    },
+    {
+      "id": "en-found-10-w05-ex",
+      "text": "The clock is on the wall.",
+      "translationVi": "Đồng hồ ở trên tường."
+    },
+    {
+      "id": "en-found-10-w06-ex",
+      "text": "The bag is on the floor.",
+      "translationVi": "Túi ở trên sàn."
+    },
+    {
+      "id": "en-found-10-w07-ex",
+      "text": "The bag is under the desk.",
+      "translationVi": "Túi ở dưới bàn."
+    },
+    {
+      "id": "en-found-10-w08-ex",
+      "text": "The chair is behind the desk.",
+      "translationVi": "Ghế ở sau bàn."
+    },
+    {
+      "id": "en-found-10-w09-ex",
+      "text": "The lamp is between two books.",
+      "translationVi": "Đèn ở giữa hai quyển sách."
+    },
+    {
+      "id": "en-found-10-w10-ex",
+      "text": "The desk is next to the window.",
+      "translationVi": "Bàn ở ngay cạnh cửa sổ."
+    },
+    {
+      "id": "en-found-10-w11-ex",
+      "text": "The chair is in front of the desk.",
+      "translationVi": "Ghế ở trước bàn."
+    },
+    {
+      "id": "en-found-10-w12-ex",
+      "text": "A clock is on the wall.",
+      "translationVi": "Có đồng hồ ở trên tường."
+    },
+    {
+      "id": "zh-found-06-w01-ex",
+      "text": "他是谁？",
+      "translationVi": "Anh ấy là ai?"
+    },
+    {
+      "id": "zh-found-06-w02-ex",
+      "text": "你看什么？",
+      "translationVi": "Bạn xem gì?"
+    },
+    {
+      "id": "zh-found-06-w03-ex",
+      "text": "你要哪本书？",
+      "translationVi": "Bạn muốn quyển sách nào?"
+    },
+    {
+      "id": "zh-found-06-w04-ex",
+      "text": "你在哪里？",
+      "translationVi": "Bạn ở đâu?"
+    },
+    {
+      "id": "zh-found-06-w05-ex",
+      "text": "老师在哪儿？",
+      "translationVi": "Giáo viên ở đâu?"
+    },
+    {
+      "id": "zh-found-06-w06-ex",
+      "text": "我很好，你呢？",
+      "translationVi": "Tôi khỏe, còn bạn?"
+    },
+    {
+      "id": "zh-found-06-w07-ex",
+      "text": "我在这儿。",
+      "translationVi": "Tôi ở đây."
+    },
+    {
+      "id": "zh-found-06-w08-ex",
+      "text": "他在那儿。",
+      "translationVi": "Anh ấy ở đó."
+    },
+    {
+      "id": "zh-found-06-w09-ex",
+      "text": "我看书。",
+      "translationVi": "Tôi đọc sách."
+    },
+    {
+      "id": "zh-found-06-w10-ex",
+      "text": "我叫安。",
+      "translationVi": "Tôi tên An."
+    },
+    {
+      "id": "zh-found-06-w11-ex",
+      "text": "你叫什么名字？",
+      "translationVi": "Bạn tên gì?"
+    },
+    {
+      "id": "zh-found-06-w12-ex",
+      "text": "我很忙。",
+      "translationVi": "Tôi bận."
+    },
+    {
+      "id": "zh-found-07-w01-ex",
+      "text": "零、二、零。",
+      "translationVi": "Không, hai, không."
+    },
+    {
+      "id": "zh-found-07-w02-ex",
+      "text": "二十个人。",
+      "translationVi": "Hai mươi người."
+    },
+    {
+      "id": "zh-found-07-w03-ex",
+      "text": "两本书。",
+      "translationVi": "Hai quyển sách."
+    },
+    {
+      "id": "zh-found-07-w04-ex",
+      "text": "四个人。",
+      "translationVi": "Bốn người."
+    },
+    {
+      "id": "zh-found-07-w05-ex",
+      "text": "五本书。",
+      "translationVi": "Năm quyển sách."
+    },
+    {
+      "id": "zh-found-07-w06-ex",
+      "text": "六个人。",
+      "translationVi": "Sáu người."
+    },
+    {
+      "id": "zh-found-07-w07-ex",
+      "text": "九本书。",
+      "translationVi": "Chín quyển sách."
+    },
+    {
+      "id": "zh-found-07-w08-ex",
+      "text": "十个人。",
+      "translationVi": "Mười người."
+    },
+    {
+      "id": "zh-found-07-w09-ex",
+      "text": "一百元。",
+      "translationVi": "Một trăm tệ."
+    },
+    {
+      "id": "zh-found-07-w10-ex",
+      "text": "二十元。",
+      "translationVi": "Hai mươi tệ."
+    },
+    {
+      "id": "zh-found-07-w11-ex",
+      "text": "几个人？",
+      "translationVi": "Mấy người?"
+    },
+    {
+      "id": "zh-found-07-w12-ex",
+      "text": "多少钱？",
+      "translationVi": "Bao nhiêu tiền?"
+    },
+    {
+      "id": "zh-found-08-w01-ex",
+      "text": "我今天学习。",
+      "translationVi": "Hôm nay tôi học."
+    },
+    {
+      "id": "zh-found-08-w02-ex",
+      "text": "我明天上课。",
+      "translationVi": "Ngày mai tôi đi học."
+    },
+    {
+      "id": "zh-found-08-w03-ex",
+      "text": "昨天是星期一。",
+      "translationVi": "Hôm qua là thứ Hai."
+    },
+    {
+      "id": "zh-found-08-w04-ex",
+      "text": "现在三点。",
+      "translationVi": "Bây giờ là ba giờ."
+    },
+    {
+      "id": "zh-found-08-w05-ex",
+      "text": "两点上课。",
+      "translationVi": "Hai giờ vào học."
+    },
+    {
+      "id": "zh-found-08-w06-ex",
+      "text": "三点十分。",
+      "translationVi": "Ba giờ mười phút."
+    },
+    {
+      "id": "zh-found-08-w07-ex",
+      "text": "三点半。",
+      "translationVi": "Ba giờ rưỡi."
+    },
+    {
+      "id": "zh-found-08-w08-ex",
+      "text": "上午九点上课。",
+      "translationVi": "Chín giờ sáng vào học."
+    },
+    {
+      "id": "zh-found-08-w09-ex",
+      "text": "下午两点见。",
+      "translationVi": "Hẹn gặp hai giờ chiều."
+    },
+    {
+      "id": "zh-found-08-w10-ex",
+      "text": "晚上在家学习。",
+      "translationVi": "Buổi tối học ở nhà."
+    },
+    {
+      "id": "zh-found-08-w11-ex",
+      "text": "星期一上课。",
+      "translationVi": "Thứ Hai đi học."
+    },
+    {
+      "id": "zh-found-08-w12-ex",
+      "text": "我们九点上课。",
+      "translationVi": "Chúng tôi vào học lúc chín giờ."
+    },
+    {
+      "id": "zh-found-09-w01-ex",
+      "text": "我有书。",
+      "translationVi": "Tôi có sách."
+    },
+    {
+      "id": "zh-found-09-w02-ex",
+      "text": "我没有车。",
+      "translationVi": "Tôi không có xe."
+    },
+    {
+      "id": "zh-found-09-w03-ex",
+      "text": "这是我的书。",
+      "translationVi": "Đây là sách của tôi."
+    },
+    {
+      "id": "zh-found-09-w04-ex",
+      "text": "我的书在家。",
+      "translationVi": "Sách của tôi ở nhà."
+    },
+    {
+      "id": "zh-found-09-w05-ex",
+      "text": "桌子上有书。",
+      "translationVi": "Trên bàn có sách."
+    },
+    {
+      "id": "zh-found-09-w06-ex",
+      "text": "这儿有两把椅子。",
+      "translationVi": "Ở đây có hai chiếc ghế."
+    },
+    {
+      "id": "zh-found-09-w07-ex",
+      "text": "这是你的手机吗？",
+      "translationVi": "Đây là điện thoại của bạn à?"
+    },
+    {
+      "id": "zh-found-09-w08-ex",
+      "text": "我的朋友在家。",
+      "translationVi": "Bạn tôi ở nhà."
+    },
+    {
+      "id": "zh-found-09-w09-ex",
+      "text": "他是我的同学。",
+      "translationVi": "Anh ấy là bạn học của tôi."
+    },
+    {
+      "id": "zh-found-09-w10-ex",
+      "text": "我有一个本子。",
+      "translationVi": "Tôi có một cuốn vở."
+    },
+    {
+      "id": "zh-found-09-w11-ex",
+      "text": "这是老师的笔。",
+      "translationVi": "Đây là bút của giáo viên."
+    },
+    {
+      "id": "zh-found-09-w12-ex",
+      "text": "我没有电脑。",
+      "translationVi": "Tôi không có máy tính."
+    },
+    {
+      "id": "zh-found-10-w01-ex",
+      "text": "一个人。",
+      "translationVi": "Một người."
+    },
+    {
+      "id": "zh-found-10-w02-ex",
+      "text": "两本书。",
+      "translationVi": "Hai quyển sách."
+    },
+    {
+      "id": "zh-found-10-w03-ex",
+      "text": "三张纸。",
+      "translationVi": "Ba tờ giấy."
+    },
+    {
+      "id": "zh-found-10-w04-ex",
+      "text": "一只猫。",
+      "translationVi": "Một con mèo."
+    },
+    {
+      "id": "zh-found-10-w05-ex",
+      "text": "两杯水。",
+      "translationVi": "Hai cốc nước."
+    },
+    {
+      "id": "zh-found-10-w06-ex",
+      "text": "我要一杯水。",
+      "translationVi": "Tôi muốn một cốc nước."
+    },
+    {
+      "id": "zh-found-10-w07-ex",
+      "text": "这张纸很大。",
+      "translationVi": "Tờ giấy này rất lớn."
+    },
+    {
+      "id": "zh-found-10-w08-ex",
+      "text": "我有两张票。",
+      "translationVi": "Tôi có hai vé."
+    },
+    {
+      "id": "zh-found-10-w09-ex",
+      "text": "那只猫很小。",
+      "translationVi": "Con mèo kia nhỏ."
+    },
+    {
+      "id": "zh-found-10-w10-ex",
+      "text": "我有一只狗。",
+      "translationVi": "Tôi có một con chó."
+    },
+    {
+      "id": "zh-found-10-w11-ex",
+      "text": "这个杯子是我的。",
+      "translationVi": "Cái cốc này là của tôi."
+    },
+    {
+      "id": "zh-found-10-w12-ex",
+      "text": "我要两个苹果。",
+      "translationVi": "Tôi muốn hai quả táo."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-found-06-grammar",
+      "title": "Hỏi tuổi và hỏi giá",
+      "form": "How old + be + S?; How much + is/are + vật?",
+      "usage": "I am eighteen trả lời tuổi; It is thirty pounds trả lời giá. Số lượng là thirty books, có danh từ số nhiều.",
+      "exceptions": "Hundred không thêm s sau số cụ thể. One hundred là một số lượng; chuỗi mã 100 có thể đọc one zero zero.",
+      "commonErrorsVi": "Sai: fourty; I have twenty years. Đúng: forty; I am twenty.",
+      "examples": [
+        {
+          "text": "A: How much is the book?\nB: Thirteen pounds.\nA: Thirteen, one three?\nB: Yes, thirteen.",
+          "translationVi": "A: Quyển sách giá bao nhiêu?\nB: Mười ba bảng.\nA: Mười ba, một ba phải không?\nB: Đúng, mười ba."
+        }
+      ]
+    },
+    {
+      "id": "en-found-07-grammar",
+      "title": "Mạo từ và số nhiều",
+      "form": "a/an + danh từ đếm được số ít; số từ ≥2 + danh từ số nhiều",
+      "usage": "Dùng âm đầu của từ ngay sau mạo từ để chọn a/an. Với two old books, không dùng a/an.",
+      "exceptions": "An hour, a university; children/people/women là dạng bất quy tắc. Danh từ không đếm được không tự thêm s để nói nhiều.",
+      "commonErrorsVi": "Sai: an university; a hour; two childs; a my book. Đúng: a university; an hour; two children; my book.",
+      "examples": [
+        {
+          "text": "A: What is in the bag?\nB: An apple, a book and two pens.\nA: Is there a box?\nB: No, there is not.",
+          "translationVi": "A: Trong túi có gì?\nB: Một quả táo, một quyển sách và hai chiếc bút.\nA: Có hộp không?\nB: Không có."
+        }
+      ]
+    },
+    {
+      "id": "en-found-08-grammar",
+      "title": "Sở hữu trước danh từ",
+      "form": "my/your/his/her/our/their/its + danh từ; tên + ’s + danh từ",
+      "usage": "Lan’s brother = her brother nếu her chỉ Lan. Không thêm a trước my hoặc Lan’s.",
+      "exceptions": "Brother/sister không mã hóa tuổi; its không có nháy, it’s là rút gọn. Children’s là sở hữu của danh từ số nhiều bất quy tắc.",
+      "commonErrorsVi": "Sai: she father; mine mother; a my sister. Đúng: her father; my mother; my sister.",
+      "examples": [
+        {
+          "text": "A: Is Nam your brother?\nB: Yes. He is my younger brother.\nA: Is Lan your sister?\nB: No. She is my cousin.",
+          "translationVi": "A: Nam là anh/em trai bạn à?\nB: Đúng. Cậu ấy là em trai tôi.\nA: Lan là chị/em gái bạn à?\nB: Không. Cô ấy là chị/em họ tôi."
+        }
+      ]
+    },
+    {
+      "id": "en-found-09-grammar",
+      "title": "Chỉ định và be",
+      "form": "this/that + danh từ số ít + is; these/those + danh từ số nhiều + are",
+      "usage": "Dùng this/these khi vật ở gần người nói theo tình huống, that/those khi ở xa. Câu trả lời ngắn dùng it/they.",
+      "exceptions": "This trong giới thiệu điện thoại không nhất thiết chỉ khoảng cách; glasses nghĩa kính đeo dùng số nhiều. Khi thiếu ngữ cảnh gần/xa phải chấp nhận nhiều lựa chọn.",
+      "commonErrorsVi": "Sai: these book is; those is my keys. Đúng: these books are; those are my keys.",
+      "examples": [
+        {
+          "text": "A: Is this your bag here?\nB: Yes, it is.\nA: Are those your keys over there?\nB: No, they are Lan’s keys.",
+          "translationVi": "A: Cái túi ngay đây là của bạn à?\nB: Đúng.\nA: Những chiếc chìa khóa ở đằng kia là của bạn à?\nB: Không, chúng là chìa khóa của Lan."
+        }
+      ]
+    },
+    {
+      "id": "en-found-10-grammar",
+      "title": "Tồn tại và vị trí",
+      "form": "There is/are + vật + vị trí; vật đã xác định + is/are + vị trí",
+      "usage": "Hỏi tồn tại bằng Is/Are there...?; hỏi vị trí bằng Where is/are...? Chọn is/are theo danh từ được nêu.",
+      "exceptions": "Water không đếm được dùng is; không coi there’s trước danh sách trong khẩu ngữ là mẫu chuẩn cho mọi câu viết số nhiều.",
+      "commonErrorsVi": "Sai: There have a desk; two chairs is; next the window. Đúng: There is a desk; two chairs are; next to the window.",
+      "examples": [
+        {
+          "text": "A: Is there a lamp in your room?\nB: Yes. It is on the desk.\nA: Where is your bag?\nB: It is under the desk.",
+          "translationVi": "A: Phòng bạn có đèn không?\nB: Có. Đèn ở trên bàn.\nA: Túi bạn ở đâu?\nB: Túi ở dưới bàn."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-06-grammar",
+      "title": "Giữ chỗ của từ hỏi",
+      "form": "S + 是 + 谁？; S + 看 + 什么？; S + 在 + 哪里？",
+      "usage": "Thay phần cần hỏi bằng từ hỏi, giữ thứ tự cơ bản. 吗 hỏi có/không; 谁/什么 yêu cầu thông tin cụ thể.",
+      "exceptions": "谁 có thể nghe shuí; bài dùng shéi. 呢 cần ngữ cảnh để hiểu phần câu bị lược. A不A thường không thêm 吗.",
+      "commonErrorsVi": "Sai theo ý “anh ấy là ai”: 他是谁吗？ Đúng: 他是谁？ Không trả lời câu hỏi 有 bằng 是 theo thói quen dịch “có”.",
+      "examples": [
+        {
+          "text": "A: 你叫什么名字？\nB: 我叫安。你呢？\nA: 我叫李明。老师在哪里？\nB: 老师在这儿。",
+          "translationVi": "A: Bạn tên gì?\nB: Tôi tên An. Còn bạn?\nA: Tôi tên Lý Minh. Giáo viên ở đâu?\nB: Giáo viên ở đây."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-07-grammar",
+      "title": "Chục, lượng từ và hai",
+      "form": "chục × 十 + đơn vị; 两 + lượng từ + danh từ; 第 + 二",
+      "usage": "二十一 = 2×10+1. 两本书 nói hai quyển; 第二 nói thứ hai. Khi đọc mã, đọc từng chữ số, dùng 二 cho 2.",
+      "exceptions": "二百/两百 có ngữ cảnh đều dùng được; 几 không có giới hạn tuyệt đối dưới 10. 一 biến điệu trong cụm nhưng giữ thanh gốc khi đọc từng số.",
+      "commonErrorsVi": "Sai: 两十; 二十一个 nghĩa hai người? Đúng: 二十 là 20; 两个人 là hai người; 二十一个 là 21 cái/người tùy danh từ.",
+      "examples": [
+        {
+          "text": "A: 这本书多少钱？\nB: 二十元。\nA: 我要两本。\nB: 一共四十元。",
+          "translationVi": "A: Quyển sách này bao nhiêu tiền?\nB: Hai mươi tệ.\nA: Tôi muốn hai quyển.\nB: Tổng cộng bốn mươi tệ."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-08-grammar",
+      "title": "Thời gian và trật tự",
+      "form": "S + thời gian + (在 + nơi) + động từ; thời gian + S + động từ",
+      "usage": "我明天上午九点上课 nêu ngày, buổi, giờ trước hành động. Hỏi giờ bằng 几点, lịch rộng bằng 什么时候.",
+      "exceptions": "两点 là cách đọc giờ 2 thông dụng; 星期日/星期天 đều là Chủ nhật. Trạng ngữ thời gian có thể đứng đầu hoặc sau chủ ngữ.",
+      "commonErrorsVi": "Không đảo thành 我上课明天 trong mẫu trung tính của bài. Không tự hiểu 三点 là chiều khi thiếu 上午/下午.",
+      "examples": [
+        {
+          "text": "A: 你明天几点上课？\nB: 上午九点半。\nA: 下午有课吗？\nB: 没有，下午我在家学习。",
+          "translationVi": "A: Ngày mai bạn vào học lúc mấy giờ?\nB: Chín rưỡi sáng.\nA: Chiều có lớp không?\nB: Không, chiều tôi học ở nhà."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-09-grammar",
+      "title": "Có và của",
+      "form": "S + 有/没有 + vật; người sở hữu + 的 + danh từ",
+      "usage": "我有书 nói sở hữu; 我的书 nói một cụm danh từ. 在 nói vị trí vật đã xác định, không thay mọi 有 bằng 在.",
+      "exceptions": "我妈妈 thường lược 的 trong quan hệ thân thuộc; 没有 phủ định 有 dù đang nói hiện tại. 的 thường thanh nhẹ.",
+      "commonErrorsVi": "Sai: 我不有书; 书的我. Đúng: 我没有书; 我的书. Không dùng 我是有书 trong câu sở hữu trung tính.",
+      "examples": [
+        {
+          "text": "A: 你有电脑吗？\nB: 没有。我有手机。\nA: 这是谁的书？\nB: 是我同学的书。",
+          "translationVi": "A: Bạn có máy tính không?\nB: Không. Tôi có điện thoại.\nA: Đây là sách của ai?\nB: Là sách của bạn học tôi."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-10-grammar",
+      "title": "Lượng từ với số và chỉ định",
+      "form": "số + lượng từ + danh từ; 这/那/哪 + lượng từ + danh từ",
+      "usage": "Chọn lượng từ theo danh từ và ý nghĩa: 本书, 张纸, 只猫, 杯水. 两 thường đứng trước lượng từ khi nói số lượng hai.",
+      "exceptions": "个 phổ biến nhưng không mặc định cho mọi từ; 杯水 nói lượng nước, 个杯子 đếm vật chứa. 只 trong vai trò lượng từ đọc zhī, khác nghĩa “chỉ” zhǐ.",
+      "commonErrorsVi": "Sai: 两书; 这书 khi đang luyện chỉ định đầy đủ; 一只马. Đúng mẫu: 两本书; 这本书; 一匹马.",
+      "examples": [
+        {
+          "text": "A: 你要什么？\nB: 两杯水和三个苹果。\nA: 这些书呢？\nB: 我要这两本书。",
+          "translationVi": "A: Bạn muốn gì?\nB: Hai cốc nước và ba quả táo.\nA: Còn những sách này thì sao?\nB: Tôi muốn hai quyển sách này."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "en-found-06-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: How much is the book?\nB: Thirteen pounds.\nA: Thirteen, one three?\nB: Yes, thirteen.",
+      "translationVi": "A: Quyển sách giá bao nhiêu?\nB: Mười ba bảng.\nA: Mười ba, một ba phải không?\nB: Đúng, mười ba.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-06-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Study club: 30 students.\nLan is 18. Ben is 20.\nBook: £13. Bag: £40. Practice code: 130.",
+      "translationVi": "Câu lạc bộ học: 30 sinh viên.\nLan 18 tuổi. Ben 20 tuổi.\nSách: 13 bảng. Túi: 40 bảng. Mã luyện: 130.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-07-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: What is in the bag?\nB: An apple, a book and two pens.\nA: Is there a box?\nB: No, there is not.",
+      "translationVi": "A: Trong túi có gì?\nB: Một quả táo, một quyển sách và hai chiếc bút.\nA: Có hộp không?\nB: Không có.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-07-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Class list: one teacher, three children and two women.\nOn the desk: an apple and two boxes.\nThe lesson takes an hour.",
+      "translationVi": "Danh sách lớp: một giáo viên, ba đứa trẻ và hai người phụ nữ.\nTrên bàn: một quả táo và hai chiếc hộp.\nBài học kéo dài một giờ.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-08-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Is Nam your brother?\nB: Yes. He is my younger brother.\nA: Is Lan your sister?\nB: No. She is my cousin.",
+      "translationVi": "A: Nam là anh/em trai bạn à?\nB: Đúng. Cậu ấy là em trai tôi.\nA: Lan là chị/em gái bạn à?\nB: Không. Cô ấy là chị/em họ tôi.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-08-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Mai and Duc are married. Their daughter is Lan. Their son is Nam. Lan is twenty. Nam is ten. An is Lan’s cousin.",
+      "translationVi": "Mai và Đức kết hôn với nhau. Con gái họ là Lan. Con trai họ là Nam. Lan hai mươi tuổi. Nam mười tuổi. An là anh/chị/em họ của Lan.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-09-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Is this your bag here?\nB: Yes, it is.\nA: Are those your keys over there?\nB: No, they are Lan’s keys.",
+      "translationVi": "A: Cái túi ngay đây là của bạn à?\nB: Đúng.\nA: Những chiếc chìa khóa ở đằng kia là của bạn à?\nB: Không, chúng là chìa khóa của Lan.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-09-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "I am at my desk. This blue bag next to me is mine. Those two chairs at the far end of the room are old. These books in my hands are new.",
+      "translationVi": "Tôi đang ở bàn học. Chiếc túi xanh ngay cạnh tôi là của tôi. Hai chiếc ghế kia ở cuối phòng thì cũ. Những quyển sách tôi đang cầm thì mới.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-10-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Is there a lamp in your room?\nB: Yes. It is on the desk.\nA: Where is your bag?\nB: It is under the desk.",
+      "translationVi": "A: Phòng bạn có đèn không?\nB: Có. Đèn ở trên bàn.\nA: Túi bạn ở đâu?\nB: Túi ở dưới bàn.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-10-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "There is a desk next to the window. A lamp is on the desk. Two books are on the shelf. The bag is under the desk. There is no sofa in this room.",
+      "translationVi": "Có một bàn ngay cạnh cửa sổ. Có đèn trên bàn. Hai quyển sách ở trên kệ. Túi ở dưới bàn. Phòng này không có sô pha.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-found-06-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你叫什么名字？\nB: 我叫安。你呢？\nA: 我叫李明。老师在哪里？\nB: 老师在这儿。",
+      "translationVi": "A: Bạn tên gì?\nB: Tôi tên An. Còn bạn?\nA: Tôi tên Lý Minh. Giáo viên ở đâu?\nB: Giáo viên ở đây.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Nǐ jiào shénme míngzi?\nB: Wǒ jiào Ān. Nǐ ne?\nA: Wǒ jiào Lǐ Míng. Lǎoshī zài nǎlǐ?\nB: Lǎoshī zài zhèr.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-06-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "我叫安。我是越南人。我在这儿看书。李老师很忙。他在那儿。",
+      "translationVi": "Tôi tên An. Tôi là người Việt Nam. Tôi đang đọc sách ở đây. Thầy Lý bận. Thầy ở đằng kia.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Wǒ jiào Ān. Wǒ shì Yuènán rén. Wǒ zài zhèr kàn shū. Lǐ lǎoshī hěn máng. Tā zài nàr.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-07-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 这本书多少钱？\nB: 二十元。\nA: 我要两本。\nB: 一共四十元。",
+      "translationVi": "A: Quyển sách này bao nhiêu tiền?\nB: Hai mươi tệ.\nA: Tôi muốn hai quyển.\nB: Tổng cộng bốn mươi tệ.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Zhè běn shū duōshao qián?\nB: Èrshí yuán.\nA: Wǒ yào liǎng běn.\nB: Yīgòng sìshí yuán.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-07-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "书：二十元。笔：五元。\n安买两本书。练习号码：020。",
+      "translationVi": "Sách: hai mươi tệ. Bút: năm tệ.\nAn mua hai quyển sách. Mã luyện tập: 020.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Shū: èrshí yuán. Bǐ: wǔ yuán.\nĀn mǎi liǎng běn shū. Liànxí hàomǎ: líng èr líng.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-08-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你明天几点上课？\nB: 上午九点半。\nA: 下午有课吗？\nB: 没有，下午我在家学习。",
+      "translationVi": "A: Ngày mai bạn vào học lúc mấy giờ?\nB: Chín rưỡi sáng.\nA: Chiều có lớp không?\nB: Không, chiều tôi học ở nhà.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Nǐ míngtiān jǐ diǎn shàng kè?\nB: Shàngwǔ jiǔ diǎn bàn.\nA: Xiàwǔ yǒu kè ma?\nB: Méiyǒu, xiàwǔ wǒ zài jiā xuéxí.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-08-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "星期一：上午九点上课。\n星期二：下午两点半看书。\n星期天：晚上七点在家学习。",
+      "translationVi": "Thứ Hai: chín giờ sáng vào học.\nThứ Ba: hai rưỡi chiều đọc sách.\nChủ nhật: bảy giờ tối học ở nhà.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Xīngqīyī: shàngwǔ jiǔ diǎn shàng kè.\nXīngqī’èr: xiàwǔ liǎng diǎn bàn kàn shū.\nXīngqītiān: wǎnshang qī diǎn zài jiā xuéxí.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-09-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你有电脑吗？\nB: 没有。我有手机。\nA: 这是谁的书？\nB: 是我同学的书。",
+      "translationVi": "A: Bạn có máy tính không?\nB: Không. Tôi có điện thoại.\nA: Đây là sách của ai?\nB: Là sách của bạn học tôi.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Nǐ yǒu diànnǎo ma?\nB: Méiyǒu. Wǒ yǒu shǒujī.\nA: Zhè shì shéi de shū?\nB: Shì wǒ tóngxué de shū.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-09-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "我叫安。我有手机，没有电脑。我的书在家。桌子上的本子是我朋友的。",
+      "translationVi": "Tôi tên An. Tôi có điện thoại, không có máy tính. Sách của tôi ở nhà. Cuốn vở trên bàn là của bạn tôi.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Wǒ jiào Ān. Wǒ yǒu shǒujī, méiyǒu diànnǎo. Wǒ de shū zài jiā. Zhuōzi shàng de běnzi shì wǒ péngyou de.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-10-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你要什么？\nB: 两杯水和三个苹果。\nA: 这些书呢？\nB: 我要这两本书。",
+      "translationVi": "A: Bạn muốn gì?\nB: Hai cốc nước và ba quả táo.\nA: Còn những sách này thì sao?\nB: Tôi muốn hai quyển sách này.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Nǐ yào shénme?\nB: Liǎng bēi shuǐ hé sān ge píngguǒ.\nA: Zhèxiē shū ne?\nB: Wǒ yào zhè liǎng běn shū.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-10-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "桌子上有两本书、三张纸和一个杯子。杯子里有水。那只猫在椅子上。安有两张票。",
+      "translationVi": "Trên bàn có hai quyển sách, ba tờ giấy và một chiếc cốc. Trong cốc có nước. Con mèo kia ở trên ghế. An có hai vé.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Zhuōzi shàng yǒu liǎng běn shū, sān zhāng zhǐ hé yī ge bēizi. Bēizi lǐ yǒu shuǐ. Nà zhī māo zài yǐzi shàng. Ān yǒu liǎng zhāng piào.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-found-06",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Số 11–100, tuổi và giá tiền",
+      "summary": "Đọc số trong tình huống, phân biệt teen/ty và số điện thoại.",
+      "objectives": [
+        "en-found-06"
+      ],
+      "prerequisites": [
+        "en-found-05"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Tạo số và viết đúng",
+          "text": "Eleven và twelve có dạng riêng. Từ 13 đến 19 thường có teen: thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen. Các chục: twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety; 100 là one hundred. Chú ý forty không có u, fifteen/fifty dùng fif chứ không phải five. Hai mươi mốt viết twenty-one, không phải twenty and one."
+        },
+        {
+          "title": "Nghe teen và ty",
+          "text": "Trong cách đọc riêng để phân biệt, thirteen thường nhấn âm tiết cuối /ˌθɜːˈtiːn/, thirty nhấn đầu /ˈθɜːti/. Độ dài /iː/ và âm /n/ cuối giúp nhận biết teen. Trong câu, trọng âm có thể thay đổi theo ý nhấn nên không chỉ dựa một dấu hiệu. Khi giao dịch hãy nhắc lại: Thirteen, one three? để xác nhận, tránh đoán số từ ngữ cảnh."
+        },
+        {
+          "title": "Tuổi và giá không cùng mẫu",
+          "text": "How old are you? — I am twenty. Không dùng I have twenty years theo cách dịch từ tiếng Việt hoặc ngôn ngữ khác. How much is it? — It is thirty pounds. Tiền tệ phải rõ đơn vị; giá 30 không tự cho biết ba mươi nghìn đồng. Trong mã/số điện thoại vẫn đọc từng chữ số: 13 có thể là one three, khác số lượng thirteen."
+        },
+        {
+          "title": "Trăm và ôn lại",
+          "text": "One hundred books nhưng two hundred books: hundred không thêm s khi có số cụ thể trước nó. Hundreds of books là hàng trăm sách, mẫu khác chưa yêu cầu dùng tự do. Hãy đọc bảng giá rồi viết lời xác nhận bằng số. Không yêu cầu học tất cả giá lẻ và tiền xu ngay; bài này chỉ dùng số nguyên 11–100."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-06-w01",
+        "en-found-06-w02",
+        "en-found-06-w03",
+        "en-found-06-w04",
+        "en-found-06-w05",
+        "en-found-06-w06",
+        "en-found-06-w07",
+        "en-found-06-w08",
+        "en-found-06-w09",
+        "en-found-06-w10",
+        "en-found-06-w11",
+        "en-found-06-w12"
+      ],
+      "grammarIds": [
+        "en-found-06-grammar"
+      ],
+      "listeningIds": [
+        "en-found-06-listening"
+      ],
+      "readingIds": [
+        "en-found-06-reading"
+      ],
+      "exerciseIds": [
+        "en-found-06-q01",
+        "en-found-06-q02",
+        "en-found-06-q03",
+        "en-found-06-q04",
+        "en-found-06-q05",
+        "en-found-06-q06",
+        "en-found-06-q07",
+        "en-found-06-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "en-found-07",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "A/an và danh từ số nhiều",
+      "summary": "Chọn mạo từ theo âm đầu; dùng số nhiều có quy tắc và một số ngoại lệ.",
+      "objectives": [
+        "en-found-07"
+      ],
+      "prerequisites": [
+        "en-found-06"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Chọn theo âm, không chỉ theo chữ",
+          "text": "Dùng a trước âm phụ âm: a book, a university /ˌjuːnɪˈvɜːsəti/. Dùng an trước âm nguyên âm: an apple, an hour /aʊə/. U trong university bắt đầu bằng âm /j/, h trong hour không đọc. Không học máy móc “chữ a,e,i,o,u luôn dùng an”. Mạo từ đứng trước cả cụm: an old book, a new apple."
+        },
+        {
+          "title": "Khi nào cần a/an",
+          "text": "A/an đi với danh từ đếm được số ít chưa xác định: I have a pen; She is a teacher. Không thêm a/an vào danh từ số nhiều hoặc danh từ không đếm được: books, water. Một danh từ số ít thường cần từ hạn định: a book, the book, my book; không xếp chồng a my book. The chỉ đối tượng đã xác định, sẽ được luyện thêm trong ngữ cảnh."
+        },
+        {
+          "title": "Tạo số nhiều có quy tắc",
+          "text": "Thường thêm s: book → books. Sau s, sh, ch, x thường thêm es: bus → buses, box → boxes. Phụ âm + y đổi y thành ies: family → families; nguyên âm + y chỉ thêm s: boy → boys. Đây là quy tắc chính tả, không tự mô tả phát âm đuôi: books /s/, pens /z/, buses /ɪz/."
+        },
+        {
+          "title": "Ngoại lệ và tự kiểm tra",
+          "text": "Child → children, person → people, man → men, woman → women; sheep → sheep. Không dùng childs hoặc sheeps trong nghĩa thông thường. Fish thường là fish khi nói số con; dạng fishes có ngữ cảnh riêng, chưa yêu cầu trong bài. Hãy nhìn số lượng và nghĩa trước khi chọn dạng, không thêm s cho mọi từ theo một mẫu."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-07-w01",
+        "en-found-07-w02",
+        "en-found-07-w03",
+        "en-found-07-w04",
+        "en-found-07-w05",
+        "en-found-07-w06",
+        "en-found-07-w07",
+        "en-found-07-w08",
+        "en-found-07-w09",
+        "en-found-07-w10",
+        "en-found-07-w11",
+        "en-found-07-w12"
+      ],
+      "grammarIds": [
+        "en-found-07-grammar"
+      ],
+      "listeningIds": [
+        "en-found-07-listening"
+      ],
+      "readingIds": [
+        "en-found-07-reading"
+      ],
+      "exerciseIds": [
+        "en-found-07-q01",
+        "en-found-07-q02",
+        "en-found-07-q03",
+        "en-found-07-q04",
+        "en-found-07-q05",
+        "en-found-07-q06",
+        "en-found-07-q07",
+        "en-found-07-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "en-found-08",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Sở hữu và gia đình",
+      "summary": "Dùng my/your/his/her/our/their và sở hữu ’s trong quan hệ gia đình.",
+      "objectives": [
+        "en-found-08"
+      ],
+      "prerequisites": [
+        "en-found-07"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Tính từ sở hữu đứng trước danh từ",
+          "text": "My mother = mẹ tôi; your brother = anh/em trai của bạn; his sister = chị/em gái của anh ấy; her father = bố của cô ấy; our family = gia đình chúng tôi; their parents = bố mẹ của họ. His/her phụ thuộc người sở hữu, không phụ thuộc giới tính của đồ vật hay người thân. Its nói về vật/con vật/tổ chức trong ngữ cảnh, không có dấu nháy."
+        },
+        {
+          "title": "Dùng tên + ’s",
+          "text": "Lan’s mother là mẹ của Lan. Nam is Lan’s brother nghĩa là Nam là anh/em trai của Lan. Danh từ số nhiều đã có s thường thêm dấu nháy sau s: the students’ books. Dạng số nhiều bất quy tắc thêm ’s: children’s books. Đừng nhầm Lan’s trong Lan’s a student (= Lan is) với Lan’s book (sở hữu): nhìn thành phần theo sau."
+        },
+        {
+          "title": "Quan hệ tiếng Anh không chia tuổi như tiếng Việt",
+          "text": "Brother bao gồm anh trai hoặc em trai; sister bao gồm chị gái hoặc em gái. Muốn làm rõ: older brother, younger sister. Parent là bố hoặc mẹ; parents thường nói bố mẹ. Cousin dùng cho anh/chị/em họ, không tự cho biết giới tính. Không dịch mọi brother thành anh nếu ngữ cảnh không cho tuổi."
+        },
+        {
+          "title": "Phân biệt sở hữu và đại từ",
+          "text": "My book là sách của tôi; It is mine dùng đại từ sở hữu đứng riêng. Bài này chủ yếu luyện my + danh từ, không dùng mine book. You’re = you are khác your; it’s = it is/it has khác its. Khi đọc câu, hỏi “ai sở hữu?” rồi chọn từ, thay vì chọn theo danh từ gần nhất."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-08-w01",
+        "en-found-08-w02",
+        "en-found-08-w03",
+        "en-found-08-w04",
+        "en-found-08-w05",
+        "en-found-08-w06",
+        "en-found-08-w07",
+        "en-found-08-w08",
+        "en-found-08-w09",
+        "en-found-08-w10",
+        "en-found-08-w11",
+        "en-found-08-w12"
+      ],
+      "grammarIds": [
+        "en-found-08-grammar"
+      ],
+      "listeningIds": [
+        "en-found-08-listening"
+      ],
+      "readingIds": [
+        "en-found-08-reading"
+      ],
+      "exerciseIds": [
+        "en-found-08-q01",
+        "en-found-08-q02",
+        "en-found-08-q03",
+        "en-found-08-q04",
+        "en-found-08-q05",
+        "en-found-08-q06",
+        "en-found-08-q07",
+        "en-found-08-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "en-found-09",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "This, that, these, those và đồ vật",
+      "summary": "Chọn từ chỉ định theo số lượng và khoảng cách trong ngữ cảnh.",
+      "objectives": [
+        "en-found-09"
+      ],
+      "prerequisites": [
+        "en-found-08"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Bốn từ và hai tiêu chí",
+          "text": "This chỉ một đối tượng ở gần; that chỉ một đối tượng xa hơn; these chỉ nhiều đối tượng gần; those chỉ nhiều đối tượng xa. This book, that chair; these books, those chairs. Gần/xa theo cách người nói đang đặt đối tượng vào tình huống, không có khoảng cách tính bằng mét bắt buộc. Trên điện thoại, this còn dùng để giới thiệu người nói: This is Lan."
+        },
+        {
+          "title": "Chủ ngữ số ít và số nhiều",
+          "text": "This is my bag. Those are your keys. Khi từ chỉ định đi trước danh từ, danh từ và be phải phù hợp: These books are new. Không viết these book is. Có thể dùng đứng riêng nếu đối tượng đã rõ: What is this? — It is a pen. What are those? — They are keys. It/they thay cho vật được chỉ, không dùng he/she cho mọi vật."
+        },
+        {
+          "title": "Hỏi và trả lời",
+          "text": "Is that your phone? — Yes, it is. Are these your glasses? — No, they are not. Không trả lời Yes, this is trong mẫu ngắn này khi chỉ vật; dùng it cho số ít và they cho số nhiều. Glasses khi nghĩa kính đeo thường là danh từ số nhiều; a pair of glasses là một cặp kính. Không suy mọi vật có hai phần đều không đếm được."
+        },
+        {
+          "title": "Tạo ngữ cảnh rõ trước khi chọn",
+          "text": "Nếu đề không cho biết gần/xa thì cả this/that hoặc these/those có thể hợp lệ. Bài chỉ định phải nêu “ngay cạnh người nói” hoặc “ở xa”, không chấm một lựa chọn tùy ý. Tự luyện bằng đồ thật: đặt một vật gần và vài vật xa, hỏi tên/sở hữu rồi đổi vị trí, đồng thời ôn a/an và số nhiều."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-09-w01",
+        "en-found-09-w02",
+        "en-found-09-w03",
+        "en-found-09-w04",
+        "en-found-09-w05",
+        "en-found-09-w06",
+        "en-found-09-w07",
+        "en-found-09-w08",
+        "en-found-09-w09",
+        "en-found-09-w10",
+        "en-found-09-w11",
+        "en-found-09-w12"
+      ],
+      "grammarIds": [
+        "en-found-09-grammar"
+      ],
+      "listeningIds": [
+        "en-found-09-listening"
+      ],
+      "readingIds": [
+        "en-found-09-reading"
+      ],
+      "exerciseIds": [
+        "en-found-09-q01",
+        "en-found-09-q02",
+        "en-found-09-q03",
+        "en-found-09-q04",
+        "en-found-09-q05",
+        "en-found-09-q06",
+        "en-found-09-q07",
+        "en-found-09-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "en-found-10",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "There is/are và vị trí trong phòng",
+      "summary": "Mô tả sự tồn tại, hỏi vật ở đâu và đọc sơ đồ bằng lời.",
+      "objectives": [
+        "en-found-10"
+      ],
+      "prerequisites": [
+        "en-found-09"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Giới thiệu vật có ở một nơi",
+          "text": "There is a desk in the room. There are two chairs. There is dùng khi giới thiệu một vật/đối tượng số ít hoặc lượng không đếm được: there is water. There are dùng với danh từ đếm được số nhiều. There không có nghĩa “ở đó” riêng lẻ trong mọi câu này; cả cấu trúc dùng để nêu sự tồn tại."
+        },
+        {
+          "title": "Hỏi và phủ định",
+          "text": "Is there a window? — Yes, there is. Are there any books? — No, there are not. Phủ định: There is not a sofa; There are not any chairs. Dạng rút gọn there isn’t/there aren’t. Khi nói thân mật có thể nghe there’s trước danh sách nhiều vật, nhưng bài viết chuẩn đang luyện dùng there are với danh từ số nhiều."
+        },
+        {
+          "title": "Chọn giới từ theo quan hệ",
+          "text": "In là trong phạm vi/vật chứa, on là trên bề mặt có tiếp xúc, under là bên dưới, next to là ngay cạnh, between là giữa các mốc được nêu, behind là phía sau, in front of là phía trước. The bag is under the desk không đồng nghĩa với on the desk. Không dùng next với nghĩa ngay cạnh mà bỏ to. Between the desk and the door cần nêu hai mốc trong bài cơ bản này."
+        },
+        {
+          "title": "Phân biệt tồn tại và vị trí của vật đã rõ",
+          "text": "There is a lamp on the desk giới thiệu có một chiếc đèn. The lamp is on the desk nói vị trí của chiếc đèn đã được biết. Where is the lamp? hỏi vị trí; Is there a lamp? hỏi có hay không. Hãy vẽ lại phòng từ mô tả rồi đối chiếu, không chỉ ghép giới từ với một bản dịch cố định. Cách nhìn của người nói có thể thay đổi front/behind; bài phải nêu mốc rõ."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-10-w01",
+        "en-found-10-w02",
+        "en-found-10-w03",
+        "en-found-10-w04",
+        "en-found-10-w05",
+        "en-found-10-w06",
+        "en-found-10-w07",
+        "en-found-10-w08",
+        "en-found-10-w09",
+        "en-found-10-w10",
+        "en-found-10-w11",
+        "en-found-10-w12"
+      ],
+      "grammarIds": [
+        "en-found-10-grammar"
+      ],
+      "listeningIds": [
+        "en-found-10-listening"
+      ],
+      "readingIds": [
+        "en-found-10-reading"
+      ],
+      "exerciseIds": [
+        "en-found-10-q01",
+        "en-found-10-q02",
+        "en-found-10-q03",
+        "en-found-10-q04",
+        "en-found-10-q05",
+        "en-found-10-q06",
+        "en-found-10-q07",
+        "en-found-10-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "zh-found-06",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Câu hỏi 吗 và từ hỏi 谁/什么/哪",
+      "summary": "Hỏi có/không và thông tin cụ thể mà không đảo thứ tự câu.",
+      "objectives": [
+        "zh-found-06"
+      ],
+      "prerequisites": [
+        "zh-found-05"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "sections": [
+        {
+          "title": "Câu hỏi có/không",
+          "text": "你是老师吗？Nǐ shì lǎoshī ma? dùng trật tự câu trần thuật, thêm 吗 cuối câu. Trả lời 是/不是 khi hỏi với 是; hỏi 你有书吗？thường đáp 有/没有. 不 phải luôn dùng 是 để nói “có”. Mẫu A不A như 你是不是老师？đã mang nghĩa hỏi, không thêm 吗 theo mẫu đang học."
+        },
+        {
+          "title": "Từ hỏi ở vị trí thông tin thiếu",
+          "text": "谁 shéi hỏi ai; 什么 shénme hỏi gì; 哪 nǎ hỏi cái/người nào trong một tập; 哪里 nǎlǐ hoặc 哪儿 nǎr hỏi ở đâu. 他是谁？hỏi danh tính. 你看什么？giữ 什么 ở vị trí đồ vật được xem. Không đưa mọi từ hỏi lên đầu như một số mẫu tiếng Anh và không thêm 吗 vào câu đã hỏi bằng 谁/什么 trong nghĩa thông thường."
+        },
+        {
+          "title": "哪 cần danh từ/lượng từ khi chọn một đối tượng",
+          "text": "哪本书？quyển sách nào, 哪个人？người nào; 哪 có thể đi cùng lượng từ theo danh từ. 哪里 là từ hỏi nơi chốn, không dùng 哪本 để hỏi vị trí. 呢 ne cuối câu hỏi rút gọn 你呢？= còn bạn thì sao, cần ngữ cảnh trước đó. 这是什么？là đây là gì, không phải câu hỏi có/không."
+        },
+        {
+          "title": "Ôn vận mẫu bằng nhóm",
+          "text": "Các vận mẫu đơn a, o, e, i, u, ü cần học riêng cách tạo âm; e Mandarin không trùng “e” tiếng Việt. ai/ei/ao/ou là các vần ghép; an/en/ang/eng có đuôi mũi, không thêm một âm g tách rời ở ang/eng. So sánh nǎ/nǎlǐ, shéi/shénme, kàn (an)/máng (ang). Đây là bảng mở đầu; cần bài chuyên biệt và audio đã kiểm định để hoàn tất hệ vận mẫu."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-06-w01",
+        "zh-found-06-w02",
+        "zh-found-06-w03",
+        "zh-found-06-w04",
+        "zh-found-06-w05",
+        "zh-found-06-w06",
+        "zh-found-06-w07",
+        "zh-found-06-w08",
+        "zh-found-06-w09",
+        "zh-found-06-w10",
+        "zh-found-06-w11",
+        "zh-found-06-w12"
+      ],
+      "grammarIds": [
+        "zh-found-06-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-06-listening"
+      ],
+      "readingIds": [
+        "zh-found-06-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-06-q01",
+        "zh-found-06-q02",
+        "zh-found-06-q03",
+        "zh-found-06-q04",
+        "zh-found-06-q05",
+        "zh-found-06-q06",
+        "zh-found-06-q07",
+        "zh-found-06-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "zh-found-07",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Số 0–100 và 二/两",
+      "summary": "Tạo số, giữ số không trong mã và chọn 二/两 theo vị trí.",
+      "objectives": [
+        "zh-found-07"
+      ],
+      "prerequisites": [
+        "zh-found-06"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "sections": [
+        {
+          "title": "Cấu tạo số thay vì học thuộc từng từ",
+          "text": "零 líng, 一 yī, 二 èr, 三 sān, 四 sì, 五 wǔ, 六 liù, 七 qī, 八 bā, 九 jiǔ, 十 shí. 11 là 十一, 20 là 二十, 21 là 二十一, 99 là 九十九, 100 là 一百. Không đặt số đơn vị trước chục như cách đảo từ trong một số ngôn ngữ. Chú ý dấu thanh của liù nằm trên u, jiǔ trên u theo quy tắc iu."
+        },
+        {
+          "title": "二 và 两 không thay nhau mọi lúc",
+          "text": "Dùng 二 khi đếm một, hai, ba; trong số chục 二十, số thứ tự 第二 và từng chữ số của mã. Dùng 两 trước nhiều lượng từ khi nói số lượng hai: 两个人, 两本书, 两杯水. Không nói 两十 để chỉ 20 trong mẫu chuẩn. Trước 百 có thể gặp 二百/两百; bài chưa dùng ngoại lệ đó để chấm chỉ một lựa chọn."
+        },
+        {
+          "title": "Số điện thoại, mã và giá",
+          "text": "Mã 020 đọc líng èr líng, giữ số không đầu; không đọc thành 二十 khi cần từng chữ số. Số 1 trong điện thoại có thể đọc yāo để rõ âm, bài vẫn chấp nhận yī theo ngữ cảnh. Giá 20元 là 二十元; không tự hiểu 20 là hai mươi nghìn. 元 yuán là đơn vị tiền chính thức, 块 kuài thông dụng trong lời nói."
+        },
+        {
+          "title": "Hỏi số lượng bằng 几 và 多少",
+          "text": "几 jǐ thường dự kiến số lượng nhỏ và cần lượng từ khi hỏi danh từ đếm được: 几个人？多少 duōshao dùng rộng hơn, như 多少钱？bao nhiêu tiền. Không coi “几 chỉ được hỏi dưới 10” là ranh giới tuyệt đối; đó là xu hướng sử dụng. Hãy đọc rõ số và đơn vị, nhắc lại để tránh nhầm 四/十."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-07-w01",
+        "zh-found-07-w02",
+        "zh-found-07-w03",
+        "zh-found-07-w04",
+        "zh-found-07-w05",
+        "zh-found-07-w06",
+        "zh-found-07-w07",
+        "zh-found-07-w08",
+        "zh-found-07-w09",
+        "zh-found-07-w10",
+        "zh-found-07-w11",
+        "zh-found-07-w12"
+      ],
+      "grammarIds": [
+        "zh-found-07-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-07-listening"
+      ],
+      "readingIds": [
+        "zh-found-07-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-07-q01",
+        "zh-found-07-q02",
+        "zh-found-07-q03",
+        "zh-found-07-q04",
+        "zh-found-07-q05",
+        "zh-found-07-q06",
+        "zh-found-07-q07",
+        "zh-found-07-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "zh-found-08",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Ngày, giờ và thời gian trước động từ",
+      "summary": "Nói hôm nay/ngày mai, đọc giờ và đặt trạng ngữ đúng vị trí.",
+      "objectives": [
+        "zh-found-08"
+      ],
+      "prerequisites": [
+        "zh-found-07"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "sections": [
+        {
+          "title": "Thời gian thường đi trước hành động",
+          "text": "我今天学习。Tôi hôm nay học. 今天我学习 cũng tự nhiên khi đưa thời gian lên làm đề tài. Không mặc định để 今天 sau động từ theo dịch từng chữ “tôi học hôm nay”. Trong mô tả thời điểm–địa điểm–hành động, dùng 我今天在家学习. Nơi chốn với 在 đứng trước động từ trong mẫu này, không phải mọi cụm địa điểm trong mọi câu đều cùng vị trí."
+        },
+        {
+          "title": "Đọc giờ và phút",
+          "text": "三点 là ba giờ, 三点十分 là ba giờ mười phút, 三点半 là ba rưỡi. 分 có thể lược trong nhiều cách nói nhưng bài ghi đủ khi giới thiệu. 两点 là hai giờ, không chọn 二点 theo mẫu giờ thông dụng. 上午/下午/晚上 giúp phân biệt buổi: 下午三点 là 15:00. Không tự đổi mọi 3点 thành 15:00 khi thiếu buổi."
+        },
+        {
+          "title": "Ngày và thứ",
+          "text": "今天 hôm nay, 明天 ngày mai, 昨天 hôm qua. 星期一 đến 星期六 tương ứng thứ Hai đến thứ Bảy; Chủ nhật là 星期日 hoặc 星期天. Tháng/ngày thường theo thứ tự 月 rồi 号/日: 三月八号 = 8 tháng 3. 号 thông dụng khi nói, 日 thường trang trọng hơn. Không dùng cách viết số mơ hồ 3/8 để tự suy ngày/tháng khi không có quy ước."
+        },
+        {
+          "title": "Hỏi giờ và lịch hẹn",
+          "text": "现在几点？hỏi bây giờ mấy giờ; 你几点上课？hỏi bạn học lúc mấy giờ. 什么时候 hỏi khi nào rộng hơn, có thể trả lời ngày/buổi/giờ. Trả lời đúng phạm vi: hỏi lịch học không cần kể giờ hiện tại. Các câu ở bài này nói lịch đơn giản, chưa giảng đủ thể quá khứ hoặc tương lai; 明天 chỉ thời gian, không cần thêm một trợ từ tương lai bắt buộc."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-08-w01",
+        "zh-found-08-w02",
+        "zh-found-08-w03",
+        "zh-found-08-w04",
+        "zh-found-08-w05",
+        "zh-found-08-w06",
+        "zh-found-08-w07",
+        "zh-found-08-w08",
+        "zh-found-08-w09",
+        "zh-found-08-w10",
+        "zh-found-08-w11",
+        "zh-found-08-w12"
+      ],
+      "grammarIds": [
+        "zh-found-08-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-08-listening"
+      ],
+      "readingIds": [
+        "zh-found-08-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-08-q01",
+        "zh-found-08-q02",
+        "zh-found-08-q03",
+        "zh-found-08-q04",
+        "zh-found-08-q05",
+        "zh-found-08-q06",
+        "zh-found-08-q07",
+        "zh-found-08-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "zh-found-09",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "有, 没有 và 的 chỉ sở hữu",
+      "summary": "Phân biệt có/không có với là/không phải; nối người sở hữu với đồ vật.",
+      "objectives": [
+        "zh-found-09"
+      ],
+      "prerequisites": [
+        "zh-found-08"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.2",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "sections": [
+        {
+          "title": "有 nói sở hữu hoặc tồn tại",
+          "text": "我有一本书。Tôi có một quyển sách. 桌上有书。Trên bàn có sách. 有 không chia theo ngôi/số, không cần 是 trước nó. Trong cách nói sở hữu, chủ ngữ là người có; trong mẫu tồn tại, nơi chốn có thể đứng đầu. Không dịch “ở” thành 有 khi muốn chỉ vị trí của vật đã xác định: 我的书在家 dùng 在."
+        },
+        {
+          "title": "Phủ định riêng của 有",
+          "text": "我没有书 nghĩa là tôi không có sách. Dùng 没有, không dùng 不有 trong mẫu chuẩn. 你有没有书？là câu hỏi A没有A với 有; 你有书吗？cũng hỏi có sách không. Trả lời 有/没有. 没有 ở đây phủ định sở hữu/tồn tại hiện tại; đừng coi mọi 没 có nghĩa quá khứ hay mọi câu hiện tại đều phủ định bằng 不."
+        },
+        {
+          "title": "的 nối người sở hữu và danh từ",
+          "text": "我的书 sách của tôi; 老师的书 sách của giáo viên. Thứ tự người sở hữu + 的 + vật, trái với “sách của tôi” trong tiếng Việt. Với quan hệ thân thuộc gần, thường có thể lược 的: 我妈妈, 你哥哥; 我的妈妈 vẫn có thể dùng theo ngữ cảnh. Không vì thế bỏ 的 ở mọi cụm như 我书 khi định nói sách của tôi."
+        },
+        {
+          "title": "Chọn cấu trúc theo câu hỏi",
+          "text": "这是谁的书？hỏi sách của ai; 可以 đáp 我的 hoặc 是我的 nếu danh từ đã rõ. 你有书吗？hỏi bạn có sách không; đáp 有, không cần nói sách thuộc ai. 你是老师吗？lại hỏi danh tính. Học ba mẫu cạnh nhau để tránh dùng 是 cho mọi nghĩa là/có hoặc 的 cho mọi quan hệ giữa hai từ."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-09-w01",
+        "zh-found-09-w02",
+        "zh-found-09-w03",
+        "zh-found-09-w04",
+        "zh-found-09-w05",
+        "zh-found-09-w06",
+        "zh-found-09-w07",
+        "zh-found-09-w08",
+        "zh-found-09-w09",
+        "zh-found-09-w10",
+        "zh-found-09-w11",
+        "zh-found-09-w12"
+      ],
+      "grammarIds": [
+        "zh-found-09-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-09-listening"
+      ],
+      "readingIds": [
+        "zh-found-09-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-09-q01",
+        "zh-found-09-q02",
+        "zh-found-09-q03",
+        "zh-found-09-q04",
+        "zh-found-09-q05",
+        "zh-found-09-q06",
+        "zh-found-09-q07",
+        "zh-found-09-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline. Rà 2026-11-30: chấp nhận biến thể 没/没有 đúng ngữ cảnh; chưa có người duyệt độc lập."
+    },
+    {
+      "id": "zh-found-10",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Lượng từ trong số lượng và chỉ định",
+      "summary": "Dùng 个/本/张/只/杯 đúng ngữ cảnh; không bỏ lượng từ theo tiếng Việt.",
+      "objectives": [
+        "zh-found-10"
+      ],
+      "prerequisites": [
+        "zh-found-09"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.1",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "sections": [
+        {
+          "title": "Số–lượng từ–danh từ",
+          "text": "Tiếng Mandarin thường cần lượng từ giữa số và danh từ đếm được: 一个人 một người, 两本书 hai quyển sách. Không dùng 两书 theo mẫu đang học. 个 là lượng từ phổ biến nhưng không thay được mọi lượng từ trong cách dùng tự nhiên. Học một danh từ cùng cụm số lượng và ví dụ, không chỉ thuộc bản dịch “cái”."
+        },
+        {
+          "title": "Các nhóm cơ bản",
+          "text": "本 đi với sách/vở đóng quyển; 张 với nhiều vật có bề mặt phẳng như giấy, vé, bàn; 只 với nhiều động vật hoặc một chiếc trong cặp như một bàn tay; 杯 là cốc/lượng đựng trong cốc như 一杯水. 个 dùng với 人, 苹果 và nhiều danh từ khác. Không gọi một con ngựa là 一只马 trong mẫu chuẩn cơ bản; 马 dùng 匹, đã gặp ở ví dụ phát âm."
+        },
+        {
+          "title": "Chỉ định cũng cần lượng từ",
+          "text": "这本书 quyển sách này; 那个人 người kia; 哪张票 vé nào? Có thể nghe 这个, 那本 khi danh từ đã rõ; lượng từ vẫn mang thông tin loại vật. Dùng 这些书/那些人 để nói những sách/người này/kia mà không nêu số lượng cụ thể. 不 coi 些 là một con số cố định."
+        },
+        {
+          "title": "Lượng từ đếm vật và đo lượng",
+          "text": "一杯水 là một cốc nước theo lượng; 一个杯子 là một cái cốc xét như đồ vật. Có thể cùng một vật nhưng câu hỏi khác nhau: bao nhiêu nước/đồ uống hay bao nhiêu cốc rỗng. 两杯水 và 两个杯子 không thay thế tự do. Một danh từ có thể đi với nhiều lượng từ theo nghĩa/ngữ cảnh; bài tập phải nêu rõ danh từ và ý nghĩa, không chấm tất cả biến thể là sai."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-10-w01",
+        "zh-found-10-w02",
+        "zh-found-10-w03",
+        "zh-found-10-w04",
+        "zh-found-10-w05",
+        "zh-found-10-w06",
+        "zh-found-10-w07",
+        "zh-found-10-w08",
+        "zh-found-10-w09",
+        "zh-found-10-w10",
+        "zh-found-10-w11",
+        "zh-found-10-w12"
+      ],
+      "grammarIds": [
+        "zh-found-10-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-10-listening"
+      ],
+      "readingIds": [
+        "zh-found-10-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-10-q01",
+        "zh-found-10-q02",
+        "zh-found-10-q03",
+        "zh-found-10-q04",
+        "zh-found-10-q05",
+        "zh-found-10-q06",
+        "zh-found-10-q07",
+        "zh-found-10-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-found-06-q01",
+      "lessonId": "en-found-06",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Số 11–100, tuổi và giá tiền",
+      "prompt": "Viết số 40 bằng tiếng Anh.",
+      "hint": "Soát ngoại lệ chính tả",
+      "explanation": "Soát ngoại lệ chính tả Forty không có chữ u.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: How much is the book?",
+      "meaning": "A: Quyển sách giá bao nhiêu?",
+      "acceptedAnswers": [
+        "forty"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-06-q02",
+      "lessonId": "en-found-06",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Số 11–100, tuổi và giá tiền",
+      "prompt": "Số nào thường nhấn âm cuối khi đọc riêng để phân biệt?",
+      "hint": "So sánh teen và ty",
+      "explanation": "So sánh teen và ty Thirteen thường nhấn teen; thirty nhấn âm đầu.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: How much is the book?",
+      "meaning": "A: Quyển sách giá bao nhiêu?",
+      "options": [
+        "thirteen",
+        "thirty",
+        "twenty"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-06-q03",
+      "lessonId": "en-found-06",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Số 11–100, tuổi và giá tiền",
+      "prompt": "I ___ eighteen years old.",
+      "hint": "Chủ ngữ I đi với dạng be nào?",
+      "explanation": "Chủ ngữ I đi với dạng be nào? Tuổi dùng I am, không dùng have trong mẫu này.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: How much is the book?",
+      "meaning": "A: Quyển sách giá bao nhiêu?",
+      "acceptedAnswers": [
+        "am"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-06-q04",
+      "lessonId": "en-found-06",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Số 11–100, tuổi và giá tiền",
+      "prompt": "Sắp xếp câu hỏi tuổi.",
+      "hint": "Đưa be trước chủ ngữ",
+      "explanation": "Đưa be trước chủ ngữ How old are you? hỏi tuổi.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: How much is the book?",
+      "meaning": "A: Quyển sách giá bao nhiêu?",
+      "acceptedAnswers": [
+        "How old are you?"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "you",
+        "old",
+        "How",
+        "are"
+      ]
+    },
+    {
+      "id": "en-found-06-q05",
+      "lessonId": "en-found-06",
+      "type": "listen",
+      "format": "typed",
+      "title": "Số 11–100, tuổi và giá tiền",
+      "prompt": "Gõ giá quyển sách bằng chữ số, không kèm đơn vị.",
+      "hint": "Nghe phần nhắc lại từng chữ số",
+      "explanation": "Nghe phần nhắc lại từng chữ số Thirteen, one three xác nhận 13, không phải 30.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: How much is the book?",
+      "meaning": "A: Quyển sách giá bao nhiêu?",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: How much is the book?\nB: Thirteen pounds.\nA: Thirteen, one three?\nB: Yes, thirteen.",
+      "translation": "A: Quyển sách giá bao nhiêu?\nB: Mười ba bảng.\nA: Mười ba, một ba phải không?\nB: Đúng, mười ba.",
+      "audioPinyin": ""
+    },
+    {
+      "id": "en-found-06-q06",
+      "lessonId": "en-found-06",
+      "type": "reading",
+      "format": "typed",
+      "title": "Số 11–100, tuổi và giá tiền",
+      "prompt": "Trong bảng thông tin, Ben bao nhiêu tuổi? Chỉ gõ số.",
+      "hint": "Tìm dòng có tên Ben",
+      "explanation": "Tìm dòng có tên Ben Ben is 20 cho biết Ben hai mươi tuổi.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: How much is the book?",
+      "meaning": "A: Quyển sách giá bao nhiêu?",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Study club: 30 students.\nLan is 18. Ben is 20.\nBook: £13. Bag: £40. Practice code: 130."
+    },
+    {
+      "id": "en-found-06-q07",
+      "lessonId": "en-found-06",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Số 11–100, tuổi và giá tiền",
+      "prompt": "Cụm nào đúng để nói “hai trăm quyển sách”?",
+      "hint": "Hundred sau số cụ thể có thêm s không?",
+      "explanation": "Hundred sau số cụ thể có thêm s không? Two hundred books giữ hundred số ít, books số nhiều.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: How much is the book?",
+      "meaning": "A: Quyển sách giá bao nhiêu?",
+      "options": [
+        "two hundreds books",
+        "two hundred books",
+        "two hundred book"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-06-q08",
+      "lessonId": "en-found-06",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Số 11–100, tuổi và giá tiền",
+      "prompt": "Viết 21 bằng tiếng Anh.",
+      "hint": "Ghép chục và đơn vị",
+      "explanation": "Ghép chục và đơn vị Twenty-one viết chuẩn có gạch nối; chấp nhận khoảng cách trong bài luyện.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: How much is the book?",
+      "meaning": "A: Quyển sách giá bao nhiêu?",
+      "acceptedAnswers": [
+        "twenty-one",
+        "twenty one"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-07-q01",
+      "lessonId": "en-found-07",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "A/an và danh từ số nhiều",
+      "prompt": "It takes ___ hour.",
+      "hint": "Chú ý h không phát âm",
+      "explanation": "Chú ý h không phát âm Hour bắt đầu bằng âm nguyên âm nên dùng an.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What is in the bag?",
+      "meaning": "A: Trong túi có gì?",
+      "acceptedAnswers": [
+        "an"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-07-q02",
+      "lessonId": "en-found-07",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "A/an và danh từ số nhiều",
+      "prompt": "Chọn cụm đúng.",
+      "hint": "Nghe âm đầu của university",
+      "explanation": "Nghe âm đầu của university University bắt đầu bằng /j/ nên dùng a.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What is in the bag?",
+      "meaning": "A: Trong túi có gì?",
+      "options": [
+        "an university",
+        "a university",
+        "a universities"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-07-q03",
+      "lessonId": "en-found-07",
+      "type": "vocab",
+      "format": "typed",
+      "title": "A/an và danh từ số nhiều",
+      "prompt": "Viết số nhiều của child.",
+      "hint": "Đây là dạng bất quy tắc",
+      "explanation": "Đây là dạng bất quy tắc Child thành children, không phải childs.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: What is in the bag?",
+      "meaning": "A: Trong túi có gì?",
+      "acceptedAnswers": [
+        "children"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-07-q04",
+      "lessonId": "en-found-07",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "A/an và danh từ số nhiều",
+      "prompt": "Sắp xếp cụm “hai chiếc hộp”.",
+      "hint": "Box cần đuôi nào sau x?",
+      "explanation": "Box cần đuôi nào sau x? Two boxes dùng es sau x.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What is in the bag?",
+      "meaning": "A: Trong túi có gì?",
+      "acceptedAnswers": [
+        "two boxes"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "boxes",
+        "two"
+      ]
+    },
+    {
+      "id": "en-found-07-q05",
+      "lessonId": "en-found-07",
+      "type": "listen",
+      "format": "mcq",
+      "title": "A/an và danh từ số nhiều",
+      "prompt": "Trong túi có bao nhiêu chiếc bút?",
+      "hint": "Tìm số đứng trước pens",
+      "explanation": "Tìm số đứng trước pens B nói two pens.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: What is in the bag?",
+      "meaning": "A: Trong túi có gì?",
+      "options": [
+        "One",
+        "Three",
+        "Two"
+      ],
+      "answer": 2,
+      "audio": "A: What is in the bag?\nB: An apple, a book and two pens.\nA: Is there a box?\nB: No, there is not.",
+      "translation": "A: Trong túi có gì?\nB: Một quả táo, một quyển sách và hai chiếc bút.\nA: Có hộp không?\nB: Không có.",
+      "audioPinyin": ""
+    },
+    {
+      "id": "en-found-07-q06",
+      "lessonId": "en-found-07",
+      "type": "reading",
+      "format": "typed",
+      "title": "A/an và danh từ số nhiều",
+      "prompt": "Bài học kéo dài bao nhiêu giờ? Gõ một số.",
+      "hint": "An có nghĩa một ở cụm này",
+      "explanation": "An có nghĩa một ở cụm này An hour là một giờ.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: What is in the bag?",
+      "meaning": "A: Trong túi có gì?",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Class list: one teacher, three children and two women.\nOn the desk: an apple and two boxes.\nThe lesson takes an hour."
+    },
+    {
+      "id": "en-found-07-q07",
+      "lessonId": "en-found-07",
+      "type": "grammar",
+      "format": "typed",
+      "title": "A/an và danh từ số nhiều",
+      "prompt": "Viết số nhiều của family.",
+      "hint": "Trước y là phụ âm hay nguyên âm?",
+      "explanation": "Trước y là phụ âm hay nguyên âm? Phụ âm + y đổi thành ies: families.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What is in the bag?",
+      "meaning": "A: Trong túi có gì?",
+      "acceptedAnswers": [
+        "families"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-07-q08",
+      "lessonId": "en-found-07",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "A/an và danh từ số nhiều",
+      "prompt": "Cụm nào diễn tả “sách của tôi” đúng?",
+      "hint": "Không xếp chồng hai từ hạn định",
+      "explanation": "Không xếp chồng hai từ hạn định My book không thêm a trước my.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What is in the bag?",
+      "meaning": "A: Trong túi có gì?",
+      "options": [
+        "my book",
+        "a my book",
+        "an my book"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-08-q01",
+      "lessonId": "en-found-08",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Sở hữu và gia đình",
+      "prompt": "Lan is a girl. ___ father is Duc.",
+      "hint": "Người sở hữu là Lan",
+      "explanation": "Người sở hữu là Lan Her chỉ người sở hữu nữ, không phụ thuộc father là nam.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is Nam your brother?",
+      "meaning": "A: Nam là anh/em trai bạn à?",
+      "acceptedAnswers": [
+        "Her"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-08-q02",
+      "lessonId": "en-found-08",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Sở hữu và gia đình",
+      "prompt": "Cụm nào nghĩa là mẹ của Lan?",
+      "hint": "Dấu nháy nối với tên người sở hữu",
+      "explanation": "Dấu nháy nối với tên người sở hữu Lan’s mother là mẹ của Lan.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is Nam your brother?",
+      "meaning": "A: Nam là anh/em trai bạn à?",
+      "options": [
+        "Lan’s mother",
+        "Lans mother",
+        "Lan mother’s"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-08-q03",
+      "lessonId": "en-found-08",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Sở hữu và gia đình",
+      "prompt": "Gõ từ chung nghĩa “anh/em trai”.",
+      "hint": "Từ này chưa nói người đó lớn hay nhỏ tuổi hơn",
+      "explanation": "Từ này chưa nói người đó lớn hay nhỏ tuổi hơn Brother bao gồm anh trai và em trai.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Is Nam your brother?",
+      "meaning": "A: Nam là anh/em trai bạn à?",
+      "acceptedAnswers": [
+        "brother"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-08-q04",
+      "lessonId": "en-found-08",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Sở hữu và gia đình",
+      "prompt": "Sắp xếp “bố mẹ của họ”.",
+      "hint": "Tính từ sở hữu đứng trước danh từ",
+      "explanation": "Tính từ sở hữu đứng trước danh từ Their parents là bố mẹ của họ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is Nam your brother?",
+      "meaning": "A: Nam là anh/em trai bạn à?",
+      "acceptedAnswers": [
+        "their parents"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "parents",
+        "their"
+      ]
+    },
+    {
+      "id": "en-found-08-q05",
+      "lessonId": "en-found-08",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Sở hữu và gia đình",
+      "prompt": "Lan có quan hệ gì với người B?",
+      "hint": "Chú ý câu phủ định sister rồi câu xác nhận",
+      "explanation": "Chú ý câu phủ định sister rồi câu xác nhận B nói She is my cousin.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Is Nam your brother?",
+      "meaning": "A: Nam là anh/em trai bạn à?",
+      "options": [
+        "Chị gái",
+        "Em gái",
+        "Chị/em họ"
+      ],
+      "answer": 2,
+      "audio": "A: Is Nam your brother?\nB: Yes. He is my younger brother.\nA: Is Lan your sister?\nB: No. She is my cousin.",
+      "translation": "A: Nam là anh/em trai bạn à?\nB: Đúng. Cậu ấy là em trai tôi.\nA: Lan là chị/em gái bạn à?\nB: Không. Cô ấy là chị/em họ tôi.",
+      "audioPinyin": ""
+    },
+    {
+      "id": "en-found-08-q06",
+      "lessonId": "en-found-08",
+      "type": "reading",
+      "format": "typed",
+      "title": "Sở hữu và gia đình",
+      "prompt": "Ai là em trai của Lan?",
+      "hint": "So sánh tuổi và quan hệ con trong gia đình",
+      "explanation": "So sánh tuổi và quan hệ con trong gia đình Nam là con trai, 10 tuổi, nhỏ hơn Lan 20 tuổi.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is Nam your brother?",
+      "meaning": "A: Nam là anh/em trai bạn à?",
+      "acceptedAnswers": [
+        "Nam"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Mai and Duc are married. Their daughter is Lan. Their son is Nam. Lan is twenty. Nam is ten. An is Lan’s cousin."
+    },
+    {
+      "id": "en-found-08-q07",
+      "lessonId": "en-found-08",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Sở hữu và gia đình",
+      "prompt": "Câu nào đúng?",
+      "hint": "Your và you’re có vai trò khác nhau",
+      "explanation": "Your và you’re có vai trò khác nhau Your đi trước danh từ; you’re là you are.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is Nam your brother?",
+      "meaning": "A: Nam là anh/em trai bạn à?",
+      "options": [
+        "You’re mother is here.",
+        "Your mother is here.",
+        "Yours mother is here."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-08-q08",
+      "lessonId": "en-found-08",
+      "type": "grammar",
+      "format": "typed",
+      "title": "Sở hữu và gia đình",
+      "prompt": "Điền sở hữu: the ___ books (sách của những đứa trẻ; child).",
+      "hint": "Dạng số nhiều bất quy tắc vẫn thêm ’s",
+      "explanation": "Dạng số nhiều bất quy tắc vẫn thêm ’s Children’s books là sách của những đứa trẻ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is Nam your brother?",
+      "meaning": "A: Nam là anh/em trai bạn à?",
+      "acceptedAnswers": [
+        "children's"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-09-q01",
+      "lessonId": "en-found-09",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "This, that, these, those và đồ vật",
+      "prompt": "___ books in my hands are new. (những sách ngay tay người nói)",
+      "hint": "Xét cả số nhiều và vị trí gần",
+      "explanation": "Xét cả số nhiều và vị trí gần Books số nhiều, ở tay người nói nên these.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is this your bag here?",
+      "meaning": "A: Cái túi ngay đây là của bạn à?",
+      "acceptedAnswers": [
+        "These"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-09-q02",
+      "lessonId": "en-found-09",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "This, that, these, those và đồ vật",
+      "prompt": "Một chiếc ghế ở xa: chọn cụm phù hợp.",
+      "hint": "Vật số ít nhưng ở xa",
+      "explanation": "Vật số ít nhưng ở xa That chair kết hợp số ít với vị trí xa.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is this your bag here?",
+      "meaning": "A: Cái túi ngay đây là của bạn à?",
+      "options": [
+        "these chair",
+        "this chairs",
+        "that chair"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-found-09-q03",
+      "lessonId": "en-found-09",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "This, that, these, those và đồ vật",
+      "prompt": "Sắp xếp “Những chìa khóa kia là của tôi”.",
+      "hint": "Those đi với are",
+      "explanation": "Those đi với are Those are my keys có danh từ số nhiều.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is this your bag here?",
+      "meaning": "A: Cái túi ngay đây là của bạn à?",
+      "acceptedAnswers": [
+        "Those are my keys."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "keys",
+        "my",
+        "Those",
+        "are"
+      ]
+    },
+    {
+      "id": "en-found-09-q04",
+      "lessonId": "en-found-09",
+      "type": "vocab",
+      "format": "typed",
+      "title": "This, that, these, those và đồ vật",
+      "prompt": "Viết từ nghĩa “kính đeo” trong bài.",
+      "hint": "Từ thường dùng ở dạng số nhiều",
+      "explanation": "Từ thường dùng ở dạng số nhiều Glasses là kính đeo; a pair of glasses là một cặp kính.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Is this your bag here?",
+      "meaning": "A: Cái túi ngay đây là của bạn à?",
+      "acceptedAnswers": [
+        "glasses"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-09-q05",
+      "lessonId": "en-found-09",
+      "type": "listen",
+      "format": "typed",
+      "title": "This, that, these, those và đồ vật",
+      "prompt": "Các chìa khóa là của ai?",
+      "hint": "Nghe câu cuối của B",
+      "explanation": "Nghe câu cuối của B They are Lan’s keys xác nhận của Lan.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Is this your bag here?",
+      "meaning": "A: Cái túi ngay đây là của bạn à?",
+      "acceptedAnswers": [
+        "Lan",
+        "Lan's"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Is this your bag here?\nB: Yes, it is.\nA: Are those your keys over there?\nB: No, they are Lan’s keys.",
+      "translation": "A: Cái túi ngay đây là của bạn à?\nB: Đúng.\nA: Những chiếc chìa khóa ở đằng kia là của bạn à?\nB: Không, chúng là chìa khóa của Lan.",
+      "audioPinyin": ""
+    },
+    {
+      "id": "en-found-09-q06",
+      "lessonId": "en-found-09",
+      "type": "reading",
+      "format": "mcq",
+      "title": "This, that, these, those và đồ vật",
+      "prompt": "Đồ vật nào được mô tả là cũ?",
+      "hint": "Tìm từ old trong đoạn",
+      "explanation": "Tìm từ old trong đoạn Those two chairs ... are old.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is this your bag here?",
+      "meaning": "A: Cái túi ngay đây là của bạn à?",
+      "options": [
+        "Hai chiếc ghế",
+        "Túi xanh",
+        "Những quyển sách"
+      ],
+      "answer": 0,
+      "passage": "I am at my desk. This blue bag next to me is mine. Those two chairs at the far end of the room are old. These books in my hands are new."
+    },
+    {
+      "id": "en-found-09-q07",
+      "lessonId": "en-found-09",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "This, that, these, those và đồ vật",
+      "prompt": "Trả lời ngắn “Are these your glasses?” bằng cách nào?",
+      "hint": "Số nhiều cần đại từ nào?",
+      "explanation": "Số nhiều cần đại từ nào? Glasses dùng they, nên Yes, they are.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is this your bag here?",
+      "meaning": "A: Cái túi ngay đây là của bạn à?",
+      "options": [
+        "Yes, it is.",
+        "Yes, they are.",
+        "Yes, these is."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-09-q08",
+      "lessonId": "en-found-09",
+      "type": "reading",
+      "format": "typed",
+      "title": "This, that, these, those và đồ vật",
+      "prompt": "Túi trong đoạn có màu gì? Gõ một từ tiếng Anh.",
+      "hint": "Tìm tính từ trước bag",
+      "explanation": "Tìm tính từ trước bag This blue bag nghĩa là chiếc túi xanh dương này.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is this your bag here?",
+      "meaning": "A: Cái túi ngay đây là của bạn à?",
+      "acceptedAnswers": [
+        "blue"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "I am at my desk. This blue bag next to me is mine. Those two chairs at the far end of the room are old. These books in my hands are new."
+    },
+    {
+      "id": "en-found-10-q01",
+      "lessonId": "en-found-10",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "There is/are và vị trí trong phòng",
+      "prompt": "There ___ two books on the shelf.",
+      "hint": "Nhìn số lượng của books",
+      "explanation": "Nhìn số lượng của books Two books là số nhiều nên dùng are.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is there a lamp in your room?",
+      "meaning": "A: Phòng bạn có đèn không?",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-10-q02",
+      "lessonId": "en-found-10",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "There is/are và vị trí trong phòng",
+      "prompt": "Câu nào hỏi có đèn hay không?",
+      "hint": "Phân biệt hỏi tồn tại và hỏi vị trí",
+      "explanation": "Phân biệt hỏi tồn tại và hỏi vị trí Is there a lamp? hỏi có đèn không; Where...? hỏi vị trí.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is there a lamp in your room?",
+      "meaning": "A: Phòng bạn có đèn không?",
+      "options": [
+        "Where is the lamp?",
+        "Is there a lamp?",
+        "What colour is the lamp?"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-10-q03",
+      "lessonId": "en-found-10",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "There is/are và vị trí trong phòng",
+      "prompt": "Sắp xếp “Túi ở dưới bàn”.",
+      "hint": "Vật đã biết đứng trước be",
+      "explanation": "Vật đã biết đứng trước be The bag is under the desk nói vị trí, không cần there.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is there a lamp in your room?",
+      "meaning": "A: Phòng bạn có đèn không?",
+      "acceptedAnswers": [
+        "The bag is under the desk."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "desk",
+        "The",
+        "under",
+        "bag",
+        "the",
+        "is"
+      ]
+    },
+    {
+      "id": "en-found-10-q04",
+      "lessonId": "en-found-10",
+      "type": "vocab",
+      "format": "typed",
+      "title": "There is/are và vị trí trong phòng",
+      "prompt": "Điền giới từ: next ___ the window.",
+      "hint": "Cụm chỉ ngay cạnh gồm hai từ",
+      "explanation": "Cụm chỉ ngay cạnh gồm hai từ Next to là cụm giới từ.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Is there a lamp in your room?",
+      "meaning": "A: Phòng bạn có đèn không?",
+      "acceptedAnswers": [
+        "to"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-10-q05",
+      "lessonId": "en-found-10",
+      "type": "listen",
+      "format": "mcq",
+      "title": "There is/are và vị trí trong phòng",
+      "prompt": "Túi của người B ở đâu?",
+      "hint": "Đừng lấy vị trí của đèn",
+      "explanation": "Đừng lấy vị trí của đèn B nói túi under the desk.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Is there a lamp in your room?",
+      "meaning": "A: Phòng bạn có đèn không?",
+      "options": [
+        "Dưới bàn",
+        "Trên bàn",
+        "Trên kệ"
+      ],
+      "answer": 0,
+      "audio": "A: Is there a lamp in your room?\nB: Yes. It is on the desk.\nA: Where is your bag?\nB: It is under the desk.",
+      "translation": "A: Phòng bạn có đèn không?\nB: Có. Đèn ở trên bàn.\nA: Túi bạn ở đâu?\nB: Túi ở dưới bàn.",
+      "audioPinyin": ""
+    },
+    {
+      "id": "en-found-10-q06",
+      "lessonId": "en-found-10",
+      "type": "reading",
+      "format": "typed",
+      "title": "There is/are và vị trí trong phòng",
+      "prompt": "Chép danh từ chỉ đồ vật không có trong phòng.",
+      "hint": "Tìm câu phủ định cuối đoạn",
+      "explanation": "Tìm câu phủ định cuối đoạn There is no sofa cho biết không có sô pha.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is there a lamp in your room?",
+      "meaning": "A: Phòng bạn có đèn không?",
+      "acceptedAnswers": [
+        "sofa"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "There is a desk next to the window. A lamp is on the desk. Two books are on the shelf. The bag is under the desk. There is no sofa in this room."
+    },
+    {
+      "id": "en-found-10-q07",
+      "lessonId": "en-found-10",
+      "type": "grammar",
+      "format": "typed",
+      "title": "There is/are và vị trí trong phòng",
+      "prompt": "Điền dạng be đúng: There ___ water in the cup.",
+      "hint": "Water trong nghĩa này có đếm được không?",
+      "explanation": "Water trong nghĩa này có đếm được không? Water không đếm được, dùng there is.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is there a lamp in your room?",
+      "meaning": "A: Phòng bạn có đèn không?",
+      "acceptedAnswers": [
+        "is"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-10-q08",
+      "lessonId": "en-found-10",
+      "type": "reading",
+      "format": "mcq",
+      "title": "There is/are và vị trí trong phòng",
+      "prompt": "Bàn được đặt cạnh vật gì?",
+      "hint": "Tìm cụm next to",
+      "explanation": "Tìm cụm next to The desk is next to the window.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is there a lamp in your room?",
+      "meaning": "A: Phòng bạn có đèn không?",
+      "options": [
+        "Sô pha",
+        "Kệ",
+        "Cửa sổ"
+      ],
+      "answer": 2,
+      "passage": "There is a desk next to the window. A lamp is on the desk. Two books are on the shelf. The bag is under the desk. There is no sofa in this room."
+    },
+    {
+      "id": "zh-found-06-q01",
+      "lessonId": "zh-found-06",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Câu hỏi 吗 và từ hỏi 谁/什么/哪",
+      "prompt": "Muốn hỏi “Anh ấy là ai?”, chọn câu phù hợp.",
+      "hint": "Từ 谁 đã mang nghĩa hỏi",
+      "explanation": "Từ 谁 đã mang nghĩa hỏi 他是谁？không cần 吗 trong câu hỏi danh tính thông thường.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你叫什么名字？",
+      "meaning": "A: Bạn tên gì?",
+      "options": [
+        "他是谁？",
+        "他是谁吗？",
+        "谁他是吗？"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-06-q02",
+      "lessonId": "zh-found-06",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Câu hỏi 吗 và từ hỏi 谁/什么/哪",
+      "prompt": "Điền từ hỏi: 你叫___名字？",
+      "hint": "Cần hỏi thông tin tên, không hỏi có/không",
+      "explanation": "Cần hỏi thông tin tên, không hỏi có/không 你叫什么名字？là bạn tên gì.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你叫什么名字？",
+      "meaning": "A: Bạn tên gì?",
+      "acceptedAnswers": [
+        "什么"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-06-q03",
+      "lessonId": "zh-found-06",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Câu hỏi 吗 và từ hỏi 谁/什么/哪",
+      "prompt": "Sắp xếp “Giáo viên ở đâu?”.",
+      "hint": "Giữ chủ ngữ trước 在",
+      "explanation": "Giữ chủ ngữ trước 在 老师在哪里？giữ từ hỏi ở vị trí địa điểm.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你叫什么名字？",
+      "meaning": "A: Bạn tên gì?",
+      "acceptedAnswers": [
+        "老师在哪里",
+        "老师 在 哪里"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "哪里",
+        "老师",
+        "在"
+      ]
+    },
+    {
+      "id": "zh-found-06-q04",
+      "lessonId": "zh-found-06",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Câu hỏi 吗 và từ hỏi 谁/什么/哪",
+      "prompt": "Gõ Pinyin có dấu của 谁 theo cách đọc dùng trong bài.",
+      "hint": "Từ hỏi người có vần ei",
+      "explanation": "Từ hỏi người có vần ei Bài dùng shéi, một cách đọc của 谁.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你叫什么名字？",
+      "meaning": "A: Bạn tên gì?",
+      "acceptedAnswers": [
+        "shéi"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-06-q05",
+      "lessonId": "zh-found-06",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Câu hỏi 吗 và từ hỏi 谁/什么/哪",
+      "prompt": "Người B tên gì?",
+      "hint": "Xác định lời sau 我叫 của B",
+      "explanation": "Xác định lời sau 我叫 của B B tên An; A tên Lý Minh.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你叫什么名字？",
+      "meaning": "A: Bạn tên gì?",
+      "options": [
+        "Lý Minh",
+        "An",
+        "Thầy Lý"
+      ],
+      "answer": 1,
+      "audio": "A: 你叫什么名字？\nB: 我叫安。你呢？\nA: 我叫李明。老师在哪里？\nB: 老师在这儿。",
+      "translation": "A: Bạn tên gì?\nB: Tôi tên An. Còn bạn?\nA: Tôi tên Lý Minh. Giáo viên ở đâu?\nB: Giáo viên ở đây.",
+      "audioPinyin": "A: Nǐ jiào shénme míngzi?\nB: Wǒ jiào Ān. Nǐ ne?\nA: Wǒ jiào Lǐ Míng. Lǎoshī zài nǎlǐ?\nB: Lǎoshī zài zhèr."
+    },
+    {
+      "id": "zh-found-06-q06",
+      "lessonId": "zh-found-06",
+      "type": "reading",
+      "format": "typed",
+      "title": "Câu hỏi 吗 và từ hỏi 谁/什么/哪",
+      "prompt": "Chép hai chữ nói thầy Lý đang ở đó.",
+      "hint": "Đọc câu cuối, không lấy vị trí của người kể",
+      "explanation": "Đọc câu cuối, không lấy vị trí của người kể 他在那儿 nói thầy ở đó.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你叫什么名字？",
+      "meaning": "A: Bạn tên gì?",
+      "acceptedAnswers": [
+        "那儿"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "我叫安。我是越南人。我在这儿看书。李老师很忙。他在那儿。"
+    },
+    {
+      "id": "zh-found-06-q07",
+      "lessonId": "zh-found-06",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Câu hỏi 吗 và từ hỏi 谁/什么/哪",
+      "prompt": "Bạn hỏi 你有书吗？. Lời xác nhận nào hợp mẫu?",
+      "hint": "Đáp lại động từ của câu hỏi",
+      "explanation": "Đáp lại động từ của câu hỏi 有 xác nhận có sách; không dùng 是 thay mọi câu “có”.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你叫什么名字？",
+      "meaning": "A: Bạn tên gì?",
+      "options": [
+        "是谁",
+        "是吗",
+        "有"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-06-q08",
+      "lessonId": "zh-found-06",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Câu hỏi 吗 và từ hỏi 谁/什么/哪",
+      "prompt": "Vận mẫu ang được đọc theo nguyên tắc nào?",
+      "hint": "Đuôi mũi không tách thành âm g riêng",
+      "explanation": "Đuôi mũi không tách thành âm g riêng Ang kết thúc bằng âm mũi /ŋ/, không đọc thêm g tắc.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你叫什么名字？",
+      "meaning": "A: Bạn tên gì?",
+      "options": [
+        "Kết thúc mũi, không thêm g tách rời",
+        "Đọc a rồi tên chữ G",
+        "Luôn đọc giống an"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-07-q01",
+      "lessonId": "zh-found-07",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Số 0–100 và 二/两",
+      "prompt": "Viết 21 bằng chữ Hán.",
+      "hint": "Ghép chục trước đơn vị",
+      "explanation": "Ghép chục trước đơn vị 二十一 là hai mươi mốt.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 这本书多少钱？",
+      "meaning": "A: Quyển sách này bao nhiêu tiền?",
+      "acceptedAnswers": [
+        "二十一"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-07-q02",
+      "lessonId": "zh-found-07",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Số 0–100 và 二/两",
+      "prompt": "Điền 二 hoặc 两: 我有___本书。 (hai quyển)",
+      "hint": "Trước 本 đang nói số lượng hai",
+      "explanation": "Trước 本 đang nói số lượng hai Dùng 两本书.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这本书多少钱？",
+      "meaning": "A: Quyển sách này bao nhiêu tiền?",
+      "acceptedAnswers": [
+        "两"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-07-q03",
+      "lessonId": "zh-found-07",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Số 0–100 và 二/两",
+      "prompt": "Mã 020 nên đọc từng chữ số thế nào?",
+      "hint": "Giữ số không đầu và dùng 二 trong mã",
+      "explanation": "Giữ số không đầu và dùng 二 trong mã Líng èr líng tương ứng 0–2–0.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 这本书多少钱？",
+      "meaning": "A: Quyển sách này bao nhiêu tiền?",
+      "options": [
+        "èrshí",
+        "líng èr líng",
+        "líng liǎng líng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-07-q04",
+      "lessonId": "zh-found-07",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Số 0–100 và 二/两",
+      "prompt": "Sắp xếp “hai người”.",
+      "hint": "Số đứng trước lượng từ rồi danh từ",
+      "explanation": "Số đứng trước lượng từ rồi danh từ 两个人 có thứ tự 两 + 个 + 人.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这本书多少钱？",
+      "meaning": "A: Quyển sách này bao nhiêu tiền?",
+      "acceptedAnswers": [
+        "两个人",
+        "两 个 人"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "人",
+        "两",
+        "个"
+      ]
+    },
+    {
+      "id": "zh-found-07-q05",
+      "lessonId": "zh-found-07",
+      "type": "listen",
+      "format": "typed",
+      "title": "Số 0–100 và 二/两",
+      "prompt": "Tổng tiền trong hội thoại là bao nhiêu? Gõ số.",
+      "hint": "Nghe 一共 ở câu cuối",
+      "explanation": "Nghe 一共 ở câu cuối Hai quyển mỗi quyển 20元 tổng 40元.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 这本书多少钱？",
+      "meaning": "A: Quyển sách này bao nhiêu tiền?",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 这本书多少钱？\nB: 二十元。\nA: 我要两本。\nB: 一共四十元。",
+      "translation": "A: Quyển sách này bao nhiêu tiền?\nB: Hai mươi tệ.\nA: Tôi muốn hai quyển.\nB: Tổng cộng bốn mươi tệ.",
+      "audioPinyin": "A: Zhè běn shū duōshao qián?\nB: Èrshí yuán.\nA: Wǒ yào liǎng běn.\nB: Yīgòng sìshí yuán."
+    },
+    {
+      "id": "zh-found-07-q06",
+      "lessonId": "zh-found-07",
+      "type": "reading",
+      "format": "typed",
+      "title": "Số 0–100 và 二/两",
+      "prompt": "Một chiếc bút giá bao nhiêu tệ? Gõ số.",
+      "hint": "Phân biệt dòng 笔 với dòng 书",
+      "explanation": "Phân biệt dòng 笔 với dòng 书 笔：五元 là bút 5 tệ.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 这本书多少钱？",
+      "meaning": "A: Quyển sách này bao nhiêu tiền?",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "书：二十元。笔：五元。\n安买两本书。练习号码：020。"
+    },
+    {
+      "id": "zh-found-07-q07",
+      "lessonId": "zh-found-07",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Số 0–100 và 二/两",
+      "prompt": "Cách viết “thứ hai” đúng trong bài là gì?",
+      "hint": "Sau 第 dùng số nào?",
+      "explanation": "Sau 第 dùng số nào? 第二 dùng 二, không dùng 两.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这本书多少钱？",
+      "meaning": "A: Quyển sách này bao nhiêu tiền?",
+      "options": [
+        "第二",
+        "第两",
+        "两十"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-07-q08",
+      "lessonId": "zh-found-07",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Số 0–100 và 二/两",
+      "prompt": "Gõ Pinyin có dấu của 六.",
+      "hint": "Vần iu đặt dấu trên nguyên âm thứ hai",
+      "explanation": "Vần iu đặt dấu trên nguyên âm thứ hai 六 là liù.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 这本书多少钱？",
+      "meaning": "A: Quyển sách này bao nhiêu tiền?",
+      "acceptedAnswers": [
+        "liù"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-08-q01",
+      "lessonId": "zh-found-08",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Ngày, giờ và thời gian trước động từ",
+      "prompt": "Sắp xếp “Ngày mai tôi đi học”.",
+      "hint": "Có hai vị trí thời gian được nêu",
+      "explanation": "Có hai vị trí thời gian được nêu 我明天上课 và 明天我上课 đều hợp lệ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你明天几点上课？",
+      "meaning": "A: Ngày mai bạn vào học lúc mấy giờ?",
+      "acceptedAnswers": [
+        "我明天上课",
+        "我 明天 上课",
+        "明天我上课",
+        "明天 我 上课"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "上课",
+        "明天",
+        "我"
+      ]
+    },
+    {
+      "id": "zh-found-08-q02",
+      "lessonId": "zh-found-08",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Ngày, giờ và thời gian trước động từ",
+      "prompt": "Gõ giờ 14:30 bằng chữ số và dấu hai chấm, biết 下午两点半.",
+      "hint": "下午 xác định buổi chiều",
+      "explanation": "下午 xác định buổi chiều 两点半 buổi chiều là 14:30.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你明天几点上课？",
+      "meaning": "A: Ngày mai bạn vào học lúc mấy giờ?",
+      "acceptedAnswers": [
+        "14:30"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-08-q03",
+      "lessonId": "zh-found-08",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Ngày, giờ và thời gian trước động từ",
+      "prompt": "Điền số hai phù hợp: 下午___点上课。",
+      "hint": "Đọc giờ 2 dùng cách nói thông dụng",
+      "explanation": "Đọc giờ 2 dùng cách nói thông dụng 下午两点 là hai giờ chiều.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你明天几点上课？",
+      "meaning": "A: Ngày mai bạn vào học lúc mấy giờ?",
+      "acceptedAnswers": [
+        "两"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-08-q04",
+      "lessonId": "zh-found-08",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Ngày, giờ và thời gian trước động từ",
+      "prompt": "星期天 là ngày nào?",
+      "hint": "Đối chiếu chuỗi 星期一 đến 星期六",
+      "explanation": "Đối chiếu chuỗi 星期一 đến 星期六 星期天/星期日 là Chủ nhật.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你明天几点上课？",
+      "meaning": "A: Ngày mai bạn vào học lúc mấy giờ?",
+      "options": [
+        "Chủ nhật",
+        "Thứ Ba",
+        "Thứ Bảy"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-08-q05",
+      "lessonId": "zh-found-08",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ngày, giờ và thời gian trước động từ",
+      "prompt": "Ngày mai B vào học lúc mấy giờ? Dùng định dạng HH:MM.",
+      "hint": "Lấy giờ của lịch học, không đoán giờ hiện tại",
+      "explanation": "Lấy giờ của lịch học, không đoán giờ hiện tại 上午九点半 là 09:30.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你明天几点上课？",
+      "meaning": "A: Ngày mai bạn vào học lúc mấy giờ?",
+      "acceptedAnswers": [
+        "09:30",
+        "9:30"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 你明天几点上课？\nB: 上午九点半。\nA: 下午有课吗？\nB: 没有，下午我在家学习。",
+      "translation": "A: Ngày mai bạn vào học lúc mấy giờ?\nB: Chín rưỡi sáng.\nA: Chiều có lớp không?\nB: Không, chiều tôi học ở nhà.",
+      "audioPinyin": "A: Nǐ míngtiān jǐ diǎn shàng kè?\nB: Shàngwǔ jiǔ diǎn bàn.\nA: Xiàwǔ yǒu kè ma?\nB: Méiyǒu, xiàwǔ wǒ zài jiā xuéxí."
+    },
+    {
+      "id": "zh-found-08-q06",
+      "lessonId": "zh-found-08",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ngày, giờ và thời gian trước động từ",
+      "prompt": "Hoạt động tối Chủ nhật diễn ra ở đâu?",
+      "hint": "Tìm 星期天 và cụm 在",
+      "explanation": "Tìm 星期天 và cụm 在 在家学习 là học ở nhà.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你明天几点上课？",
+      "meaning": "A: Ngày mai bạn vào học lúc mấy giờ?",
+      "options": [
+        "Ở lớp",
+        "Ở thư viện",
+        "Ở nhà"
+      ],
+      "answer": 2,
+      "passage": "星期一：上午九点上课。\n星期二：下午两点半看书。\n星期天：晚上七点在家学习。"
+    },
+    {
+      "id": "zh-found-08-q07",
+      "lessonId": "zh-found-08",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Ngày, giờ và thời gian trước động từ",
+      "prompt": "Câu nào theo mẫu trung tính đã học?",
+      "hint": "Thời gian đi trước động từ",
+      "explanation": "Thời gian đi trước động từ 我今天在家学习 đúng thứ tự thời gian–địa điểm–hành động.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你明天几点上课？",
+      "meaning": "A: Ngày mai bạn vào học lúc mấy giờ?",
+      "options": [
+        "我学习今天在家。",
+        "我今天在家学习。",
+        "我在学习今天家。"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-08-q08",
+      "lessonId": "zh-found-08",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Ngày, giờ và thời gian trước động từ",
+      "prompt": "Gõ Pinyin có dấu, viết liền, của 明天.",
+      "hint": "Ngày mai có hai âm tiết thanh 2 và thanh 1",
+      "explanation": "Ngày mai có hai âm tiết thanh 2 và thanh 1 明天 đọc míngtiān.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你明天几点上课？",
+      "meaning": "A: Ngày mai bạn vào học lúc mấy giờ?",
+      "acceptedAnswers": [
+        "míngtiān"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-09-q01",
+      "lessonId": "zh-found-09",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "有, 没有 và 的 chỉ sở hữu",
+      "prompt": "我___电脑。 (Tôi không có máy tính.)",
+      "hint": "有 có dạng phủ định riêng",
+      "explanation": "有 có dạng phủ định riêng 没有 phủ định có, không dùng 不有. Trong câu này chấp nhận cả 没 và 没有; không dùng 不 để phủ định 有 hoặc sự việc không diễn ra được nêu.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你有电脑吗？",
+      "meaning": "A: Bạn có máy tính không?",
+      "acceptedAnswers": [
+        "没有",
+        "没"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-09-q02",
+      "lessonId": "zh-found-09",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "有, 没有 và 的 chỉ sở hữu",
+      "prompt": "Sắp xếp “sách của tôi”.",
+      "hint": "Người sở hữu đứng trước 的",
+      "explanation": "Người sở hữu đứng trước 的 我的书 có thứ tự tôi–của–sách.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你有电脑吗？",
+      "meaning": "A: Bạn có máy tính không?",
+      "acceptedAnswers": [
+        "我的书",
+        "我 的 书"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "书",
+        "的",
+        "我"
+      ]
+    },
+    {
+      "id": "zh-found-09-q03",
+      "lessonId": "zh-found-09",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "有, 没有 và 的 chỉ sở hữu",
+      "prompt": "Câu nào thường có thể lược 的 trong ngữ cảnh thân thuộc?",
+      "hint": "Xét quan hệ người thân",
+      "explanation": "Xét quan hệ người thân 我妈妈 là cách nói thường gặp, không suy ra bỏ 的 ở mọi cụm.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你有电脑吗？",
+      "meaning": "A: Bạn có máy tính không?",
+      "options": [
+        "我手机",
+        "我妈妈",
+        "我电脑"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-09-q04",
+      "lessonId": "zh-found-09",
+      "type": "vocab",
+      "format": "typed",
+      "title": "有, 没有 và 的 chỉ sở hữu",
+      "prompt": "Viết Pinyin có dấu, viết liền, của 电脑.",
+      "hint": "Hai âm tiết thanh 4 rồi thanh 3",
+      "explanation": "Hai âm tiết thanh 4 rồi thanh 3 电脑 đọc diànnǎo.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你有电脑吗？",
+      "meaning": "A: Bạn có máy tính không?",
+      "acceptedAnswers": [
+        "diànnǎo"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-09-q05",
+      "lessonId": "zh-found-09",
+      "type": "listen",
+      "format": "mcq",
+      "title": "有, 没有 và 的 chỉ sở hữu",
+      "prompt": "B có thiết bị nào?",
+      "hint": "B phủ định máy tính rồi nêu vật mình có",
+      "explanation": "B phủ định máy tính rồi nêu vật mình có 我有手机 nghĩa là có điện thoại.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你有电脑吗？",
+      "meaning": "A: Bạn có máy tính không?",
+      "options": [
+        "Điện thoại",
+        "Máy tính",
+        "Cả điện thoại lẫn máy tính"
+      ],
+      "answer": 0,
+      "audio": "A: 你有电脑吗？\nB: 没有。我有手机。\nA: 这是谁的书？\nB: 是我同学的书。",
+      "translation": "A: Bạn có máy tính không?\nB: Không. Tôi có điện thoại.\nA: Đây là sách của ai?\nB: Là sách của bạn học tôi.",
+      "audioPinyin": "A: Nǐ yǒu diànnǎo ma?\nB: Méiyǒu. Wǒ yǒu shǒujī.\nA: Zhè shì shéi de shū?\nB: Shì wǒ tóngxué de shū."
+    },
+    {
+      "id": "zh-found-09-q06",
+      "lessonId": "zh-found-09",
+      "type": "reading",
+      "format": "typed",
+      "title": "有, 没有 và 的 chỉ sở hữu",
+      "prompt": "Sách của An ở đâu? Chép một chữ địa điểm.",
+      "hint": "Không nhầm sách với cuốn vở trên bàn",
+      "explanation": "Không nhầm sách với cuốn vở trên bàn 我的书在家 cho biết sách ở nhà.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你有电脑吗？",
+      "meaning": "A: Bạn có máy tính không?",
+      "acceptedAnswers": [
+        "家"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "我叫安。我有手机，没有电脑。我的书在家。桌子上的本子是我朋友的。"
+    },
+    {
+      "id": "zh-found-09-q07",
+      "lessonId": "zh-found-09",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "有, 没有 và 的 chỉ sở hữu",
+      "prompt": "Mẫu nào hỏi “Bạn có sách không?” đúng?",
+      "hint": "Có thể hỏi bằng 吗 hoặc A没有A",
+      "explanation": "Có thể hỏi bằng 吗 hoặc A没有A 你有没有书？là một dạng câu hỏi hợp lệ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你有电脑吗？",
+      "meaning": "A: Bạn có máy tính không?",
+      "options": [
+        "你不有书吗？",
+        "你是书吗？",
+        "你有没有书？"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-09-q08",
+      "lessonId": "zh-found-09",
+      "type": "reading",
+      "format": "typed",
+      "title": "有, 没有 và 的 chỉ sở hữu",
+      "prompt": "Cuốn vở trên bàn là của ai? Chép từ hai chữ chỉ mối quan hệ.",
+      "hint": "Đọc cụm cuối 我朋友的",
+      "explanation": "Đọc cụm cuối 我朋友的 Cuốn vở là của bạn người kể, không phải đồng học trong hội thoại.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你有电脑吗？",
+      "meaning": "A: Bạn có máy tính không?",
+      "acceptedAnswers": [
+        "朋友"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "我叫安。我有手机，没有电脑。我的书在家。桌子上的本子是我朋友的。"
+    },
+    {
+      "id": "zh-found-10-q01",
+      "lessonId": "zh-found-10",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Lượng từ trong số lượng và chỉ định",
+      "prompt": "两___书。 Điền lượng từ chuẩn trong bài.",
+      "hint": "Sách đóng quyển đi với lượng từ nào?",
+      "explanation": "Sách đóng quyển đi với lượng từ nào? 两本书 là hai quyển sách.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你要什么？",
+      "meaning": "A: Bạn muốn gì?",
+      "acceptedAnswers": [
+        "本"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-10-q02",
+      "lessonId": "zh-found-10",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Lượng từ trong số lượng và chỉ định",
+      "prompt": "Cụm nào nói hai chiếc cốc (vật chứa)?",
+      "hint": "Phân biệt vật chứa và lượng đồ uống",
+      "explanation": "Phân biệt vật chứa và lượng đồ uống 两个杯子 đếm cốc, 两杯水 đếm phần nước.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你要什么？",
+      "meaning": "A: Bạn muốn gì?",
+      "options": [
+        "两杯水",
+        "两个杯子",
+        "两张杯子"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-10-q03",
+      "lessonId": "zh-found-10",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Lượng từ trong số lượng và chỉ định",
+      "prompt": "Sắp xếp “ba tờ giấy”.",
+      "hint": "张 đứng giữa số và 纸",
+      "explanation": "张 đứng giữa số và 纸 三张纸 là ba tờ giấy.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你要什么？",
+      "meaning": "A: Bạn muốn gì?",
+      "acceptedAnswers": [
+        "三张纸",
+        "三 张 纸"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "纸",
+        "张",
+        "三"
+      ]
+    },
+    {
+      "id": "zh-found-10-q04",
+      "lessonId": "zh-found-10",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Lượng từ trong số lượng và chỉ định",
+      "prompt": "Viết Pinyin của 只 khi làm lượng từ trong 一只猫.",
+      "hint": "Từ này có nhiều cách đọc theo nghĩa",
+      "explanation": "Từ này có nhiều cách đọc theo nghĩa Lượng từ 只 đọc zhī, không phải zhǐ.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你要什么？",
+      "meaning": "A: Bạn muốn gì?",
+      "acceptedAnswers": [
+        "zhī"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-10-q05",
+      "lessonId": "zh-found-10",
+      "type": "listen",
+      "format": "typed",
+      "title": "Lượng từ trong số lượng và chỉ định",
+      "prompt": "B muốn bao nhiêu quả táo? Gõ số.",
+      "hint": "Chú ý số trước 苹果",
+      "explanation": "Chú ý số trước 苹果 三个苹果 là ba quả táo.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你要什么？",
+      "meaning": "A: Bạn muốn gì?",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 你要什么？\nB: 两杯水和三个苹果。\nA: 这些书呢？\nB: 我要这两本书。",
+      "translation": "A: Bạn muốn gì?\nB: Hai cốc nước và ba quả táo.\nA: Còn những sách này thì sao?\nB: Tôi muốn hai quyển sách này.",
+      "audioPinyin": "A: Nǐ yào shénme?\nB: Liǎng bēi shuǐ hé sān ge píngguǒ.\nA: Zhèxiē shū ne?\nB: Wǒ yào zhè liǎng běn shū."
+    },
+    {
+      "id": "zh-found-10-q06",
+      "lessonId": "zh-found-10",
+      "type": "reading",
+      "format": "typed",
+      "title": "Lượng từ trong số lượng và chỉ định",
+      "prompt": "An có bao nhiêu vé? Gõ số.",
+      "hint": "Tìm câu có tên An và 票",
+      "explanation": "Tìm câu có tên An và 票 安有两张票 nghĩa An có hai vé.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你要什么？",
+      "meaning": "A: Bạn muốn gì?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "桌子上有两本书、三张纸和一个杯子。杯子里有水。那只猫在椅子上。安有两张票。"
+    },
+    {
+      "id": "zh-found-10-q07",
+      "lessonId": "zh-found-10",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Lượng từ trong số lượng và chỉ định",
+      "prompt": "Để nói “quyển sách này” theo mẫu đầy đủ, chọn gì?",
+      "hint": "Chỉ định đứng trước lượng từ",
+      "explanation": "Chỉ định đứng trước lượng từ 这本书 có 这 + 本 + 书.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你要什么？",
+      "meaning": "A: Bạn muốn gì?",
+      "options": [
+        "这本书",
+        "这杯书",
+        "这只书"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-10-q08",
+      "lessonId": "zh-found-10",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Lượng từ trong số lượng và chỉ định",
+      "prompt": "Con mèo ở đâu?",
+      "hint": "Tìm 那只猫, không lấy vị trí của sách",
+      "explanation": "Tìm 那只猫, không lấy vị trí của sách 那只猫在椅子上 là mèo ở trên ghế.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你要什么？",
+      "meaning": "A: Bạn muốn gì?",
+      "options": [
+        "Dưới bàn",
+        "Trong cốc",
+        "Trên ghế"
+      ],
+      "answer": 2,
+      "passage": "桌子上有两本书、三张纸和一个杯子。杯子里有水。那只猫在椅子上。安有两张票。"
+    }
+  ]
+}

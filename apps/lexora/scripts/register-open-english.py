@@ -1,0 +1,9 @@
+"""Register the unmodified official UNG PDF after acquisition over verified TLS."""
+import hashlib,json
+from pathlib import Path
+path=Path('assets/open/ung-brehe-grammar.pdf');data=path.read_bytes();assert data.startswith(b'%PDF-') and len(data)>1000000
+r={'id':'ung-brehe-grammar','language':'en','title':'Brehe’s Grammar Anatomy','author':'Steven Brehe; source attribution: University System of Georgia; publisher: University of North Georgia Press','sourceUrl':'https://ung.edu/university-press/books/grammar-anatomy.php','license':'CC-BY-SA-4.0 except where otherwise noted inside the original','licenseUrl':'https://creativecommons.org/licenses/by-sa/4.0/','version':'2019; acquired 2026-11-28','editionNote':'21 chapters; grammar analysis with exercises and an answer key. Written in English; supplementary reference for readers with prior English, not a beginner ESL or complete CEFR course. Original PDF retained including third-party notices.','items':[{'id':'ung-brehe-grammar','title':'Brehe’s Grammar Anatomy · 21 chương, bài tập và đáp án','language':'en','part':0,'kind':'pdf','path':path.as_posix(),'sourceUrl':'https://ung.edu/university-press/books/grammar-anatomy.php','downloadUrl':'https://web.ung.edu/media/university-press/brehes-grammar-anatomy.pdf','license':'CC-BY-SA-4.0 except where otherwise noted','licenseUrl':'https://creativecommons.org/licenses/by-sa/4.0/','sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data),'status':'downloaded-original-unmodified'}]}
+mp=Path('content/open-english.json')
+if mp.exists():assert json.loads(mp.read_text(encoding='utf-8'))['items'][0]['sha256']==r['items'][0]['sha256'],'Pinned version changed; review before import'
+else:mp.write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print('English PDF verified:',len(data),'bytes',r['items'][0]['sha256'])

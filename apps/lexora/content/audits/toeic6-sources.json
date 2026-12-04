@@ -1,0 +1,13 @@
+[
+  {
+    "id": "iibc-part6-format-2026",
+    "author": "IIBC · TOEIC Program official English site",
+    "url": "https://www.iibc-global.org/english/toeic/test/lr/about/format.html",
+    "version": "Official web format checked 2026-12-02",
+    "license": "ETS copyright on directions and sample tests; reproduction requires permission. No open-content license assumed.",
+    "decision": "Reference format facts only: 16 text-completion questions, four per text, four choices containing words/phrases/sentences. No official questions, directions, audio or visual assets downloaded/copied. Vietnamese instruction and every practice scenario newly authored.",
+    "checkedAt": "2026-12-02",
+    "sha256": null,
+    "status": "reference-only-not-imported"
+  }
+]

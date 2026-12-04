@@ -1,0 +1,2681 @@
+{
+  "schemaVersion": 2,
+  "id": "foundation-batch-05",
+  "version": "1.0.0",
+  "provenance": {
+    "author": "Lexora · AI biên soạn và tự đối chiếu, chưa có giáo viên duyệt",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "bc-articles",
+      "bc-pronouns",
+      "bc-possessives",
+      "bc-place",
+      "bc-comparatives",
+      "bc-like"
+    ],
+    "createdAt": "2026-11-28",
+    "note": "Bài giảng, ví dụ, đoạn văn và câu hỏi nguyên gốc; các nguồn chỉ dùng đối chiếu quy tắc, không sao chép bài tập."
+  },
+  "objectives": [
+    {
+      "id": "en-found-21",
+      "language": "en",
+      "level": "a1",
+      "title": "A/an, the và khi không dùng mạo từ",
+      "prerequisites": [
+        "en-found-20"
+      ],
+      "sources": [
+        "bc-articles"
+      ],
+      "assessment": "Chọn mạo từ theo đối tượng người nghe nhận biết; phân biệt nói chung với vật cụ thể.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-22",
+      "language": "en",
+      "level": "a1",
+      "title": "Me, mine: tân ngữ và sở hữu đứng riêng",
+      "prerequisites": [
+        "en-found-21"
+      ],
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "assessment": "Thay người/vật bằng đại từ đúng vị trí; phân biệt my book và mine.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-23",
+      "language": "en",
+      "level": "a1",
+      "title": "Hỏi đường, giới từ và lời chỉ dẫn",
+      "prerequisites": [
+        "en-found-22"
+      ],
+      "sources": [
+        "bc-place"
+      ],
+      "assessment": "Theo tuyến đường ngắn; phân biệt vị trí với hướng đi, dùng mệnh lệnh lịch sự.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-24",
+      "language": "en",
+      "level": "a1",
+      "title": "So sánh hơn và chọn phương án phù hợp",
+      "prerequisites": [
+        "en-found-23"
+      ],
+      "sources": [
+        "bc-comparatives"
+      ],
+      "assessment": "Dùng -er/more, than và ngoại lệ để so hai đồ vật hoặc lựa chọn.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-found-25",
+      "language": "en",
+      "level": "a1",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "prerequisites": [
+        "en-found-24"
+      ],
+      "sources": [
+        "bc-like"
+      ],
+      "assessment": "Phân biệt thói quen với mong muốn lúc này; tổng hợp mạo từ, đại từ, chỉ đường và so sánh.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "en-found-21-w01",
+      "language": "en",
+      "headword": "ticket",
+      "pronunciation": "/ˈtɪkɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "vé",
+      "meaningVi": "vé",
+      "exampleIds": [
+        "en-found-21-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-ticket-lexical",
+      "sources": [
+        "bc-articles"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-21-w02",
+      "language": "en",
+      "headword": "key",
+      "pronunciation": "/kiː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chìa khóa",
+      "meaningVi": "chìa khóa",
+      "exampleIds": [
+        "en-found-21-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-key-lexical",
+      "sources": [
+        "bc-articles"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-21-w03",
+      "language": "en",
+      "headword": "door",
+      "pronunciation": "/dɔː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cửa ra vào",
+      "meaningVi": "cửa ra vào",
+      "exampleIds": [
+        "en-found-21-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-door-lexical",
+      "sources": [
+        "bc-articles"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-21-w04",
+      "language": "en",
+      "headword": "window",
+      "pronunciation": "/ˈwɪndəʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cửa sổ",
+      "meaningVi": "cửa sổ",
+      "exampleIds": [
+        "en-found-21-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-window-lexical",
+      "sources": [
+        "bc-articles"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-21-w05",
+      "language": "en",
+      "headword": "bottle",
+      "pronunciation": "/ˈbɒtəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chai",
+      "meaningVi": "chai",
+      "exampleIds": [
+        "en-found-21-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-bottle-lexical",
+      "sources": [
+        "bc-articles"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-21-w06",
+      "language": "en",
+      "headword": "reception",
+      "pronunciation": "/rɪˈsepʃən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "quầy lễ tân",
+      "meaningVi": "quầy lễ tân",
+      "exampleIds": [
+        "en-found-21-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-reception-lexical",
+      "sources": [
+        "bc-articles"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-21-w07",
+      "language": "en",
+      "headword": "useful",
+      "pronunciation": "/ˈjuːsfəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hữu ích",
+      "meaningVi": "hữu ích",
+      "exampleIds": [
+        "en-found-21-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-useful-lexical",
+      "sources": [
+        "bc-articles"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-21-w08",
+      "language": "en",
+      "headword": "important",
+      "pronunciation": "/ɪmˈpɔːtənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "quan trọng",
+      "meaningVi": "quan trọng",
+      "exampleIds": [
+        "en-found-21-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-important-lexical",
+      "sources": [
+        "bc-articles"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-21-w09",
+      "language": "en",
+      "headword": "empty",
+      "pronunciation": "/ˈempti/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "rỗng",
+      "meaningVi": "rỗng",
+      "exampleIds": [
+        "en-found-21-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-empty-lexical",
+      "sources": [
+        "bc-articles"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-21-w10",
+      "language": "en",
+      "headword": "close",
+      "pronunciation": "/kləʊz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đóng",
+      "meaningVi": "đóng",
+      "exampleIds": [
+        "en-found-21-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-close-lexical",
+      "sources": [
+        "bc-articles"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-22-w01",
+      "language": "en",
+      "headword": "me",
+      "pronunciation": "/miː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tôi ở vị trí tân ngữ",
+      "meaningVi": "tôi ở vị trí tân ngữ",
+      "exampleIds": [
+        "en-found-22-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-me-lexical",
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-22-w02",
+      "language": "en",
+      "headword": "him",
+      "pronunciation": "/hɪm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "anh ấy ở vị trí tân ngữ",
+      "meaningVi": "anh ấy ở vị trí tân ngữ",
+      "exampleIds": [
+        "en-found-22-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-him-lexical",
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-22-w03",
+      "language": "en",
+      "headword": "her",
+      "pronunciation": "/hɜː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cô ấy ở vị trí tân ngữ",
+      "meaningVi": "cô ấy ở vị trí tân ngữ",
+      "exampleIds": [
+        "en-found-22-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-her-lexical",
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-22-w04",
+      "language": "en",
+      "headword": "us",
+      "pronunciation": "/ʌs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chúng tôi/chúng ta ở vị trí tân ngữ",
+      "meaningVi": "chúng tôi/chúng ta ở vị trí tân ngữ",
+      "exampleIds": [
+        "en-found-22-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-us-lexical",
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-22-w05",
+      "language": "en",
+      "headword": "them",
+      "pronunciation": "/ðem/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "họ/chúng ở vị trí tân ngữ",
+      "meaningVi": "họ/chúng ở vị trí tân ngữ",
+      "exampleIds": [
+        "en-found-22-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-them-lexical",
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-22-w06",
+      "language": "en",
+      "headword": "mine",
+      "pronunciation": "/maɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "của tôi (đứng riêng)",
+      "meaningVi": "của tôi (đứng riêng)",
+      "exampleIds": [
+        "en-found-22-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-mine-lexical",
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-22-w07",
+      "language": "en",
+      "headword": "yours",
+      "pronunciation": "/jɔːz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "của bạn (đứng riêng)",
+      "meaningVi": "của bạn (đứng riêng)",
+      "exampleIds": [
+        "en-found-22-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-yours-lexical",
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-22-w08",
+      "language": "en",
+      "headword": "hers",
+      "pronunciation": "/hɜːz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "của cô ấy (đứng riêng)",
+      "meaningVi": "của cô ấy (đứng riêng)",
+      "exampleIds": [
+        "en-found-22-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-hers-lexical",
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-22-w09",
+      "language": "en",
+      "headword": "ours",
+      "pronunciation": "/aʊəz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "của chúng tôi/chúng ta (đứng riêng)",
+      "meaningVi": "của chúng tôi/chúng ta (đứng riêng)",
+      "exampleIds": [
+        "en-found-22-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-ours-lexical",
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-22-w10",
+      "language": "en",
+      "headword": "theirs",
+      "pronunciation": "/ðeəz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "của họ (đứng riêng)",
+      "meaningVi": "của họ (đứng riêng)",
+      "exampleIds": [
+        "en-found-22-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-theirs-lexical",
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-23-w01",
+      "language": "en",
+      "headword": "station",
+      "pronunciation": "/ˈsteɪʃən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nhà ga",
+      "meaningVi": "nhà ga",
+      "exampleIds": [
+        "en-found-23-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-station-lexical",
+      "sources": [
+        "bc-place"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-23-w02",
+      "language": "en",
+      "headword": "bank",
+      "pronunciation": "/bæŋk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ngân hàng",
+      "meaningVi": "ngân hàng",
+      "exampleIds": [
+        "en-found-23-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-bank-lexical",
+      "sources": [
+        "bc-place"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-23-w03",
+      "language": "en",
+      "headword": "road",
+      "pronunciation": "/rəʊd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đường",
+      "meaningVi": "đường",
+      "exampleIds": [
+        "en-found-23-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-road-lexical",
+      "sources": [
+        "bc-place"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-23-w04",
+      "language": "en",
+      "headword": "straight",
+      "pronunciation": "/streɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "thẳng",
+      "meaningVi": "thẳng",
+      "exampleIds": [
+        "en-found-23-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-straight-lexical",
+      "sources": [
+        "bc-place"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-23-w05",
+      "language": "en",
+      "headword": "left",
+      "pronunciation": "/left/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "bên trái; sang trái",
+      "meaningVi": "bên trái; sang trái",
+      "exampleIds": [
+        "en-found-23-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-left-lexical",
+      "sources": [
+        "bc-place"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-23-w06",
+      "language": "en",
+      "headword": "right",
+      "pronunciation": "/raɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "bên phải; sang phải",
+      "meaningVi": "bên phải; sang phải",
+      "exampleIds": [
+        "en-found-23-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-right-lexical",
+      "sources": [
+        "bc-place"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-23-w07",
+      "language": "en",
+      "headword": "opposite",
+      "pronunciation": "/ˈɒpəzɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đối diện",
+      "meaningVi": "đối diện",
+      "exampleIds": [
+        "en-found-23-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-opposite-lexical",
+      "sources": [
+        "bc-place"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-23-w08",
+      "language": "en",
+      "headword": "between",
+      "pronunciation": "/bɪˈtwiːn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "giữa các mốc được nêu",
+      "meaningVi": "giữa các mốc được nêu",
+      "exampleIds": [
+        "en-found-23-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-between-lexical",
+      "sources": [
+        "bc-place"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-23-w09",
+      "language": "en",
+      "headword": "behind",
+      "pronunciation": "/bɪˈhaɪnd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "phía sau",
+      "meaningVi": "phía sau",
+      "exampleIds": [
+        "en-found-23-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-behind-lexical",
+      "sources": [
+        "bc-place"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-23-w10",
+      "language": "en",
+      "headword": "turn",
+      "pronunciation": "/tɜːn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "rẽ; chuyển hướng",
+      "meaningVi": "rẽ; chuyển hướng",
+      "exampleIds": [
+        "en-found-23-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-turn-lexical",
+      "sources": [
+        "bc-place"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-24-w01",
+      "language": "en",
+      "headword": "cheap",
+      "pronunciation": "/tʃiːp/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "rẻ",
+      "meaningVi": "rẻ",
+      "exampleIds": [
+        "en-found-24-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-cheap-lexical",
+      "sources": [
+        "bc-comparatives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-24-w02",
+      "language": "en",
+      "headword": "expensive",
+      "pronunciation": "/ɪkˈspensɪv/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đắt",
+      "meaningVi": "đắt",
+      "exampleIds": [
+        "en-found-24-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-expensive-lexical",
+      "sources": [
+        "bc-comparatives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-24-w03",
+      "language": "en",
+      "headword": "heavy",
+      "pronunciation": "/ˈhevi/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nặng",
+      "meaningVi": "nặng",
+      "exampleIds": [
+        "en-found-24-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-heavy-lexical",
+      "sources": [
+        "bc-comparatives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-24-w04",
+      "language": "en",
+      "headword": "light",
+      "pronunciation": "/laɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nhẹ về trọng lượng",
+      "meaningVi": "nhẹ về trọng lượng",
+      "exampleIds": [
+        "en-found-24-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-light-lexical",
+      "sources": [
+        "bc-comparatives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-24-w05",
+      "language": "en",
+      "headword": "large",
+      "pronunciation": "/lɑːdʒ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "lớn",
+      "meaningVi": "lớn",
+      "exampleIds": [
+        "en-found-24-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-large-lexical",
+      "sources": [
+        "bc-comparatives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-24-w06",
+      "language": "en",
+      "headword": "easy",
+      "pronunciation": "/ˈiːzi/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "dễ",
+      "meaningVi": "dễ",
+      "exampleIds": [
+        "en-found-24-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-easy-lexical",
+      "sources": [
+        "bc-comparatives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-24-w07",
+      "language": "en",
+      "headword": "better",
+      "pronunciation": "/ˈbetə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tốt hơn",
+      "meaningVi": "tốt hơn",
+      "exampleIds": [
+        "en-found-24-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-better-lexical",
+      "sources": [
+        "bc-comparatives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-24-w08",
+      "language": "en",
+      "headword": "worse",
+      "pronunciation": "/wɜːs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tệ hơn",
+      "meaningVi": "tệ hơn",
+      "exampleIds": [
+        "en-found-24-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-worse-lexical",
+      "sources": [
+        "bc-comparatives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-24-w09",
+      "language": "en",
+      "headword": "than",
+      "pronunciation": "/ðæn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hơn; nối đối tượng so sánh",
+      "meaningVi": "hơn; nối đối tượng so sánh",
+      "exampleIds": [
+        "en-found-24-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-than-lexical",
+      "sources": [
+        "bc-comparatives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-24-w10",
+      "language": "en",
+      "headword": "price",
+      "pronunciation": "/praɪs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "giá",
+      "meaningVi": "giá",
+      "exampleIds": [
+        "en-found-24-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-price-lexical",
+      "sources": [
+        "bc-comparatives"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-25-w01",
+      "language": "en",
+      "headword": "invite",
+      "pronunciation": "/ɪnˈvaɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "mời",
+      "meaningVi": "mời",
+      "exampleIds": [
+        "en-found-25-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-invite-lexical",
+      "sources": [
+        "bc-like"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-25-w02",
+      "language": "en",
+      "headword": "join",
+      "pronunciation": "/dʒɔɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tham gia",
+      "meaningVi": "tham gia",
+      "exampleIds": [
+        "en-found-25-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-join-lexical",
+      "sources": [
+        "bc-like"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-25-w03",
+      "language": "en",
+      "headword": "free",
+      "pronunciation": "/friː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "rảnh; không bận",
+      "meaningVi": "rảnh; không bận",
+      "exampleIds": [
+        "en-found-25-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-free-lexical",
+      "sources": [
+        "bc-like"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-25-w04",
+      "language": "en",
+      "headword": "Saturday",
+      "pronunciation": "/ˈsætədeɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "thứ Bảy",
+      "meaningVi": "thứ Bảy",
+      "exampleIds": [
+        "en-found-25-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-Saturday-lexical",
+      "sources": [
+        "bc-like"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-25-w05",
+      "language": "en",
+      "headword": "music",
+      "pronunciation": "/ˈmjuːzɪk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "âm nhạc",
+      "meaningVi": "âm nhạc",
+      "exampleIds": [
+        "en-found-25-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-music-lexical",
+      "sources": [
+        "bc-like"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-25-w06",
+      "language": "en",
+      "headword": "tea",
+      "pronunciation": "/tiː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trà",
+      "meaningVi": "trà",
+      "exampleIds": [
+        "en-found-25-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-tea-lexical",
+      "sources": [
+        "bc-like"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-25-w07",
+      "language": "en",
+      "headword": "coffee",
+      "pronunciation": "/ˈkɒfi/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cà phê",
+      "meaningVi": "cà phê",
+      "exampleIds": [
+        "en-found-25-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-coffee-lexical",
+      "sources": [
+        "bc-like"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-25-w08",
+      "language": "en",
+      "headword": "busy",
+      "pronunciation": "/ˈbɪzi/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "bận",
+      "meaningVi": "bận",
+      "exampleIds": [
+        "en-found-25-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-busy-lexical",
+      "sources": [
+        "bc-like"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-25-w09",
+      "language": "en",
+      "headword": "sorry",
+      "pronunciation": "/ˈsɒri/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tiếc; xin lỗi",
+      "meaningVi": "tiếc; xin lỗi",
+      "exampleIds": [
+        "en-found-25-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-sorry-lexical",
+      "sources": [
+        "bc-like"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-25-w10",
+      "language": "en",
+      "headword": "Saturday morning",
+      "pronunciation": "/ˈsætədeɪ ˈmɔːnɪŋ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "sáng thứ Bảy",
+      "meaningVi": "sáng thứ Bảy",
+      "exampleIds": [
+        "en-found-25-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-Saturday morning-lexical",
+      "sources": [
+        "bc-like"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "en-found-21-w01-ex",
+      "text": "The ticket is in my bag.",
+      "translationVi": "Chiếc vé ở trong túi tôi."
+    },
+    {
+      "id": "en-found-21-w02-ex",
+      "text": "I need a key.",
+      "translationVi": "Tôi cần một chìa khóa."
+    },
+    {
+      "id": "en-found-21-w03-ex",
+      "text": "Please close the door.",
+      "translationVi": "Xin đóng cửa lại."
+    },
+    {
+      "id": "en-found-21-w04-ex",
+      "text": "The window is open.",
+      "translationVi": "Cửa sổ đang mở."
+    },
+    {
+      "id": "en-found-21-w05-ex",
+      "text": "This bottle is empty.",
+      "translationVi": "Chai này rỗng."
+    },
+    {
+      "id": "en-found-21-w06-ex",
+      "text": "Return the key to reception.",
+      "translationVi": "Trả chìa khóa ở quầy lễ tân."
+    },
+    {
+      "id": "en-found-21-w07-ex",
+      "text": "Books are useful.",
+      "translationVi": "Sách hữu ích."
+    },
+    {
+      "id": "en-found-21-w08-ex",
+      "text": "Water is important.",
+      "translationVi": "Nước quan trọng."
+    },
+    {
+      "id": "en-found-21-w09-ex",
+      "text": "The box is empty.",
+      "translationVi": "Chiếc hộp rỗng."
+    },
+    {
+      "id": "en-found-21-w10-ex",
+      "text": "Close the window, please.",
+      "translationVi": "Xin đóng cửa sổ."
+    },
+    {
+      "id": "en-found-22-w01-ex",
+      "text": "Please help me.",
+      "translationVi": "Xin giúp tôi."
+    },
+    {
+      "id": "en-found-22-w02-ex",
+      "text": "This is for him.",
+      "translationVi": "Cái này dành cho anh ấy."
+    },
+    {
+      "id": "en-found-22-w03-ex",
+      "text": "I can see her.",
+      "translationVi": "Tôi có thể nhìn thấy cô ấy."
+    },
+    {
+      "id": "en-found-22-w04-ex",
+      "text": "Come with us.",
+      "translationVi": "Hãy đi cùng chúng tôi."
+    },
+    {
+      "id": "en-found-22-w05-ex",
+      "text": "I know them.",
+      "translationVi": "Tôi biết họ."
+    },
+    {
+      "id": "en-found-22-w06-ex",
+      "text": "This bag is mine.",
+      "translationVi": "Túi này là của tôi."
+    },
+    {
+      "id": "en-found-22-w07-ex",
+      "text": "Is this pen yours?",
+      "translationVi": "Bút này của bạn phải không?"
+    },
+    {
+      "id": "en-found-22-w08-ex",
+      "text": "The red coat is hers.",
+      "translationVi": "Áo khoác đỏ là của cô ấy."
+    },
+    {
+      "id": "en-found-22-w09-ex",
+      "text": "The books are ours.",
+      "translationVi": "Sách là của chúng tôi."
+    },
+    {
+      "id": "en-found-22-w10-ex",
+      "text": "Those seats are theirs.",
+      "translationVi": "Những chỗ ngồi đó là của họ."
+    },
+    {
+      "id": "en-found-23-w01-ex",
+      "text": "The station is near the park.",
+      "translationVi": "Nhà ga gần công viên."
+    },
+    {
+      "id": "en-found-23-w02-ex",
+      "text": "Turn left at the bank.",
+      "translationVi": "Rẽ trái ở ngân hàng."
+    },
+    {
+      "id": "en-found-23-w03-ex",
+      "text": "Cross the road carefully.",
+      "translationVi": "Băng qua đường cẩn thận."
+    },
+    {
+      "id": "en-found-23-w04-ex",
+      "text": "Go straight.",
+      "translationVi": "Đi thẳng."
+    },
+    {
+      "id": "en-found-23-w05-ex",
+      "text": "Turn left here.",
+      "translationVi": "Rẽ trái ở đây."
+    },
+    {
+      "id": "en-found-23-w06-ex",
+      "text": "Do not turn right.",
+      "translationVi": "Đừng rẽ phải."
+    },
+    {
+      "id": "en-found-23-w07-ex",
+      "text": "The bank is opposite the park.",
+      "translationVi": "Ngân hàng đối diện công viên."
+    },
+    {
+      "id": "en-found-23-w08-ex",
+      "text": "It is between the bank and the café.",
+      "translationVi": "Nó ở giữa ngân hàng và quán cà phê."
+    },
+    {
+      "id": "en-found-23-w09-ex",
+      "text": "The car is behind the bank.",
+      "translationVi": "Xe ở sau ngân hàng."
+    },
+    {
+      "id": "en-found-23-w10-ex",
+      "text": "Turn right at the park.",
+      "translationVi": "Rẽ phải ở công viên."
+    },
+    {
+      "id": "en-found-24-w01-ex",
+      "text": "This bag is cheap.",
+      "translationVi": "Túi này rẻ."
+    },
+    {
+      "id": "en-found-24-w02-ex",
+      "text": "That ticket is expensive.",
+      "translationVi": "Vé kia đắt."
+    },
+    {
+      "id": "en-found-24-w03-ex",
+      "text": "The blue bag is heavy.",
+      "translationVi": "Túi xanh nặng."
+    },
+    {
+      "id": "en-found-24-w04-ex",
+      "text": "This box is light.",
+      "translationVi": "Hộp này nhẹ."
+    },
+    {
+      "id": "en-found-24-w05-ex",
+      "text": "We need a large bag.",
+      "translationVi": "Chúng tôi cần túi lớn."
+    },
+    {
+      "id": "en-found-24-w06-ex",
+      "text": "This exercise is easy.",
+      "translationVi": "Bài tập này dễ."
+    },
+    {
+      "id": "en-found-24-w07-ex",
+      "text": "This plan is better for me.",
+      "translationVi": "Kế hoạch này tốt hơn cho tôi."
+    },
+    {
+      "id": "en-found-24-w08-ex",
+      "text": "The weather is worse today.",
+      "translationVi": "Hôm nay thời tiết tệ hơn."
+    },
+    {
+      "id": "en-found-24-w09-ex",
+      "text": "This bag is cheaper than that one.",
+      "translationVi": "Túi này rẻ hơn túi kia."
+    },
+    {
+      "id": "en-found-24-w10-ex",
+      "text": "Check the price first.",
+      "translationVi": "Hãy xem giá trước."
+    },
+    {
+      "id": "en-found-25-w01-ex",
+      "text": "I want to invite Lan.",
+      "translationVi": "Tôi muốn mời Lan."
+    },
+    {
+      "id": "en-found-25-w02-ex",
+      "text": "I would like to join the club.",
+      "translationVi": "Tôi muốn tham gia câu lạc bộ."
+    },
+    {
+      "id": "en-found-25-w03-ex",
+      "text": "Are you free on Saturday?",
+      "translationVi": "Bạn có rảnh thứ Bảy không?"
+    },
+    {
+      "id": "en-found-25-w04-ex",
+      "text": "We meet on Saturday.",
+      "translationVi": "Chúng tôi gặp vào thứ Bảy."
+    },
+    {
+      "id": "en-found-25-w05-ex",
+      "text": "I like music.",
+      "translationVi": "Tôi thích âm nhạc."
+    },
+    {
+      "id": "en-found-25-w06-ex",
+      "text": "Would you like some tea?",
+      "translationVi": "Bạn dùng chút trà nhé?"
+    },
+    {
+      "id": "en-found-25-w07-ex",
+      "text": "Coffee, please.",
+      "translationVi": "Cho tôi cà phê."
+    },
+    {
+      "id": "en-found-25-w08-ex",
+      "text": "I am busy today.",
+      "translationVi": "Hôm nay tôi bận."
+    },
+    {
+      "id": "en-found-25-w09-ex",
+      "text": "I am sorry, I cannot come.",
+      "translationVi": "Tôi rất tiếc, tôi không đến được."
+    },
+    {
+      "id": "en-found-25-w10-ex",
+      "text": "The club meets on Saturday morning.",
+      "translationVi": "Câu lạc bộ họp vào sáng thứ Bảy."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-found-21-grammar",
+      "title": "Xác định đối tượng",
+      "form": "a/an + danh từ đếm được số ít; the + danh từ đã xác định; Ø + số nhiều/không đếm được khi nói chung",
+      "usage": "Dùng the khi người nghe xác định được đối tượng từ câu trước hoặc tình huống. Không dùng the với mọi danh từ trong tiếng Anh.",
+      "exceptions": "Một số tên riêng có the; school chỉ chức năng và the school chỉ địa điểm có cách dùng khác nhau. Không áp quy tắc nói chung một cách máy móc.",
+      "commonErrorsVi": "Sai: I have ticket; a water trong nghĩa chất nước. Đúng: I have a ticket; a bottle of water.",
+      "examples": [
+        {
+          "text": "A: I have a ticket for the museum.\nB: Where is the ticket?\nA: In my bag, next to a blue bottle.\nB: Please keep the ticket.",
+          "translationVi": "A: Tôi có một vé vào bảo tàng.\nB: Chiếc vé ở đâu?\nA: Trong túi tôi, cạnh một chai màu xanh.\nB: Hãy giữ chiếc vé."
+        }
+      ]
+    },
+    {
+      "id": "en-found-22-grammar",
+      "title": "Chủ ngữ, tân ngữ, sở hữu",
+      "form": "I→me→my book→mine; she→her→her book→hers; they→them→their books→theirs",
+      "usage": "Chọn dạng theo chức năng câu; đại từ sở hữu thay cả cụm, không có danh từ ngay sau.",
+      "exceptions": "His dùng được trước danh từ và đứng riêng; her có thể là tân ngữ hoặc từ hạn định. Its khác it’s.",
+      "commonErrorsVi": "Sai: for I, mine bag, her’s. Đúng: for me, my bag, hers.",
+      "examples": [
+        {
+          "text": "A: Is this blue bag yours?\nB: No. Mine is black. The blue bag is Lan's.\nA: Can you give it to her?\nB: Yes. She is in Room 4.",
+          "translationVi": "A: Túi xanh này của bạn phải không?\nB: Không. Túi tôi màu đen. Túi xanh của Lan.\nA: Bạn đưa nó cho cô ấy được không?\nB: Được. Cô ấy ở Phòng 4."
+        }
+      ]
+    },
+    {
+      "id": "en-found-23-grammar",
+      "title": "Mệnh lệnh và mốc địa điểm",
+      "form": "Go straight; turn left/right at + mốc; Don’t + động từ; between A and B",
+      "usage": "Dùng mệnh lệnh cho chỉ dẫn; please làm lời nói nhẹ hơn nhưng giọng điệu/ngữ cảnh vẫn quan trọng. Phân biệt hướng đi với vị trí của vật.",
+      "exceptions": "At/in có thể cùng đi với một địa điểm theo cách nhìn khác nhau; go home không có to trong cách dùng thông thường.",
+      "commonErrorsVi": "Sai: turn to left; between A B. Đúng: turn left; between A and B.",
+      "examples": [
+        {
+          "text": "A: Excuse me. How do I get to the station?\nB: Go straight and turn left at the café.\nA: Left at the bank?\nB: No, at the café. The station is opposite the park.",
+          "translationVi": "A: Xin lỗi. Tôi đến nhà ga bằng đường nào?\nB: Đi thẳng rồi rẽ trái ở quán cà phê.\nA: Rẽ trái ở ngân hàng phải không?\nB: Không, ở quán cà phê. Nhà ga đối diện công viên."
+        }
+      ]
+    },
+    {
+      "id": "en-found-24-grammar",
+      "title": "So sánh tính từ",
+      "form": "A + be + adjective-er / more + adjective + than B",
+      "usage": "Chọn dạng theo tính từ; dùng than khi nêu đối tượng so. Tiêu chí so sánh cần phù hợp dữ kiện.",
+      "exceptions": "Good/bad là better/worse; một số từ hai âm tiết có hai dạng như simpler/more simple. Không suy chất lượng từ giá.",
+      "commonErrorsVi": "Sai: more cheaper, more better, bigger then. Đúng: cheaper, better, bigger than.",
+      "examples": [
+        {
+          "text": "A: How much are these two bags?\nB: The red one is twenty pounds. The blue one is thirty-five.\nA: Is the blue one lighter?\nB: Yes, it is lighter, but it is more expensive.",
+          "translationVi": "A: Hai túi này giá bao nhiêu?\nB: Túi đỏ hai mươi bảng. Túi xanh ba mươi lăm.\nA: Túi xanh nhẹ hơn phải không?\nB: Đúng, nó nhẹ hơn nhưng đắt hơn."
+        }
+      ]
+    },
+    {
+      "id": "en-found-25-grammar",
+      "title": "Thích và muốn; lời mời",
+      "form": "like + noun/V-ing/to V; would like + noun/to V; Would you like ...?",
+      "usage": "Do you like hỏi sở thích; Would you like mời hoặc hỏi mong muốn trong tình huống. Đọc dấu hiệu ngữ cảnh trước khi trả lời.",
+      "exceptions": "Like reading/like to read đều được trong sở thích chung; would like to read là mẫu chuẩn của điều muốn làm. Would không chia s.",
+      "commonErrorsVi": "Sai: She would likes; I would like joining. Đúng: She would like; I would like to join.",
+      "examples": [
+        {
+          "text": "A: Would you like to come to the music club on Saturday?\nB: Yes, I would love to. What time?\nA: Ten in the morning. Would you like tea or coffee?\nB: Tea, please.",
+          "translationVi": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?\nB: Có, tôi rất muốn. Mấy giờ?\nA: Mười giờ sáng. Bạn dùng trà hay cà phê?\nB: Cho tôi trà."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "en-found-21-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: I have a ticket for the museum.\nB: Where is the ticket?\nA: In my bag, next to a blue bottle.\nB: Please keep the ticket.",
+      "translationVi": "A: Tôi có một vé vào bảo tàng.\nB: Chiếc vé ở đâu?\nA: Trong túi tôi, cạnh một chai màu xanh.\nB: Hãy giữ chiếc vé.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-21-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Lan has a key and a map. The key is for Room 8. The map is on the desk in Room 8. Maps can be useful in a new city. Please return the key to reception before ten.",
+      "translationVi": "Lan có một chìa khóa và một bản đồ. Chìa khóa dành cho Phòng 8. Bản đồ ở trên bàn trong Phòng 8. Bản đồ có thể hữu ích ở một thành phố mới. Xin trả chìa khóa ở quầy lễ tân trước mười giờ.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-22-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Is this blue bag yours?\nB: No. Mine is black. The blue bag is Lan's.\nA: Can you give it to her?\nB: Yes. She is in Room 4.",
+      "translationVi": "A: Túi xanh này của bạn phải không?\nB: Không. Túi tôi màu đen. Túi xanh của Lan.\nA: Bạn đưa nó cho cô ấy được không?\nB: Được. Cô ấy ở Phòng 4.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-22-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Lan and Mai share a desk. Lan has a red pen. Mai has a green pen. The red pen is hers, not Mai's. Two teachers sit near them. The teachers have some books. Those books are theirs. Please give the green pen to Mai.",
+      "translationVi": "Lan và Mai dùng chung một bàn. Lan có bút đỏ. Mai có bút xanh lá. Bút đỏ là của Lan, không phải Mai. Hai giáo viên ngồi gần họ. Các giáo viên có vài quyển sách. Những quyển sách ấy là của các giáo viên. Hãy đưa bút xanh lá cho Mai.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-23-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Excuse me. How do I get to the station?\nB: Go straight and turn left at the café.\nA: Left at the bank?\nB: No, at the café. The station is opposite the park.",
+      "translationVi": "A: Xin lỗi. Tôi đến nhà ga bằng đường nào?\nB: Đi thẳng rồi rẽ trái ở quán cà phê.\nA: Rẽ trái ở ngân hàng phải không?\nB: Không, ở quán cà phê. Nhà ga đối diện công viên.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-23-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "From the library, go straight to the bank. Turn right at the bank. The museum is on your left, next to the café. The café is between the museum and a small shop. Do not turn left at the bank.",
+      "translationVi": "Từ thư viện, đi thẳng đến ngân hàng. Rẽ phải ở ngân hàng. Bảo tàng ở bên trái bạn, ngay cạnh quán cà phê. Quán cà phê ở giữa bảo tàng và một cửa hàng nhỏ. Đừng rẽ trái ở ngân hàng.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-24-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: How much are these two bags?\nB: The red one is twenty pounds. The blue one is thirty-five.\nA: Is the blue one lighter?\nB: Yes, it is lighter, but it is more expensive.",
+      "translationVi": "A: Hai túi này giá bao nhiêu?\nB: Túi đỏ hai mươi bảng. Túi xanh ba mươi lăm.\nA: Túi xanh nhẹ hơn phải không?\nB: Đúng, nó nhẹ hơn nhưng đắt hơn.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-24-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Bag A costs £20 and weighs 2 kilograms. Bag B costs £35 and weighs 1 kilogram. Bag C costs £20 and weighs 3 kilograms. Mai wants the lightest of these three bags. She chooses Bag B. Lan only has £20. She chooses Bag A because it is lighter than Bag C. Here lightest means the least heavy in the group.",
+      "translationVi": "Túi A giá 20 bảng và nặng 2 ki-lô-gam. Túi B giá 35 bảng và nặng 1 ki-lô-gam. Túi C giá 20 bảng và nặng 3 ki-lô-gam. Mai muốn chiếc nhẹ nhất trong ba túi. Cô ấy chọn B. Lan chỉ có 20 bảng. Cô ấy chọn A vì A nhẹ hơn C. Ở đây lightest nghĩa nhẹ nhất trong nhóm.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-25-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Would you like to come to the music club on Saturday?\nB: Yes, I would love to. What time?\nA: Ten in the morning. Would you like tea or coffee?\nB: Tea, please.",
+      "translationVi": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?\nB: Có, tôi rất muốn. Mấy giờ?\nA: Mười giờ sáng. Bạn dùng trà hay cà phê?\nB: Cho tôi trà.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-25-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Hi Lan,\nWould you like to join us on Saturday morning? We meet at the music club at ten. A ticket costs £5. The café opposite the club has tickets for £7, so buy a ticket at the club. Turn left at the bank. The club is next to the library. Bring your ticket and show it to Mai.\nAn",
+      "translationVi": "Chào Lan,\nBạn tham gia cùng chúng tôi vào sáng thứ Bảy nhé? Chúng tôi gặp ở câu lạc bộ âm nhạc lúc mười giờ. Một vé giá 5 bảng. Quán cà phê đối diện câu lạc bộ có vé giá 7 bảng, vì vậy hãy mua ở câu lạc bộ. Rẽ trái ở ngân hàng. Câu lạc bộ ngay cạnh thư viện. Mang vé và đưa cho Mai xem.\nAn",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-found-21",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "A/an, the và khi không dùng mạo từ",
+      "summary": "Chọn mạo từ theo đối tượng người nghe nhận biết; phân biệt nói chung với vật cụ thể.",
+      "objectives": [
+        "en-found-21"
+      ],
+      "prerequisites": [
+        "en-found-20"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-articles"
+      ],
+      "sections": [
+        {
+          "title": "Đưa vào lần đầu rồi nhắc lại",
+          "text": "Khi người nghe chưa xác định vật nào, danh từ đếm được số ít thường dùng a/an: I have a ticket. Khi cả hai đã biết đang nói vé đó, dùng the: The ticket is in my bag. Không phải cứ xuất hiện lần đầu trong văn bản là bắt buộc dùng a/an: Close the door có thể nói ngay khi hai người cùng nhìn một cánh cửa. Hãy hỏi “người nghe có biết vật nào không?” thay vì chỉ đếm lần xuất hiện."
+        },
+        {
+          "title": "Nói chung khác một nhóm đã xác định",
+          "text": "Books are useful nói về sách nói chung, không cần the. The books on this desk are mine nói về những quyển ở bàn này. Water is important là nước nói chung; The water in this bottle is cold nói về phần nước trong chai xác định. The dùng được trước số ít, số nhiều và danh từ không đếm được. A/an chỉ đi với danh từ đếm được số ít: không viết a water khi chỉ chất nước; có thể nói a bottle of water."
+        },
+        {
+          "title": "Tên riêng và những cụm cần học kèm",
+          "text": "Tên người, đa số thành phố, quốc gia và ngôn ngữ không có the: Lan, Hanoi, Vietnam, English. Một số tên quốc gia có the như the United Kingdom; không suy rộng thành mọi tên nước đều có the. At school nói vai trò học sinh; at the school có thể nhấn địa điểm trường đã xác định. Bài này chỉ kiểm ngữ cảnh cụ thể đã cho, chưa bao phủ toàn bộ tên địa lý hoặc cách dùng mạo từ nâng cao."
+        },
+        {
+          "title": "Tự kiểm trong thông báo",
+          "text": "Nếu bảng viết Please return the key to reception, người đọc đang có chiếc chìa khóa liên quan. Khi ghi I need a key, người nói cần một chìa phù hợp mà chưa chỉ chiếc nào. Trong lời nói the có dạng yếu /ðə/ trước nhiều âm phụ âm và thường /ði/ trước âm nguyên âm; khi nhấn mạnh có thể đọc /ðiː/. Phiên âm tên mục từ không thay việc nghe cả câu và không dùng cách phát âm để suy ra mạo từ của câu."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-21-w01",
+        "en-found-21-w02",
+        "en-found-21-w03",
+        "en-found-21-w04",
+        "en-found-21-w05",
+        "en-found-21-w06",
+        "en-found-21-w07",
+        "en-found-21-w08",
+        "en-found-21-w09",
+        "en-found-21-w10"
+      ],
+      "grammarIds": [
+        "en-found-21-grammar"
+      ],
+      "listeningIds": [
+        "en-found-21-listening"
+      ],
+      "readingIds": [
+        "en-found-21-reading"
+      ],
+      "exerciseIds": [
+        "en-found-21-q01",
+        "en-found-21-q02",
+        "en-found-21-q03",
+        "en-found-21-q04",
+        "en-found-21-q05",
+        "en-found-21-q06",
+        "en-found-21-q07",
+        "en-found-21-q08"
+      ],
+      "reviewNotes": "Tự đối chiếu nguồn chính thức và đáp án đóng; chưa kiểm định độc lập. Không chứng nhận hoàn thành A1."
+    },
+    {
+      "id": "en-found-22",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Me, mine: tân ngữ và sở hữu đứng riêng",
+      "summary": "Thay người/vật bằng đại từ đúng vị trí; phân biệt my book và mine.",
+      "objectives": [
+        "en-found-22"
+      ],
+      "prerequisites": [
+        "en-found-21"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-pronouns",
+        "bc-possessives"
+      ],
+      "sections": [
+        {
+          "title": "Ai làm và hành động hướng đến ai",
+          "text": "Đại từ chủ ngữ đứng ở vai trò người/vật thực hiện: I, you, he, she, it, we, they. Sau động từ có tân ngữ hoặc sau giới từ, dùng me, you, him, her, it, us, them: She helps me; This is for him. Không đổi đại từ theo vị trí trong tiếng Việt mà theo chức năng trong câu tiếng Anh. Trong Lan helps Ben, Lan là chủ ngữ và Ben là tân ngữ; đổi thành She helps him nếu ngữ cảnh cho biết Lan/Ben tương ứng."
+        },
+        {
+          "title": "Có danh từ phía sau hay không",
+          "text": "My, your, his, her, its, our, their đứng trước danh từ: my bag, her pen, their books. Mine, yours, his, hers, ours, theirs thay cả cụm sở hữu: This bag is mine = This is my bag. His có cùng hình thức ở hai vai trò: his bag và the bag is his. Không thêm danh từ sau mine: mine bag sai. Không viết dấu nháy vào yours/hers/ours/theirs; chúng không phải dạng rút gọn."
+        },
+        {
+          "title": "Đừng chọn theo danh từ được sở hữu",
+          "text": "Her book có thể là sách của Lan; không phải vì book là vật mà chọn its. Đại từ sở hữu theo người/chủ thể sở hữu, không theo giống của đồ vật như trong một số ngôn ngữ. Its là dạng sở hữu của it và khác it’s = it is/it has; bài này không yêu cầu dùng its như đại từ sở hữu đứng riêng. Whose bag is this? hỏi của ai; Who is this? hỏi người này là ai."
+        },
+        {
+          "title": "Luyện bằng việc trả đồ",
+          "text": "Đầu tiên xác định người nói: nếu chính mình sở hữu túi, trả lời It is mine. Người bạn nói Your bag is here, nhưng mình trả lời My bag is here hoặc It is mine. Sau for/to/with dùng đại từ tân ngữ như for me, to her, with us. Có thể gặp singular they khi chưa biết hoặc không nêu giới của một người; không suy ra giới chỉ từ tên riêng khi đề chưa cho ngữ cảnh."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-22-w01",
+        "en-found-22-w02",
+        "en-found-22-w03",
+        "en-found-22-w04",
+        "en-found-22-w05",
+        "en-found-22-w06",
+        "en-found-22-w07",
+        "en-found-22-w08",
+        "en-found-22-w09",
+        "en-found-22-w10"
+      ],
+      "grammarIds": [
+        "en-found-22-grammar"
+      ],
+      "listeningIds": [
+        "en-found-22-listening"
+      ],
+      "readingIds": [
+        "en-found-22-reading"
+      ],
+      "exerciseIds": [
+        "en-found-22-q01",
+        "en-found-22-q02",
+        "en-found-22-q03",
+        "en-found-22-q04",
+        "en-found-22-q05",
+        "en-found-22-q06",
+        "en-found-22-q07",
+        "en-found-22-q08"
+      ],
+      "reviewNotes": "Tự đối chiếu nguồn chính thức và đáp án đóng; chưa kiểm định độc lập. Không chứng nhận hoàn thành A1."
+    },
+    {
+      "id": "en-found-23",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Hỏi đường, giới từ và lời chỉ dẫn",
+      "summary": "Theo tuyến đường ngắn; phân biệt vị trí với hướng đi, dùng mệnh lệnh lịch sự.",
+      "objectives": [
+        "en-found-23"
+      ],
+      "prerequisites": [
+        "en-found-22"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-place"
+      ],
+      "sections": [
+        {
+          "title": "Địa điểm nhìn theo ba cách",
+          "text": "In nhấn bên trong không gian: in the room, in Hanoi. On thường nói bề mặt: on the desk; cũng có cụm on the first floor. At coi địa điểm là điểm đến hoặc nơi hoạt động: at the station, at school. Không dùng công thức lớn–nhỏ để quyết định mọi trường hợp: in/at the station đều có thể đúng tùy muốn nói bên trong hay ở địa điểm ga. Đề luyện phải nêu ngữ cảnh để tránh chấm sai biến thể hợp lệ."
+        },
+        {
+          "title": "Vị trí giữa những mốc",
+          "text": "Next to là ngay cạnh; opposite là đối diện; between A and B là giữa hai mốc A, B; behind là phía sau; in front of là phía trước. Bank nghĩa ngân hàng ở bài này, không phải bờ sông. Đừng bỏ and trong between the bank and the café. Để xác định bên trái/phải, cần biết người nhìn hướng nào; bài chỉ đường dưới đây dùng hướng di chuyển của người nghe, không giả vờ có bản đồ khi chưa cung cấp."
+        },
+        {
+          "title": "Chuyển từ biết nơi sang đi đến nơi",
+          "text": "Hỏi Where is the station? khi cần vị trí; How do I get to the station? khi cần lộ trình. Chỉ dẫn dùng nguyên dạng: Go straight. Turn left at the bank. Don’t turn right. Không đặt to trước left/right trong turn left/right. Go to the station có to vì station là điểm đến; go home thường không có to. Cross the road là băng qua đường; không bỏ quy tắc an toàn chỉ vì câu luyện ngắn."
+        },
+        {
+          "title": "Xin nhắc lại và xác nhận",
+          "text": "Excuse me mở lời với người lạ. Có thể hỏi Left at the bank? để xác nhận điểm rẽ; người trả lời có thể sửa No, at the café. Học nhận thông tin sửa lại thay vì chọn mốc đầu tiên nghe được. Trong lời chỉ dẫn nên theo từng bước, xác định điểm rẽ rồi mới đến đích. Bài này luyện hiểu ngôn ngữ; không thay chỉ đường thực tế hoặc xác nhận an toàn giao thông."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-23-w01",
+        "en-found-23-w02",
+        "en-found-23-w03",
+        "en-found-23-w04",
+        "en-found-23-w05",
+        "en-found-23-w06",
+        "en-found-23-w07",
+        "en-found-23-w08",
+        "en-found-23-w09",
+        "en-found-23-w10"
+      ],
+      "grammarIds": [
+        "en-found-23-grammar"
+      ],
+      "listeningIds": [
+        "en-found-23-listening"
+      ],
+      "readingIds": [
+        "en-found-23-reading"
+      ],
+      "exerciseIds": [
+        "en-found-23-q01",
+        "en-found-23-q02",
+        "en-found-23-q03",
+        "en-found-23-q04",
+        "en-found-23-q05",
+        "en-found-23-q06",
+        "en-found-23-q07",
+        "en-found-23-q08"
+      ],
+      "reviewNotes": "Tự đối chiếu nguồn chính thức và đáp án đóng; chưa kiểm định độc lập. Không chứng nhận hoàn thành A1."
+    },
+    {
+      "id": "en-found-24",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "So sánh hơn và chọn phương án phù hợp",
+      "summary": "Dùng -er/more, than và ngoại lệ để so hai đồ vật hoặc lựa chọn.",
+      "objectives": [
+        "en-found-24"
+      ],
+      "prerequisites": [
+        "en-found-23"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-comparatives"
+      ],
+      "sections": [
+        {
+          "title": "Hai lựa chọn trên cùng một tiêu chí",
+          "text": "So sánh hơn dùng khi so hai người/vật hoặc nói thay đổi: This bag is cheaper than that bag. Cheaper chỉ giá thấp hơn, không tự kết luận tốt hơn hay người nói sẽ chọn nó. Khi đã rõ vật được so, có thể không nhắc than: This one is cheaper. Không tự thêm số liệu hoặc tiêu chí mà đề chưa cung cấp; đọc kỹ câu có phủ định như not cheaper."
+        },
+        {
+          "title": "Tạo dạng theo âm tiết và chính tả",
+          "text": "Nhiều tính từ một âm tiết thêm er: small→smaller, cheap→cheaper. Tận cùng e thêm r: large→larger. Một số từ nguyên âm ngắn + phụ âm cuối gấp phụ âm: big→bigger, hot→hotter; không gấp mọi phụ âm trong mọi từ. Phụ âm + y ở nhiều từ hai âm tiết đổi y thành ier: easy→easier, heavy→heavier. Tính từ dài thường dùng more: more expensive, more interesting."
+        },
+        {
+          "title": "Ngoại lệ và điều không được xếp chồng",
+          "text": "Good→better, bad→worse; far có farther/further tùy nghĩa/cách dùng. Không dùng more better hoặc more cheaper vì đã có dấu so sánh. Một số tính từ hai âm tiết có hai cách chấp nhận như simpler/more simple; bài đóng nên chấp nhận cả hai nếu đề không giới hạn. Bài này không dạy “mọi từ hai âm tiết phải có more”. Than trong câu so sánh khác then nghĩa sau đó."
+        },
+        {
+          "title": "Đọc bảng trước khi quyết định",
+          "text": "Nếu túi A giá 20 bảng và túi B giá 35 bảng, A rẻ hơn B, B đắt hơn A. Nếu cả hai cùng 20 bảng, không thể kết luận A cheaper chỉ từ giá. So sánh trọng lượng phải dùng số khối lượng; size lớn hơn chưa chắc nặng hơn. Hãy giải thích bằng dữ kiện đã cho. Trong giao tiếp có thể nói Which bag is cheaper? và xác nhận This one is lighter, but it is more expensive."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-24-w01",
+        "en-found-24-w02",
+        "en-found-24-w03",
+        "en-found-24-w04",
+        "en-found-24-w05",
+        "en-found-24-w06",
+        "en-found-24-w07",
+        "en-found-24-w08",
+        "en-found-24-w09",
+        "en-found-24-w10"
+      ],
+      "grammarIds": [
+        "en-found-24-grammar"
+      ],
+      "listeningIds": [
+        "en-found-24-listening"
+      ],
+      "readingIds": [
+        "en-found-24-reading"
+      ],
+      "exerciseIds": [
+        "en-found-24-q01",
+        "en-found-24-q02",
+        "en-found-24-q03",
+        "en-found-24-q04",
+        "en-found-24-q05",
+        "en-found-24-q06",
+        "en-found-24-q07",
+        "en-found-24-q08"
+      ],
+      "reviewNotes": "Tự đối chiếu nguồn chính thức và đáp án đóng; chưa kiểm định độc lập. Không chứng nhận hoàn thành A1."
+    },
+    {
+      "id": "en-found-25",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "summary": "Phân biệt thói quen với mong muốn lúc này; tổng hợp mạo từ, đại từ, chỉ đường và so sánh.",
+      "objectives": [
+        "en-found-25"
+      ],
+      "prerequisites": [
+        "en-found-24"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-like"
+      ],
+      "sections": [
+        {
+          "title": "Like và would like không cùng ý",
+          "text": "I like tea thường nêu sở thích. I would like some tea hoặc I’d like some tea nêu điều muốn trong tình huống, lịch sự hơn I want trong nhiều giao dịch. Would đi với like nguyên dạng, không thêm s theo he/she. Would you like some tea? là lời mời dùng trà, không giống Do you like tea? hỏi sở thích. Cần nhận ra chức năng trước khi chọn câu trả lời."
+        },
+        {
+          "title": "Sau like có những mẫu nào",
+          "text": "Like + danh từ: I like music. Like + V-ing hoặc to + nguyên dạng có thể nói hoạt động yêu thích: I like reading/I like to read. Bài này chấp nhận cả hai khi đề chỉ hỏi sở thích chung. Would like + to + nguyên dạng: I would like to join the club. Không dùng would like joining trong mẫu nói điều muốn làm; không dùng want like. Thể phủ định would not like thường rút gọn wouldn’t like."
+        },
+        {
+          "title": "Mời, nhận lời và từ chối rõ ràng",
+          "text": "Would you like to come on Saturday? mời tham gia. Yes, I’d love to nhận lời; I’m sorry, I can’t từ chối, có thể thêm lý do ngắn. No, thanks phù hợp lời mời đồ ăn/đồ uống; I don’t like it có thể nghe quá thẳng nếu chỉ muốn từ chối phần được mời. Would you like tea or coffee? cho hai lựa chọn, trả lời Tea, please chứ không chỉ Yes khi cần chọn."
+        },
+        {
+          "title": "Ôn bằng một quyết định có ràng buộc",
+          "text": "Khi đọc thông báo câu lạc bộ, xác định người mời, ngày/giờ, giá và địa điểm trước khi chọn. Nếu hai nơi có giá khác nhau, cheaper phải dựa giá. Nếu thư viết Bring your ticket, it thay chiếc vé, không thay người nhận thư. Kết quả bài này chỉ đo các câu được lấy mẫu trong loạt A1 mở rộng; chưa chứng minh hoàn thành toàn A1, nghe/nói tự do hay điểm TOEIC."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-25-w01",
+        "en-found-25-w02",
+        "en-found-25-w03",
+        "en-found-25-w04",
+        "en-found-25-w05",
+        "en-found-25-w06",
+        "en-found-25-w07",
+        "en-found-25-w08",
+        "en-found-25-w09",
+        "en-found-25-w10"
+      ],
+      "grammarIds": [
+        "en-found-25-grammar"
+      ],
+      "listeningIds": [
+        "en-found-25-listening"
+      ],
+      "readingIds": [
+        "en-found-25-reading"
+      ],
+      "exerciseIds": [
+        "en-found-25-q01",
+        "en-found-25-q02",
+        "en-found-25-q03",
+        "en-found-25-q04",
+        "en-found-25-q05",
+        "en-found-25-q06",
+        "en-found-25-q07",
+        "en-found-25-q08",
+        "en-found-25-q09",
+        "en-found-25-q10"
+      ],
+      "reviewNotes": "Tự đối chiếu nguồn chính thức và đáp án đóng; chưa kiểm định độc lập. Không chứng nhận hoàn thành A1."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-found-21-q01",
+      "lessonId": "en-found-21",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "A/an, the và khi không dùng mạo từ",
+      "prompt": "I have a ticket. ___ ticket is blue.",
+      "hint": "Đối tượng đã được đưa vào câu trước",
+      "explanation": "The ticket nhắc lại chiếc vé đã xác định.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: I have a ticket for the museum.",
+      "meaning": "A: Tôi có một vé vào bảo tàng.",
+      "acceptedAnswers": [
+        "The"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-21-q02",
+      "lessonId": "en-found-21",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "A/an, the và khi không dùng mạo từ",
+      "prompt": "Câu nào nói sách nói chung?",
+      "hint": "Phân biệt cả loại với những quyển đã xác định",
+      "explanation": "Books are useful là phát biểu chung.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: I have a ticket for the museum.",
+      "meaning": "A: Tôi có một vé vào bảo tàng.",
+      "options": [
+        "The books on my desk are useful.",
+        "Books are useful.",
+        "This book is useful."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-21-q03",
+      "lessonId": "en-found-21",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "A/an, the và khi không dùng mạo từ",
+      "prompt": "Chọn câu đúng cho nghĩa “Tôi cần nước” (chất nước nói chung).",
+      "hint": "Water không đếm được trong nghĩa đang hỏi",
+      "explanation": "I need water không cần a/an.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: I have a ticket for the museum.",
+      "meaning": "A: Tôi có một vé vào bảo tàng.",
+      "options": [
+        "I need a water.",
+        "I need an water.",
+        "I need water."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-found-21-q04",
+      "lessonId": "en-found-21",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "A/an, the và khi không dùng mạo từ",
+      "prompt": "Sắp xếp lời nhờ đóng cửa.",
+      "hint": "Cửa đã được xác định trong tình huống",
+      "explanation": "Mệnh lệnh dùng động từ nguyên dạng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: I have a ticket for the museum.",
+      "meaning": "A: Tôi có một vé vào bảo tàng.",
+      "acceptedAnswers": [
+        "Please close the door."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "the",
+        "close",
+        "door",
+        "Please"
+      ]
+    },
+    {
+      "id": "en-found-21-q05",
+      "lessonId": "en-found-21",
+      "type": "listen",
+      "format": "typed",
+      "title": "A/an, the và khi không dùng mạo từ",
+      "prompt": "Trong hội thoại, chiếc vé ở đâu? Gõ hai từ tiếng Anh sau in.",
+      "hint": "Tìm câu trả lời của A sau Where",
+      "explanation": "In my bag cho biết vé ở trong túi của A.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: I have a ticket for the museum.",
+      "meaning": "A: Tôi có một vé vào bảo tàng.",
+      "acceptedAnswers": [
+        "my bag"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: I have a ticket for the museum.\nB: Where is the ticket?\nA: In my bag, next to a blue bottle.\nB: Please keep the ticket.",
+      "translation": "A: Tôi có một vé vào bảo tàng.\nB: Chiếc vé ở đâu?\nA: Trong túi tôi, cạnh một chai màu xanh.\nB: Hãy giữ chiếc vé."
+    },
+    {
+      "id": "en-found-21-q06",
+      "lessonId": "en-found-21",
+      "type": "reading",
+      "format": "typed",
+      "title": "A/an, the và khi không dùng mạo từ",
+      "prompt": "Chìa khóa dành cho phòng số mấy? Gõ số.",
+      "hint": "Đọc câu bắt đầu The key",
+      "explanation": "Chìa khóa dùng cho Phòng 8.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: I have a ticket for the museum.",
+      "meaning": "A: Tôi có một vé vào bảo tàng.",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Lan has a key and a map. The key is for Room 8. The map is on the desk in Room 8. Maps can be useful in a new city. Please return the key to reception before ten."
+    },
+    {
+      "id": "en-found-21-q07",
+      "lessonId": "en-found-21",
+      "type": "reading",
+      "format": "typed",
+      "title": "A/an, the và khi không dùng mạo từ",
+      "prompt": "Phải trả chìa khóa trước mấy giờ? Gõ số.",
+      "hint": "Đọc before ten",
+      "explanation": "Hạn trả là trước mười giờ, không phải số phòng 8.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: I have a ticket for the museum.",
+      "meaning": "A: Tôi có một vé vào bảo tàng.",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Lan has a key and a map. The key is for Room 8. The map is on the desk in Room 8. Maps can be useful in a new city. Please return the key to reception before ten."
+    },
+    {
+      "id": "en-found-21-q08",
+      "lessonId": "en-found-21",
+      "type": "vocab",
+      "format": "typed",
+      "title": "A/an, the và khi không dùng mạo từ",
+      "prompt": "Viết từ tiếng Anh nghĩa “rỗng” trong bài.",
+      "hint": "Tìm tính từ miêu tả chai không có gì bên trong",
+      "explanation": "Empty nghĩa rỗng.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: I have a ticket for the museum.",
+      "meaning": "A: Tôi có một vé vào bảo tàng.",
+      "acceptedAnswers": [
+        "empty"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-22-q01",
+      "lessonId": "en-found-22",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Me, mine: tân ngữ và sở hữu đứng riêng",
+      "prompt": "This is for ___. (I)",
+      "hint": "For là giới từ, theo sau là dạng tân ngữ",
+      "explanation": "For me là đúng, không phải for I.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is this blue bag yours?",
+      "meaning": "A: Túi xanh này của bạn phải không?",
+      "acceptedAnswers": [
+        "me"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-22-q02",
+      "lessonId": "en-found-22",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Me, mine: tân ngữ và sở hữu đứng riêng",
+      "prompt": "This is my bag. It is ___.",
+      "hint": "Chỗ trống thay cả my bag",
+      "explanation": "Mine đứng riêng, không thêm bag.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is this blue bag yours?",
+      "meaning": "A: Túi xanh này của bạn phải không?",
+      "acceptedAnswers": [
+        "mine"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-22-q03",
+      "lessonId": "en-found-22",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Me, mine: tân ngữ và sở hữu đứng riêng",
+      "prompt": "Chọn cụm viết đúng.",
+      "hint": "Không dùng dấu nháy trong đại từ sở hữu",
+      "explanation": "Theirs là của họ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is this blue bag yours?",
+      "meaning": "A: Túi xanh này của bạn phải không?",
+      "options": [
+        "theirs",
+        "their’s",
+        "theirs bag"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-22-q04",
+      "lessonId": "en-found-22",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Me, mine: tân ngữ và sở hữu đứng riêng",
+      "prompt": "Sắp xếp “Hãy đưa nó cho cô ấy”.",
+      "hint": "Sau to dùng dạng tân ngữ",
+      "explanation": "Her là người nhận, it là vật.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is this blue bag yours?",
+      "meaning": "A: Túi xanh này của bạn phải không?",
+      "acceptedAnswers": [
+        "Give it to her."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "her",
+        "it",
+        "Give",
+        "to"
+      ]
+    },
+    {
+      "id": "en-found-22-q05",
+      "lessonId": "en-found-22",
+      "type": "listen",
+      "format": "typed",
+      "title": "Me, mine: tân ngữ và sở hữu đứng riêng",
+      "prompt": "Túi của B màu gì? Gõ từ tiếng Anh.",
+      "hint": "Mine là túi của B",
+      "explanation": "B nói Mine is black, không phải blue.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Is this blue bag yours?",
+      "meaning": "A: Túi xanh này của bạn phải không?",
+      "acceptedAnswers": [
+        "black"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Is this blue bag yours?\nB: No. Mine is black. The blue bag is Lan's.\nA: Can you give it to her?\nB: Yes. She is in Room 4.",
+      "translation": "A: Túi xanh này của bạn phải không?\nB: Không. Túi tôi màu đen. Túi xanh của Lan.\nA: Bạn đưa nó cho cô ấy được không?\nB: Được. Cô ấy ở Phòng 4."
+    },
+    {
+      "id": "en-found-22-q06",
+      "lessonId": "en-found-22",
+      "type": "listen",
+      "format": "typed",
+      "title": "Me, mine: tân ngữ và sở hữu đứng riêng",
+      "prompt": "Lan ở phòng số mấy? Gõ số.",
+      "hint": "Tìm câu cuối của B",
+      "explanation": "Lan ở Phòng 4.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Is this blue bag yours?",
+      "meaning": "A: Túi xanh này của bạn phải không?",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Is this blue bag yours?\nB: No. Mine is black. The blue bag is Lan's.\nA: Can you give it to her?\nB: Yes. She is in Room 4.",
+      "translation": "A: Túi xanh này của bạn phải không?\nB: Không. Túi tôi màu đen. Túi xanh của Lan.\nA: Bạn đưa nó cho cô ấy được không?\nB: Được. Cô ấy ở Phòng 4."
+    },
+    {
+      "id": "en-found-22-q07",
+      "lessonId": "en-found-22",
+      "type": "reading",
+      "format": "typed",
+      "title": "Me, mine: tân ngữ và sở hữu đứng riêng",
+      "prompt": "Ai sở hữu bút xanh lá? Gõ tên.",
+      "hint": "Tìm câu Mai has a green pen",
+      "explanation": "Bút xanh lá là của Mai.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is this blue bag yours?",
+      "meaning": "A: Túi xanh này của bạn phải không?",
+      "acceptedAnswers": [
+        "Mai"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Lan and Mai share a desk. Lan has a red pen. Mai has a green pen. The red pen is hers, not Mai's. Two teachers sit near them. The teachers have some books. Those books are theirs. Please give the green pen to Mai."
+    },
+    {
+      "id": "en-found-22-q08",
+      "lessonId": "en-found-22",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Me, mine: tân ngữ và sở hữu đứng riêng",
+      "prompt": "Theirs trong câu Those books are theirs chỉ của ai?",
+      "hint": "Tìm nhóm sở hữu sách trong hai câu trước",
+      "explanation": "The teachers have some books là dữ kiện.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is this blue bag yours?",
+      "meaning": "A: Túi xanh này của bạn phải không?",
+      "options": [
+        "Lan và Mai",
+        "Chỉ Lan",
+        "Hai giáo viên"
+      ],
+      "answer": 2,
+      "passage": "Lan and Mai share a desk. Lan has a red pen. Mai has a green pen. The red pen is hers, not Mai's. Two teachers sit near them. The teachers have some books. Those books are theirs. Please give the green pen to Mai."
+    },
+    {
+      "id": "en-found-23-q01",
+      "lessonId": "en-found-23",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Hỏi đường, giới từ và lời chỉ dẫn",
+      "prompt": "Turn ___ at the café. (rẽ trái)",
+      "hint": "Không cần to trước hướng rẽ",
+      "explanation": "Turn left là mẫu đúng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Excuse me. How do I get to the station?",
+      "meaning": "A: Xin lỗi. Tôi đến nhà ga bằng đường nào?",
+      "acceptedAnswers": [
+        "left"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-23-q02",
+      "lessonId": "en-found-23",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Hỏi đường, giới từ và lời chỉ dẫn",
+      "prompt": "Sắp xếp lời nhắc không rẽ phải.",
+      "hint": "Mệnh lệnh phủ định dùng do not + nguyên dạng",
+      "explanation": "Do not turn right.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Excuse me. How do I get to the station?",
+      "meaning": "A: Xin lỗi. Tôi đến nhà ga bằng đường nào?",
+      "acceptedAnswers": [
+        "Do not turn right."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "right",
+        "not",
+        "turn",
+        "Do"
+      ]
+    },
+    {
+      "id": "en-found-23-q03",
+      "lessonId": "en-found-23",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Hỏi đường, giới từ và lời chỉ dẫn",
+      "prompt": "Chọn cụm hoàn chỉnh.",
+      "hint": "Between hai mốc có and",
+      "explanation": "Between the bank and the café là cấu trúc đầy đủ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Excuse me. How do I get to the station?",
+      "meaning": "A: Xin lỗi. Tôi đến nhà ga bằng đường nào?",
+      "options": [
+        "between the bank the café",
+        "between the bank and the café",
+        "between to the bank and café"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-23-q04",
+      "lessonId": "en-found-23",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Hỏi đường, giới từ và lời chỉ dẫn",
+      "prompt": "Viết cụm hai từ nghĩa “đi thẳng”.",
+      "hint": "Dùng động từ chỉ đi + hướng thẳng",
+      "explanation": "Go straight, không phải turn straight trong mẫu được học.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: Excuse me. How do I get to the station?",
+      "meaning": "A: Xin lỗi. Tôi đến nhà ga bằng đường nào?",
+      "acceptedAnswers": [
+        "go straight"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-23-q05",
+      "lessonId": "en-found-23",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Hỏi đường, giới từ và lời chỉ dẫn",
+      "prompt": "Mốc rẽ được B xác nhận cuối cùng là đâu?",
+      "hint": "A đoán bank nhưng B sửa lại",
+      "explanation": "B nhắc at the café.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Excuse me. How do I get to the station?",
+      "meaning": "A: Xin lỗi. Tôi đến nhà ga bằng đường nào?",
+      "options": [
+        "Quán cà phê",
+        "Ngân hàng",
+        "Bảo tàng"
+      ],
+      "answer": 0,
+      "audio": "A: Excuse me. How do I get to the station?\nB: Go straight and turn left at the café.\nA: Left at the bank?\nB: No, at the café. The station is opposite the park.",
+      "translation": "A: Xin lỗi. Tôi đến nhà ga bằng đường nào?\nB: Đi thẳng rồi rẽ trái ở quán cà phê.\nA: Rẽ trái ở ngân hàng phải không?\nB: Không, ở quán cà phê. Nhà ga đối diện công viên."
+    },
+    {
+      "id": "en-found-23-q06",
+      "lessonId": "en-found-23",
+      "type": "listen",
+      "format": "typed",
+      "title": "Hỏi đường, giới từ và lời chỉ dẫn",
+      "prompt": "Sau Go straight, B yêu cầu rẽ hướng nào? Gõ một từ tiếng Anh.",
+      "hint": "Tập trung động từ turn trong chỉ dẫn",
+      "explanation": "B nói turn left.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Excuse me. How do I get to the station?",
+      "meaning": "A: Xin lỗi. Tôi đến nhà ga bằng đường nào?",
+      "acceptedAnswers": [
+        "left"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Excuse me. How do I get to the station?\nB: Go straight and turn left at the café.\nA: Left at the bank?\nB: No, at the café. The station is opposite the park.",
+      "translation": "A: Xin lỗi. Tôi đến nhà ga bằng đường nào?\nB: Đi thẳng rồi rẽ trái ở quán cà phê.\nA: Rẽ trái ở ngân hàng phải không?\nB: Không, ở quán cà phê. Nhà ga đối diện công viên."
+    },
+    {
+      "id": "en-found-23-q07",
+      "lessonId": "en-found-23",
+      "type": "reading",
+      "format": "typed",
+      "title": "Hỏi đường, giới từ và lời chỉ dẫn",
+      "prompt": "Theo bài đọc, rẽ hướng nào ở ngân hàng? Gõ một từ tiếng Anh.",
+      "hint": "Đừng lấy hướng từ hội thoại",
+      "explanation": "Bài đọc yêu cầu turn right at the bank.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Excuse me. How do I get to the station?",
+      "meaning": "A: Xin lỗi. Tôi đến nhà ga bằng đường nào?",
+      "acceptedAnswers": [
+        "right"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "From the library, go straight to the bank. Turn right at the bank. The museum is on your left, next to the café. The café is between the museum and a small shop. Do not turn left at the bank."
+    },
+    {
+      "id": "en-found-23-q08",
+      "lessonId": "en-found-23",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Hỏi đường, giới từ và lời chỉ dẫn",
+      "prompt": "Quán cà phê ở giữa hai mốc nào?",
+      "hint": "Đọc câu có between",
+      "explanation": "Café nằm giữa museum và small shop.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Excuse me. How do I get to the station?",
+      "meaning": "A: Xin lỗi. Tôi đến nhà ga bằng đường nào?",
+      "options": [
+        "Thư viện và ngân hàng",
+        "Công viên và nhà ga",
+        "Bảo tàng và cửa hàng nhỏ"
+      ],
+      "answer": 2,
+      "passage": "From the library, go straight to the bank. Turn right at the bank. The museum is on your left, next to the café. The café is between the museum and a small shop. Do not turn left at the bank."
+    },
+    {
+      "id": "en-found-24-q01",
+      "lessonId": "en-found-24",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "So sánh hơn và chọn phương án phù hợp",
+      "prompt": "This bag is ___ than that bag. (cheap)",
+      "hint": "Cheap một âm tiết thường thêm er",
+      "explanation": "Cheaper không đi cùng more.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: How much are these two bags?",
+      "meaning": "A: Hai túi này giá bao nhiêu?",
+      "acceptedAnswers": [
+        "cheaper"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-24-q02",
+      "lessonId": "en-found-24",
+      "type": "grammar",
+      "format": "typed",
+      "title": "So sánh hơn và chọn phương án phù hợp",
+      "prompt": "Viết dạng so sánh hơn của heavy.",
+      "hint": "Phụ âm + y chuyển thành ier",
+      "explanation": "Heavier viết với i, không phải heavyer.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: How much are these two bags?",
+      "meaning": "A: Hai túi này giá bao nhiêu?",
+      "acceptedAnswers": [
+        "heavier"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-24-q03",
+      "lessonId": "en-found-24",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "So sánh hơn và chọn phương án phù hợp",
+      "prompt": "This plan is ___ than the old plan. (good)",
+      "hint": "Good có dạng bất quy tắc",
+      "explanation": "Better, không phải gooder hay more better.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: How much are these two bags?",
+      "meaning": "A: Hai túi này giá bao nhiêu?",
+      "acceptedAnswers": [
+        "better"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-24-q04",
+      "lessonId": "en-found-24",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "So sánh hơn và chọn phương án phù hợp",
+      "prompt": "Sắp xếp câu so sánh giá.",
+      "hint": "Expensive dùng more",
+      "explanation": "Không thêm đuôi er vào expensive.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: How much are these two bags?",
+      "meaning": "A: Hai túi này giá bao nhiêu?",
+      "acceptedAnswers": [
+        "This bag is more expensive."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "expensive",
+        "bag",
+        "more",
+        "is",
+        "This"
+      ]
+    },
+    {
+      "id": "en-found-24-q05",
+      "lessonId": "en-found-24",
+      "type": "listen",
+      "format": "typed",
+      "title": "So sánh hơn và chọn phương án phù hợp",
+      "prompt": "Túi xanh trong hội thoại giá bao nhiêu bảng? Gõ số.",
+      "hint": "Đừng nhầm túi đỏ với túi xanh",
+      "explanation": "The blue one is thirty-five.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: How much are these two bags?",
+      "meaning": "A: Hai túi này giá bao nhiêu?",
+      "acceptedAnswers": [
+        "35"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: How much are these two bags?\nB: The red one is twenty pounds. The blue one is thirty-five.\nA: Is the blue one lighter?\nB: Yes, it is lighter, but it is more expensive.",
+      "translation": "A: Hai túi này giá bao nhiêu?\nB: Túi đỏ hai mươi bảng. Túi xanh ba mươi lăm.\nA: Túi xanh nhẹ hơn phải không?\nB: Đúng, nó nhẹ hơn nhưng đắt hơn."
+    },
+    {
+      "id": "en-found-24-q06",
+      "lessonId": "en-found-24",
+      "type": "reading",
+      "format": "typed",
+      "title": "So sánh hơn và chọn phương án phù hợp",
+      "prompt": "Túi B nặng bao nhiêu ki-lô-gam? Gõ số.",
+      "hint": "Tìm weighs của Bag B",
+      "explanation": "Bag B nặng 1 kg, giá 35 bảng.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: How much are these two bags?",
+      "meaning": "A: Hai túi này giá bao nhiêu?",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Bag A costs £20 and weighs 2 kilograms. Bag B costs £35 and weighs 1 kilogram. Bag C costs £20 and weighs 3 kilograms. Mai wants the lightest of these three bags. She chooses Bag B. Lan only has £20. She chooses Bag A because it is lighter than Bag C. Here lightest means the least heavy in the group."
+    },
+    {
+      "id": "en-found-24-q07",
+      "lessonId": "en-found-24",
+      "type": "reading",
+      "format": "mcq",
+      "title": "So sánh hơn và chọn phương án phù hợp",
+      "prompt": "Câu nào được bảng dữ kiện xác nhận?",
+      "hint": "So giá và khối lượng riêng",
+      "explanation": "A nặng 2 kg, C nặng 3 kg nên A nhẹ hơn C.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: How much are these two bags?",
+      "meaning": "A: Hai túi này giá bao nhiêu?",
+      "options": [
+        "A rẻ hơn C",
+        "A nhẹ hơn C",
+        "B rẻ hơn A"
+      ],
+      "answer": 1,
+      "passage": "Bag A costs £20 and weighs 2 kilograms. Bag B costs £35 and weighs 1 kilogram. Bag C costs £20 and weighs 3 kilograms. Mai wants the lightest of these three bags. She chooses Bag B. Lan only has £20. She chooses Bag A because it is lighter than Bag C. Here lightest means the least heavy in the group."
+    },
+    {
+      "id": "en-found-24-q08",
+      "lessonId": "en-found-24",
+      "type": "grammar",
+      "format": "typed",
+      "title": "So sánh hơn và chọn phương án phù hợp",
+      "prompt": "Viết dạng so sánh hơn của simple; chấp nhận một trong hai cách.",
+      "hint": "Một số tính từ hai âm tiết có hai dạng",
+      "explanation": "Simpler và more simple đều chấp nhận; không xếp thành more simpler.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: How much are these two bags?",
+      "meaning": "A: Hai túi này giá bao nhiêu?",
+      "acceptedAnswers": [
+        "simpler",
+        "more simple"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-25-q01",
+      "lessonId": "en-found-25",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "prompt": "Đang mời khách dùng đồ uống, câu nào phù hợp?",
+      "hint": "Phân biệt lời mời với câu hỏi sở thích",
+      "explanation": "Would you like some tea? mời dùng trà trong tình huống.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Would you like to come to the music club on Saturday?",
+      "meaning": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?",
+      "options": [
+        "Would you like some tea?",
+        "Do you like tea?",
+        "Did you like tea yesterday?"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-25-q02",
+      "lessonId": "en-found-25",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "prompt": "I would like ___ join the club.",
+      "hint": "Would like trước động từ dùng to + nguyên dạng",
+      "explanation": "I would like to join là mẫu đúng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Would you like to come to the music club on Saturday?",
+      "meaning": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?",
+      "acceptedAnswers": [
+        "to"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-25-q03",
+      "lessonId": "en-found-25",
+      "type": "grammar",
+      "format": "typed",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "prompt": "Điền một dạng của read: I like ___. (nói sở thích đọc sách)",
+      "hint": "Sau like nói sở thích có hai dạng được chấp nhận",
+      "explanation": "Reading hoặc to read đều phù hợp trong đề này.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Would you like to come to the music club on Saturday?",
+      "meaning": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?",
+      "acceptedAnswers": [
+        "reading",
+        "to read"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-25-q04",
+      "lessonId": "en-found-25",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "prompt": "Sắp xếp lời mời đến cùng chúng tôi.",
+      "hint": "Sau with dùng tân ngữ us",
+      "explanation": "Would you like to come with us?",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Would you like to come to the music club on Saturday?",
+      "meaning": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?",
+      "acceptedAnswers": [
+        "Would you like to come with us?"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "come",
+        "Would",
+        "us",
+        "to",
+        "with",
+        "you",
+        "like"
+      ]
+    },
+    {
+      "id": "en-found-25-q05",
+      "lessonId": "en-found-25",
+      "type": "listen",
+      "format": "typed",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "prompt": "B chọn đồ uống nào? Gõ tiếng Anh.",
+      "hint": "Câu hỏi cho hai đồ uống, đáp án ở câu cuối",
+      "explanation": "B nói Tea, please.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Would you like to come to the music club on Saturday?",
+      "meaning": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?",
+      "acceptedAnswers": [
+        "tea"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Would you like to come to the music club on Saturday?\nB: Yes, I would love to. What time?\nA: Ten in the morning. Would you like tea or coffee?\nB: Tea, please.",
+      "translation": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?\nB: Có, tôi rất muốn. Mấy giờ?\nA: Mười giờ sáng. Bạn dùng trà hay cà phê?\nB: Cho tôi trà."
+    },
+    {
+      "id": "en-found-25-q06",
+      "lessonId": "en-found-25",
+      "type": "listen",
+      "format": "typed",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "prompt": "Giờ hẹn là mấy giờ? Gõ HH:MM theo 24 giờ.",
+      "hint": "Hội thoại nói ten in the morning",
+      "explanation": "Mười giờ sáng là 10:00.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Would you like to come to the music club on Saturday?",
+      "meaning": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?",
+      "acceptedAnswers": [
+        "10:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Would you like to come to the music club on Saturday?\nB: Yes, I would love to. What time?\nA: Ten in the morning. Would you like tea or coffee?\nB: Tea, please.",
+      "translation": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?\nB: Có, tôi rất muốn. Mấy giờ?\nA: Mười giờ sáng. Bạn dùng trà hay cà phê?\nB: Cho tôi trà."
+    },
+    {
+      "id": "en-found-25-q07",
+      "lessonId": "en-found-25",
+      "type": "reading",
+      "format": "typed",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "prompt": "Giá vé mua tại câu lạc bộ là bao nhiêu bảng? Gõ số.",
+      "hint": "Phân biệt giá ở club và café",
+      "explanation": "Tại club giá 5 bảng, café là 7 bảng.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Would you like to come to the music club on Saturday?",
+      "meaning": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Hi Lan,\nWould you like to join us on Saturday morning? We meet at the music club at ten. A ticket costs £5. The café opposite the club has tickets for £7, so buy a ticket at the club. Turn left at the bank. The club is next to the library. Bring your ticket and show it to Mai.\nAn"
+    },
+    {
+      "id": "en-found-25-q08",
+      "lessonId": "en-found-25",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "prompt": "It trong show it to Mai thay cho gì?",
+      "hint": "Xác định vật được mang theo ở cùng câu",
+      "explanation": "It thay your ticket.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Would you like to come to the music club on Saturday?",
+      "meaning": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?",
+      "options": [
+        "Lan",
+        "Chiếc vé",
+        "Ngân hàng"
+      ],
+      "answer": 1,
+      "passage": "Hi Lan,\nWould you like to join us on Saturday morning? We meet at the music club at ten. A ticket costs £5. The café opposite the club has tickets for £7, so buy a ticket at the club. Turn left at the bank. The club is next to the library. Bring your ticket and show it to Mai.\nAn"
+    },
+    {
+      "id": "en-found-25-q09",
+      "lessonId": "en-found-25",
+      "type": "reading",
+      "format": "typed",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "prompt": "Rẽ hướng nào ở ngân hàng? Gõ một từ tiếng Anh.",
+      "hint": "Tìm câu chỉ dẫn trong thư",
+      "explanation": "Turn left at the bank.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Would you like to come to the music club on Saturday?",
+      "meaning": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?",
+      "acceptedAnswers": [
+        "left"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Hi Lan,\nWould you like to join us on Saturday morning? We meet at the music club at ten. A ticket costs £5. The café opposite the club has tickets for £7, so buy a ticket at the club. Turn left at the bank. The club is next to the library. Bring your ticket and show it to Mai.\nAn"
+    },
+    {
+      "id": "en-found-25-q10",
+      "lessonId": "en-found-25",
+      "type": "reading",
+      "format": "typed",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "prompt": "Ai viết thư? Gõ tên.",
+      "hint": "Người ký ở cuối thư khác người nhận đầu thư",
+      "explanation": "An là người gửi, Lan là người nhận.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Would you like to come to the music club on Saturday?",
+      "meaning": "A: Bạn đến câu lạc bộ âm nhạc vào thứ Bảy nhé?",
+      "acceptedAnswers": [
+        "An"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Hi Lan,\nWould you like to join us on Saturday morning? We meet at the music club at ten. A ticket costs £5. The café opposite the club has tickets for £7, so buy a ticket at the club. Turn left at the bank. The club is next to the library. Bring your ticket and show it to Mai.\nAn"
+    }
+  ]
+}

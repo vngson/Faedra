@@ -1,0 +1,3239 @@
+{
+  "schemaVersion": 2,
+  "id": "toeic-part5-batch-01",
+  "version": "1.0.0",
+  "provenance": {
+    "author": "Lexora · AI biên soạn/tự đối chiếu, chưa kiểm định độc lập",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "toeic-format",
+      "ung-brehe-grammar",
+      "british-council-core"
+    ],
+    "createdAt": "2026-11-28",
+    "note": "Câu và giải thích nguyên gốc, không sao chép hướng dẫn/đề ETS. Chỉ luyện dạng câu còn thiếu; không quy đổi điểm TOEIC, không bảo đảm độ khó đề thật."
+  },
+  "objectives": [
+    {
+      "id": "en-toeic5-01",
+      "language": "en",
+      "level": "toeic-part-5",
+      "title": "Part 5 · Nhìn cấu trúc trước khi chọn từ loại",
+      "prerequisites": [
+        "en-found-25"
+      ],
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "assessment": "Nhận vị trí danh từ, tính từ, trạng từ và động từ trong câu công việc; giải thích vì sao loại ba đáp án.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-format-practice-not-calibrated"
+    },
+    {
+      "id": "en-toeic5-02",
+      "language": "en",
+      "level": "toeic-part-5",
+      "title": "Part 5 · Chủ ngữ, thì và câu bị động",
+      "prerequisites": [
+        "en-toeic5-01"
+      ],
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "assessment": "Tìm trung tâm chủ ngữ, mốc thời gian và quan hệ người làm/vật nhận; tránh mẹo chọn theo từ gần nhất.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-format-practice-not-calibrated"
+    },
+    {
+      "id": "en-toeic5-03",
+      "language": "en",
+      "level": "toeic-part-5",
+      "title": "Part 5 · Giới từ, liên từ và ranh giới mệnh đề",
+      "prerequisites": [
+        "en-toeic5-02"
+      ],
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "assessment": "Phân biệt cụm danh từ với chủ ngữ–động từ; chọn quan hệ thời gian, nguyên nhân và nhượng bộ theo nghĩa.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-format-practice-not-calibrated"
+    },
+    {
+      "id": "en-toeic5-04",
+      "language": "en",
+      "level": "toeic-part-5",
+      "title": "Part 5 · Đại từ, lượng từ và mệnh đề quan hệ",
+      "prerequisites": [
+        "en-toeic5-03"
+      ],
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "assessment": "Tìm vật/người được thay thế, phân biệt danh từ đếm được và vai trò chủ ngữ trong mệnh đề quan hệ.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-format-practice-not-calibrated"
+    },
+    {
+      "id": "en-toeic5-05",
+      "language": "en",
+      "level": "toeic-part-5",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prerequisites": [
+        "en-toeic5-04"
+      ],
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "assessment": "Tự giải 30 câu nguyên gốc, phân loại lỗi theo cấu trúc và nghĩa; chưa quy đổi điểm thi.",
+      "status": "authored-review-pending",
+      "mappingStatus": "original-format-practice-not-calibrated"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "en-toeic5-01-w01",
+      "language": "en",
+      "headword": "approval",
+      "pronunciation": "/əˈpruːvəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "sự chấp thuận",
+      "meaningVi": "sự chấp thuận",
+      "exampleIds": [
+        "en-toeic5-01-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-approval-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-01-w02",
+      "language": "en",
+      "headword": "approve",
+      "pronunciation": "/əˈpruːv/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chấp thuận",
+      "meaningVi": "chấp thuận",
+      "exampleIds": [
+        "en-toeic5-01-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-approve-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-01-w03",
+      "language": "en",
+      "headword": "accurate",
+      "pronunciation": "/ˈækjərət/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chính xác",
+      "meaningVi": "chính xác",
+      "exampleIds": [
+        "en-toeic5-01-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-accurate-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-01-w04",
+      "language": "en",
+      "headword": "accuracy",
+      "pronunciation": "/ˈækjərəsi/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "độ chính xác",
+      "meaningVi": "độ chính xác",
+      "exampleIds": [
+        "en-toeic5-01-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-accuracy-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-01-w05",
+      "language": "en",
+      "headword": "promptly",
+      "pronunciation": "/ˈprɒmptli/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nhanh chóng; kịp thời",
+      "meaningVi": "nhanh chóng; kịp thời",
+      "exampleIds": [
+        "en-toeic5-01-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-promptly-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-01-w06",
+      "language": "en",
+      "headword": "effective",
+      "pronunciation": "/ɪˈfektɪv/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hiệu quả",
+      "meaningVi": "hiệu quả",
+      "exampleIds": [
+        "en-toeic5-01-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-effective-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-01-w07",
+      "language": "en",
+      "headword": "request",
+      "pronunciation": "/rɪˈkwest/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "yêu cầu (danh từ)",
+      "meaningVi": "yêu cầu (danh từ)",
+      "exampleIds": [
+        "en-toeic5-01-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-request-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-01-w08",
+      "language": "en",
+      "headword": "report",
+      "pronunciation": "/rɪˈpɔːt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "báo cáo (danh từ)",
+      "meaningVi": "báo cáo (danh từ)",
+      "exampleIds": [
+        "en-toeic5-01-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-report-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-01-w09",
+      "language": "en",
+      "headword": "careful",
+      "pronunciation": "/ˈkeəfəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cẩn thận",
+      "meaningVi": "cẩn thận",
+      "exampleIds": [
+        "en-toeic5-01-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-careful-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-01-w10",
+      "language": "en",
+      "headword": "carefully",
+      "pronunciation": "/ˈkeəfəli/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "một cách cẩn thận",
+      "meaningVi": "một cách cẩn thận",
+      "exampleIds": [
+        "en-toeic5-01-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-carefully-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-02-w01",
+      "language": "en",
+      "headword": "supplier",
+      "pronunciation": "/səˈplaɪə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nhà cung cấp",
+      "meaningVi": "nhà cung cấp",
+      "exampleIds": [
+        "en-toeic5-02-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-supplier-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-02-w02",
+      "language": "en",
+      "headword": "employee",
+      "pronunciation": "/ɪmˈplɔɪiː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nhân viên",
+      "meaningVi": "nhân viên",
+      "exampleIds": [
+        "en-toeic5-02-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-employee-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-02-w03",
+      "language": "en",
+      "headword": "inspect",
+      "pronunciation": "/ɪnˈspekt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "kiểm tra kỹ",
+      "meaningVi": "kiểm tra kỹ",
+      "exampleIds": [
+        "en-toeic5-02-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-inspect-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-02-w04",
+      "language": "en",
+      "headword": "deliver",
+      "pronunciation": "/dɪˈlɪvə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "giao hàng",
+      "meaningVi": "giao hàng",
+      "exampleIds": [
+        "en-toeic5-02-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-deliver-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-02-w05",
+      "language": "en",
+      "headword": "repair",
+      "pronunciation": "/rɪˈpeə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "sửa chữa",
+      "meaningVi": "sửa chữa",
+      "exampleIds": [
+        "en-toeic5-02-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-repair-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-02-w06",
+      "language": "en",
+      "headword": "complete",
+      "pronunciation": "/kəmˈpliːt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hoàn thành",
+      "meaningVi": "hoàn thành",
+      "exampleIds": [
+        "en-toeic5-02-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-complete-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-02-w07",
+      "language": "en",
+      "headword": "revise",
+      "pronunciation": "/rɪˈvaɪz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "sửa đổi",
+      "meaningVi": "sửa đổi",
+      "exampleIds": [
+        "en-toeic5-02-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-revise-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-02-w08",
+      "language": "en",
+      "headword": "parcel",
+      "pronunciation": "/ˈpɑːsəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "bưu kiện",
+      "meaningVi": "bưu kiện",
+      "exampleIds": [
+        "en-toeic5-02-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-parcel-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-02-w09",
+      "language": "en",
+      "headword": "equipment",
+      "pronunciation": "/ɪˈkwɪpmənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "thiết bị (không đếm được)",
+      "meaningVi": "thiết bị (không đếm được)",
+      "exampleIds": [
+        "en-toeic5-02-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-equipment-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-02-w10",
+      "language": "en",
+      "headword": "badge",
+      "pronunciation": "/bædʒ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "thẻ; phù hiệu",
+      "meaningVi": "thẻ; phù hiệu",
+      "exampleIds": [
+        "en-toeic5-02-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-badge-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-03-w01",
+      "language": "en",
+      "headword": "closure",
+      "pronunciation": "/ˈkləʊʒə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "việc đóng cửa/đóng đường",
+      "meaningVi": "việc đóng cửa/đóng đường",
+      "exampleIds": [
+        "en-toeic5-03-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-closure-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-03-w02",
+      "language": "en",
+      "headword": "delay",
+      "pronunciation": "/dɪˈleɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "sự chậm trễ",
+      "meaningVi": "sự chậm trễ",
+      "exampleIds": [
+        "en-toeic5-03-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-delay-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-03-w03",
+      "language": "en",
+      "headword": "deadline",
+      "pronunciation": "/ˈdedlaɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hạn chót",
+      "meaningVi": "hạn chót",
+      "exampleIds": [
+        "en-toeic5-03-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-deadline-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-03-w04",
+      "language": "en",
+      "headword": "during",
+      "pronunciation": "/ˈdjʊərɪŋ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trong suốt/trong lúc trước cụm danh từ",
+      "meaningVi": "trong suốt/trong lúc trước cụm danh từ",
+      "exampleIds": [
+        "en-toeic5-03-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-during-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-03-w05",
+      "language": "en",
+      "headword": "although",
+      "pronunciation": "/ɔːlˈðəʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "mặc dù",
+      "meaningVi": "mặc dù",
+      "exampleIds": [
+        "en-toeic5-03-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-although-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-03-w06",
+      "language": "en",
+      "headword": "despite",
+      "pronunciation": "/dɪˈspaɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "mặc dù trước cụm danh từ/V-ing",
+      "meaningVi": "mặc dù trước cụm danh từ/V-ing",
+      "exampleIds": [
+        "en-toeic5-03-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-despite-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-03-w07",
+      "language": "en",
+      "headword": "within",
+      "pronunciation": "/wɪˈðɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trong vòng",
+      "meaningVi": "trong vòng",
+      "exampleIds": [
+        "en-toeic5-03-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-within-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-03-w08",
+      "language": "en",
+      "headword": "remain",
+      "pronunciation": "/rɪˈmeɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "vẫn; tiếp tục ở trạng thái",
+      "meaningVi": "vẫn; tiếp tục ở trạng thái",
+      "exampleIds": [
+        "en-toeic5-03-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-remain-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-03-w09",
+      "language": "en",
+      "headword": "increase",
+      "pronunciation": "/ˈɪŋkriːs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "sự tăng (danh từ)",
+      "meaningVi": "sự tăng (danh từ)",
+      "exampleIds": [
+        "en-toeic5-03-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-increase-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-03-w10",
+      "language": "en",
+      "headword": "until",
+      "pronunciation": "/ənˈtɪl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cho đến",
+      "meaningVi": "cho đến",
+      "exampleIds": [
+        "en-toeic5-03-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-until-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-04-w01",
+      "language": "en",
+      "headword": "invoice",
+      "pronunciation": "/ˈɪnvɔɪs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hóa đơn",
+      "meaningVi": "hóa đơn",
+      "exampleIds": [
+        "en-toeic5-04-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-invoice-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-04-w02",
+      "language": "en",
+      "headword": "information",
+      "pronunciation": "/ˌɪnfəˈmeɪʃən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "thông tin (không đếm được)",
+      "meaningVi": "thông tin (không đếm được)",
+      "exampleIds": [
+        "en-toeic5-04-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-information-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-04-w03",
+      "language": "en",
+      "headword": "several",
+      "pronunciation": "/ˈsevrəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "một vài; vài",
+      "meaningVi": "một vài; vài",
+      "exampleIds": [
+        "en-toeic5-04-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-several-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-04-w04",
+      "language": "en",
+      "headword": "each",
+      "pronunciation": "/iːtʃ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "mỗi; từng",
+      "meaningVi": "mỗi; từng",
+      "exampleIds": [
+        "en-toeic5-04-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-each-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-04-w05",
+      "language": "en",
+      "headword": "whose",
+      "pronunciation": "/huːz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "của người/vật mà",
+      "meaningVi": "của người/vật mà",
+      "exampleIds": [
+        "en-toeic5-04-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-whose-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-04-w06",
+      "language": "en",
+      "headword": "handle",
+      "pronunciation": "/ˈhændəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "xử lý",
+      "meaningVi": "xử lý",
+      "exampleIds": [
+        "en-toeic5-04-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-handle-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-04-w07",
+      "language": "en",
+      "headword": "return",
+      "pronunciation": "/rɪˈtɜːn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "việc/hàng đổi trả (danh từ theo ngữ cảnh)",
+      "meaningVi": "việc/hàng đổi trả (danh từ theo ngữ cảnh)",
+      "exampleIds": [
+        "en-toeic5-04-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-return-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-04-w08",
+      "language": "en",
+      "headword": "competitive",
+      "pronunciation": "/kəmˈpetɪtɪv/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "có tính cạnh tranh",
+      "meaningVi": "có tính cạnh tranh",
+      "exampleIds": [
+        "en-toeic5-04-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-competitive-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-04-w09",
+      "language": "en",
+      "headword": "label",
+      "pronunciation": "/ˈleɪbəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nhãn",
+      "meaningVi": "nhãn",
+      "exampleIds": [
+        "en-toeic5-04-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-label-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-04-w10",
+      "language": "en",
+      "headword": "copy",
+      "pronunciation": "/ˈkɒpi/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "bản sao",
+      "meaningVi": "bản sao",
+      "exampleIds": [
+        "en-toeic5-04-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-copy-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-05-w01",
+      "language": "en",
+      "headword": "refund",
+      "pronunciation": "/ˈriːfʌnd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "khoản tiền hoàn lại (danh từ)",
+      "meaningVi": "khoản tiền hoàn lại (danh từ)",
+      "exampleIds": [
+        "en-toeic5-05-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-refund-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-05-w02",
+      "language": "en",
+      "headword": "refund",
+      "pronunciation": "/rɪˈfʌnd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hoàn tiền (động từ)",
+      "meaningVi": "hoàn tiền (động từ)",
+      "exampleIds": [
+        "en-toeic5-05-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-refund-verb",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-05-w03",
+      "language": "en",
+      "headword": "deposit",
+      "pronunciation": "/dɪˈpɒzɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tiền đặt cọc",
+      "meaningVi": "tiền đặt cọc",
+      "exampleIds": [
+        "en-toeic5-05-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-deposit-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-05-w04",
+      "language": "en",
+      "headword": "reservation",
+      "pronunciation": "/ˌrezəˈveɪʃən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "việc đặt chỗ",
+      "meaningVi": "việc đặt chỗ",
+      "exampleIds": [
+        "en-toeic5-05-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-reservation-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-05-w05",
+      "language": "en",
+      "headword": "receipt",
+      "pronunciation": "/rɪˈsiːt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "biên nhận",
+      "meaningVi": "biên nhận",
+      "exampleIds": [
+        "en-toeic5-05-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-receipt-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-toeic5-05-w06",
+      "language": "en",
+      "headword": "dispatch",
+      "pronunciation": "/dɪˈspætʃ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "gửi hàng đi (động từ)",
+      "meaningVi": "gửi hàng đi (động từ)",
+      "exampleIds": [
+        "en-toeic5-05-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-dispatch-lexical",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "en-toeic5-01-w01-ex",
+      "text": "We need approval before ordering.",
+      "translationVi": "Chúng tôi cần được chấp thuận trước khi đặt hàng."
+    },
+    {
+      "id": "en-toeic5-01-w02-ex",
+      "text": "The director can approve the request.",
+      "translationVi": "Giám đốc có thể chấp thuận yêu cầu."
+    },
+    {
+      "id": "en-toeic5-01-w03-ex",
+      "text": "Please send an accurate report.",
+      "translationVi": "Xin gửi báo cáo chính xác."
+    },
+    {
+      "id": "en-toeic5-01-w04-ex",
+      "text": "Check the accuracy of the figures.",
+      "translationVi": "Kiểm tra độ chính xác của các con số."
+    },
+    {
+      "id": "en-toeic5-01-w05-ex",
+      "text": "Please reply promptly.",
+      "translationVi": "Xin phản hồi kịp thời."
+    },
+    {
+      "id": "en-toeic5-01-w06-ex",
+      "text": "The new method is effective.",
+      "translationVi": "Phương pháp mới hiệu quả."
+    },
+    {
+      "id": "en-toeic5-01-w07-ex",
+      "text": "Your request is ready.",
+      "translationVi": "Yêu cầu của bạn đã sẵn sàng."
+    },
+    {
+      "id": "en-toeic5-01-w08-ex",
+      "text": "The report is on the desk.",
+      "translationVi": "Báo cáo ở trên bàn."
+    },
+    {
+      "id": "en-toeic5-01-w09-ex",
+      "text": "Be careful with these figures.",
+      "translationVi": "Hãy cẩn thận với các con số này."
+    },
+    {
+      "id": "en-toeic5-01-w10-ex",
+      "text": "Read the report carefully.",
+      "translationVi": "Hãy đọc báo cáo cẩn thận."
+    },
+    {
+      "id": "en-toeic5-02-w01-ex",
+      "text": "The supplier is local.",
+      "translationVi": "Nhà cung cấp ở địa phương."
+    },
+    {
+      "id": "en-toeic5-02-w02-ex",
+      "text": "Each employee has a badge.",
+      "translationVi": "Mỗi nhân viên có thẻ."
+    },
+    {
+      "id": "en-toeic5-02-w03-ex",
+      "text": "Staff inspect the equipment daily.",
+      "translationVi": "Nhân viên kiểm tra thiết bị mỗi ngày."
+    },
+    {
+      "id": "en-toeic5-02-w04-ex",
+      "text": "We deliver orders on Friday.",
+      "translationVi": "Chúng tôi giao đơn hàng vào thứ Sáu."
+    },
+    {
+      "id": "en-toeic5-02-w05-ex",
+      "text": "They repair printers.",
+      "translationVi": "Họ sửa máy in."
+    },
+    {
+      "id": "en-toeic5-02-w06-ex",
+      "text": "Please complete the form.",
+      "translationVi": "Xin hoàn thành biểu mẫu."
+    },
+    {
+      "id": "en-toeic5-02-w07-ex",
+      "text": "We will revise the schedule.",
+      "translationVi": "Chúng tôi sẽ sửa lịch."
+    },
+    {
+      "id": "en-toeic5-02-w08-ex",
+      "text": "The parcel was delivered yesterday.",
+      "translationVi": "Bưu kiện được giao hôm qua."
+    },
+    {
+      "id": "en-toeic5-02-w09-ex",
+      "text": "The equipment is ready.",
+      "translationVi": "Thiết bị đã sẵn sàng."
+    },
+    {
+      "id": "en-toeic5-02-w10-ex",
+      "text": "Wear your badge.",
+      "translationVi": "Hãy đeo thẻ của bạn."
+    },
+    {
+      "id": "en-toeic5-03-w01-ex",
+      "text": "The road closure caused delays.",
+      "translationVi": "Việc đóng đường gây chậm trễ."
+    },
+    {
+      "id": "en-toeic5-03-w02-ex",
+      "text": "We expect a short delay.",
+      "translationVi": "Chúng tôi dự kiến chậm một chút."
+    },
+    {
+      "id": "en-toeic5-03-w03-ex",
+      "text": "The deadline is Friday.",
+      "translationVi": "Hạn chót là thứ Sáu."
+    },
+    {
+      "id": "en-toeic5-03-w04-ex",
+      "text": "Do not call during the meeting.",
+      "translationVi": "Đừng gọi trong cuộc họp."
+    },
+    {
+      "id": "en-toeic5-03-w05-ex",
+      "text": "Although it rained, we arrived on time.",
+      "translationVi": "Mặc dù mưa, chúng tôi đến đúng giờ."
+    },
+    {
+      "id": "en-toeic5-03-w06-ex",
+      "text": "Despite the rain, we arrived.",
+      "translationVi": "Mặc dù trời mưa, chúng tôi đã đến."
+    },
+    {
+      "id": "en-toeic5-03-w07-ex",
+      "text": "Reply within two days.",
+      "translationVi": "Phản hồi trong vòng hai ngày."
+    },
+    {
+      "id": "en-toeic5-03-w08-ex",
+      "text": "The office will remain open.",
+      "translationVi": "Văn phòng sẽ tiếp tục mở."
+    },
+    {
+      "id": "en-toeic5-03-w09-ex",
+      "text": "The price increase was small.",
+      "translationVi": "Mức tăng giá nhỏ."
+    },
+    {
+      "id": "en-toeic5-03-w10-ex",
+      "text": "We are open until six.",
+      "translationVi": "Chúng tôi mở cửa đến sáu giờ."
+    },
+    {
+      "id": "en-toeic5-04-w01-ex",
+      "text": "Please check each invoice.",
+      "translationVi": "Xin kiểm tra từng hóa đơn."
+    },
+    {
+      "id": "en-toeic5-04-w02-ex",
+      "text": "We need more information.",
+      "translationVi": "Chúng tôi cần thêm thông tin."
+    },
+    {
+      "id": "en-toeic5-04-w03-ex",
+      "text": "Several invoices are missing.",
+      "translationVi": "Một vài hóa đơn bị thiếu."
+    },
+    {
+      "id": "en-toeic5-04-w04-ex",
+      "text": "Each visitor needs a badge.",
+      "translationVi": "Mỗi khách cần một thẻ."
+    },
+    {
+      "id": "en-toeic5-04-w05-ex",
+      "text": "Choose a supplier whose prices are clear.",
+      "translationVi": "Chọn nhà cung cấp có giá rõ ràng."
+    },
+    {
+      "id": "en-toeic5-04-w06-ex",
+      "text": "Mai handles returns.",
+      "translationVi": "Mai xử lý việc đổi trả."
+    },
+    {
+      "id": "en-toeic5-04-w07-ex",
+      "text": "The shop accepts returns.",
+      "translationVi": "Cửa hàng chấp nhận hàng đổi trả."
+    },
+    {
+      "id": "en-toeic5-04-w08-ex",
+      "text": "Their prices are competitive.",
+      "translationVi": "Giá của họ có tính cạnh tranh."
+    },
+    {
+      "id": "en-toeic5-04-w09-ex",
+      "text": "The machine prints labels.",
+      "translationVi": "Máy in nhãn."
+    },
+    {
+      "id": "en-toeic5-04-w10-ex",
+      "text": "Send them a copy.",
+      "translationVi": "Gửi cho họ một bản sao."
+    },
+    {
+      "id": "en-toeic5-05-w01-ex",
+      "text": "Your refund is ready.",
+      "translationVi": "Khoản hoàn tiền của bạn đã sẵn sàng."
+    },
+    {
+      "id": "en-toeic5-05-w02-ex",
+      "text": "We will refund the delivery fee.",
+      "translationVi": "Chúng tôi sẽ hoàn phí giao hàng."
+    },
+    {
+      "id": "en-toeic5-05-w03-ex",
+      "text": "A deposit is required.",
+      "translationVi": "Cần tiền đặt cọc."
+    },
+    {
+      "id": "en-toeic5-05-w04-ex",
+      "text": "Please confirm your reservation.",
+      "translationVi": "Xin xác nhận đặt chỗ của bạn."
+    },
+    {
+      "id": "en-toeic5-05-w05-ex",
+      "text": "Keep your receipt.",
+      "translationVi": "Hãy giữ biên nhận."
+    },
+    {
+      "id": "en-toeic5-05-w06-ex",
+      "text": "We dispatch orders daily.",
+      "translationVi": "Chúng tôi gửi hàng đi mỗi ngày."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-toeic5-01-grammar",
+      "title": "Chức năng từ trong câu",
+      "form": "determiner + (adjective) + noun; adverb + adjective; verb + adverb",
+      "usage": "Tìm từ trung tâm và thành phần được bổ nghĩa. Đuôi -ly/-tion/-ive giúp đoán nhưng cần kiểm cấu trúc và nghĩa.",
+      "exceptions": "Danh từ bổ nghĩa danh từ có trong training schedule; friendly là tính từ dù có -ly; be có nhiều loại bổ ngữ.",
+      "commonErrorsVi": "Sai: an accurately report; reply prompt trong mẫu chuẩn này. Đúng: an accurate report; reply promptly.",
+      "examples": [
+        {
+          "text": "Before submitting an order, staff must obtain written approval. An accurate report helps the director decide promptly. Please review all figures carefully.",
+          "translationVi": "Trước khi gửi đơn hàng, nhân viên phải có chấp thuận bằng văn bản. Báo cáo chính xác giúp giám đốc quyết định kịp thời. Xin rà soát toàn bộ số liệu cẩn thận."
+        }
+      ]
+    },
+    {
+      "id": "en-toeic5-02-grammar",
+      "title": "Người làm, vật nhận và thời gian",
+      "form": "S + V(s/es); S + was/were + V3; S + will be + V3; has/have + V3",
+      "usage": "Xác định trung tâm chủ ngữ, thời điểm và việc chủ thể thực hiện hay nhận hành động.",
+      "exceptions": "Send/sent, write/written bất quy tắc. Equipment là không đếm được trong nghĩa thiết bị, thường dùng is.",
+      "commonErrorsVi": "Sai: The list of suppliers are; will delivered. Đúng: The list of suppliers is; will be delivered khi chủ ngữ là hàng được giao.",
+      "examples": [
+        {
+          "text": "The list of approved suppliers is updated every month. Orders placed on Monday will be delivered on Friday. The team has completed three urgent orders today.",
+          "translationVi": "Danh sách nhà cung cấp được duyệt được cập nhật mỗi tháng. Các đơn đặt vào thứ Hai sẽ được giao vào thứ Sáu. Hôm nay nhóm đã hoàn thành ba đơn khẩn cấp."
+        }
+      ]
+    },
+    {
+      "id": "en-toeic5-03-grammar",
+      "title": "Chọn cấu trúc và quan hệ",
+      "form": "because/although/while + clause; because of/despite/during + noun phrase; by vs until",
+      "usage": "Đọc phần sau để xác định cụm hay mệnh đề, sau đó đối chiếu quan hệ nghĩa. Finish by deadline khác remain open until time.",
+      "exceptions": "While waiting là mệnh đề rút gọn hợp lệ. By còn nhiều nghĩa; không áp hạn chót cho mọi by.",
+      "commonErrorsVi": "Sai: despite of; because of the road was closed. Đúng: despite the closure; because the road was closed.",
+      "examples": [
+        {
+          "text": "Because the road is closed, deliveries may be delayed. Please contact the office within two days if your parcel has not arrived. Despite the disruption, the help desk will remain open until six.",
+          "translationVi": "Vì đường đóng, giao hàng có thể bị chậm. Xin liên hệ văn phòng trong vòng hai ngày nếu bưu kiện chưa đến. Dù có gián đoạn, quầy hỗ trợ sẽ tiếp tục mở đến sáu giờ."
+        }
+      ]
+    },
+    {
+      "id": "en-toeic5-04-grammar",
+      "title": "Lượng và quy chiếu",
+      "form": "each + singular noun; many/several + plural noun; much/little + uncountable noun; who/which/that/whose",
+      "usage": "Xác định danh từ trung tâm và vai trò trong mệnh đề. Whose theo sau bởi cụm danh từ được sở hữu.",
+      "exceptions": "Which/that đều có thể dùng cho nhiều mệnh đề xác định; không chấm một dạng hợp lệ sai khi đề không giới hạn. Information/equipment không đếm được ở nghĩa thông thường.",
+      "commonErrorsVi": "Sai: many information, each invoices, theirs forms. Đúng: much information, each invoice, their forms.",
+      "examples": [
+        {
+          "text": "Each visitor must wear a badge. Employees who handle deliveries should check all labels. Please send customers a copy of their invoice and keep the original in the office.",
+          "translationVi": "Mỗi khách phải đeo thẻ. Nhân viên xử lý giao hàng nên kiểm tra toàn bộ nhãn. Xin gửi khách một bản sao hóa đơn của họ và giữ bản gốc ở văn phòng."
+        }
+      ]
+    },
+    {
+      "id": "en-toeic5-05-grammar",
+      "title": "Ôn tích lũy Part 5",
+      "form": "Từ loại + hòa hợp/thời gian/bị động + quan hệ cụm/mệnh đề + quy chiếu/lượng",
+      "usage": "Dựa cấu trúc và nghĩa của từng câu mới, không học thuộc vị trí đáp án. Xem bốn bài trước theo loại lỗi.",
+      "exceptions": "Các cách dùng ngoài bài có thể có biến thể; bộ câu này chưa được hiệu chỉnh với người thi thật. Không dùng tổng số đúng để suy điểm TOEIC.",
+      "commonErrorsVi": "Sai thường gặp: nhìn danh từ gần nhất; thêm more trước comparative; dùng despite trước mệnh đề; coi information đếm được. Kiểm vai trò của cả cụm trước khi chọn.",
+      "examples": [
+        {
+          "text": "Please confirm your reservation by Friday. A deposit is required before the room is held. Keep your receipt until the final payment has been checked. Contact the office for information about refunds.",
+          "translationVi": "Xin xác nhận đặt chỗ chậm nhất thứ Sáu. Cần tiền cọc trước khi phòng được giữ. Giữ biên nhận đến khi khoản thanh toán cuối được kiểm tra. Liên hệ văn phòng để biết thông tin về hoàn tiền."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "en-toeic5-01-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Do we have approval for the new order?\nB: Not yet. The director needs an accurate report.\nA: I will check the figures carefully.\nB: Thank you. Please send it today.",
+      "translationVi": "A: Đơn hàng mới được chấp thuận chưa?\nB: Chưa. Giám đốc cần một báo cáo chính xác.\nA: Tôi sẽ kiểm tra số liệu cẩn thận.\nB: Cảm ơn. Xin gửi trong hôm nay.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "note": "Ngữ cảnh bổ trợ, không là câu hỏi Part 5."
+    },
+    {
+      "id": "en-toeic5-01-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Before submitting an order, staff must obtain written approval. An accurate report helps the director decide promptly. Please review all figures carefully.",
+      "translationVi": "Trước khi gửi đơn hàng, nhân viên phải có chấp thuận bằng văn bản. Báo cáo chính xác giúp giám đốc quyết định kịp thời. Xin rà soát toàn bộ số liệu cẩn thận.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "note": "Ngữ cảnh bổ trợ, không là câu hỏi Part 5."
+    },
+    {
+      "id": "en-toeic5-02-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Was the parcel delivered yesterday?\nB: Yes, but the printer still needs repair.\nA: The technicians inspect equipment every morning.\nB: I will ask them to check it.",
+      "translationVi": "A: Bưu kiện được giao hôm qua chưa?\nB: Rồi, nhưng máy in vẫn cần sửa.\nA: Các kỹ thuật viên kiểm tra thiết bị mỗi sáng.\nB: Tôi sẽ nhờ họ kiểm tra nó.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "note": "Ngữ cảnh bổ trợ, không là câu hỏi Part 5."
+    },
+    {
+      "id": "en-toeic5-02-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "The list of approved suppliers is updated every month. Orders placed on Monday will be delivered on Friday. The team has completed three urgent orders today.",
+      "translationVi": "Danh sách nhà cung cấp được duyệt được cập nhật mỗi tháng. Các đơn đặt vào thứ Hai sẽ được giao vào thứ Sáu. Hôm nay nhóm đã hoàn thành ba đơn khẩn cấp.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "note": "Ngữ cảnh bổ trợ, không là câu hỏi Part 5."
+    },
+    {
+      "id": "en-toeic5-03-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: When do we need to submit the report?\nB: By Friday, even though the office remains open until six.\nA: Can I call during the meeting?\nB: Please wait until the meeting ends.",
+      "translationVi": "A: Khi nào cần nộp báo cáo?\nB: Chậm nhất thứ Sáu, dù văn phòng vẫn mở đến sáu giờ.\nA: Tôi gọi trong cuộc họp được không?\nB: Xin đợi đến khi cuộc họp kết thúc.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "note": "Ngữ cảnh bổ trợ, không là câu hỏi Part 5."
+    },
+    {
+      "id": "en-toeic5-03-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Because the road is closed, deliveries may be delayed. Please contact the office within two days if your parcel has not arrived. Despite the disruption, the help desk will remain open until six.",
+      "translationVi": "Vì đường đóng, giao hàng có thể bị chậm. Xin liên hệ văn phòng trong vòng hai ngày nếu bưu kiện chưa đến. Dù có gián đoạn, quầy hỗ trợ sẽ tiếp tục mở đến sáu giờ.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "note": "Ngữ cảnh bổ trợ, không là câu hỏi Part 5."
+    },
+    {
+      "id": "en-toeic5-04-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Who handles customer returns?\nB: Mai does. She sends each customer a copy of the receipt.\nA: Do we have enough information?\nB: Yes. Several customers have already replied.",
+      "translationVi": "A: Ai xử lý hàng đổi trả của khách?\nB: Mai. Cô ấy gửi mỗi khách một bản sao biên nhận.\nA: Chúng ta có đủ thông tin chưa?\nB: Có. Một vài khách đã phản hồi.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "note": "Ngữ cảnh bổ trợ, không là câu hỏi Part 5."
+    },
+    {
+      "id": "en-toeic5-04-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Each visitor must wear a badge. Employees who handle deliveries should check all labels. Please send customers a copy of their invoice and keep the original in the office.",
+      "translationVi": "Mỗi khách phải đeo thẻ. Nhân viên xử lý giao hàng nên kiểm tra toàn bộ nhãn. Xin gửi khách một bản sao hóa đơn của họ và giữ bản gốc ở văn phòng.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "note": "Ngữ cảnh bổ trợ, không là câu hỏi Part 5."
+    },
+    {
+      "id": "en-toeic5-05-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Has the hotel confirmed our reservation?\nB: Yes. A small deposit is required.\nA: Should I keep the receipt?\nB: Yes, please keep it until the final payment is checked.",
+      "translationVi": "A: Khách sạn đã xác nhận đặt chỗ chưa?\nB: Rồi. Cần đặt cọc một khoản nhỏ.\nA: Tôi nên giữ biên nhận không?\nB: Có, xin giữ đến khi khoản thanh toán cuối được kiểm tra.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "note": "Ngữ cảnh bổ trợ, không là câu hỏi Part 5."
+    },
+    {
+      "id": "en-toeic5-05-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Please confirm your reservation by Friday. A deposit is required before the room is held. Keep your receipt until the final payment has been checked. Contact the office for information about refunds.",
+      "translationVi": "Xin xác nhận đặt chỗ chậm nhất thứ Sáu. Cần tiền cọc trước khi phòng được giữ. Giữ biên nhận đến khi khoản thanh toán cuối được kiểm tra. Liên hệ văn phòng để biết thông tin về hoàn tiền.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "note": "Ngữ cảnh bổ trợ, không là câu hỏi Part 5."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-toeic5-01",
+      "language": "en",
+      "level": "toeic-part-5",
+      "track": "exam",
+      "order": 101,
+      "title": "Part 5 · Nhìn cấu trúc trước khi chọn từ loại",
+      "summary": "Nhận vị trí danh từ, tính từ, trạng từ và động từ trong câu công việc; giải thích vì sao loại ba đáp án.",
+      "objectives": [
+        "en-toeic5-01"
+      ],
+      "prerequisites": [
+        "en-found-25"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Dạng câu và mục tiêu học",
+          "text": "Part 5 trong cấu trúc TOEIC Listening & Reading hiện hành có 30 câu điền phần thiếu, mỗi câu bốn lựa chọn. Bài Lexora này là luyện từng điểm, không phải một phần thi chính thức 30 câu và không sao chép đề ETS. Trước tiên tìm chủ ngữ, động từ chính và vai trò chỗ trống. Chọn theo cả cấu trúc lẫn nghĩa; không dùng một dấu hiệu từ đứng sát làm công thức đúng cho mọi câu."
+        },
+        {
+          "title": "Danh từ và tính từ trong một cụm",
+          "text": "A/an/the, từ sở hữu hoặc lượng từ thường mở đầu một cụm danh từ. Sau an có thể là tính từ rồi mới danh từ: an accurate report; vì vậy không kết luận chỗ trống ngay sau an luôn phải là noun. Trong an accurate ____ cần một danh từ làm trung tâm; trong an ____ report cần tính từ bổ nghĩa report. Danh từ cũng có thể bổ nghĩa danh từ như training schedule; đuôi từ chỉ là manh mối, không phải bằng chứng duy nhất."
+        },
+        {
+          "title": "Trạng từ và vị trí bổ nghĩa",
+          "text": "Một trạng từ có thể bổ nghĩa động từ, tính từ hoặc trạng từ khác: reply promptly, highly effective, very carefully. Tính từ mô tả danh từ hoặc theo sau động từ nối: a careful driver, the room is quiet. Sau be không luôn là tính từ: She is a manager có cụm danh từ; The parcel is delivered có dạng bị động. Hãy xác định ý và cấu trúc trọn câu, không chọn chỉ vì thấy is."
+        },
+        {
+          "title": "Họ từ và bẫy nghĩa",
+          "text": "Approve là động từ, approval là danh từ, approved có thể là dạng phân từ, approvingly là trạng từ. Tuy cùng một gốc, không phải mọi dạng đều tự nhiên ở mọi vị trí. Success/successful/successfully cũng vậy. Bài luyện yêu cầu chọn từ vừa đúng chức năng vừa hợp ngữ cảnh. Sau khi làm, đọc lại cả câu hoàn chỉnh; nếu chưa biết một từ, học ví dụ và nghĩa thay vì ghi nhớ chữ cái đáp án."
+        }
+      ],
+      "lexemeIds": [
+        "en-toeic5-01-w01",
+        "en-toeic5-01-w02",
+        "en-toeic5-01-w03",
+        "en-toeic5-01-w04",
+        "en-toeic5-01-w05",
+        "en-toeic5-01-w06",
+        "en-toeic5-01-w07",
+        "en-toeic5-01-w08",
+        "en-toeic5-01-w09",
+        "en-toeic5-01-w10"
+      ],
+      "grammarIds": [
+        "en-toeic5-01-grammar"
+      ],
+      "listeningIds": [
+        "en-toeic5-01-listening"
+      ],
+      "readingIds": [
+        "en-toeic5-01-reading"
+      ],
+      "exerciseIds": [
+        "en-toeic5-01-q01",
+        "en-toeic5-01-q02",
+        "en-toeic5-01-q03",
+        "en-toeic5-01-q04",
+        "en-toeic5-01-q05",
+        "en-toeic5-01-q06",
+        "en-toeic5-01-q07",
+        "en-toeic5-01-q08"
+      ],
+      "reviewNotes": "Bài luyện nguyên gốc theo dạng Part 5, không chính thức. Giảng giải tự đối chiếu; chưa đo độ khó/tương quan điểm thi. Hội thoại và bài đọc chỉ bổ trợ từ vựng, không thuộc đề Part 5."
+    },
+    {
+      "id": "en-toeic5-02",
+      "language": "en",
+      "level": "toeic-part-5",
+      "track": "exam",
+      "order": 102,
+      "title": "Part 5 · Chủ ngữ, thì và câu bị động",
+      "summary": "Tìm trung tâm chủ ngữ, mốc thời gian và quan hệ người làm/vật nhận; tránh mẹo chọn theo từ gần nhất.",
+      "objectives": [
+        "en-toeic5-02"
+      ],
+      "prerequisites": [
+        "en-toeic5-01"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Chủ ngữ thật thường ở trước cụm of",
+          "text": "The list of suppliers is ready: list là trung tâm số ít, suppliers trong cụm of không điều khiển is. The suppliers on this list are local có suppliers là trung tâm số nhiều. Each employee works dùng số ít; employees work dùng số nhiều. Động từ không nhất thiết khớp danh từ gần nhất trước nó. Trước khi chọn, khoanh cả chủ ngữ rồi tách cụm bổ nghĩa."
+        },
+        {
+          "title": "Thời gian và hình thức động từ",
+          "text": "Every Monday thường gợi lịch lặp hiện tại đơn; last Monday thường nêu sự việc đã xong, dùng quá khứ đơn. By the time/before/since có nhiều cấu trúc nên phải đọc cả quan hệ thời gian. Has/have + past participle nói mối liên hệ đến hiện tại; trong We have completed three orders today, today là khoảng còn liên quan. Không áp “thấy today thì chỉ hiện tại đơn” hoặc “thấy since thì bất kỳ câu nào cũng have”."
+        },
+        {
+          "title": "Chủ động và bị động",
+          "text": "The team repairs the printer: nhóm là người sửa. The printer is repaired by the team: máy là vật nhận hành động. Bị động dùng be đúng thì + past participle: was delivered, is checked, will be sent. Sau will không thể đặt quá khứ trực tiếp để tạo bị động. Delivered không phải lúc nào cũng là động từ hữu hạn; trong the delivered parcel nó là phân từ bổ nghĩa danh từ."
+        },
+        {
+          "title": "Dạng phân từ cần học thực tế",
+          "text": "Một số động từ bất quy tắc: send–sent–sent, write–wrote–written, choose–chose–chosen, be–was/were–been. Have written là hiện tại hoàn thành chủ động; have been written là hoàn thành bị động; writing diễn tiến thường cần be khi làm vị ngữ. Bài chỉ giới thiệu đủ để giải các mẫu có ngữ cảnh, chưa dạy mọi thì hay thể. Chọn câu phù hợp dữ kiện thay vì lắp đuôi ed vào mọi chỗ trống."
+        }
+      ],
+      "lexemeIds": [
+        "en-toeic5-02-w01",
+        "en-toeic5-02-w02",
+        "en-toeic5-02-w03",
+        "en-toeic5-02-w04",
+        "en-toeic5-02-w05",
+        "en-toeic5-02-w06",
+        "en-toeic5-02-w07",
+        "en-toeic5-02-w08",
+        "en-toeic5-02-w09",
+        "en-toeic5-02-w10"
+      ],
+      "grammarIds": [
+        "en-toeic5-02-grammar"
+      ],
+      "listeningIds": [
+        "en-toeic5-02-listening"
+      ],
+      "readingIds": [
+        "en-toeic5-02-reading"
+      ],
+      "exerciseIds": [
+        "en-toeic5-02-q01",
+        "en-toeic5-02-q02",
+        "en-toeic5-02-q03",
+        "en-toeic5-02-q04",
+        "en-toeic5-02-q05",
+        "en-toeic5-02-q06",
+        "en-toeic5-02-q07",
+        "en-toeic5-02-q08"
+      ],
+      "reviewNotes": "Bài luyện nguyên gốc theo dạng Part 5, không chính thức. Giảng giải tự đối chiếu; chưa đo độ khó/tương quan điểm thi. Hội thoại và bài đọc chỉ bổ trợ từ vựng, không thuộc đề Part 5."
+    },
+    {
+      "id": "en-toeic5-03",
+      "language": "en",
+      "level": "toeic-part-5",
+      "track": "exam",
+      "order": 103,
+      "title": "Part 5 · Giới từ, liên từ và ranh giới mệnh đề",
+      "summary": "Phân biệt cụm danh từ với chủ ngữ–động từ; chọn quan hệ thời gian, nguyên nhân và nhượng bộ theo nghĩa.",
+      "objectives": [
+        "en-toeic5-03"
+      ],
+      "prerequisites": [
+        "en-toeic5-02"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Nhìn phần sau chỗ trống",
+          "text": "Because nối một mệnh đề: because the road was closed. Because of thường theo sau bởi cụm danh từ hoặc V-ing: because of the road closure. During + cụm danh từ: during the meeting; while + mệnh đề trong mẫu cơ bản: while the team was meeting. Không chọn because/during chỉ từ nghĩa tiếng Việt “vì/trong khi” mà bỏ qua phần sau. Phần sau có động từ hữu hạn hay chỉ là danh từ là dấu hiệu quan trọng."
+        },
+        {
+          "title": "Nhượng bộ không cùng cấu trúc",
+          "text": "Although/even though + chủ ngữ–động từ: although the price increased. Despite/in spite of + cụm danh từ hoặc V-ing: despite the increase. Despite không thêm of; in spite of cần đủ ba từ. Trong văn chuẩn, không ghép although...but theo cách dịch mặc dù...nhưng trong cùng cấu trúc cơ bản. However là trạng từ nối ý, thường cần dấu câu thích hợp giữa hai mệnh đề, không dùng thay although ở mọi vị trí."
+        },
+        {
+          "title": "Hạn chót khác khoảng kéo dài",
+          "text": "By Friday thường nêu hạn không muộn hơn thứ Sáu; until Friday nhấn tình trạng kéo dài đến thứ Sáu: keep the office open until Friday. For two days là trong khoảng hai ngày; since Monday là từ thứ Hai đến thời điểm tham chiếu. Within two days nói trong vòng hai ngày. Một từ có nhiều nghĩa nên cần cả hành động: finish by và remain open until thường khác nhau, nhưng không suy mọi by đều là hạn chót vì by còn có nghĩa người thực hiện/phương tiện."
+        },
+        {
+          "title": "Từng quan hệ phải có bằng chứng",
+          "text": "So biểu thị kết quả, because nguyên nhân, although nhượng bộ, before/after trình tự. Nếu người viết nói phòng họp nhỏ nhưng đủ chỗ cho nhóm, cần quan hệ nhượng bộ, không bịa việc kích thước nhỏ gây đủ chỗ. Đáp án nên tạo câu trọn nghĩa và đúng nối mệnh đề. Các cấu trúc rút gọn như while waiting có thể hợp lệ; bài này giới hạn mẫu rõ ràng, không khẳng định sau while luôn phải có chủ ngữ viết ra."
+        }
+      ],
+      "lexemeIds": [
+        "en-toeic5-03-w01",
+        "en-toeic5-03-w02",
+        "en-toeic5-03-w03",
+        "en-toeic5-03-w04",
+        "en-toeic5-03-w05",
+        "en-toeic5-03-w06",
+        "en-toeic5-03-w07",
+        "en-toeic5-03-w08",
+        "en-toeic5-03-w09",
+        "en-toeic5-03-w10"
+      ],
+      "grammarIds": [
+        "en-toeic5-03-grammar"
+      ],
+      "listeningIds": [
+        "en-toeic5-03-listening"
+      ],
+      "readingIds": [
+        "en-toeic5-03-reading"
+      ],
+      "exerciseIds": [
+        "en-toeic5-03-q01",
+        "en-toeic5-03-q02",
+        "en-toeic5-03-q03",
+        "en-toeic5-03-q04",
+        "en-toeic5-03-q05",
+        "en-toeic5-03-q06",
+        "en-toeic5-03-q07",
+        "en-toeic5-03-q08"
+      ],
+      "reviewNotes": "Bài luyện nguyên gốc theo dạng Part 5, không chính thức. Giảng giải tự đối chiếu; chưa đo độ khó/tương quan điểm thi. Hội thoại và bài đọc chỉ bổ trợ từ vựng, không thuộc đề Part 5."
+    },
+    {
+      "id": "en-toeic5-04",
+      "language": "en",
+      "level": "toeic-part-5",
+      "track": "exam",
+      "order": 104,
+      "title": "Part 5 · Đại từ, lượng từ và mệnh đề quan hệ",
+      "summary": "Tìm vật/người được thay thế, phân biệt danh từ đếm được và vai trò chủ ngữ trong mệnh đề quan hệ.",
+      "objectives": [
+        "en-toeic5-04"
+      ],
+      "prerequisites": [
+        "en-toeic5-03"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Đại từ cần có đối tượng quy chiếu",
+          "text": "Employees must submit their forms: their theo nhóm nhân viên sở hữu biểu mẫu; them làm tân ngữ như send them a copy. Their không đứng riêng thay cả cụm như theirs. It’s là it is/it has; its chỉ sở hữu. Trước khi chọn his/her/their/its, tìm người/vật được nói đến ở câu, không chọn theo từ gần nhất hoặc theo giới do tên gợi ra mà đề chưa xác định."
+        },
+        {
+          "title": "Đếm được và không đếm được ở ngữ cảnh công việc",
+          "text": "Many/several/few thường đi với danh từ số nhiều đếm được: many invoices. Much/little đi với danh từ không đếm được: much information, little equipment theo nghĩa lượng thiết bị. A few là có một ít, few thường nhấn ít đến mức không đủ; a little và little cũng có khác biệt sắc thái. Each/every + danh từ đếm được số ít; all có thể đi với số nhiều/không đếm được. Không dùng many information hoặc each employees trong mẫu này."
+        },
+        {
+          "title": "Mệnh đề quan hệ bổ nghĩa người/vật",
+          "text": "The employee who handles returns: who làm chủ ngữ của handles, thay employee. The machine which prints labels: which thay machine; that có thể dùng trong mệnh đề xác định cho người/vật. Whose biểu thị sở hữu và cần danh từ sau: a supplier whose prices are competitive. Cần nhìn vai trò bị thiếu, không chỉ “người dùng who, vật dùng which” vì whose có thể nói sở hữu của cả vật/tổ chức."
+        },
+        {
+          "title": "Giới hạn của các mẹo phổ biến",
+          "text": "Trong the report that I sent, I là chủ ngữ và that là tân ngữ của sent; khác the report that arrived có that là chủ ngữ. Which/that đều có thể đúng trong nhiều mệnh đề xác định, nên không đặt cả hai làm hai đáp án cạnh tranh khi chúng cùng hợp lệ. Bài luyện dùng phương án có một đáp án tốt nhất; chưa dạy mọi quy tắc dấu phẩy, giới từ trước đại từ quan hệ, hoặc cách rút gọn mệnh đề."
+        }
+      ],
+      "lexemeIds": [
+        "en-toeic5-04-w01",
+        "en-toeic5-04-w02",
+        "en-toeic5-04-w03",
+        "en-toeic5-04-w04",
+        "en-toeic5-04-w05",
+        "en-toeic5-04-w06",
+        "en-toeic5-04-w07",
+        "en-toeic5-04-w08",
+        "en-toeic5-04-w09",
+        "en-toeic5-04-w10"
+      ],
+      "grammarIds": [
+        "en-toeic5-04-grammar"
+      ],
+      "listeningIds": [
+        "en-toeic5-04-listening"
+      ],
+      "readingIds": [
+        "en-toeic5-04-reading"
+      ],
+      "exerciseIds": [
+        "en-toeic5-04-q01",
+        "en-toeic5-04-q02",
+        "en-toeic5-04-q03",
+        "en-toeic5-04-q04",
+        "en-toeic5-04-q05",
+        "en-toeic5-04-q06",
+        "en-toeic5-04-q07",
+        "en-toeic5-04-q08"
+      ],
+      "reviewNotes": "Bài luyện nguyên gốc theo dạng Part 5, không chính thức. Giảng giải tự đối chiếu; chưa đo độ khó/tương quan điểm thi. Hội thoại và bài đọc chỉ bổ trợ từ vựng, không thuộc đề Part 5."
+    },
+    {
+      "id": "en-toeic5-05",
+      "language": "en",
+      "level": "toeic-part-5",
+      "track": "exam",
+      "order": 105,
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "summary": "Tự giải 30 câu nguyên gốc, phân loại lỗi theo cấu trúc và nghĩa; chưa quy đổi điểm thi.",
+      "objectives": [
+        "en-toeic5-05"
+      ],
+      "prerequisites": [
+        "en-toeic5-04"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "toeic-format",
+        "ung-brehe-grammar",
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Cách dùng bài ôn",
+          "text": "Bài này có đúng 30 câu bốn lựa chọn, trộn các mục đã giảng về từ loại, động từ, giới từ/liên từ, đại từ và lượng từ. Đọc lại bốn bài trước nếu chưa hiểu lý do chọn. Có thể làm cả bài sau tiên quyết hoặc luyện từng câu riêng. Đây là nội dung tự biên soạn để ôn, không phải đề ETS, không bảo đảm độ khó hay phân bố câu của kỳ thi thật và không có bảng quy đổi sang điểm TOEIC."
+        },
+        {
+          "title": "Ba lượt đọc có mục đích",
+          "text": "Lượt đầu xác định cấu trúc: chủ ngữ, động từ, danh từ trung tâm, chỗ trống thay vai trò gì. Lượt hai đọc nghĩa và quan hệ thời gian/nguyên nhân/đối lập. Lượt ba thử ghép đáp án rồi đọc lại toàn câu. Nếu bốn đáp án đều là dạng cùng gốc, vẫn kiểm nghĩa; nếu bốn từ khác nghĩa, vẫn kiểm chức năng. Không coi cách làm này là mẹo giúp bỏ qua việc học từ vựng."
+        },
+        {
+          "title": "Ghi lỗi để quay lại đúng bài",
+          "text": "Sai từ loại: xem bài 1. Sai chủ ngữ, thì hoặc bị động: xem bài 2. Sai because/because of, despite/although, by/until: xem bài 3. Sai đại từ, lượng từ hoặc mệnh đề quan hệ: xem bài 4. Một câu có thể chạm nhiều mục; ghi lý do cụ thể như “lấy suppliers làm chủ ngữ thay list”, thay vì chỉ ghi “sai ngữ pháp”. Câu trả lời có gợi ý vẫn hữu ích để học nhưng không coi tương đương tự làm độc lập."
+        },
+        {
+          "title": "Cẩn thận với kết luận từ điểm",
+          "text": "Đúng 30/30 chỉ cho biết đã trả lời đúng 30 câu này theo đáp án hiện hành; không chứng nhận hoàn thành toàn Part 5 hoặc mức tiếng Anh. Gặp câu sai, đọc giải thích, đối chiếu ví dụ rồi ôn lại sau một khoảng nghỉ. Các từ refund, deposit và reservation trong tình huống thương mại cần học nghĩa riêng; đề không cung cấp bằng chứng về chính sách thật của bất kỳ doanh nghiệp nào."
+        }
+      ],
+      "lexemeIds": [
+        "en-toeic5-05-w01",
+        "en-toeic5-05-w02",
+        "en-toeic5-05-w03",
+        "en-toeic5-05-w04",
+        "en-toeic5-05-w05",
+        "en-toeic5-05-w06"
+      ],
+      "grammarIds": [
+        "en-toeic5-05-grammar"
+      ],
+      "listeningIds": [
+        "en-toeic5-05-listening"
+      ],
+      "readingIds": [
+        "en-toeic5-05-reading"
+      ],
+      "exerciseIds": [
+        "en-toeic5-05-q01",
+        "en-toeic5-05-q02",
+        "en-toeic5-05-q03",
+        "en-toeic5-05-q04",
+        "en-toeic5-05-q05",
+        "en-toeic5-05-q06",
+        "en-toeic5-05-q07",
+        "en-toeic5-05-q08",
+        "en-toeic5-05-q09",
+        "en-toeic5-05-q10",
+        "en-toeic5-05-q11",
+        "en-toeic5-05-q12",
+        "en-toeic5-05-q13",
+        "en-toeic5-05-q14",
+        "en-toeic5-05-q15",
+        "en-toeic5-05-q16",
+        "en-toeic5-05-q17",
+        "en-toeic5-05-q18",
+        "en-toeic5-05-q19",
+        "en-toeic5-05-q20",
+        "en-toeic5-05-q21",
+        "en-toeic5-05-q22",
+        "en-toeic5-05-q23",
+        "en-toeic5-05-q24",
+        "en-toeic5-05-q25",
+        "en-toeic5-05-q26",
+        "en-toeic5-05-q27",
+        "en-toeic5-05-q28",
+        "en-toeic5-05-q29",
+        "en-toeic5-05-q30"
+      ],
+      "reviewNotes": "Bài luyện nguyên gốc theo dạng Part 5, không chính thức. Giảng giải tự đối chiếu; chưa đo độ khó/tương quan điểm thi. Hội thoại và bài đọc chỉ bổ trợ từ vựng, không thuộc đề Part 5."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-toeic5-01-q01",
+      "lessonId": "en-toeic5-01",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Nhìn cấu trúc trước khi chọn từ loại",
+      "prompt": "The director requested written ____ before the team placed the order.",
+      "options": [
+        "approve",
+        "approval",
+        "approvingly",
+        "approves"
+      ],
+      "answer": 1,
+      "hint": "Xác định trung tâm cụm written + chỗ trống.",
+      "explanation": "Cần danh từ làm tân ngữ của requested; written bổ nghĩa cho approval: giám đốc yêu cầu sự chấp thuận bằng văn bản. Approve/approves là động từ; approvingly là trạng từ.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The director requested written approval before the team placed the order.",
+      "meaning": "Giám đốc yêu cầu chấp thuận bằng văn bản trước khi nhóm đặt hàng.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Giám đốc yêu cầu chấp thuận bằng văn bản trước khi nhóm đặt hàng."
+    },
+    {
+      "id": "en-toeic5-01-q02",
+      "lessonId": "en-toeic5-01",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Nhìn cấu trúc trước khi chọn từ loại",
+      "prompt": "Please review the delivery figures ____ before sending the report.",
+      "options": [
+        "care",
+        "careful",
+        "carefully",
+        "carefulness"
+      ],
+      "answer": 2,
+      "hint": "Chỗ trống mô tả cách thực hiện hành động.",
+      "explanation": "Carefully bổ nghĩa hành động review: rà số liệu cẩn thận. Care/carefulness là danh từ, careful là tính từ; ở đây không bổ nghĩa một danh từ sau chỗ trống.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Please review the delivery figures carefully before sending the report.",
+      "meaning": "Xin rà số liệu giao hàng cẩn thận trước khi gửi báo cáo.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Xin rà số liệu giao hàng cẩn thận trước khi gửi báo cáo."
+    },
+    {
+      "id": "en-toeic5-01-q03",
+      "lessonId": "en-toeic5-01",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Nhìn cấu trúc trước khi chọn từ loại",
+      "prompt": "The new filing system is highly ____.",
+      "options": [
+        "effect",
+        "effectively",
+        "effectiveness",
+        "effective"
+      ],
+      "answer": 3,
+      "hint": "Highly đang tăng mức độ của tính chất nào?",
+      "explanation": "Highly bổ nghĩa tính từ effective: hệ thống lưu trữ rất hiệu quả. Effect/effectiveness là danh từ; effectively không làm bổ ngữ tính chất sau is trong câu này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The new filing system is highly effective.",
+      "meaning": "Hệ thống lưu trữ mới rất hiệu quả.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Hệ thống lưu trữ mới rất hiệu quả."
+    },
+    {
+      "id": "en-toeic5-01-q04",
+      "lessonId": "en-toeic5-01",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Nhìn cấu trúc trước khi chọn từ loại",
+      "prompt": "An ____ description of the fault will help the technician.",
+      "options": [
+        "accurate",
+        "accuracy",
+        "accurately",
+        "accuracies"
+      ],
+      "answer": 0,
+      "hint": "Danh từ trung tâm description đã có sau chỗ trống.",
+      "explanation": "Accurate bổ nghĩa danh từ description: mô tả lỗi chính xác. An còn đứng trước cả cụm tính từ + danh từ; không buộc từ ngay sau an phải là noun.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "An accurate description of the fault will help the technician.",
+      "meaning": "Một mô tả lỗi chính xác sẽ giúp kỹ thuật viên.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Một mô tả lỗi chính xác sẽ giúp kỹ thuật viên."
+    },
+    {
+      "id": "en-toeic5-01-q05",
+      "lessonId": "en-toeic5-01",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Nhìn cấu trúc trước khi chọn từ loại",
+      "prompt": "The assistant responded ____ to the customer’s request.",
+      "options": [
+        "prompt",
+        "promptness",
+        "promptly",
+        "prompting"
+      ],
+      "answer": 2,
+      "hint": "Tìm từ bổ nghĩa cho responded.",
+      "explanation": "Promptly mô tả cách phản hồi nhanh chóng. Prompt thường là tính từ/động từ, promptness là danh từ; prompting không hợp mẫu nghĩa ở đây.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The assistant responded promptly to the customer’s request.",
+      "meaning": "Trợ lý phản hồi kịp thời yêu cầu của khách.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Trợ lý phản hồi kịp thời yêu cầu của khách."
+    },
+    {
+      "id": "en-toeic5-01-q06",
+      "lessonId": "en-toeic5-01",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Nhìn cấu trúc trước khi chọn từ loại",
+      "prompt": "The hotel appointed an experienced ____ to oversee the front desk.",
+      "options": [
+        "manage",
+        "manager",
+        "managerial",
+        "manages"
+      ],
+      "answer": 1,
+      "hint": "An experienced ... cần tên người giữ vai trò.",
+      "explanation": "Manager là danh từ chỉ người được bổ nhiệm để quản lý lễ tân. Experienced đứng trước danh từ; manage/manages là động từ, managerial là tính từ.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The hotel appointed an experienced manager to oversee the front desk.",
+      "meaning": "Khách sạn bổ nhiệm một quản lý giàu kinh nghiệm để giám sát quầy lễ tân.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Khách sạn bổ nhiệm một quản lý giàu kinh nghiệm để giám sát quầy lễ tân."
+    },
+    {
+      "id": "en-toeic5-01-q07",
+      "lessonId": "en-toeic5-01",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Nhìn cấu trúc trước khi chọn từ loại",
+      "prompt": "The board will ____ the revised budget at tomorrow’s meeting.",
+      "options": [
+        "approval",
+        "approved",
+        "approves",
+        "approve"
+      ],
+      "answer": 3,
+      "hint": "Xác định dạng sau will.",
+      "explanation": "Will đi với động từ nguyên dạng approve: hội đồng sẽ chấp thuận ngân sách sửa đổi. Không thêm s, không chọn danh từ approval hoặc quá khứ approved sau will.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The board will approve the revised budget at tomorrow’s meeting.",
+      "meaning": "Hội đồng sẽ chấp thuận ngân sách sửa đổi ở cuộc họp ngày mai.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Hội đồng sẽ chấp thuận ngân sách sửa đổi ở cuộc họp ngày mai."
+    },
+    {
+      "id": "en-toeic5-01-q08",
+      "lessonId": "en-toeic5-01",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Nhìn cấu trúc trước khi chọn từ loại",
+      "prompt": "This instruction sheet provides ____ information about returns.",
+      "options": [
+        "usefully",
+        "usefulness",
+        "useful",
+        "use"
+      ],
+      "answer": 2,
+      "hint": "Chỗ trống nói tính chất của information.",
+      "explanation": "Useful bổ nghĩa danh từ information: thông tin hữu ích về đổi trả. Use có thể bổ nghĩa noun trong cụm riêng nhưng use information không diễn đạt tính chất cần ở câu này; usefully/usefulness sai chức năng.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "This instruction sheet provides useful information about returns.",
+      "meaning": "Tờ hướng dẫn này cung cấp thông tin hữu ích về đổi trả.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Tờ hướng dẫn này cung cấp thông tin hữu ích về đổi trả."
+    },
+    {
+      "id": "en-toeic5-02-q01",
+      "lessonId": "en-toeic5-02",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Chủ ngữ, thì và câu bị động",
+      "prompt": "The list of available meeting rooms ____ updated every Monday.",
+      "options": [
+        "are",
+        "have",
+        "is",
+        "were"
+      ],
+      "answer": 2,
+      "hint": "Tách cụm of available meeting rooms khỏi trung tâm.",
+      "explanation": "Trung tâm chủ ngữ là list số ít; lịch every Monday và updated cho bị động hiện tại: is updated. Rooms trong of không điều khiển động từ; have thiếu been.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The list of available meeting rooms is updated every Monday.",
+      "meaning": "Danh sách các phòng họp còn trống được cập nhật mỗi thứ Hai.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Danh sách các phòng họp còn trống được cập nhật mỗi thứ Hai."
+    },
+    {
+      "id": "en-toeic5-02-q02",
+      "lessonId": "en-toeic5-02",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Chủ ngữ, thì và câu bị động",
+      "prompt": "The replacement parts ____ delivered to the factory yesterday.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 1,
+      "hint": "Xác định số của parts và mốc yesterday.",
+      "explanation": "Parts số nhiều và yesterday chỉ quá khứ; bị động were delivered. Was/is không khớp chủ ngữ/thời gian; be không là động từ hữu hạn độc lập ở đây.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The replacement parts were delivered to the factory yesterday.",
+      "meaning": "Các phụ tùng thay thế được giao đến nhà máy hôm qua.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Các phụ tùng thay thế được giao đến nhà máy hôm qua."
+    },
+    {
+      "id": "en-toeic5-02-q03",
+      "lessonId": "en-toeic5-02",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Chủ ngữ, thì và câu bị động",
+      "prompt": "The final agenda will ____ to all participants tomorrow.",
+      "options": [
+        "sent",
+        "sending",
+        "be sent",
+        "sends"
+      ],
+      "answer": 2,
+      "hint": "Ai gửi ai? Agenda nhận hành động.",
+      "explanation": "Agenda là thứ được gửi; will be sent tạo bị động tương lai. Sent/sends sau will sai mẫu; sending thiếu be và sai quan hệ nếu không có tân ngữ phù hợp.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The final agenda will be sent to all participants tomorrow.",
+      "meaning": "Chương trình họp cuối cùng sẽ được gửi đến mọi người tham dự ngày mai.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Chương trình họp cuối cùng sẽ được gửi đến mọi người tham dự ngày mai."
+    },
+    {
+      "id": "en-toeic5-02-q04",
+      "lessonId": "en-toeic5-02",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Chủ ngữ, thì và câu bị động",
+      "prompt": "Each technician ____ the safety checklist before using the machine.",
+      "options": [
+        "complete",
+        "completing",
+        "have completed",
+        "completes"
+      ],
+      "answer": 3,
+      "hint": "Each làm chủ ngữ này được xét số ít.",
+      "explanation": "Each technician là chủ ngữ số ít; thói quen dùng completes. Complete không chia theo số ít, completing thiếu trợ động từ; have không khớp each technician.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Each technician completes the safety checklist before using the machine.",
+      "meaning": "Mỗi kỹ thuật viên hoàn thành danh sách kiểm tra an toàn trước khi dùng máy.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Mỗi kỹ thuật viên hoàn thành danh sách kiểm tra an toàn trước khi dùng máy."
+    },
+    {
+      "id": "en-toeic5-02-q05",
+      "lessonId": "en-toeic5-02",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Chủ ngữ, thì và câu bị động",
+      "prompt": "The maintenance team ____ the damaged door last Friday.",
+      "options": [
+        "repaired",
+        "repairs",
+        "repairing",
+        "has repaired"
+      ],
+      "answer": 0,
+      "hint": "Mốc last Friday đã kết thúc.",
+      "explanation": "Last Friday xác định sự việc đã xong; repaired là quá khứ đơn. Repairs là hiện tại; repairing thiếu trợ động từ; hiện tại hoàn thành không dùng với mốc quá khứ đã kết thúc trong mẫu chuẩn này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The maintenance team repaired the damaged door last Friday.",
+      "meaning": "Nhóm bảo trì đã sửa cánh cửa hỏng vào thứ Sáu tuần trước.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Nhóm bảo trì đã sửa cánh cửa hỏng vào thứ Sáu tuần trước."
+    },
+    {
+      "id": "en-toeic5-02-q06",
+      "lessonId": "en-toeic5-02",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Chủ ngữ, thì và câu bị động",
+      "prompt": "The office equipment ____ inspected regularly to prevent faults.",
+      "options": [
+        "are",
+        "is",
+        "have",
+        "were"
+      ],
+      "answer": 1,
+      "hint": "Equipment không thêm s và không xem là chủ ngữ số nhiều ở nghĩa này.",
+      "explanation": "Equipment là không đếm được, đi với is trong bị động hiện tại theo regularly. Are/were không khớp số; have thiếu been và cũng không khớp chủ ngữ.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The office equipment is inspected regularly to prevent faults.",
+      "meaning": "Thiết bị văn phòng được kiểm tra định kỳ để tránh lỗi.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Thiết bị văn phòng được kiểm tra định kỳ để tránh lỗi."
+    },
+    {
+      "id": "en-toeic5-02-q07",
+      "lessonId": "en-toeic5-02",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Chủ ngữ, thì và câu bị động",
+      "prompt": "So far this month, our team has ____ six new members.",
+      "options": [
+        "train",
+        "trains",
+        "training",
+        "trained"
+      ],
+      "answer": 3,
+      "hint": "Nhìn trợ động từ has trước chỗ trống.",
+      "explanation": "Has cần past participle: trained. So far this month nói khoảng tính đến hiện tại; train/trains/training không phải phân từ quá khứ cần sau has ở đây.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "So far this month, our team has trained six new members.",
+      "meaning": "Tính đến lúc này trong tháng, nhóm chúng tôi đã đào tạo sáu thành viên mới.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Tính đến lúc này trong tháng, nhóm chúng tôi đã đào tạo sáu thành viên mới."
+    },
+    {
+      "id": "en-toeic5-02-q08",
+      "lessonId": "en-toeic5-02",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Chủ ngữ, thì và câu bị động",
+      "prompt": "The invoices ____ checked before they are sent to clients.",
+      "options": [
+        "must be",
+        "must",
+        "must being",
+        "must been"
+      ],
+      "answer": 0,
+      "hint": "Hóa đơn là vật được kiểm tra, không tự kiểm thứ khác.",
+      "explanation": "Invoices nhận hành động kiểm tra: must be checked. Modal must + be + V3; must checked thiếu be, must being/been sai dạng sau modal.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The invoices must be checked before they are sent to clients.",
+      "meaning": "Các hóa đơn phải được kiểm tra trước khi gửi đến khách.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Các hóa đơn phải được kiểm tra trước khi gửi đến khách."
+    },
+    {
+      "id": "en-toeic5-03-q01",
+      "lessonId": "en-toeic5-03",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Giới từ, liên từ và ranh giới mệnh đề",
+      "prompt": "The outdoor event continued ____ the heavy rain.",
+      "options": [
+        "although",
+        "despite",
+        "because",
+        "while"
+      ],
+      "answer": 1,
+      "hint": "Sau chỗ trống là cụm danh từ, chưa có chủ ngữ–động từ.",
+      "explanation": "Despite đi trước cụm danh từ the heavy rain, tạo ý sự kiện vẫn tiếp tục mặc dù mưa lớn. Although/because/while trong các nghĩa đang xét cần một mệnh đề, không có ở đây.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The outdoor event continued despite the heavy rain.",
+      "meaning": "Sự kiện ngoài trời vẫn tiếp tục mặc dù mưa lớn.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Sự kiện ngoài trời vẫn tiếp tục mặc dù mưa lớn."
+    },
+    {
+      "id": "en-toeic5-03-q02",
+      "lessonId": "en-toeic5-03",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Giới từ, liên từ và ranh giới mệnh đề",
+      "prompt": "____ the printer was unavailable, staff used the machine upstairs.",
+      "options": [
+        "Because of",
+        "During",
+        "Because",
+        "Despite"
+      ],
+      "answer": 2,
+      "hint": "Was là động từ hữu hạn của phần theo sau.",
+      "explanation": "Because nối mệnh đề the printer was unavailable để nói nguyên nhân nhân viên dùng máy tầng trên. Because of/during/despite không trực tiếp nhận mệnh đề đầy đủ này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Because the printer was unavailable, staff used the machine upstairs.",
+      "meaning": "Vì máy in không dùng được, nhân viên dùng máy ở tầng trên.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Vì máy in không dùng được, nhân viên dùng máy ở tầng trên."
+    },
+    {
+      "id": "en-toeic5-03-q03",
+      "lessonId": "en-toeic5-03",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Giới từ, liên từ và ranh giới mệnh đề",
+      "prompt": "All applications must arrive ____ noon on Friday to be considered.",
+      "options": [
+        "until",
+        "by",
+        "during",
+        "since"
+      ],
+      "answer": 1,
+      "hint": "Must arrive ... to be considered đặt ra hạn chót.",
+      "explanation": "By noon là hạn chót nhận đơn không muộn hơn trưa thứ Sáu. Until nhấn kéo dài, không phù hợp arrive của đơn riêng trong yêu cầu hạn này; during/since không tạo ý hạn.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "All applications must arrive by noon on Friday to be considered.",
+      "meaning": "Mọi đơn phải đến chậm nhất trưa thứ Sáu để được xem xét.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Mọi đơn phải đến chậm nhất trưa thứ Sáu để được xem xét."
+    },
+    {
+      "id": "en-toeic5-03-q04",
+      "lessonId": "en-toeic5-03",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Giới từ, liên từ và ranh giới mệnh đề",
+      "prompt": "The reception desk will remain open ____ 8 p.m. tonight.",
+      "options": [
+        "by",
+        "within",
+        "until",
+        "during"
+      ],
+      "answer": 2,
+      "hint": "Remain open mô tả trạng thái kéo dài.",
+      "explanation": "Until đánh dấu tình trạng mở kéo dài đến 8 giờ tối. By chỉ hạn hoàn tất, within cần khoảng, during không đi với một mốc giờ đơn lẻ trong mẫu này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The reception desk will remain open until 8 p.m. tonight.",
+      "meaning": "Quầy lễ tân sẽ tiếp tục mở đến 8 giờ tối nay.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Quầy lễ tân sẽ tiếp tục mở đến 8 giờ tối nay."
+    },
+    {
+      "id": "en-toeic5-03-q05",
+      "lessonId": "en-toeic5-03",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Giới từ, liên từ và ranh giới mệnh đề",
+      "prompt": "Visitors should silence their phones ____ the presentation.",
+      "options": [
+        "while",
+        "because",
+        "although",
+        "during"
+      ],
+      "answer": 3,
+      "hint": "Presentation là danh từ, không có động từ hữu hạn sau nó.",
+      "explanation": "During + cụm danh từ the presentation: trong buổi thuyết trình. Các liên từ còn lại cần mệnh đề theo sau ở cấu trúc cơ bản này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Visitors should silence their phones during the presentation.",
+      "meaning": "Khách nên tắt tiếng điện thoại trong buổi thuyết trình.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Khách nên tắt tiếng điện thoại trong buổi thuyết trình."
+    },
+    {
+      "id": "en-toeic5-03-q06",
+      "lessonId": "en-toeic5-03",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Giới từ, liên từ và ranh giới mệnh đề",
+      "prompt": "____ the new office is smaller, it has enough desks for the team.",
+      "options": [
+        "Although",
+        "Because of",
+        "Despite",
+        "During"
+      ],
+      "answer": 0,
+      "hint": "Nhỏ hơn nhưng đủ bàn là hai ý tương phản.",
+      "explanation": "Although nối mệnh đề để diễn đạt nhượng bộ: văn phòng nhỏ hơn nhưng vẫn đủ bàn. Because of/despite/during không nhận mệnh đề đầy đủ ở đây.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Although the new office is smaller, it has enough desks for the team.",
+      "meaning": "Mặc dù văn phòng mới nhỏ hơn, nó vẫn đủ bàn cho nhóm.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Mặc dù văn phòng mới nhỏ hơn, nó vẫn đủ bàn cho nhóm."
+    },
+    {
+      "id": "en-toeic5-03-q07",
+      "lessonId": "en-toeic5-03",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Giới từ, liên từ và ranh giới mệnh đề",
+      "prompt": "The bus service stopped because ____ ice on the road.",
+      "options": [
+        "to",
+        "for",
+        "of",
+        "at"
+      ],
+      "answer": 2,
+      "hint": "Sau because cần từ hoàn tất cụm trước danh từ ice.",
+      "explanation": "Because of + noun phrase: vì băng trên đường. Because to/for/at không tạo cụm giới từ nguyên nhân đúng trong câu.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The bus service stopped because of ice on the road.",
+      "meaning": "Dịch vụ xe buýt dừng vì băng trên đường.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Dịch vụ xe buýt dừng vì băng trên đường."
+    },
+    {
+      "id": "en-toeic5-03-q08",
+      "lessonId": "en-toeic5-03",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Giới từ, liên từ và ranh giới mệnh đề",
+      "prompt": "Please keep your badge visible ____ you are inside the building.",
+      "options": [
+        "during",
+        "while",
+        "despite",
+        "within"
+      ],
+      "answer": 1,
+      "hint": "You are... có đủ chủ ngữ và động từ.",
+      "explanation": "While nối mệnh đề you are inside: trong lúc ở trong tòa nhà. During/despite/within là giới từ ở những nghĩa này, không nối trực tiếp mệnh đề đầy đủ.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Please keep your badge visible while you are inside the building.",
+      "meaning": "Xin giữ thẻ dễ nhìn thấy khi bạn ở trong tòa nhà.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Xin giữ thẻ dễ nhìn thấy khi bạn ở trong tòa nhà."
+    },
+    {
+      "id": "en-toeic5-04-q01",
+      "lessonId": "en-toeic5-04",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Đại từ, lượng từ và mệnh đề quan hệ",
+      "prompt": "Each ____ must sign in before entering the workshop.",
+      "options": [
+        "visitors",
+        "visitor",
+        "visiting",
+        "visits"
+      ],
+      "answer": 1,
+      "hint": "Each giới hạn số của danh từ trung tâm.",
+      "explanation": "Each đi với danh từ đếm được số ít visitor: mỗi khách phải ký tên trước khi vào xưởng. Visitors số nhiều, visiting dạng V-ing, visits không phải danh từ chỉ người cần ở đây.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Each visitor must sign in before entering the workshop.",
+      "meaning": "Mỗi khách phải ký tên trước khi vào xưởng.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Mỗi khách phải ký tên trước khi vào xưởng."
+    },
+    {
+      "id": "en-toeic5-04-q02",
+      "lessonId": "en-toeic5-04",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Đại từ, lượng từ và mệnh đề quan hệ",
+      "prompt": "The employees have been asked to update ____ contact details.",
+      "options": [
+        "them",
+        "theirs",
+        "their",
+        "they"
+      ],
+      "answer": 2,
+      "hint": "Sau chỗ trống còn danh từ contact details.",
+      "explanation": "Their đứng trước cụm danh từ contact details để chỉ thông tin liên hệ của nhân viên. Them là tân ngữ, theirs đứng riêng, they là chủ ngữ.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The employees have been asked to update their contact details.",
+      "meaning": "Các nhân viên được yêu cầu cập nhật thông tin liên hệ của họ.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Các nhân viên được yêu cầu cập nhật thông tin liên hệ của họ."
+    },
+    {
+      "id": "en-toeic5-04-q03",
+      "lessonId": "en-toeic5-04",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Đại từ, lượng từ và mệnh đề quan hệ",
+      "prompt": "We cannot publish the notice because too ____ information is missing.",
+      "options": [
+        "many",
+        "few",
+        "several",
+        "much"
+      ],
+      "answer": 3,
+      "hint": "Information ở đây chỉ khối thông tin, không có dạng informations.",
+      "explanation": "Information không đếm được; too much information is missing nghĩa thiếu quá nhiều thông tin. Many/few/several đi với số nhiều đếm được.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "We cannot publish the notice because too much information is missing.",
+      "meaning": "Chúng tôi không thể đăng thông báo vì thiếu quá nhiều thông tin.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Chúng tôi không thể đăng thông báo vì thiếu quá nhiều thông tin."
+    },
+    {
+      "id": "en-toeic5-04-q04",
+      "lessonId": "en-toeic5-04",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Đại từ, lượng từ và mệnh đề quan hệ",
+      "prompt": "The technician ____ installed the scanner will return tomorrow.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "what"
+      ],
+      "answer": 0,
+      "hint": "Sau chỗ trống thiếu người thực hiện installed.",
+      "explanation": "Who thay người và làm chủ ngữ của installed: kỹ thuật viên đã lắp máy sẽ quay lại. Whose cần danh từ sở hữu sau, which dùng vật trong mẫu này, what không nối sau danh từ tiền ngữ như thế.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The technician who installed the scanner will return tomorrow.",
+      "meaning": "Kỹ thuật viên đã lắp máy quét sẽ trở lại ngày mai.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Kỹ thuật viên đã lắp máy quét sẽ trở lại ngày mai."
+    },
+    {
+      "id": "en-toeic5-04-q05",
+      "lessonId": "en-toeic5-04",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Đại từ, lượng từ và mệnh đề quan hệ",
+      "prompt": "We selected a supplier ____ delivery schedule matches our needs.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "whom"
+      ],
+      "answer": 1,
+      "hint": "Delivery schedule là thứ thuộc về supplier.",
+      "explanation": "Whose đi trước delivery schedule để diễn đạt lịch giao hàng của nhà cung cấp. Who/which/whom không tự biểu thị sở hữu trước danh từ này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "We selected a supplier whose delivery schedule matches our needs.",
+      "meaning": "Chúng tôi chọn nhà cung cấp có lịch giao phù hợp nhu cầu.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Chúng tôi chọn nhà cung cấp có lịch giao phù hợp nhu cầu."
+    },
+    {
+      "id": "en-toeic5-04-q06",
+      "lessonId": "en-toeic5-04",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Đại từ, lượng từ và mệnh đề quan hệ",
+      "prompt": "The machine ____ prints shipping labels needs new ink.",
+      "options": [
+        "who",
+        "whose",
+        "what",
+        "that"
+      ],
+      "answer": 3,
+      "hint": "Máy là vật, và chỗ trống làm chủ ngữ của prints.",
+      "explanation": "That thay machine và làm chủ ngữ của prints. Whose cần danh từ sau; who chỉ người trong mẫu này; what không có tiền ngữ machine đứng trước như cấu trúc đang xét.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The machine that prints shipping labels needs new ink.",
+      "meaning": "Máy in nhãn giao hàng cần mực mới.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Máy in nhãn giao hàng cần mực mới."
+    },
+    {
+      "id": "en-toeic5-04-q07",
+      "lessonId": "en-toeic5-04",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Đại từ, lượng từ và mệnh đề quan hệ",
+      "prompt": "Please send the applicants a copy of the schedule so that ____ can prepare.",
+      "options": [
+        "them",
+        "their",
+        "they",
+        "theirs"
+      ],
+      "answer": 2,
+      "hint": "Chỗ trống đứng trước modal can, cần chủ ngữ.",
+      "explanation": "Sau so that cần mệnh đề có chủ ngữ they và can prepare: để các ứng viên chuẩn bị. Them/their/theirs không làm chủ ngữ của can trong mẫu này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Please send the applicants a copy of the schedule so that they can prepare.",
+      "meaning": "Xin gửi ứng viên bản sao lịch để họ có thể chuẩn bị.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Xin gửi ứng viên bản sao lịch để họ có thể chuẩn bị."
+    },
+    {
+      "id": "en-toeic5-04-q08",
+      "lessonId": "en-toeic5-04",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Đại từ, lượng từ và mệnh đề quan hệ",
+      "prompt": "The conference room has only a ____ chairs left, so a large group cannot sit there.",
+      "options": [
+        "little",
+        "few",
+        "much",
+        "less"
+      ],
+      "answer": 1,
+      "hint": "Chairs là danh từ số nhiều đếm được.",
+      "explanation": "A few + danh từ số nhiều chairs: chỉ còn vài ghế. A little/much dùng với không đếm được; a less chairs sai cấu trúc. Ít ghế giải thích nhóm đông không đủ chỗ.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The conference room has only a few chairs left, so a large group cannot sit there.",
+      "meaning": "Phòng họp chỉ còn vài ghế nên nhóm đông không thể ngồi ở đó.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Phòng họp chỉ còn vài ghế nên nhóm đông không thể ngồi ở đó."
+    },
+    {
+      "id": "en-toeic5-05-q01",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "We appreciate your ____ with the equipment audit.",
+      "options": [
+        "assist",
+        "assistance",
+        "assists",
+        "assisted"
+      ],
+      "answer": 1,
+      "hint": "Your mở đầu cụm danh từ; đừng chỉ tìm đuôi quen.",
+      "explanation": "Sau your cần trung tâm danh từ assistance: cảm ơn sự hỗ trợ của bạn trong đợt rà soát thiết bị. Assist/assists là động từ; assisted là dạng quá khứ/phân từ, không làm danh từ trung tâm ở đây.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "We appreciate your assistance with the equipment audit.",
+      "meaning": "Chúng tôi trân trọng sự hỗ trợ của bạn trong đợt rà soát thiết bị.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Chúng tôi trân trọng sự hỗ trợ của bạn trong đợt rà soát thiết bị."
+    },
+    {
+      "id": "en-toeic5-05-q02",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The seating plan has been ____ to include two additional desks.",
+      "options": [
+        "revise",
+        "revising",
+        "revises",
+        "revised"
+      ],
+      "answer": 3,
+      "hint": "Chủ ngữ seating plan nhận hành động sửa.",
+      "explanation": "Has been revised là hoàn thành bị động: sơ đồ chỗ ngồi đã được sửa để thêm hai bàn. Revise/revises không phải V3, revising sau has been sẽ tạo diễn tiến chủ động không hợp vật nhận hành động ở đây.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The seating plan has been revised to include two additional desks.",
+      "meaning": "Sơ đồ chỗ ngồi đã được sửa để thêm hai bàn.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Sơ đồ chỗ ngồi đã được sửa để thêm hai bàn."
+    },
+    {
+      "id": "en-toeic5-05-q03",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "Please confirm your reservation ____ Friday so we can hold the room.",
+      "options": [
+        "by",
+        "until",
+        "during",
+        "since"
+      ],
+      "answer": 0,
+      "hint": "Confirm là hành động cần xong trước hạn.",
+      "explanation": "By Friday là hạn chót xác nhận đặt chỗ. Until diễn đạt kéo dài, during cần khoảng/sự kiện, since chỉ điểm bắt đầu đến thời điểm tham chiếu.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Please confirm your reservation by Friday so we can hold the room.",
+      "meaning": "Xin xác nhận đặt chỗ chậm nhất thứ Sáu để chúng tôi giữ phòng.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Xin xác nhận đặt chỗ chậm nhất thứ Sáu để chúng tôi giữ phòng."
+    },
+    {
+      "id": "en-toeic5-05-q04",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The staff moved the meeting upstairs ____ the ground-floor room was being cleaned.",
+      "options": [
+        "because of",
+        "during",
+        "because",
+        "despite"
+      ],
+      "answer": 2,
+      "hint": "Phần sau có chủ ngữ room và động từ was.",
+      "explanation": "Because nối mệnh đề the room was being cleaned, giải thích nguyên nhân chuyển họp. Các giới từ còn lại không trực tiếp nối mệnh đề đầy đủ này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The staff moved the meeting upstairs because the ground-floor room was being cleaned.",
+      "meaning": "Nhân viên chuyển cuộc họp lên tầng trên vì phòng tầng trệt đang được dọn.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Nhân viên chuyển cuộc họp lên tầng trên vì phòng tầng trệt đang được dọn."
+    },
+    {
+      "id": "en-toeic5-05-q05",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The new online payment method is both secure and ____.",
+      "options": [
+        "convenience",
+        "convenient",
+        "conveniently",
+        "convene"
+      ],
+      "answer": 1,
+      "hint": "Từ cần song song với tính từ secure.",
+      "explanation": "Both secure and convenient song song hai tính từ: cách thanh toán an toàn và tiện lợi. Convenience là danh từ, conveniently trạng từ, convene động từ khác nghĩa.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The new online payment method is both secure and convenient.",
+      "meaning": "Phương thức thanh toán trực tuyến mới vừa an toàn vừa tiện lợi.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Phương thức thanh toán trực tuyến mới vừa an toàn vừa tiện lợi."
+    },
+    {
+      "id": "en-toeic5-05-q06",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "Our brochure contains a ____ description of every facility.",
+      "options": [
+        "detail",
+        "details",
+        "detailing",
+        "detailed"
+      ],
+      "answer": 3,
+      "hint": "Danh từ trung tâm description đã có.",
+      "explanation": "Detailed bổ nghĩa description: bản mô tả chi tiết. Details là danh từ số nhiều, detail không tạo tính chất cần diễn đạt trong cụm này; detailing không phù hợp nghĩa mô tả đã được trình bày chi tiết.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Our brochure contains a detailed description of every facility.",
+      "meaning": "Tập giới thiệu có mô tả chi tiết về từng tiện ích.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Tập giới thiệu có mô tả chi tiết về từng tiện ích."
+    },
+    {
+      "id": "en-toeic5-05-q07",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The manager gave the trainees a checklist and asked ____ to read it.",
+      "options": [
+        "their",
+        "theirs",
+        "them",
+        "they"
+      ],
+      "answer": 2,
+      "hint": "Người quản lý yêu cầu ai?",
+      "explanation": "Asked them: trainees là người nhận yêu cầu, đại từ tân ngữ them. Their/theirs chỉ sở hữu; they là chủ ngữ và không làm tân ngữ trực tiếp của asked trong cấu trúc này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The manager gave the trainees a checklist and asked them to read it.",
+      "meaning": "Quản lý đưa thực tập sinh danh sách kiểm tra và yêu cầu họ đọc nó.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Quản lý đưa thực tập sinh danh sách kiểm tra và yêu cầu họ đọc nó."
+    },
+    {
+      "id": "en-toeic5-05-q08",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The main entrance will be closed ____ the maintenance team replaces the door.",
+      "options": [
+        "while",
+        "during",
+        "despite",
+        "within"
+      ],
+      "answer": 0,
+      "hint": "Theo sau có team + replaces.",
+      "explanation": "While nối mệnh đề the team replaces the door: cửa chính đóng trong khi nhóm thay cửa. During/despite/within không đi trực tiếp trước một mệnh đề đầy đủ như vậy.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The main entrance will be closed while the maintenance team replaces the door.",
+      "meaning": "Cửa chính sẽ đóng trong khi nhóm bảo trì thay cửa.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Cửa chính sẽ đóng trong khi nhóm bảo trì thay cửa."
+    },
+    {
+      "id": "en-toeic5-05-q09",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "Every branch office ____ its opening hours on the website.",
+      "options": [
+        "publish",
+        "publishing",
+        "have published",
+        "publishes"
+      ],
+      "answer": 3,
+      "hint": "Every tác động lên danh từ trung tâm office.",
+      "explanation": "Every branch office là số ít; publishes nói việc đăng giờ mở cửa thông thường. Publish không chia số ít; publishing thiếu trợ động từ; have không khớp số ít trong lựa chọn đã cho.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Every branch office publishes its opening hours on the website.",
+      "meaning": "Mỗi văn phòng chi nhánh đăng giờ mở cửa trên website.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Mỗi văn phòng chi nhánh đăng giờ mở cửa trên website."
+    },
+    {
+      "id": "en-toeic5-05-q10",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The courier reached the office on time ____ the road closure.",
+      "options": [
+        "although",
+        "despite",
+        "because",
+        "while"
+      ],
+      "answer": 1,
+      "hint": "Closure là danh từ, không là mệnh đề đầy đủ.",
+      "explanation": "Despite + the road closure diễn đạt vẫn đến đúng giờ dù đường bị đóng. Although/because/while cần mệnh đề trong mẫu này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The courier reached the office on time despite the road closure.",
+      "meaning": "Nhân viên chuyển phát vẫn đến văn phòng đúng giờ dù đường bị đóng.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Nhân viên chuyển phát vẫn đến văn phòng đúng giờ dù đường bị đóng."
+    },
+    {
+      "id": "en-toeic5-05-q11",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "All purchases made through this account must ____ by a supervisor.",
+      "options": [
+        "approve",
+        "approving",
+        "be approved",
+        "approved"
+      ],
+      "answer": 2,
+      "hint": "By a supervisor chỉ người thực hiện.",
+      "explanation": "Purchases nhận hành động chấp thuận; must be approved là bị động với modal. Must approved thiếu be; approve chủ động không có tân ngữ và sai quan hệ; approving sai dạng sau must.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "All purchases made through this account must be approved by a supervisor.",
+      "meaning": "Mọi giao dịch mua qua tài khoản này phải được giám sát viên chấp thuận.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Mọi giao dịch mua qua tài khoản này phải được giám sát viên chấp thuận."
+    },
+    {
+      "id": "en-toeic5-05-q12",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "Please keep the receipt ____ your refund arrives.",
+      "options": [
+        "until",
+        "by",
+        "during",
+        "within"
+      ],
+      "answer": 0,
+      "hint": "Hành động giữ tiếp tục trong khoảng chờ.",
+      "explanation": "Keep kéo dài việc giữ biên nhận đến khi tiền hoàn về, dùng until. By đặt hạn hoàn thành, during/within không nối trực tiếp mệnh đề your refund arrives.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Please keep the receipt until your refund arrives.",
+      "meaning": "Xin giữ biên nhận đến khi khoản tiền hoàn về.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Xin giữ biên nhận đến khi khoản tiền hoàn về."
+    },
+    {
+      "id": "en-toeic5-05-q13",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The installation of the new security cameras ____ completed yesterday.",
+      "options": [
+        "were",
+        "are",
+        "have",
+        "was"
+      ],
+      "answer": 3,
+      "hint": "Tìm trung tâm trước of, không chọn theo cameras.",
+      "explanation": "Trung tâm installation số ít và yesterday là quá khứ; was completed. Cameras trong of không điều khiển were/are; have thiếu been và không khớp số ít.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The installation of the new security cameras was completed yesterday.",
+      "meaning": "Việc lắp camera an ninh mới đã hoàn thành hôm qua.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Việc lắp camera an ninh mới đã hoàn thành hôm qua."
+    },
+    {
+      "id": "en-toeic5-05-q14",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The presenter spoke ____ so that everyone could hear the instructions.",
+      "options": [
+        "clear",
+        "clarity",
+        "clearly",
+        "clearness"
+      ],
+      "answer": 2,
+      "hint": "Chỗ trống nêu cách người thuyết trình nói.",
+      "explanation": "Clearly bổ nghĩa spoke: nói rõ để mọi người nghe được hướng dẫn. Clear là tính từ, clarity/clearness là danh từ.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The presenter spoke clearly so that everyone could hear the instructions.",
+      "meaning": "Người thuyết trình nói rõ để mọi người nghe được hướng dẫn.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Người thuyết trình nói rõ để mọi người nghe được hướng dẫn."
+    },
+    {
+      "id": "en-toeic5-05-q15",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "We have very ____ space left in the storage room.",
+      "options": [
+        "little",
+        "few",
+        "many",
+        "several"
+      ],
+      "answer": 0,
+      "hint": "Space ở đây không phải nhiều ô trống được đếm riêng.",
+      "explanation": "Space trong nghĩa dung lượng/diện tích trống không đếm được; very little space là còn rất ít chỗ. Few/many/several đòi danh từ đếm được số nhiều.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "We have very little space left in the storage room.",
+      "meaning": "Chúng tôi còn rất ít chỗ trong kho.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Chúng tôi còn rất ít chỗ trong kho."
+    },
+    {
+      "id": "en-toeic5-05-q16",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The colleague ____ handles international orders is on leave today.",
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "what"
+      ],
+      "answer": 1,
+      "hint": "Sau chỗ trống cần chủ ngữ của handles.",
+      "explanation": "Who thay colleague và làm chủ ngữ của handles. Whose cần danh từ sau; which chỉ vật ở mẫu đang xét; what không nối sau tiền ngữ colleague như vậy.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The colleague who handles international orders is on leave today.",
+      "meaning": "Đồng nghiệp xử lý đơn quốc tế nghỉ phép hôm nay.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Đồng nghiệp xử lý đơn quốc tế nghỉ phép hôm nay."
+    },
+    {
+      "id": "en-toeic5-05-q17",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The loading area is between the warehouse ____ the car park.",
+      "options": [
+        "with",
+        "to",
+        "and",
+        "from"
+      ],
+      "answer": 2,
+      "hint": "Hoàn thành cặp between...and...",
+      "explanation": "Between A and B là giữa kho và bãi xe. Between A with/to/from B không tạo cụm chuẩn cho hai mốc ở đây.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The loading area is between the warehouse and the car park.",
+      "meaning": "Khu bốc hàng ở giữa nhà kho và bãi xe.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Khu bốc hàng ở giữa nhà kho và bãi xe."
+    },
+    {
+      "id": "en-toeic5-05-q18",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The director ____ all pending requests at yesterday’s meeting.",
+      "options": [
+        "approved",
+        "approves",
+        "approving",
+        "has approved"
+      ],
+      "answer": 0,
+      "hint": "Đọc mốc cuộc họp, không chỉ số của requests.",
+      "explanation": "Yesterday’s meeting là mốc quá khứ đã kết thúc, dùng approved. Approves hiện tại, approving không có trợ động từ; has approved không dùng với mốc quá khứ xác định này trong mẫu chuẩn.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The director approved all pending requests at yesterday’s meeting.",
+      "meaning": "Giám đốc đã chấp thuận mọi yêu cầu đang chờ tại cuộc họp hôm qua.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Giám đốc đã chấp thuận mọi yêu cầu đang chờ tại cuộc họp hôm qua."
+    },
+    {
+      "id": "en-toeic5-05-q19",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The company will ____ the delivery fee if the parcel arrives late.",
+      "options": [
+        "refunds",
+        "refunding",
+        "refunded",
+        "refund"
+      ],
+      "answer": 3,
+      "hint": "Sau will dùng dạng nguyên thể không to.",
+      "explanation": "Will + động từ nguyên dạng refund: công ty sẽ hoàn phí giao nếu bưu kiện đến muộn. Refund ở đây là động từ; các dạng s/ing/ed không đứng trực tiếp sau will trong mẫu.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The company will refund the delivery fee if the parcel arrives late.",
+      "meaning": "Công ty sẽ hoàn phí giao nếu bưu kiện đến muộn.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Công ty sẽ hoàn phí giao nếu bưu kiện đến muộn."
+    },
+    {
+      "id": "en-toeic5-05-q20",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "Visitors must obtain ____ before entering the research area.",
+      "options": [
+        "approve",
+        "approval",
+        "approvingly",
+        "approves"
+      ],
+      "answer": 1,
+      "hint": "Chỗ trống là thứ phải có được.",
+      "explanation": "Obtain cần tân ngữ danh từ approval: phải được cho phép trước khi vào khu nghiên cứu. Approve/approves là động từ, approvingly là trạng từ.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Visitors must obtain approval before entering the research area.",
+      "meaning": "Khách phải được chấp thuận trước khi vào khu nghiên cứu.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Khách phải được chấp thuận trước khi vào khu nghiên cứu."
+    },
+    {
+      "id": "en-toeic5-05-q21",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "Please contact the agent ____ name appears at the bottom of the form.",
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "answer": 2,
+      "hint": "Name là thứ thuộc về agent.",
+      "explanation": "Whose + name diễn đạt tên của người đại diện. Who/whom/which không biểu thị sở hữu trước danh từ name trong cấu trúc này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Please contact the agent whose name appears at the bottom of the form.",
+      "meaning": "Xin liên hệ người đại diện có tên ở cuối biểu mẫu.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Xin liên hệ người đại diện có tên ở cuối biểu mẫu."
+    },
+    {
+      "id": "en-toeic5-05-q22",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The replacement scanner is highly ____ and requires little maintenance.",
+      "options": [
+        "reliable",
+        "reliably",
+        "reliability",
+        "rely"
+      ],
+      "answer": 0,
+      "hint": "Highly bổ nghĩa mức độ của một tính chất.",
+      "explanation": "Highly reliable là rất đáng tin cậy; reliable làm tính từ bổ ngữ sau is. Reliably là trạng từ, reliability danh từ, rely động từ.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The replacement scanner is highly reliable and requires little maintenance.",
+      "meaning": "Máy quét thay thế rất đáng tin cậy và cần ít bảo trì.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Máy quét thay thế rất đáng tin cậy và cần ít bảo trì."
+    },
+    {
+      "id": "en-toeic5-05-q23",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "Please do not interrupt the speaker ____ the training session.",
+      "options": [
+        "while",
+        "because",
+        "although",
+        "during"
+      ],
+      "answer": 3,
+      "hint": "Session là danh từ trung tâm của phần sau.",
+      "explanation": "During + the training session: trong buổi đào tạo. While/because/although ở các nghĩa này cần mệnh đề; ở đây chỉ có cụm danh từ.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Please do not interrupt the speaker during the training session.",
+      "meaning": "Xin đừng ngắt lời người nói trong buổi đào tạo.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Xin đừng ngắt lời người nói trong buổi đào tạo."
+    },
+    {
+      "id": "en-toeic5-05-q24",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "There is not ____ information in the notice to confirm the delivery date.",
+      "options": [
+        "many",
+        "enough",
+        "few",
+        "several"
+      ],
+      "answer": 1,
+      "hint": "Xét cả nghĩa đủ/chưa đủ và loại danh từ information.",
+      "explanation": "Enough information là đủ thông tin; phủ định nói chưa đủ xác nhận ngày giao. Many/few/several không đi trực tiếp với information không đếm được trong nghĩa này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "There is not enough information in the notice to confirm the delivery date.",
+      "meaning": "Thông báo chưa có đủ thông tin để xác nhận ngày giao.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Thông báo chưa có đủ thông tin để xác nhận ngày giao."
+    },
+    {
+      "id": "en-toeic5-05-q25",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The finance team requires ____ approval before releasing the deposit.",
+      "options": [
+        "write",
+        "wrote",
+        "written",
+        "writes"
+      ],
+      "answer": 2,
+      "hint": "Danh từ approval có sẵn sau chỗ trống.",
+      "explanation": "Written approval là chấp thuận bằng văn bản; written là phân từ dùng như tính từ bổ nghĩa approval. Write/writes là động từ; wrote là quá khứ, không phải phân từ cần dùng.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The finance team requires written approval before releasing the deposit.",
+      "meaning": "Nhóm tài chính yêu cầu chấp thuận bằng văn bản trước khi giải ngân tiền cọc.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Nhóm tài chính yêu cầu chấp thuận bằng văn bản trước khi giải ngân tiền cọc."
+    },
+    {
+      "id": "en-toeic5-05-q26",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "Each staff badge must ____ at the entrance.",
+      "options": [
+        "be shown",
+        "shown",
+        "showing",
+        "shows"
+      ],
+      "answer": 0,
+      "hint": "Ai xuất trình? Người đeo thẻ, không phải thẻ tự xuất trình.",
+      "explanation": "Badge nhận hành động xuất trình, nên must be shown. Shown là phân từ bất quy tắc của show; ba dạng còn lại không hoàn thành bị động sau must.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Each staff badge must be shown at the entrance.",
+      "meaning": "Mỗi thẻ nhân viên phải được xuất trình tại cửa vào.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Mỗi thẻ nhân viên phải được xuất trình tại cửa vào."
+    },
+    {
+      "id": "en-toeic5-05-q27",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The customer service team handled the complaint ____.",
+      "options": [
+        "professional",
+        "profession",
+        "professions",
+        "professionally"
+      ],
+      "answer": 3,
+      "hint": "Chỗ trống mô tả cách xử lý.",
+      "explanation": "Professionally bổ nghĩa handled: xử lý khiếu nại một cách chuyên nghiệp. Professional thường tính từ/danh từ người, profession/professions là nghề.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The customer service team handled the complaint professionally.",
+      "meaning": "Nhóm chăm sóc khách hàng đã xử lý khiếu nại chuyên nghiệp.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Nhóm chăm sóc khách hàng đã xử lý khiếu nại chuyên nghiệp."
+    },
+    {
+      "id": "en-toeic5-05-q28",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "These ____ contain the manuals for the new printers.",
+      "options": [
+        "box",
+        "boxes",
+        "boxing",
+        "boxed"
+      ],
+      "answer": 1,
+      "hint": "These yêu cầu số nhiều ở danh từ trung tâm.",
+      "explanation": "These đi với danh từ số nhiều boxes: các hộp này chứa tài liệu hướng dẫn. Box số ít, boxing/boxed không là trung tâm danh từ số nhiều phù hợp.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "These boxes contain the manuals for the new printers.",
+      "meaning": "Những hộp này chứa tài liệu hướng dẫn của máy in mới.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Những hộp này chứa tài liệu hướng dẫn của máy in mới."
+    },
+    {
+      "id": "en-toeic5-05-q29",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "Please finish the stock count ____ 2 p.m. so that dispatch can begin.",
+      "options": [
+        "until",
+        "during",
+        "by",
+        "since"
+      ],
+      "answer": 2,
+      "hint": "Cần hoàn tất trước khi bước tiếp theo bắt đầu.",
+      "explanation": "Finish by 2 p.m. là hoàn tất kiểm kho chậm nhất 2 giờ để bắt đầu gửi hàng. Until dùng cho trạng thái/hành động kéo dài trong mẫu cơ bản, during/since không tạo ý hạn chót này.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "Please finish the stock count by 2 p.m. so that dispatch can begin.",
+      "meaning": "Xin hoàn tất kiểm kho chậm nhất 2 giờ chiều để bắt đầu gửi hàng.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Xin hoàn tất kiểm kho chậm nhất 2 giờ chiều để bắt đầu gửi hàng."
+    },
+    {
+      "id": "en-toeic5-05-q30",
+      "lessonId": "en-toeic5-05",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "prompt": "The application, ____ is available at reception, must be signed before submission.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "whom"
+      ],
+      "answer": 1,
+      "hint": "Application là vật và chỗ trống làm chủ ngữ của is.",
+      "explanation": "Which thay application và làm chủ ngữ của is trong mệnh đề thêm thông tin có dấu phẩy. Who/whom dùng người ở mẫu này; whose cần danh từ sau. Không dùng that trong mệnh đề không xác định này, dù that không được đưa thành lựa chọn.",
+      "goal": "exam",
+      "skill": "TOEIC Part 5 · câu còn thiếu nguyên gốc",
+      "phrase": "The application, which is available at reception, must be signed before submission.",
+      "meaning": "Đơn, có sẵn tại quầy lễ tân, phải được ký trước khi nộp.",
+      "examFormat": "original-part5-four-options",
+      "translationVi": "Đơn, có sẵn tại quầy lễ tân, phải được ký trước khi nộp."
+    }
+  ]
+}

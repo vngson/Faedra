@@ -1,0 +1,1220 @@
+{
+  "schemaVersion": 2,
+  "id": "pronunciation-supplement",
+  "version": "1.0.3",
+  "provenance": {
+    "author": "Lexora · AI biên soạn, tự đối chiếu; chưa được giáo viên kiểm định độc lập",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "cefr-2020",
+      "mit-pinyin",
+      "mit-tones",
+      "british-council-phonics",
+      "british-council-be",
+      "cambridge-pronunciation"
+    ],
+    "createdAt": "2026-11-28",
+    "note": "Bài giảng và câu hỏi mới; tài liệu tham chiếu không được sao chép. Từ vựng/phiên âm biên soạn riêng, không trích xuất hàng loạt từ từ điển. Bổ sung Pinyin 295 ví dụ cũ qua hai lượt rà AI, không đổi nguyên văn/đáp án/ID.",
+    "updatedAt": "2026-12-02"
+  },
+  "objectives": [],
+  "lexemes": [
+    {
+      "id": "en-phonetic-map-w01",
+      "language": "en",
+      "headword": "cat",
+      "sense": "mèo",
+      "meaningVi": "mèo",
+      "pronunciation": "/kæt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-phonetic-map-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-cat-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-phonetic-map-w02",
+      "language": "en",
+      "headword": "cut",
+      "sense": "cắt",
+      "meaningVi": "cắt",
+      "pronunciation": "/kʌt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-phonetic-map-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-cut-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-phonetic-map-w03",
+      "language": "en",
+      "headword": "full",
+      "sense": "đầy",
+      "meaningVi": "đầy",
+      "pronunciation": "/fʊl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-phonetic-map-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-full-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-phonetic-map-w04",
+      "language": "en",
+      "headword": "fool",
+      "sense": "người ngốc",
+      "meaningVi": "người ngốc",
+      "pronunciation": "/fuːl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-phonetic-map-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-fool-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-phonetic-map-w05",
+      "language": "en",
+      "headword": "fan",
+      "sense": "quạt",
+      "meaningVi": "quạt",
+      "pronunciation": "/fæn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-phonetic-map-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-fan-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-phonetic-map-w06",
+      "language": "en",
+      "headword": "van",
+      "sense": "xe tải nhỏ/xe van",
+      "meaningVi": "xe tải nhỏ/xe van",
+      "pronunciation": "/væn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-phonetic-map-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-van-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-phonetic-map-w07",
+      "language": "en",
+      "headword": "thin",
+      "sense": "mỏng; gầy theo ngữ cảnh",
+      "meaningVi": "mỏng; gầy theo ngữ cảnh",
+      "pronunciation": "/θɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-phonetic-map-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-thin-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-phonetic-map-w08",
+      "language": "en",
+      "headword": "this",
+      "sense": "này; đây",
+      "meaningVi": "này; đây",
+      "pronunciation": "/ðɪs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-phonetic-map-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-this-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-phonetic-map-w09",
+      "language": "en",
+      "headword": "sing",
+      "sense": "hát",
+      "meaningVi": "hát",
+      "pronunciation": "/sɪŋ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-phonetic-map-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-sing-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-phonetic-map-w10",
+      "language": "en",
+      "headword": "finger",
+      "sense": "ngón tay",
+      "meaningVi": "ngón tay",
+      "pronunciation": "/ˈfɪŋɡə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-phonetic-map-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-finger-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-phonetic-map-w11",
+      "language": "en",
+      "headword": "bird",
+      "sense": "chim",
+      "meaningVi": "chim",
+      "pronunciation": "/bɜːd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-phonetic-map-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-bird-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-phonetic-map-w12",
+      "language": "en",
+      "headword": "about",
+      "sense": "về; khoảng theo nghĩa",
+      "meaningVi": "về; khoảng theo nghĩa",
+      "pronunciation": "/əˈbaʊt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-phonetic-map-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-about-lexical",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-pinyin-map-w01",
+      "language": "zh",
+      "headword": "阿姨",
+      "sense": "cô/dì; cách gọi phụ nữ lớn hơn",
+      "meaningVi": "cô/dì; cách gọi phụ nữ lớn hơn",
+      "pronunciation": "āyí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-pinyin-map-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-阿姨-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-pinyin-map-w02",
+      "language": "zh",
+      "headword": "鹅",
+      "sense": "ngỗng",
+      "meaningVi": "ngỗng",
+      "pronunciation": "é",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-pinyin-map-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-鹅-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-pinyin-map-w03",
+      "language": "zh",
+      "headword": "爱",
+      "sense": "yêu; thích theo ngữ cảnh",
+      "meaningVi": "yêu; thích theo ngữ cảnh",
+      "pronunciation": "ài",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-pinyin-map-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-爱-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-pinyin-map-w04",
+      "language": "zh",
+      "headword": "耳朵",
+      "sense": "tai",
+      "meaningVi": "tai",
+      "pronunciation": "ěrduo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-pinyin-map-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-耳朵-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-pinyin-map-w05",
+      "language": "zh",
+      "headword": "牙",
+      "sense": "răng",
+      "meaningVi": "răng",
+      "pronunciation": "yá",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-pinyin-map-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-牙-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-pinyin-map-w06",
+      "language": "zh",
+      "headword": "夜",
+      "sense": "đêm",
+      "meaningVi": "đêm",
+      "pronunciation": "yè",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-pinyin-map-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-夜-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-pinyin-map-w07",
+      "language": "zh",
+      "headword": "云",
+      "sense": "mây",
+      "meaningVi": "mây",
+      "pronunciation": "yún",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-pinyin-map-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-云-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-pinyin-map-w08",
+      "language": "zh",
+      "headword": "鱼",
+      "sense": "cá",
+      "meaningVi": "cá",
+      "pronunciation": "yú",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-pinyin-map-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-鱼-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-pinyin-map-w09",
+      "language": "zh",
+      "headword": "雪",
+      "sense": "tuyết",
+      "meaningVi": "tuyết",
+      "pronunciation": "xuě",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-pinyin-map-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-雪-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-pinyin-map-w10",
+      "language": "zh",
+      "headword": "路",
+      "sense": "đường",
+      "meaningVi": "đường",
+      "pronunciation": "lù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-pinyin-map-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-路-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-pinyin-map-w11",
+      "language": "zh",
+      "headword": "脸",
+      "sense": "mặt",
+      "meaningVi": "mặt",
+      "pronunciation": "liǎn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-pinyin-map-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-脸-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-pinyin-map-w12",
+      "language": "zh",
+      "headword": "风",
+      "sense": "gió",
+      "meaningVi": "gió",
+      "pronunciation": "fēng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-pinyin-map-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-风-lexical",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "en-phonetic-map-w01-ex",
+      "text": "The cat is under the chair.",
+      "translationVi": "Mèo ở dưới ghế."
+    },
+    {
+      "id": "en-phonetic-map-w02-ex",
+      "text": "Cut the paper, please.",
+      "translationVi": "Xin cắt giấy."
+    },
+    {
+      "id": "en-phonetic-map-w03-ex",
+      "text": "The cup is full.",
+      "translationVi": "Cốc đầy."
+    },
+    {
+      "id": "en-phonetic-map-w04-ex",
+      "text": "Do not call him a fool.",
+      "translationVi": "Đừng gọi anh ấy là đồ ngốc."
+    },
+    {
+      "id": "en-phonetic-map-w05-ex",
+      "text": "The fan is on the desk.",
+      "translationVi": "Quạt ở trên bàn."
+    },
+    {
+      "id": "en-phonetic-map-w06-ex",
+      "text": "The van is blue.",
+      "translationVi": "Xe van màu xanh dương."
+    },
+    {
+      "id": "en-phonetic-map-w07-ex",
+      "text": "This book is thin.",
+      "translationVi": "Quyển sách này mỏng."
+    },
+    {
+      "id": "en-phonetic-map-w08-ex",
+      "text": "This is my book.",
+      "translationVi": "Đây là sách của tôi."
+    },
+    {
+      "id": "en-phonetic-map-w09-ex",
+      "text": "They sing together.",
+      "translationVi": "Họ hát cùng nhau."
+    },
+    {
+      "id": "en-phonetic-map-w10-ex",
+      "text": "This is my finger.",
+      "translationVi": "Đây là ngón tay của tôi."
+    },
+    {
+      "id": "en-phonetic-map-w11-ex",
+      "text": "A bird is outside.",
+      "translationVi": "Có con chim bên ngoài."
+    },
+    {
+      "id": "en-phonetic-map-w12-ex",
+      "text": "Tell me about your school.",
+      "translationVi": "Hãy kể tôi về trường của bạn."
+    },
+    {
+      "id": "zh-pinyin-map-w01-ex",
+      "text": "阿姨，你好！",
+      "translationVi": "Chào cô/dì!",
+      "pinyin": "Āyí, nǐ hǎo!",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-pinyin-map-w02-ex",
+      "text": "这是一只鹅。",
+      "translationVi": "Đây là một con ngỗng.",
+      "pinyin": "Zhè shì yī zhī é.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-pinyin-map-w03-ex",
+      "text": "我爱家人。",
+      "translationVi": "Tôi yêu gia đình.",
+      "pinyin": "Wǒ ài jiārén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-pinyin-map-w04-ex",
+      "text": "这是耳朵。",
+      "translationVi": "Đây là tai.",
+      "pinyin": "Zhè shì ěrduo.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-pinyin-map-w05-ex",
+      "text": "我的牙不疼。",
+      "translationVi": "Răng tôi không đau.",
+      "pinyin": "Wǒ de yá bù téng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-pinyin-map-w06-ex",
+      "text": "夜里很安静。",
+      "translationVi": "Ban đêm yên lặng.",
+      "pinyin": "Yèlǐ hěn ānjìng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-pinyin-map-w07-ex",
+      "text": "天上有云。",
+      "translationVi": "Trên trời có mây.",
+      "pinyin": "Tiān shàng yǒu yún.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-pinyin-map-w08-ex",
+      "text": "我想吃鱼。",
+      "translationVi": "Tôi muốn ăn cá.",
+      "pinyin": "Wǒ xiǎng chī yú.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-pinyin-map-w09-ex",
+      "text": "外面有雪。",
+      "translationVi": "Bên ngoài có tuyết.",
+      "pinyin": "Wàimian yǒu xuě.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-pinyin-map-w10-ex",
+      "text": "这条路很长。",
+      "translationVi": "Con đường này dài.",
+      "pinyin": "Zhè tiáo lù hěn cháng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-pinyin-map-w11-ex",
+      "text": "我洗脸。",
+      "translationVi": "Tôi rửa mặt.",
+      "pinyin": "Wǒ xǐ liǎn.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-pinyin-map-w12-ex",
+      "text": "今天有风。",
+      "translationVi": "Hôm nay có gió.",
+      "pinyin": "Jīntiān yǒu fēng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-phonetic-map-grammar",
+      "title": "Học âm trong từ và nghĩa",
+      "form": "ký hiệu IPA + từ minh họa + nghĩa + câu",
+      "usage": "Phân biệt ký hiệu âm với tên chữ. Học cặp từ khác âm để thấy đổi âm có thể đổi nghĩa; nghe người nói thật có giọng xác định khi có thể.",
+      "exceptions": "Giọng Anh–Anh/Mỹ và biến thể vùng có hệ nguyên âm khác nhau; /ʊə/ có thể nhập âm ở nhiều người nói. Không chấm giọng chỉ từ bảng ký hiệu.",
+      "commonErrorsVi": "Không đọc IPA như chính tả tiếng Việt; không bỏ phụ âm cuối; không suy mọi chữ cái có một âm cố định.",
+      "examples": [
+        {
+          "text": "A: Is the cup full?\nB: Yes, it is.\nA: Is that a fan or a van?\nB: A fan. It is on the desk.",
+          "translationVi": "A: Cốc đầy không?\nB: Có.\nA: Đó là quạt hay xe van?\nB: Quạt. Nó ở trên bàn."
+        }
+      ]
+    },
+    {
+      "id": "zh-pinyin-map-grammar",
+      "title": "Pinyin không phải cách dịch chữ",
+      "form": "thanh mẫu + vận mẫu + thanh; chính tả đầu âm tiết y/w; dấu tách khi cần",
+      "usage": "Tra theo âm tiết hoàn chỉnh và ngữ cảnh. Dạng rút gọn iu/ui/un cần khôi phục đúng nhóm âm khi học, không suy âm chỉ từ từng chữ viết.",
+      "exceptions": "Jun có ün do quy tắc ü sau j; các tổ hợp không tùy ý. Er và đuôi erhua khác nhau. Biến thể hệ mô tả làm số vận mẫu có thể khác.",
+      "commonErrorsVi": "Không đọc q bằng tên Q; không mất ü ở nǚ; không đọc g cuối ang thành âm tắc; không tách nǎr tùy tiện thành hai âm tiết.",
+      "examples": [
+        {
+          "text": "A: 外面有风吗？\nB: 有风，也有雪。\nA: 你想吃鱼吗？\nB: 想。",
+          "translationVi": "A: Bên ngoài có gió không?\nB: Có gió, cũng có tuyết.\nA: Bạn muốn ăn cá không?\nB: Muốn."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "en-phonetic-map-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Is the cup full?\nB: Yes, it is.\nA: Is that a fan or a van?\nB: A fan. It is on the desk.",
+      "translationVi": "A: Cốc đầy không?\nB: Có.\nA: Đó là quạt hay xe van?\nB: Quạt. Nó ở trên bàn.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-phonetic-map-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "A thin book is on the desk. A cat is under the chair. The cup is full. Outside, a bird is near a blue van.",
+      "translationVi": "Một quyển sách mỏng ở trên bàn. Một con mèo ở dưới ghế. Cốc đầy. Bên ngoài, một con chim ở gần chiếc xe van xanh.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-pinyin-map-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 外面有风吗？\nB: 有风，也有雪。\nA: 你想吃鱼吗？\nB: 想。",
+      "translationVi": "A: Bên ngoài có gió không?\nB: Có gió, cũng có tuyết.\nA: Bạn muốn ăn cá không?\nB: Muốn.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Wàimian yǒu fēng ma?\nB: Yǒu fēng, yě yǒu xuě.\nA: Nǐ xiǎng chī yú ma?\nB: Xiǎng.",
+      "pinyinConvention": "Ghi thanh từ điển; giữ thanh nhẹ trong wàimian/ma. Biến điệu trong lời nói được giải thích riêng."
+    },
+    {
+      "id": "zh-pinyin-map-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "今天有风。外面有雪。阿姨在家做饭。我想吃鱼。云在天上。",
+      "translationVi": "Hôm nay có gió. Bên ngoài có tuyết. Cô/dì đang ở nhà nấu ăn. Tôi muốn ăn cá. Mây ở trên trời.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Jīntiān yǒu fēng. Wàimian yǒu xuě. Āyí zài jiā zuò fàn. Wǒ xiǎng chī yú. Yún zài tiān shàng.",
+      "pinyinConvention": "Ghi thanh từ điển; giữ thanh nhẹ trong wàimian/ma. Biến điệu trong lời nói được giải thích riêng."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-phonetic-map",
+      "language": "en",
+      "level": "pre-a1",
+      "track": "foundation",
+      "title": "Bản đồ âm tiếng Anh: nguyên âm và phụ âm",
+      "summary": "Đọc ký hiệu IPA broad Anh–Anh, nhận biết âm cuối, trọng âm và các cặp dễ nhầm.",
+      "objectives": [
+        "en-phonetic-map"
+      ],
+      "prerequisites": [
+        "en-found-02"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "cefr-2020",
+        "british-council-phonics",
+        "british-council-be",
+        "cambridge-pronunciation"
+      ],
+      "sections": [
+        {
+          "title": "Nguyên âm đơn và âm yếu",
+          "text": "Hệ broad Anh–Anh thường học 12 nguyên âm đơn: /iː/ sheep, /ɪ/ ship, /e/ bed, /æ/ cat, /ɑː/ father, /ɒ/ hot, /ɔː/ law, /ʊ/ full, /uː/ food, /ʌ/ cup, /ɜː/ bird, /ə/ about. Từ minh họa tự biên soạn chỉ gợi âm; cách phân loại có biến thể theo giọng. Schwa /ə/ thường xuất hiện ở âm tiết không nhấn, không phải tên chữ a trong mọi từ. Dấu ː không có nghĩa chỉ kéo dài một âm Việt tương tự."
+        },
+        {
+          "title": "Nguyên âm đôi và biến thể",
+          "text": "Các ký hiệu thường gặp: /eɪ/ day, /aɪ/ my, /ɔɪ/ boy, /əʊ/ go, /aʊ/ now, /ɪə/ near, /eə/ chair, /ʊə/ trong một số cách đọc sure. Chất lượng âm thay đổi theo giọng/thế hệ; /ʊə/ có thể nhập với /ɔː/ ở nhiều người nói hiện đại. Không dùng bảng này để đánh giá mọi giọng khác là sai. Chú ý chuyển động lưỡi trong một âm tiết, không đọc hai nguyên âm thành hai âm tiết độc lập."
+        },
+        {
+          "title": "24 phụ âm để tra cứu",
+          "text": "/p b t d k ɡ/ là nhóm âm tắc; /f v θ ð s z ʃ ʒ h/ thường là âm xát; /tʃ dʒ/ tắc-xát; /m n ŋ/ mũi; /l r j w/ thuộc nhóm tiếp cận/bên trong bảng học cơ bản. Từ minh họa: pen, bed, tea, day, key, go; fan, van, thin, this, see, zoo, she, vision, hat; chair, job; man, no, sing; light, red, yes, wet. /r/ là ký hiệu broad, không yêu cầu rung lưỡi như r của mọi giọng Việt."
+        },
+        {
+          "title": "Luyện cặp âm và phụ âm cuối",
+          "text": "Cat/cut khác /æ/ và /ʌ/; full/fool khác /ʊ/ và /uː/; fan/van khác vô thanh/hữu thanh. Với /θ ð/, đặt đầu lưỡi nhẹ ở răng, luồng hơi qua khe, /ð/ có rung thanh hơn. Không thay hẳn bằng t/d hoặc s/z. Ng trong sing có /ŋ/, nhưng finger có thể có cả /ŋɡ/; không suy chữ g sau n luôn câm. Giữ phụ âm cuối, tránh thêm “ơ” thành âm tiết mới."
+        },
+        {
+          "title": "Trọng âm và điều chưa chấm được",
+          "text": "Dấu ˈ đứng trước âm tiết nhấn chính: /ˈtiːtʃə/; ˌ ghi nhấn phụ. Không nhấn mọi âm tiết ngang nhau hoặc dựa vào chữ viết hoa để đoán trọng âm. Trong câu, từ chức năng có thể yếu đi; bảng từ đơn không mô tả toàn bộ nối âm/ngữ điệu. Bài này chấm nhận biết ký hiệu và từ đóng, chưa chấm chất lượng phát âm trực tiếp hoặc nghe đạt chuẩn bằng giọng tổng hợp."
+        }
+      ],
+      "lexemeIds": [
+        "en-phonetic-map-w01",
+        "en-phonetic-map-w02",
+        "en-phonetic-map-w03",
+        "en-phonetic-map-w04",
+        "en-phonetic-map-w05",
+        "en-phonetic-map-w06",
+        "en-phonetic-map-w07",
+        "en-phonetic-map-w08",
+        "en-phonetic-map-w09",
+        "en-phonetic-map-w10",
+        "en-phonetic-map-w11",
+        "en-phonetic-map-w12"
+      ],
+      "grammarIds": [
+        "en-phonetic-map-grammar"
+      ],
+      "listeningIds": [
+        "en-phonetic-map-listening"
+      ],
+      "readingIds": [
+        "en-phonetic-map-reading"
+      ],
+      "exerciseIds": [
+        "en-phonetic-map-q01",
+        "en-phonetic-map-q02",
+        "en-phonetic-map-q03",
+        "en-phonetic-map-q04",
+        "en-phonetic-map-q05",
+        "en-phonetic-map-q06",
+        "en-phonetic-map-q07",
+        "en-phonetic-map-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline.",
+      "order": 2.5
+    },
+    {
+      "id": "zh-pinyin-map",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "track": "foundation",
+      "title": "Bản đồ Pinyin: thanh mẫu, vận mẫu và chính tả",
+      "summary": "Tra đủ các nhóm âm cơ bản, viết y/w, ü, iu/ui/un và tách âm tiết.",
+      "objectives": [
+        "zh-pinyin-map"
+      ],
+      "prerequisites": [
+        "zh-found-04"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.3",
+      "sources": [
+        "mit-pinyin",
+        "mit-tones"
+      ],
+      "sections": [
+        {
+          "title": "Thanh mẫu và âm tiết không thanh mẫu",
+          "text": "21 thanh mẫu thường trình bày: b p m f; d t n l; g k h; j q x; zh ch sh r; z c s. Y/w còn xuất hiện trong chính tả Pinyin để ghi âm tiết/vận mẫu ở đầu, không nhất thiết được phân loại như hai phụ âm độc lập trong mọi hệ mô tả. Có âm tiết không có thanh mẫu như ā, è, ài, ěr. Không đọc tên chữ Latin để suy cách đọc; q là bật hơi trong nhóm j/q/x, khác Q tiếng Anh."
+        },
+        {
+          "title": "Các nhóm vận mẫu để tra",
+          "text": "Vận mẫu đơn thường gặp a o e i u ü; vần ghép ai ei ao ou; nhóm mũi an en ang eng ong; er. Nhóm bắt đầu i: ia ie iao iou (viết iu khi có thanh mẫu), ian in iang ing iong. Nhóm u: ua uo uai uei (ui), uan uen (un), uang ueng. Nhóm ü: üe üan ün. Tài liệu có cách đếm khác do gộp/tách dạng chính tả; không tuyên bố một con số duy nhất là chuẩn cho mọi sách. Không phải mọi thanh mẫu kết hợp được với mọi vận mẫu."
+        },
+        {
+          "title": "Viết y/w và lược hai chấm",
+          "text": "Khi đầu âm tiết không có thanh mẫu, nhóm i/u/ü đổi cách viết theo quy tắc như yī, yá, yè, yīng; wū, wǒ, wān; yú, yuè, yuán, yún. Sau j/q/x, ü viết u: jū, qù, xún; âm vẫn thuộc ü, không biến thành u. Sau n/l cần giữ hai chấm khi là ü: nǚ, lǜ. Lu và lü khác vần. Trong jun, un thuộc ün theo quy tắc sau j; không đọc giống un của gǔn."
+        },
+        {
+          "title": "Các cách viết rút gọn và dấu thanh",
+          "text": "Liù có vận mẫu iou nhưng viết iu; guì có uei viết ui; lùn có uen viết un. Khi đặt dấu, ưu tiên a, rồi o/e; trong iu/ui đặt trên nguyên âm thứ hai. Dấu trên i bỏ chấm, ü giữ hai chấm nếu chính tả yêu cầu. Viết Xī’ān với dấu tách để phân biệt hai âm tiết xi + an với xiān một âm tiết. Dấu thanh thuộc âm tiết, không tự đổi nguyên âm hạt nhân thành tên chữ Việt."
+        },
+        {
+          "title": "Mũi cuối, r và luyện có giới hạn",
+          "text": "An/en kết thúc /n/, ang/eng kết thúc /ŋ/; không thêm g tắc tách rời khi đọc ng. R trong rén không trùng mọi cách đọc r tiếng Việt. Ér là một âm tiết, còn nǎr (哪儿) có thể là âm tiết mang đuôi cuốn lưỡi chứ không đọc thành nǎ + ér riêng. Phân biệt jī với zhī, zī như đã học; cách thực hiện i phụ thuộc nhóm. Bảng này là kiến thức tra cứu, cần audio chuẩn/người duyệt để kiểm tra khả năng phát âm thực tế."
+        }
+      ],
+      "lexemeIds": [
+        "zh-pinyin-map-w01",
+        "zh-pinyin-map-w02",
+        "zh-pinyin-map-w03",
+        "zh-pinyin-map-w04",
+        "zh-pinyin-map-w05",
+        "zh-pinyin-map-w06",
+        "zh-pinyin-map-w07",
+        "zh-pinyin-map-w08",
+        "zh-pinyin-map-w09",
+        "zh-pinyin-map-w10",
+        "zh-pinyin-map-w11",
+        "zh-pinyin-map-w12"
+      ],
+      "grammarIds": [
+        "zh-pinyin-map-grammar"
+      ],
+      "listeningIds": [
+        "zh-pinyin-map-listening"
+      ],
+      "readingIds": [
+        "zh-pinyin-map-reading"
+      ],
+      "exerciseIds": [
+        "zh-pinyin-map-q01",
+        "zh-pinyin-map-q02",
+        "zh-pinyin-map-q03",
+        "zh-pinyin-map-q04",
+        "zh-pinyin-map-q05",
+        "zh-pinyin-map-q06",
+        "zh-pinyin-map-q07",
+        "zh-pinyin-map-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline. Rà 2026-11-30: bổ sung Pinyin bài nghe/đọc; chưa có người duyệt độc lập. Rà 2026-12-02: bổ sung Pinyin câu ví dụ, hai lượt rà AI; chưa có người duyệt/kiểm âm học.",
+      "order": 4.5
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-phonetic-map-q01",
+      "lessonId": "en-phonetic-map",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Bản đồ âm tiếng Anh: nguyên âm và phụ âm",
+      "prompt": "Từ nào có âm /æ/?",
+      "hint": "So sánh nguyên âm cat và cut",
+      "explanation": "So sánh nguyên âm cat và cut Cat /kæt/ có /æ/; cut có /ʌ/.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Is the cup full?",
+      "meaning": "A: Cốc đầy không?",
+      "options": [
+        "cat",
+        "cut",
+        "bird"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-phonetic-map-q02",
+      "lessonId": "en-phonetic-map",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Bản đồ âm tiếng Anh: nguyên âm và phụ âm",
+      "prompt": "Gõ từ trong bài có /fʊl/, nghĩa “đầy”.",
+      "hint": "Chú ý /ʊ/ khác /uː/",
+      "explanation": "Chú ý /ʊ/ khác /uː/ Full nghĩa đầy, fool nghĩa người ngốc.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Is the cup full?",
+      "meaning": "A: Cốc đầy không?",
+      "acceptedAnswers": [
+        "full"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-phonetic-map-q03",
+      "lessonId": "en-phonetic-map",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Bản đồ âm tiếng Anh: nguyên âm và phụ âm",
+      "prompt": "Phụ âm đầu của this là gì?",
+      "hint": "This khác thin ở hữu thanh/vô thanh",
+      "explanation": "This khác thin ở hữu thanh/vô thanh This bắt đầu /ð/.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Is the cup full?",
+      "meaning": "A: Cốc đầy không?",
+      "options": [
+        "/θ/",
+        "/t/",
+        "/ð/"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-phonetic-map-q04",
+      "lessonId": "en-phonetic-map",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Bản đồ âm tiếng Anh: nguyên âm và phụ âm",
+      "prompt": "Gõ ký hiệu nguyên âm yếu đầu từ about, không cần dấu gạch chéo.",
+      "hint": "Đọc /əˈbaʊt/",
+      "explanation": "Đọc /əˈbaʊt/ Âm đầu là schwa /ə/.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Is the cup full?",
+      "meaning": "A: Cốc đầy không?",
+      "acceptedAnswers": [
+        "ə"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-phonetic-map-q05",
+      "lessonId": "en-phonetic-map",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Bản đồ âm tiếng Anh: nguyên âm và phụ âm",
+      "prompt": "Sắp xếp “Cốc đầy”.",
+      "hint": "Vị ngữ tính từ cần be",
+      "explanation": "Vị ngữ tính từ cần be The cup is full.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is the cup full?",
+      "meaning": "A: Cốc đầy không?",
+      "acceptedAnswers": [
+        "The cup is full."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "full",
+        "The",
+        "is",
+        "cup"
+      ]
+    },
+    {
+      "id": "en-phonetic-map-q06",
+      "lessonId": "en-phonetic-map",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Bản đồ âm tiếng Anh: nguyên âm và phụ âm",
+      "prompt": "Người B xác nhận vật trên bàn là gì?",
+      "hint": "Nghe fan hay van trong câu trả lời",
+      "explanation": "Nghe fan hay van trong câu trả lời B nói a fan, quạt.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Is the cup full?",
+      "meaning": "A: Cốc đầy không?",
+      "options": [
+        "Xe van",
+        "Quạt",
+        "Sách"
+      ],
+      "answer": 1,
+      "audio": "A: Is the cup full?\nB: Yes, it is.\nA: Is that a fan or a van?\nB: A fan. It is on the desk.",
+      "translation": "A: Cốc đầy không?\nB: Có.\nA: Đó là quạt hay xe van?\nB: Quạt. Nó ở trên bàn."
+    },
+    {
+      "id": "en-phonetic-map-q07",
+      "lessonId": "en-phonetic-map",
+      "type": "reading",
+      "format": "typed",
+      "title": "Bản đồ âm tiếng Anh: nguyên âm và phụ âm",
+      "prompt": "Con vật nào ở dưới ghế? Gõ từ tiếng Anh.",
+      "hint": "Đọc under the chair",
+      "explanation": "Đọc under the chair Đó là cat.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is the cup full?",
+      "meaning": "A: Cốc đầy không?",
+      "acceptedAnswers": [
+        "cat"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "A thin book is on the desk. A cat is under the chair. The cup is full. Outside, a bird is near a blue van."
+    },
+    {
+      "id": "en-phonetic-map-q08",
+      "lessonId": "en-phonetic-map",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Bản đồ âm tiếng Anh: nguyên âm và phụ âm",
+      "prompt": "Dấu ˈ trong IPA thường ghi gì?",
+      "hint": "Dấu đứng trước âm tiết nhấn chính",
+      "explanation": "Dấu đứng trước âm tiết nhấn chính Nó không phải dấu thanh tiếng Việt.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Is the cup full?",
+      "meaning": "A: Cốc đầy không?",
+      "options": [
+        "Trọng âm chính",
+        "Luôn là âm dài",
+        "Dấu phẩy khi đọc"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-pinyin-map-q01",
+      "lessonId": "zh-pinyin-map",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Bản đồ Pinyin: thanh mẫu, vận mẫu và chính tả",
+      "prompt": "Liù viết iu nhưng vận mẫu đầy đủ thuộc dạng nào?",
+      "hint": "Nhớ cách viết rút gọn sau thanh mẫu",
+      "explanation": "Nhớ cách viết rút gọn sau thanh mẫu Iou viết thành iu trong liù.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 外面有风吗？",
+      "meaning": "A: Bên ngoài có gió không?",
+      "options": [
+        "uei",
+        "iou",
+        "üan"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-pinyin-map-q02",
+      "lessonId": "zh-pinyin-map",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Bản đồ Pinyin: thanh mẫu, vận mẫu và chính tả",
+      "prompt": "Gõ Pinyin có dấu của 鱼.",
+      "hint": "Không có thanh mẫu, ü có cách viết đầu âm tiết",
+      "explanation": "Không có thanh mẫu, ü có cách viết đầu âm tiết 鱼 viết yú nhưng thuộc nhóm ü.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 外面有风吗？",
+      "meaning": "A: Bên ngoài có gió không?",
+      "acceptedAnswers": [
+        "yú"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-pinyin-map-q03",
+      "lessonId": "zh-pinyin-map",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Bản đồ Pinyin: thanh mẫu, vận mẫu và chính tả",
+      "prompt": "Jun và gun có nhóm vận mẫu như thế nào?",
+      "hint": "Quy tắc sau j lược hai chấm",
+      "explanation": "Quy tắc sau j lược hai chấm Jun có ün, gun có uen viết un.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 外面有风吗？",
+      "meaning": "A: Bên ngoài có gió không?",
+      "options": [
+        "Luôn giống hệt",
+        "Cả hai đều iou",
+        "Jun thuộc ün, gun thuộc uen"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-pinyin-map-q04",
+      "lessonId": "zh-pinyin-map",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Bản đồ Pinyin: thanh mẫu, vận mẫu và chính tả",
+      "prompt": "Gõ Pinyin 女 có đủ dấu.",
+      "hint": "Sau n cần giữ hai chấm ü",
+      "explanation": "Sau n cần giữ hai chấm ü 女 viết nǚ, không phải nǔ.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 外面有风吗？",
+      "meaning": "A: Bên ngoài có gió không?",
+      "acceptedAnswers": [
+        "nǚ"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-pinyin-map-q05",
+      "lessonId": "zh-pinyin-map",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Bản đồ Pinyin: thanh mẫu, vận mẫu và chính tả",
+      "prompt": "Sắp xếp “Hôm nay có gió”.",
+      "hint": "Thời gian đầu câu, 有 chỉ tồn tại",
+      "explanation": "Thời gian đầu câu, 有 chỉ tồn tại 今天有风 nói hôm nay có gió.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 外面有风吗？",
+      "meaning": "A: Bên ngoài có gió không?",
+      "acceptedAnswers": [
+        "今天有风",
+        "今天 有 风"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "风",
+        "今天",
+        "有"
+      ]
+    },
+    {
+      "id": "zh-pinyin-map-q06",
+      "lessonId": "zh-pinyin-map",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Bản đồ Pinyin: thanh mẫu, vận mẫu và chính tả",
+      "prompt": "B nói bên ngoài có gì?",
+      "hint": "Nghe hai phần có 也",
+      "explanation": "Nghe hai phần có 也 Có gió và tuyết.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 外面有风吗？",
+      "meaning": "A: Bên ngoài có gió không?",
+      "options": [
+        "Gió và tuyết",
+        "Chỉ cá",
+        "Không có gió"
+      ],
+      "answer": 0,
+      "audio": "A: 外面有风吗？\nB: 有风，也有雪。\nA: 你想吃鱼吗？\nB: 想。",
+      "translation": "A: Bên ngoài có gió không?\nB: Có gió, cũng có tuyết.\nA: Bạn muốn ăn cá không?\nB: Muốn.",
+      "audioPinyin": "A: Wàimian yǒu fēng ma?\nB: Yǒu fēng, yě yǒu xuě.\nA: Nǐ xiǎng chī yú ma?\nB: Xiǎng."
+    },
+    {
+      "id": "zh-pinyin-map-q07",
+      "lessonId": "zh-pinyin-map",
+      "type": "reading",
+      "format": "typed",
+      "title": "Bản đồ Pinyin: thanh mẫu, vận mẫu và chính tả",
+      "prompt": "Người kể muốn ăn gì? Chép một chữ.",
+      "hint": "Tìm 我想吃",
+      "explanation": "Tìm 我想吃 Người kể muốn ăn cá.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 外面有风吗？",
+      "meaning": "A: Bên ngoài có gió không?",
+      "acceptedAnswers": [
+        "鱼"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "今天有风。外面有雪。阿姨在家做饭。我想吃鱼。云在天上。"
+    },
+    {
+      "id": "zh-pinyin-map-q08",
+      "lessonId": "zh-pinyin-map",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Bản đồ Pinyin: thanh mẫu, vận mẫu và chính tả",
+      "prompt": "Phát biểu nào đúng?",
+      "hint": "Phân biệt sơ đồ âm và các tổ hợp thực",
+      "explanation": "Phân biệt sơ đồ âm và các tổ hợp thực Không phải mọi thanh mẫu đi với mọi vận mẫu.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 外面有风吗？",
+      "meaning": "A: Bên ngoài có gió không?",
+      "options": [
+        "Mọi thanh mẫu ghép mọi vận mẫu đều thành âm tiết chuẩn",
+        "Tổ hợp âm có ràng buộc, cần tra âm tiết thật",
+        "Pinyin dùng đúng tên chữ tiếng Anh"
+      ],
+      "answer": 1
+    }
+  ]
+}

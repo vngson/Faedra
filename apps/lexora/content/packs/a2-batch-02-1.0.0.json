@@ -1,0 +1,3421 @@
+{
+  "schemaVersion": 2,
+  "id": "a2-batch-02",
+  "version": "1.0.0",
+  "provenance": {
+    "author": "Lexora · AI biên soạn và tự đối chiếu, chưa có người duyệt độc lập",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "bc-future-2026-12",
+      "bc-first-conditional-2026-12",
+      "bc-quantifiers-2026-12",
+      "bc-conjunctions-2026-12",
+      "cambridge-too-enough-2026-12"
+    ],
+    "createdAt": "2026-12-02",
+    "note": "Tình huống, bài giảng và câu hỏi viết mới; nguồn chỉ đối chiếu kiến thức, không sao chép bài tập."
+  },
+  "objectives": [
+    {
+      "id": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prerequisites": [
+        "en-a2-05"
+      ],
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "assessment": "Dùng will, be going to và hiện tại tiếp diễn có mốc tương lai; nhận ra các dạng có thể chồng nghĩa.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prerequisites": [
+        "en-a2-06"
+      ],
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "assessment": "Dùng if + hiện tại đơn với will/can hoặc lời chỉ dẫn; phân biệt điều kiện, thời gian và sự thật đã xác nhận.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prerequisites": [
+        "en-a2-07"
+      ],
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "assessment": "Chọn lượng theo loại danh từ và nhu cầu; phân biệt một ít còn dùng được với gần như không còn.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prerequisites": [
+        "en-a2-08"
+      ],
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "assessment": "Phân biệt nguyên nhân, kết quả và điều trái dự đoán; tránh ghép because–so hoặc although–but trong cùng một cấu trúc chuẩn.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prerequisites": [
+        "en-a2-09"
+      ],
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "assessment": "Theo dõi lịch hẹn, phương án thời tiết, lượng đồ dùng và lý do thay đổi trong hai tình huống mới.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "en-a2-06-w01",
+      "language": "en",
+      "headword": "appointment",
+      "pronunciation": "/əˈpɔɪntmənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cuộc hẹn đã sắp xếp",
+      "meaningVi": "cuộc hẹn đã sắp xếp",
+      "exampleIds": [
+        "en-a2-06-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-appointment-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-06-w02",
+      "language": "en",
+      "headword": "schedule",
+      "pronunciation": "/ˈʃedʒuːl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "lịch trình",
+      "meaningVi": "lịch trình",
+      "exampleIds": [
+        "en-a2-06-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-schedule-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-06-w03",
+      "language": "en",
+      "headword": "dentist",
+      "pronunciation": "/ˈdentɪst/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nha sĩ",
+      "meaningVi": "nha sĩ",
+      "exampleIds": [
+        "en-a2-06-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-dentist-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-06-w04",
+      "language": "en",
+      "headword": "promise",
+      "pronunciation": "/ˈprɒmɪs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hứa",
+      "meaningVi": "hứa",
+      "exampleIds": [
+        "en-a2-06-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-promise-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-06-w05",
+      "language": "en",
+      "headword": "plan",
+      "pronunciation": "/plæn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "dự định; lên kế hoạch",
+      "meaningVi": "dự định; lên kế hoạch",
+      "exampleIds": [
+        "en-a2-06-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-plan-intend-verb",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-06-w06",
+      "language": "en",
+      "headword": "predict",
+      "pronunciation": "/prɪˈdɪkt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "dự đoán",
+      "meaningVi": "dự đoán",
+      "exampleIds": [
+        "en-a2-06-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-predict-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-06-w07",
+      "language": "en",
+      "headword": "tomorrow",
+      "pronunciation": "/təˈmɒrəʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ngày mai",
+      "meaningVi": "ngày mai",
+      "exampleIds": [
+        "en-a2-06-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-tomorrow-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-06-w08",
+      "language": "en",
+      "headword": "tonight",
+      "pronunciation": "/təˈnaɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tối nay",
+      "meaningVi": "tối nay",
+      "exampleIds": [
+        "en-a2-06-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-tonight-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-06-w09",
+      "language": "en",
+      "headword": "later",
+      "pronunciation": "/ˈleɪtə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "sau; muộn hơn thời điểm đang nói",
+      "meaningVi": "sau; muộn hơn thời điểm đang nói",
+      "exampleIds": [
+        "en-a2-06-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-later-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-06-w10",
+      "language": "en",
+      "headword": "soon",
+      "pronunciation": "/suːn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "sớm; không lâu nữa",
+      "meaningVi": "sớm; không lâu nữa",
+      "exampleIds": [
+        "en-a2-06-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-soon-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-07-w01",
+      "language": "en",
+      "headword": "if",
+      "pronunciation": "/ɪf/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nếu; nêu điều kiện",
+      "meaningVi": "nếu; nêu điều kiện",
+      "exampleIds": [
+        "en-a2-07-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-if-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-07-w02",
+      "language": "en",
+      "headword": "unless",
+      "pronunciation": "/ənˈles/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trừ khi; nếu không",
+      "meaningVi": "trừ khi; nếu không",
+      "exampleIds": [
+        "en-a2-07-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-unless-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-07-w03",
+      "language": "en",
+      "headword": "weather",
+      "pronunciation": "/ˈweðə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "thời tiết",
+      "meaningVi": "thời tiết",
+      "exampleIds": [
+        "en-a2-07-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-weather-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-07-w04",
+      "language": "en",
+      "headword": "forecast",
+      "pronunciation": "/ˈfɔːkɑːst/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "bản dự báo",
+      "meaningVi": "bản dự báo",
+      "exampleIds": [
+        "en-a2-07-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-forecast-prediction-noun",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-07-w05",
+      "language": "en",
+      "headword": "umbrella",
+      "pronunciation": "/ʌmˈbrelə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ô; dù che mưa",
+      "meaningVi": "ô; dù che mưa",
+      "exampleIds": [
+        "en-a2-07-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-umbrella-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-07-w06",
+      "language": "en",
+      "headword": "indoors",
+      "pronunciation": "/ˌɪnˈdɔːz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ở trong nhà",
+      "meaningVi": "ở trong nhà",
+      "exampleIds": [
+        "en-a2-07-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-indoors-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-07-w07",
+      "language": "en",
+      "headword": "outdoors",
+      "pronunciation": "/ˌaʊtˈdɔːz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ở ngoài trời",
+      "meaningVi": "ở ngoài trời",
+      "exampleIds": [
+        "en-a2-07-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-outdoors-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-07-w08",
+      "language": "en",
+      "headword": "cancel",
+      "pronunciation": "/ˈkænsəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hủy",
+      "meaningVi": "hủy",
+      "exampleIds": [
+        "en-a2-07-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-cancel-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-07-w09",
+      "language": "en",
+      "headword": "contact",
+      "pronunciation": "/ˈkɒntækt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "liên hệ",
+      "meaningVi": "liên hệ",
+      "exampleIds": [
+        "en-a2-07-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-contact-communicate-verb",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-07-w10",
+      "language": "en",
+      "headword": "wet",
+      "pronunciation": "/wet/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ướt",
+      "meaningVi": "ướt",
+      "exampleIds": [
+        "en-a2-07-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-wet-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-08-w01",
+      "language": "en",
+      "headword": "enough",
+      "pronunciation": "/ɪˈnʌf/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đủ cho nhu cầu được nêu",
+      "meaningVi": "đủ cho nhu cầu được nêu",
+      "exampleIds": [
+        "en-a2-08-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-enough-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-08-w02",
+      "language": "en",
+      "headword": "too",
+      "pronunciation": "/tuː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "quá mức thích hợp",
+      "meaningVi": "quá mức thích hợp",
+      "exampleIds": [
+        "en-a2-08-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-too-excess-degree",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-08-w03",
+      "language": "en",
+      "headword": "ingredient",
+      "pronunciation": "/ɪnˈɡriːdiənt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nguyên liệu món ăn",
+      "meaningVi": "nguyên liệu món ăn",
+      "exampleIds": [
+        "en-a2-08-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-ingredient-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-08-w04",
+      "language": "en",
+      "headword": "flour",
+      "pronunciation": "/ˈflaʊə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "bột mì",
+      "meaningVi": "bột mì",
+      "exampleIds": [
+        "en-a2-08-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-flour-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-08-w05",
+      "language": "en",
+      "headword": "sugar",
+      "pronunciation": "/ˈʃʊɡə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đường dùng trong thực phẩm",
+      "meaningVi": "đường dùng trong thực phẩm",
+      "exampleIds": [
+        "en-a2-08-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-sugar-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-08-w06",
+      "language": "en",
+      "headword": "salt",
+      "pronunciation": "/sɔːlt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "muối",
+      "meaningVi": "muối",
+      "exampleIds": [
+        "en-a2-08-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-salt-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-08-w07",
+      "language": "en",
+      "headword": "bottle",
+      "pronunciation": "/ˈbɒtəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chai",
+      "meaningVi": "chai",
+      "exampleIds": [
+        "en-a2-08-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-bottle-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-08-w08",
+      "language": "en",
+      "headword": "chair",
+      "pronunciation": "/tʃeə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ghế",
+      "meaningVi": "ghế",
+      "exampleIds": [
+        "en-a2-08-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-chair-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-08-w09",
+      "language": "en",
+      "headword": "space",
+      "pronunciation": "/speɪs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chỗ trống; không gian sử dụng",
+      "meaningVi": "chỗ trống; không gian sử dụng",
+      "exampleIds": [
+        "en-a2-08-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-space-available-room",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-08-w10",
+      "language": "en",
+      "headword": "portion",
+      "pronunciation": "/ˈpɔːʃən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "khẩu phần",
+      "meaningVi": "khẩu phần",
+      "exampleIds": [
+        "en-a2-08-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-portion-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-09-w01",
+      "language": "en",
+      "headword": "because",
+      "pronunciation": "/bɪˈkɒz/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "bởi vì; nối mệnh đề nguyên nhân",
+      "meaningVi": "bởi vì; nối mệnh đề nguyên nhân",
+      "exampleIds": [
+        "en-a2-09-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-because-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-09-w02",
+      "language": "en",
+      "headword": "although",
+      "pronunciation": "/ɔːlˈðəʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "mặc dù; nối mệnh đề nhượng bộ",
+      "meaningVi": "mặc dù; nối mệnh đề nhượng bộ",
+      "exampleIds": [
+        "en-a2-09-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-although-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-09-w03",
+      "language": "en",
+      "headword": "but",
+      "pronunciation": "/bʌt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nhưng; nối ý đối lập",
+      "meaningVi": "nhưng; nối ý đối lập",
+      "exampleIds": [
+        "en-a2-09-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-but-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-09-w04",
+      "language": "en",
+      "headword": "so",
+      "pronunciation": "/səʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "nên; nối kết quả",
+      "meaningVi": "nên; nối kết quả",
+      "exampleIds": [
+        "en-a2-09-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-so-result-conjunction",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-09-w05",
+      "language": "en",
+      "headword": "reason",
+      "pronunciation": "/ˈriːzən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "lý do",
+      "meaningVi": "lý do",
+      "exampleIds": [
+        "en-a2-09-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-reason-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-09-w06",
+      "language": "en",
+      "headword": "result",
+      "pronunciation": "/rɪˈzʌlt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "kết quả",
+      "meaningVi": "kết quả",
+      "exampleIds": [
+        "en-a2-09-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-result-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-09-w07",
+      "language": "en",
+      "headword": "delay",
+      "pronunciation": "/dɪˈleɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "sự chậm trễ",
+      "meaningVi": "sự chậm trễ",
+      "exampleIds": [
+        "en-a2-09-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-delay-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-09-w08",
+      "language": "en",
+      "headword": "traffic",
+      "pronunciation": "/ˈtræfɪk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "xe cộ; giao thông trên đường",
+      "meaningVi": "xe cộ; giao thông trên đường",
+      "exampleIds": [
+        "en-a2-09-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-traffic-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-09-w09",
+      "language": "en",
+      "headword": "event",
+      "pronunciation": "/ɪˈvent/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "sự kiện",
+      "meaningVi": "sự kiện",
+      "exampleIds": [
+        "en-a2-09-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-event-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-09-w10",
+      "language": "en",
+      "headword": "choice",
+      "pronunciation": "/tʃɔɪs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "sự lựa chọn",
+      "meaningVi": "sự lựa chọn",
+      "exampleIds": [
+        "en-a2-09-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-choice-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-10-w01",
+      "language": "en",
+      "headword": "picnic",
+      "pronunciation": "/ˈpɪknɪk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "buổi ăn ngoài trời",
+      "meaningVi": "buổi ăn ngoài trời",
+      "exampleIds": [
+        "en-a2-10-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-picnic-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-10-w02",
+      "language": "en",
+      "headword": "blanket",
+      "pronunciation": "/ˈblæŋkɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chăn; tấm trải",
+      "meaningVi": "chăn; tấm trải",
+      "exampleIds": [
+        "en-a2-10-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-blanket-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-10-w03",
+      "language": "en",
+      "headword": "container",
+      "pronunciation": "/kənˈteɪnə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hộp đựng",
+      "meaningVi": "hộp đựng",
+      "exampleIds": [
+        "en-a2-10-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-container-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-10-w04",
+      "language": "en",
+      "headword": "volunteer",
+      "pronunciation": "/ˌvɒlənˈtɪə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "người tình nguyện",
+      "meaningVi": "người tình nguyện",
+      "exampleIds": [
+        "en-a2-10-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-volunteer-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-10-w05",
+      "language": "en",
+      "headword": "spare",
+      "pronunciation": "/speə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "dự phòng; thêm để dùng khi cần",
+      "meaningVi": "dự phòng; thêm để dùng khi cần",
+      "exampleIds": [
+        "en-a2-10-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-spare-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-10-w06",
+      "language": "en",
+      "headword": "confirm",
+      "pronunciation": "/kənˈfɜːm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "xác nhận",
+      "meaningVi": "xác nhận",
+      "exampleIds": [
+        "en-a2-10-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-confirm-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-10-w07",
+      "language": "en",
+      "headword": "fetch",
+      "pronunciation": "/fetʃ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đi lấy rồi mang về",
+      "meaningVi": "đi lấy rồi mang về",
+      "exampleIds": [
+        "en-a2-10-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-fetch-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-10-w08",
+      "language": "en",
+      "headword": "pack",
+      "pronunciation": "/pæk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "xếp đồ vào túi/thùng",
+      "meaningVi": "xếp đồ vào túi/thùng",
+      "exampleIds": [
+        "en-a2-10-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-pack-put-in-bag-verb",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-10-w09",
+      "language": "en",
+      "headword": "borrow",
+      "pronunciation": "/ˈbɒrəʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "mượn",
+      "meaningVi": "mượn",
+      "exampleIds": [
+        "en-a2-10-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-borrow-lexical",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-10-w10",
+      "language": "en",
+      "headword": "dry",
+      "pronunciation": "/draɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "khô; không mưa trong bối cảnh thời tiết",
+      "meaningVi": "khô; không mưa trong bối cảnh thời tiết",
+      "exampleIds": [
+        "en-a2-10-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-dry-not-wet-adjective",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "en-a2-06-w01-ex",
+      "text": "My appointment is at ten.",
+      "translationVi": "Cuộc hẹn của tôi lúc mười giờ."
+    },
+    {
+      "id": "en-a2-06-w02-ex",
+      "text": "Please check the schedule.",
+      "translationVi": "Xin kiểm tra lịch trình."
+    },
+    {
+      "id": "en-a2-06-w03-ex",
+      "text": "I am seeing the dentist tomorrow.",
+      "translationVi": "Ngày mai tôi có hẹn với nha sĩ."
+    },
+    {
+      "id": "en-a2-06-w04-ex",
+      "text": "I promise I will call.",
+      "translationVi": "Tôi hứa sẽ gọi."
+    },
+    {
+      "id": "en-a2-06-w05-ex",
+      "text": "We plan to leave early.",
+      "translationVi": "Chúng tôi dự định đi sớm."
+    },
+    {
+      "id": "en-a2-06-w06-ex",
+      "text": "It is hard to predict the weather.",
+      "translationVi": "Khó dự đoán thời tiết."
+    },
+    {
+      "id": "en-a2-06-w07-ex",
+      "text": "We are meeting tomorrow.",
+      "translationVi": "Chúng tôi sẽ gặp nhau ngày mai."
+    },
+    {
+      "id": "en-a2-06-w08-ex",
+      "text": "I am going to cook tonight.",
+      "translationVi": "Tối nay tôi định nấu ăn."
+    },
+    {
+      "id": "en-a2-06-w09-ex",
+      "text": "I will call you later.",
+      "translationVi": "Tôi sẽ gọi bạn sau."
+    },
+    {
+      "id": "en-a2-06-w10-ex",
+      "text": "We will see you soon.",
+      "translationVi": "Chúng tôi sẽ sớm gặp bạn."
+    },
+    {
+      "id": "en-a2-07-w01-ex",
+      "text": "If it rains, we will stay inside.",
+      "translationVi": "Nếu mưa, chúng tôi sẽ ở trong nhà."
+    },
+    {
+      "id": "en-a2-07-w02-ex",
+      "text": "We will go unless it rains.",
+      "translationVi": "Chúng tôi sẽ đi trừ khi trời mưa."
+    },
+    {
+      "id": "en-a2-07-w03-ex",
+      "text": "The weather may change.",
+      "translationVi": "Thời tiết có thể thay đổi."
+    },
+    {
+      "id": "en-a2-07-w04-ex",
+      "text": "Please check the forecast.",
+      "translationVi": "Xin kiểm tra bản dự báo."
+    },
+    {
+      "id": "en-a2-07-w05-ex",
+      "text": "Take an umbrella.",
+      "translationVi": "Mang một cái ô."
+    },
+    {
+      "id": "en-a2-07-w06-ex",
+      "text": "We will eat indoors.",
+      "translationVi": "Chúng tôi sẽ ăn trong nhà."
+    },
+    {
+      "id": "en-a2-07-w07-ex",
+      "text": "We can play outdoors.",
+      "translationVi": "Chúng tôi có thể chơi ngoài trời."
+    },
+    {
+      "id": "en-a2-07-w08-ex",
+      "text": "We will not cancel the class.",
+      "translationVi": "Chúng tôi sẽ không hủy buổi học."
+    },
+    {
+      "id": "en-a2-07-w09-ex",
+      "text": "Contact me if you need help.",
+      "translationVi": "Liên hệ với tôi nếu cần giúp."
+    },
+    {
+      "id": "en-a2-07-w10-ex",
+      "text": "The chairs are wet.",
+      "translationVi": "Những chiếc ghế bị ướt."
+    },
+    {
+      "id": "en-a2-08-w01-ex",
+      "text": "We have enough chairs for six people.",
+      "translationVi": "Chúng tôi có đủ ghế cho sáu người."
+    },
+    {
+      "id": "en-a2-08-w02-ex",
+      "text": "This box is too heavy.",
+      "translationVi": "Thùng này nặng quá."
+    },
+    {
+      "id": "en-a2-08-w03-ex",
+      "text": "Check the ingredients.",
+      "translationVi": "Kiểm tra các nguyên liệu."
+    },
+    {
+      "id": "en-a2-08-w04-ex",
+      "text": "We need a little flour.",
+      "translationVi": "Chúng tôi cần một ít bột mì."
+    },
+    {
+      "id": "en-a2-08-w05-ex",
+      "text": "There is too much sugar.",
+      "translationVi": "Có quá nhiều đường."
+    },
+    {
+      "id": "en-a2-08-w06-ex",
+      "text": "Add a little salt.",
+      "translationVi": "Thêm một ít muối."
+    },
+    {
+      "id": "en-a2-08-w07-ex",
+      "text": "We have three bottles of water.",
+      "translationVi": "Chúng tôi có ba chai nước."
+    },
+    {
+      "id": "en-a2-08-w08-ex",
+      "text": "There are four chairs.",
+      "translationVi": "Có bốn cái ghế."
+    },
+    {
+      "id": "en-a2-08-w09-ex",
+      "text": "There is enough space for the table.",
+      "translationVi": "Có đủ chỗ cho cái bàn."
+    },
+    {
+      "id": "en-a2-08-w10-ex",
+      "text": "This recipe makes four portions.",
+      "translationVi": "Công thức này làm được bốn phần ăn."
+    },
+    {
+      "id": "en-a2-09-w01-ex",
+      "text": "We left early because the road was busy.",
+      "translationVi": "Chúng tôi đi sớm vì đường đông."
+    },
+    {
+      "id": "en-a2-09-w02-ex",
+      "text": "Although it rained, we walked.",
+      "translationVi": "Mặc dù mưa, chúng tôi vẫn đi bộ."
+    },
+    {
+      "id": "en-a2-09-w03-ex",
+      "text": "The room is small, but it is quiet.",
+      "translationVi": "Phòng nhỏ nhưng yên tĩnh."
+    },
+    {
+      "id": "en-a2-09-w04-ex",
+      "text": "It was late, so we went home.",
+      "translationVi": "Đã muộn nên chúng tôi về nhà."
+    },
+    {
+      "id": "en-a2-09-w05-ex",
+      "text": "What was the reason for the delay?",
+      "translationVi": "Lý do chậm trễ là gì?"
+    },
+    {
+      "id": "en-a2-09-w06-ex",
+      "text": "The result was better than expected.",
+      "translationVi": "Kết quả tốt hơn dự kiến."
+    },
+    {
+      "id": "en-a2-09-w07-ex",
+      "text": "There was a short delay.",
+      "translationVi": "Có một sự chậm trễ ngắn."
+    },
+    {
+      "id": "en-a2-09-w08-ex",
+      "text": "There was a lot of traffic.",
+      "translationVi": "Có nhiều xe cộ trên đường."
+    },
+    {
+      "id": "en-a2-09-w09-ex",
+      "text": "The event starts at ten.",
+      "translationVi": "Sự kiện bắt đầu lúc mười giờ."
+    },
+    {
+      "id": "en-a2-09-w10-ex",
+      "text": "We have another choice.",
+      "translationVi": "Chúng tôi có một lựa chọn khác."
+    },
+    {
+      "id": "en-a2-10-w01-ex",
+      "text": "We are planning a picnic.",
+      "translationVi": "Chúng tôi đang lên kế hoạch ăn ngoài trời."
+    },
+    {
+      "id": "en-a2-10-w02-ex",
+      "text": "Bring a blanket for the grass.",
+      "translationVi": "Mang một tấm trải để dùng trên cỏ."
+    },
+    {
+      "id": "en-a2-10-w03-ex",
+      "text": "Put the food in a container.",
+      "translationVi": "Cho đồ ăn vào hộp đựng."
+    },
+    {
+      "id": "en-a2-10-w04-ex",
+      "text": "Two volunteers will help.",
+      "translationVi": "Hai người tình nguyện sẽ giúp."
+    },
+    {
+      "id": "en-a2-10-w05-ex",
+      "text": "We have two spare chairs.",
+      "translationVi": "Chúng tôi có hai ghế dự phòng."
+    },
+    {
+      "id": "en-a2-10-w06-ex",
+      "text": "Please confirm the place.",
+      "translationVi": "Xin xác nhận địa điểm."
+    },
+    {
+      "id": "en-a2-10-w07-ex",
+      "text": "I will fetch the blankets.",
+      "translationVi": "Tôi sẽ đi lấy các tấm trải."
+    },
+    {
+      "id": "en-a2-10-w08-ex",
+      "text": "I am going to pack the food.",
+      "translationVi": "Tôi định xếp đồ ăn vào túi."
+    },
+    {
+      "id": "en-a2-10-w09-ex",
+      "text": "We can borrow two chairs.",
+      "translationVi": "Chúng tôi có thể mượn hai ghế."
+    },
+    {
+      "id": "en-a2-10-w10-ex",
+      "text": "If it is dry, we will sit outside.",
+      "translationVi": "Nếu trời khô ráo, chúng tôi sẽ ngồi ngoài trời."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-a2-06-grammar",
+      "title": "Tương lai theo góc nhìn",
+      "form": "will + V; am/is/are going to + V; am/is/are + V-ing + mốc tương lai",
+      "usage": "Phân biệt lời quyết định/hứa, dự định và cuộc hẹn; kiểm tra ngữ cảnh thay vì chỉ nhìn tomorrow.",
+      "exceptions": "Nhiều tình huống chấp nhận hơn một dạng; going to cũng dùng dự đoán có dấu hiệu, will cũng dùng dự đoán.",
+      "commonErrorsVi": "Không bỏ be trước going to, không dùng will calls; một lời sẽ đặt lịch chưa xác nhận đã đặt.",
+      "examples": [
+        {
+          "text": "A: Are you free tomorrow morning?\nB: No. I am seeing the dentist at ten.\nA: Then let us meet at two in the afternoon.\nB: Fine. I will bring your book.\nA: Thanks. I am going to read it this weekend.",
+          "translationVi": "A: Sáng mai bạn rảnh không?\nB: Không. Tôi có hẹn với nha sĩ lúc mười giờ.\nA: Vậy gặp lúc hai giờ chiều nhé.\nB: Được. Tôi sẽ mang sách của bạn đến.\nA: Cảm ơn. Tôi định đọc nó vào cuối tuần này."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-07-grammar",
+      "title": "Điều kiện có thể xảy ra",
+      "form": "If + present simple, will/can + V; If + clause, imperative; unless = if not trong mẫu cơ bản",
+      "usage": "Nêu kế hoạch theo điều kiện có thể xảy ra; vế if hiện tại đơn có thể chỉ tương lai.",
+      "exceptions": "Vế chính có thể là lời chỉ dẫn hoặc can; will trong if có cách dùng khác ngoài phạm vi bài.",
+      "commonErrorsVi": "Không suy If it rains là chắc chắn sẽ mưa; không thêm not sau unless nếu không kiểm nghĩa.",
+      "examples": [
+        {
+          "text": "A: What will we do if it rains on Sunday?\nB: We will use the indoor room. We will not cancel the class.\nA: And if the weather is dry?\nB: We can work in the garden. I will send a message at eight on Sunday morning.",
+          "translationVi": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?\nB: Dùng phòng trong nhà. Không hủy buổi học.\nA: Nếu trời khô ráo thì sao?\nB: Có thể làm việc trong vườn. Tôi sẽ nhắn lúc tám giờ sáng Chủ nhật."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-08-grammar",
+      "title": "Lượng, đánh giá và vị trí",
+      "form": "a few/many + plural count noun; a little/much + uncountable noun; enough + noun; adjective + enough; too + adjective",
+      "usage": "Chọn lượng theo nghĩa danh từ và số người/nhu cầu thực tế, không chỉ theo một từ tiếng Việt.",
+      "exceptions": "A few không có số cố định; một số danh từ đổi cách đếm theo nghĩa. Too còn nghĩa cũng ngoài phạm vi quá mức.",
+      "commonErrorsVi": "Không dùng a few water/enough big/too much heavy; không suy lượng ít là chắc chắn thiếu.",
+      "examples": [
+        {
+          "text": "A: We have four guests and two hosts. Do we have enough chairs?\nB: We have four chairs, so we need two more.\nA: How much water is there?\nB: Three litres. That is enough for lunch. We do not need more.",
+          "translationVi": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?\nB: Có bốn ghế nên cần thêm hai cái.\nA: Có bao nhiêu nước?\nB: Ba lít. Đủ cho bữa trưa. Không cần thêm."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-09-grammar",
+      "title": "Lý do và điều ngược dự đoán",
+      "form": "because + reason clause; cause clause + so + result clause; although + clause, main clause; clause + but + clause",
+      "usage": "Giữ đúng quan hệ và thứ tự thông tin; phân biệt điều kiện chưa chắc với nhượng bộ xác nhận hai ý.",
+      "exceptions": "Vị trí because/although có thể thay đổi; chỉ áp dụng quy tắc không ghép đôi trùng chức năng cho cùng cấu trúc đang học.",
+      "commonErrorsVi": "Không chuyển vì…nên… thành because…so… hoặc mặc dù…nhưng… thành although…but… trong mẫu chuẩn.",
+      "examples": [
+        {
+          "text": "A: Why did you take a taxi this morning?\nB: Because there was a lot of traffic, I left home early. But the bus did not arrive.\nA: Were you late for the event?\nB: No. I took a taxi, so I arrived on time.",
+          "translationVi": "A: Vì sao sáng nay bạn đi taxi?\nB: Vì đường đông nên tôi đi sớm. Nhưng xe buýt không đến.\nA: Bạn có đến sự kiện muộn không?\nB: Không. Tôi đi taxi nên đến đúng giờ."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-10-grammar",
+      "title": "Phối hợp lịch, điều kiện và lượng",
+      "form": "be + V-ing/going to; will + V; if + present; enough + noun; because/so/although/but",
+      "usage": "Đọc riêng từng mốc và từng nguồn dữ kiện, dùng số lượng để kiểm đủ thay vì suy đoán.",
+      "exceptions": "Một bài ôn không chứng nhận A2; lời hứa và phương án điều kiện chưa phải việc hoàn tất.",
+      "commonErrorsVi": "Không trộn giờ nghe với giờ đọc; không suy a few thành đủ; không cộng đồ chưa được xác nhận đã mang.",
+      "examples": [
+        {
+          "text": "A: We are meeting at the community room at nine on Saturday morning.\nB: Are we still eating outdoors?\nA: Only if it is dry. If it rains, we will eat in the room.\nB: Six people are coming. We have four plates. I will bring two more.\nA: Thanks. I have already packed the food, but I have not fetched the blankets yet.",
+          "translationVi": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.\nB: Vẫn ăn ngoài trời à?\nA: Chỉ khi trời khô ráo. Nếu mưa, chúng ta ăn trong phòng.\nB: Có sáu người đến. Đang có bốn đĩa. Tôi sẽ mang thêm hai cái.\nA: Cảm ơn. Tôi đã xếp đồ ăn rồi nhưng chưa đi lấy tấm trải."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "en-a2-06-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Are you free tomorrow morning?\nB: No. I am seeing the dentist at ten.\nA: Then let us meet at two in the afternoon.\nB: Fine. I will bring your book.\nA: Thanks. I am going to read it this weekend.",
+      "translationVi": "A: Sáng mai bạn rảnh không?\nB: Không. Tôi có hẹn với nha sĩ lúc mười giờ.\nA: Vậy gặp lúc hai giờ chiều nhé.\nB: Được. Tôi sẽ mang sách của bạn đến.\nA: Cảm ơn. Tôi định đọc nó vào cuối tuần này.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-06-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "On Wednesday evening, Hoa checks her plans. She is meeting Linh at the library at nine on Thursday morning. They agreed on the time yesterday. Hoa is going to look for a book about plants. She has not chosen a title yet. Her brother says, \"I will carry your bag if it is heavy.\" He has not promised to buy a book.",
+      "translationVi": "Tối thứ Tư, Hoa kiểm tra kế hoạch. Cô ấy sẽ gặp Linh ở thư viện lúc chín giờ sáng thứ Năm. Hôm qua họ đã thống nhất giờ. Hoa định tìm một cuốn sách về cây cối. Cô ấy chưa chọn tên sách. Em trai nói: \"Em sẽ xách túi cho chị nếu nó nặng.\" Cậu ấy chưa hứa mua sách.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-07-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: What will we do if it rains on Sunday?\nB: We will use the indoor room. We will not cancel the class.\nA: And if the weather is dry?\nB: We can work in the garden. I will send a message at eight on Sunday morning.",
+      "translationVi": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?\nB: Dùng phòng trong nhà. Không hủy buổi học.\nA: Nếu trời khô ráo thì sao?\nB: Có thể làm việc trong vườn. Tôi sẽ nhắn lúc tám giờ sáng Chủ nhật.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-07-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Saturday walk: If the weather is dry at nine in the morning, the group will meet at the park gate at ten. If it rains, they will meet at the library at ten instead. The organiser will confirm the place at nine. It is Friday now, and the meeting place has not been confirmed. Contact Lan if you need help finding the gate.",
+      "translationVi": "Chuyến đi bộ thứ Bảy: nếu trời khô ráo lúc chín giờ sáng, nhóm sẽ gặp ở cổng công viên lúc mười giờ. Nếu mưa, thay vào đó họ gặp ở thư viện lúc mười giờ. Người tổ chức sẽ xác nhận địa điểm lúc chín giờ. Hiện là thứ Sáu và địa điểm chưa được xác nhận. Liên hệ Lan nếu bạn cần giúp tìm cổng.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-08-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: We have four guests and two hosts. Do we have enough chairs?\nB: We have four chairs, so we need two more.\nA: How much water is there?\nB: Three litres. That is enough for lunch. We do not need more.",
+      "translationVi": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?\nB: Có bốn ghế nên cần thêm hai cái.\nA: Có bao nhiêu nước?\nB: Ba lít. Đủ cho bữa trưa. Không cần thêm.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-08-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Recipe for four portions: Use 200 grams of flour, 100 grams of sugar and 300 millilitres of water. Mai has 250 grams of flour, 80 grams of sugar and 500 millilitres of water. She has enough flour and water, but not enough sugar. She will buy 20 grams of sugar. She will not use all the water she has.",
+      "translationVi": "Công thức cho bốn phần ăn: dùng 200 gram bột mì, 100 gram đường và 300 ml nước. Mai có 250 gram bột mì, 80 gram đường và 500 ml nước. Cô ấy đủ bột và nước nhưng thiếu đường. Cô ấy sẽ mua 20 gram đường. Cô ấy không dùng toàn bộ nước đang có.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-09-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Why did you take a taxi this morning?\nB: Because there was a lot of traffic, I left home early. But the bus did not arrive.\nA: Were you late for the event?\nB: No. I took a taxi, so I arrived on time.",
+      "translationVi": "A: Vì sao sáng nay bạn đi taxi?\nB: Vì đường đông nên tôi đi sớm. Nhưng xe buýt không đến.\nA: Bạn có đến sự kiện muộn không?\nB: Không. Tôi đi taxi nên đến đúng giờ.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-09-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "The outdoor reading event starts at ten on Sunday morning. It will take place in the garden, although the weather is cool. The organiser has moved the chairs under a roof because rain is possible. The event has not been cancelled. Families can bring a blanket, but they do not have to bring chairs. All twenty chairs are ready.",
+      "translationVi": "Sự kiện đọc sách ngoài trời bắt đầu lúc mười giờ sáng Chủ nhật. Sự kiện diễn ra trong vườn mặc dù trời mát/lạnh nhẹ. Người tổ chức đã chuyển ghế vào dưới mái che vì có thể mưa. Sự kiện chưa bị hủy. Các gia đình có thể mang chăn nhưng không bắt buộc mang ghế. Cả hai mươi ghế đã sẵn sàng.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-10-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: We are meeting at the community room at nine on Saturday morning.\nB: Are we still eating outdoors?\nA: Only if it is dry. If it rains, we will eat in the room.\nB: Six people are coming. We have four plates. I will bring two more.\nA: Thanks. I have already packed the food, but I have not fetched the blankets yet.",
+      "translationVi": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.\nB: Vẫn ăn ngoài trời à?\nA: Chỉ khi trời khô ráo. Nếu mưa, chúng ta ăn trong phòng.\nB: Có sáu người đến. Đang có bốn đĩa. Tôi sẽ mang thêm hai cái.\nA: Cảm ơn. Tôi đã xếp đồ ăn rồi nhưng chưa đi lấy tấm trải.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-10-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Sunday family reading group: Ten people have confirmed. The organisers have eight chairs and will borrow two more from Mai. They are meeting at the library at two in the afternoon. Although the garden is open, they will use the indoor room because rain is possible. Linh has packed twelve bottles of water. Each person needs one bottle, so there will be two spare bottles. Nam will fetch the books at one in the afternoon, before the group meets.",
+      "translationVi": "Nhóm đọc sách gia đình Chủ nhật: mười người đã xác nhận. Người tổ chức có tám ghế và sẽ mượn thêm hai từ Mai. Họ hẹn ở thư viện lúc hai giờ chiều. Mặc dù vườn mở, họ sẽ dùng phòng trong nhà vì có thể mưa. Linh đã xếp mười hai chai nước. Mỗi người cần một chai nên sẽ dư hai chai dự phòng. Nam sẽ đi lấy sách lúc một giờ, trước lúc nhóm gặp.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "track": "foundation",
+      "order": 36,
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "summary": "Dùng will, be going to và hiện tại tiếp diễn có mốc tương lai; nhận ra các dạng có thể chồng nghĩa.",
+      "objectives": [
+        "en-a2-06"
+      ],
+      "prerequisites": [
+        "en-a2-05"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "sections": [
+        {
+          "title": "Không có một cách nói tương lai cho mọi việc",
+          "text": "I will help you thường phù hợp khi vừa quyết định giúp hoặc đưa lời hứa. I am going to visit my aunt nêu dự định đã có. I am meeting my aunt at six tomorrow dễ cho người nghe hiểu một cuộc hẹn đã sắp xếp. Cả ba đều nói về tương lai trong những bối cảnh này, nhưng góc nhìn khác nhau. Một cuộc hẹn cũng có thể được diễn đạt bằng going to; không kết luận một câu sai chỉ vì có nhiều dạng tự nhiên cùng phù hợp."
+        },
+        {
+          "title": "Đủ trợ động từ và dạng động từ",
+          "text": "Will + động từ gốc: she will call, không thêm s vào call; phủ định will not/won’t. Going to phải có am/is/are: I am going to call, she is going to call. Hiện tại tiếp diễn dùng am/is/are + V-ing với ngữ cảnh tương lai rõ: We are meeting on Friday. Đừng bỏ be thành I going to call. Câu hỏi đảo will hoặc be: Will she call? Are you going to call?"
+        },
+        {
+          "title": "Dự đoán và bằng chứng hiện tại",
+          "text": "I think the trip will be fun là dự đoán/ý kiến. Look at those dark clouds. It is going to rain gắn dự đoán với dấu hiệu đang quan sát. Hai dạng không chỉ dùng cho kế hoạch; cũng không phải mọi việc có bằng chứng đều cấm will. Trong bài tập chọn dạng, đề sẽ nêu rõ tình huống và yêu cầu cấu trúc hoặc cho phương án sao cho chỉ một đáp án đúng về cấu trúc. Không dùng cảm giác chắc chắn để biến mọi dự đoán thành sự thật."
+        },
+        {
+          "title": "Nghe giờ và xác nhận mức độ chắc chắn",
+          "text": "I am seeing the dentist at ten tomorrow nêu lịch hẹn, chưa nói khám xong. I will book an appointment mới là lời sẽ đặt, chưa phải đã đặt. Khi nghe thay đổi, ghi riêng giờ cũ và giờ được xác nhận cuối. Next Friday không tự cho một ngày/tháng nếu không biết hôm nay; khi hẹn với gia đình có thể nói rõ ngày và giờ. Hỏi lại Is that confirmed? nếu cần biết một lời dự định đã thành lịch hẹn chưa."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "en-a2-06-w01",
+        "en-a2-06-w02",
+        "en-a2-06-w03",
+        "en-a2-06-w04",
+        "en-a2-06-w05",
+        "en-a2-06-w06",
+        "en-a2-06-w07",
+        "en-a2-06-w08",
+        "en-a2-06-w09",
+        "en-a2-06-w10"
+      ],
+      "grammarIds": [
+        "en-a2-06-grammar"
+      ],
+      "listeningIds": [
+        "en-a2-06-listening"
+      ],
+      "readingIds": [
+        "en-a2-06-reading"
+      ],
+      "exerciseIds": [
+        "en-a2-06-q01",
+        "en-a2-06-q02",
+        "en-a2-06-q03",
+        "en-a2-06-q04",
+        "en-a2-06-q05",
+        "en-a2-06-q06",
+        "en-a2-06-q07",
+        "en-a2-06-q08",
+        "en-a2-06-q09",
+        "en-a2-06-q10",
+        "en-a2-06-q11",
+        "en-a2-06-q12"
+      ]
+    },
+    {
+      "id": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "track": "foundation",
+      "order": 37,
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "summary": "Dùng if + hiện tại đơn với will/can hoặc lời chỉ dẫn; phân biệt điều kiện, thời gian và sự thật đã xác nhận.",
+      "objectives": [
+        "en-a2-07"
+      ],
+      "prerequisites": [
+        "en-a2-06"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "sections": [
+        {
+          "title": "Nếu là một nhánh, không phải dự báo",
+          "text": "If it rains tomorrow, we will stay indoors nêu kế hoạch trong trường hợp trời mưa. Câu không khẳng định ngày mai chắc chắn mưa, cũng không khẳng định chắc chắn sẽ ở trong nhà. Đọc vế if trước để xác định điều kiện rồi mới nối kết quả. Với hai nhánh if it rains/if it is dry, hãy ghi hai phương án riêng; không gộp thành một thông báo hủy hoạt động."
+        },
+        {
+          "title": "Hiện tại trong vế if hướng tới tương lai",
+          "text": "Mẫu cơ bản là if + hiện tại đơn, will + động từ gốc: If she arrives early, we will start at nine. She ở hiện tại đơn nên arrives có s; sau will dùng start. Không viết if she will arrives theo mẫu điều kiện đang học. Có những cách dùng will trong vế if mang nghĩa sẵn lòng hoặc đặc biệt khác, nhưng chúng nằm ngoài bài; quy tắc nhập môn không phải lệnh cấm mọi will sau if trong toàn tiếng Anh."
+        },
+        {
+          "title": "Đổi thứ tự và thay loại kết quả",
+          "text": "We will start at nine if she arrives early giữ quan hệ nghĩa khi đảo hai vế. Khi vế if đứng đầu, thường có dấu phẩy; khi ở sau thường không cần. Kết quả có thể là can hoặc chỉ dẫn: If you need help, call me. Điều kiện loại một không buộc mọi vế chính phải có will. If you heat ice, it melts nói sự thật chung theo mẫu zero conditional; hãy phân biệt với kế hoạch một chuyến đi cụ thể ngày mai."
+        },
+        {
+          "title": "Unless và thời điểm được trông đợi",
+          "text": "Unless it rains, we will eat outside thường tương đương if it does not rain. Không thêm not một cách máy móc sau unless vì có thể đảo nghĩa. When I arrive, I will call you đặt việc đến như thời điểm được trông đợi; if I arrive có sắc thái điều kiện hơn. Trong mệnh đề thời gian tương lai kiểu này dùng arrive, không dùng will arrive. Nếu chưa chắc kế hoạch có thực hiện, nói rõ điều kiện thay vì viết when khiến người đọc tưởng đã xác nhận."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "en-a2-07-w01",
+        "en-a2-07-w02",
+        "en-a2-07-w03",
+        "en-a2-07-w04",
+        "en-a2-07-w05",
+        "en-a2-07-w06",
+        "en-a2-07-w07",
+        "en-a2-07-w08",
+        "en-a2-07-w09",
+        "en-a2-07-w10"
+      ],
+      "grammarIds": [
+        "en-a2-07-grammar"
+      ],
+      "listeningIds": [
+        "en-a2-07-listening"
+      ],
+      "readingIds": [
+        "en-a2-07-reading"
+      ],
+      "exerciseIds": [
+        "en-a2-07-q01",
+        "en-a2-07-q02",
+        "en-a2-07-q03",
+        "en-a2-07-q04",
+        "en-a2-07-q05",
+        "en-a2-07-q06",
+        "en-a2-07-q07",
+        "en-a2-07-q08",
+        "en-a2-07-q09",
+        "en-a2-07-q10",
+        "en-a2-07-q11",
+        "en-a2-07-q12"
+      ]
+    },
+    {
+      "id": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "track": "foundation",
+      "order": 38,
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "summary": "Chọn lượng theo loại danh từ và nhu cầu; phân biệt một ít còn dùng được với gần như không còn.",
+      "objectives": [
+        "en-a2-08"
+      ],
+      "prerequisites": [
+        "en-a2-07"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "sections": [
+        {
+          "title": "Đếm từng đơn vị hay nói một lượng",
+          "text": "Many và a few đi với danh từ đếm được số nhiều: many chairs, a few bottles. Much và a little đi với danh từ không đếm được trong nghĩa đang dùng: much water, a little flour. Nước có thể đo bằng bottles of water nhưng water không tự thêm s để chỉ số chai. Một từ có thể đổi cách dùng theo nghĩa: two coffees ở quán thường chỉ hai phần/cốc; bài này dùng water/flour như chất và bottles/chairs như đơn vị."
+        },
+        {
+          "title": "Có a làm đổi thái độ với lượng nhỏ",
+          "text": "A few chairs là có một ít ghế; a little water là còn một ít nước, thường nhấn mạnh vẫn có. Few chairs hoặc little water thiên về quá ít/gần như không có so với nhu cầu. Không có số lượng cố định cho a few trong mọi tình huống: ba ghế có thể đủ cho ba người và thiếu cho mười người. Đọc cả nhu cầu rồi mới kết luận đủ; không gán a few bằng một con số duy nhất."
+        },
+        {
+          "title": "Đúng vị trí của enough và too",
+          "text": "Enough đứng trước danh từ: enough chairs, enough space; sau tính từ: big enough. Too đứng trước tính từ: too small; trước lượng từ theo mẫu too many chairs, too much salt. Too trong nghĩa này là vượt mức thích hợp, không chỉ rất: very hot chưa chắc nóng đến mức không uống được; too hot to drink nói nóng quá không uống được ở tình huống đó. Đừng viết enough big hay too much heavy."
+        },
+        {
+          "title": "Kiểm lượng cần và lượng có",
+          "text": "Cần sáu ghế, có bốn: not enough chairs. Cần 500 ml nước, có đúng 500 ml: enough water, chưa thể nói quá nhiều. Một bảng nguyên liệu và một hội thoại mua đồ có thể dùng số khác nhau; không lấy dữ kiện của đoạn này trả lời cho đoạn kia. Khi đặt câu với how much/how many, xét danh từ ngay sau: how much flour, how many bags of flour. Bags là đếm được dù flour là chất."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "en-a2-08-w01",
+        "en-a2-08-w02",
+        "en-a2-08-w03",
+        "en-a2-08-w04",
+        "en-a2-08-w05",
+        "en-a2-08-w06",
+        "en-a2-08-w07",
+        "en-a2-08-w08",
+        "en-a2-08-w09",
+        "en-a2-08-w10"
+      ],
+      "grammarIds": [
+        "en-a2-08-grammar"
+      ],
+      "listeningIds": [
+        "en-a2-08-listening"
+      ],
+      "readingIds": [
+        "en-a2-08-reading"
+      ],
+      "exerciseIds": [
+        "en-a2-08-q01",
+        "en-a2-08-q02",
+        "en-a2-08-q03",
+        "en-a2-08-q04",
+        "en-a2-08-q05",
+        "en-a2-08-q06",
+        "en-a2-08-q07",
+        "en-a2-08-q08",
+        "en-a2-08-q09",
+        "en-a2-08-q10",
+        "en-a2-08-q11",
+        "en-a2-08-q12"
+      ]
+    },
+    {
+      "id": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "track": "foundation",
+      "order": 39,
+      "title": "Nối ý đúng: because, so, but và although",
+      "summary": "Phân biệt nguyên nhân, kết quả và điều trái dự đoán; tránh ghép because–so hoặc although–but trong cùng một cấu trúc chuẩn.",
+      "objectives": [
+        "en-a2-09"
+      ],
+      "prerequisites": [
+        "en-a2-08"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "sections": [
+        {
+          "title": "Đọc quan hệ trước khi nối",
+          "text": "Because đi trước mệnh đề nêu nguyên nhân: We stayed home because it rained. So nối kết quả sau nguyên nhân: It rained, so we stayed home. Thay từ nối có thể đổi thứ tự giải thích nhưng phải giữ quan hệ hợp lý. Một việc xảy ra trước chưa chắc gây ra việc sau; không tự thêm lý do khi văn bản chỉ nói and. Trong câu hỏi đọc, tìm dữ kiện người viết nêu, không thay bằng một lý do ngoài đời có thể đúng."
+        },
+        {
+          "title": "Một cặp vế không cần hai từ nối trùng chức năng",
+          "text": "Mẫu chuẩn đang học dùng Because it rained, we stayed home hoặc It rained, so we stayed home. Không ghép Because it rained, so we stayed home trong cùng cấu trúc. Người Việt và người học Trung có thể quen vì…nên… hoặc 因为…所以…, nhưng không chuyển nguyên cặp sang tiếng Anh. Đây là hướng dẫn cho văn viết/câu chuẩn của bài, không phải đánh giá mọi lời nói ngập ngừng ngoài đời."
+        },
+        {
+          "title": "Trái dự đoán khác với nguyên nhân",
+          "text": "Although it rained, we went for a walk: mưa là trở ngại nhưng vẫn đi. It rained, but we went for a walk nêu đối lập tương tự từ một cách tổ chức khác. Không dùng Although it rained, but we went trong mẫu chuẩn. Although + chủ ngữ + động từ, không chỉ đứng trước một danh từ trần để thay because of/despite. Bài này chưa luyện sâu despite; tránh chọn từ chỉ vì cùng dịch là mặc dù."
+        },
+        {
+          "title": "Không đảo nghĩa điều kiện và nhượng bộ",
+          "text": "Although the bus was late, Mai arrived on time khẳng định cả xe buýt trễ lẫn Mai đúng giờ. If the bus is late, Mai will call chỉ là điều kiện cho hành động gọi. Trong thông báo hủy/đổi, tìm danh từ chỉ sự kiện và động từ cụ thể: delayed là chậm lại, cancelled là hủy. On time nói đúng giờ dự kiến; in time nói kịp trước khi quá muộn theo ngữ cảnh. Đọc kỹ để không tự đổi trễ thành hủy."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "en-a2-09-w01",
+        "en-a2-09-w02",
+        "en-a2-09-w03",
+        "en-a2-09-w04",
+        "en-a2-09-w05",
+        "en-a2-09-w06",
+        "en-a2-09-w07",
+        "en-a2-09-w08",
+        "en-a2-09-w09",
+        "en-a2-09-w10"
+      ],
+      "grammarIds": [
+        "en-a2-09-grammar"
+      ],
+      "listeningIds": [
+        "en-a2-09-listening"
+      ],
+      "readingIds": [
+        "en-a2-09-reading"
+      ],
+      "exerciseIds": [
+        "en-a2-09-q01",
+        "en-a2-09-q02",
+        "en-a2-09-q03",
+        "en-a2-09-q04",
+        "en-a2-09-q05",
+        "en-a2-09-q06",
+        "en-a2-09-q07",
+        "en-a2-09-q08",
+        "en-a2-09-q09",
+        "en-a2-09-q10",
+        "en-a2-09-q11",
+        "en-a2-09-q12"
+      ]
+    },
+    {
+      "id": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "track": "foundation",
+      "order": 40,
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "summary": "Theo dõi lịch hẹn, phương án thời tiết, lượng đồ dùng và lý do thay đổi trong hai tình huống mới.",
+      "objectives": [
+        "en-a2-10"
+      ],
+      "prerequisites": [
+        "en-a2-09"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-future-2026-12",
+        "bc-first-conditional-2026-12",
+        "bc-quantifiers-2026-12",
+        "bc-conjunctions-2026-12",
+        "cambridge-too-enough-2026-12"
+      ],
+      "sections": [
+        {
+          "title": "Chuẩn bị trước khi ghép kỹ năng",
+          "text": "Buổi ôn phối hợp kiến thức bài6–9 với các thì đã học. Confirm nghĩa xác nhận; spare là để dự phòng; container là hộp đựng; volunteer là người tình nguyện. Đọc phần từ và đoạn giảng trước, rồi thử làm câu hỏi khi chưa mở bản dịch. Không lấy số ghế của bài cũ làm số ghế của bài này: mỗi văn bản có số liệu và người chịu trách nhiệm riêng."
+        },
+        {
+          "title": "Lập bảng lịch và điều kiện",
+          "text": "Ghi thời điểm đã thống nhất riêng với ý định và lời sẽ giúp. We are meeting at nine là lịch đang được nêu; I will fetch the blankets là lời sẽ đi lấy, chưa chứng minh đã lấy. Nếu có if, ghi hai nhánh thực hiện. The organiser will confirm the place in a message at eight chưa phải đã nhận tin lúc tám. Đừng đổi phương án dự phòng thành sự kiện đã xảy ra chỉ vì người nói kể rất chắc."
+        },
+        {
+          "title": "Kiểm đủ thay vì đoán nhiều hay ít",
+          "text": "Lấy số người cần ghế trừ số ghế dùng được để xác định thiếu bao nhiêu. Spare chairs có thể là ghế dự phòng ngoài số cần thiết, không phải ghế hỏng. Enough phụ thuộc nhu cầu: mười ghế không đủ cho mười hai người nhưng đủ cho tám người. Với đồ ăn/nước, phân biệt lượng cả nhóm cần và phần một người mang. Không cộng một việc dự định vào số đã chuẩn bị."
+        },
+        {
+          "title": "Giải thích lựa chọn bằng bằng chứng",
+          "text": "Khi trả lời vì sao chuyển phòng, dùng nguyên nhân được nêu, không tự chọn vì giá rẻ hơn nếu bài chỉ nói nguy cơ mưa. Although xác nhận một trở ngại nhưng kết quả vẫn xảy ra; because/so nêu nguyên nhân/kết quả. Sau lượt làm, phân loại lỗi theo lịch, điều kiện, lượng hay từ nối để chọn bài ôn. Bài đóng này chưa đo nói/viết tự do, không chứng nhận toàn A2 hoặc khả năng tổ chức sự kiện ngoài đời."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "en-a2-10-w01",
+        "en-a2-10-w02",
+        "en-a2-10-w03",
+        "en-a2-10-w04",
+        "en-a2-10-w05",
+        "en-a2-10-w06",
+        "en-a2-10-w07",
+        "en-a2-10-w08",
+        "en-a2-10-w09",
+        "en-a2-10-w10"
+      ],
+      "grammarIds": [
+        "en-a2-10-grammar"
+      ],
+      "listeningIds": [
+        "en-a2-10-listening"
+      ],
+      "readingIds": [
+        "en-a2-10-reading"
+      ],
+      "exerciseIds": [
+        "en-a2-10-q01",
+        "en-a2-10-q02",
+        "en-a2-10-q03",
+        "en-a2-10-q04",
+        "en-a2-10-q05",
+        "en-a2-10-q06",
+        "en-a2-10-q07",
+        "en-a2-10-q08",
+        "en-a2-10-q09",
+        "en-a2-10-q10",
+        "en-a2-10-q11",
+        "en-a2-10-q12"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-a2-06-q01",
+      "lessonId": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prompt": "Điền am/is/are: She ___ going to call tonight.",
+      "hint": "Chủ ngữ she dùng is.",
+      "explanation": "She is going to call cần be; call giữ dạng gốc.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you free tomorrow morning?",
+      "meaning": "A: Sáng mai bạn rảnh không?",
+      "acceptedAnswers": [
+        "is"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-06-q02",
+      "lessonId": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prompt": "Chọn câu đúng về cấu trúc.",
+      "hint": "Sau will dùng động từ gốc.",
+      "explanation": "She will call không thêm s; going to cần be.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you free tomorrow morning?",
+      "meaning": "A: Sáng mai bạn rảnh không?",
+      "options": [
+        "She will calls.",
+        "She will call.",
+        "She going to call."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-a2-06-q03",
+      "lessonId": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prompt": "Sắp xếp câu “Chúng tôi sẽ gặp nhau ngày mai” dùng hiện tại tiếp diễn.",
+      "hint": "Giữ be trước V-ing.",
+      "explanation": "We are meeting tomorrow có mốc tương lai rõ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you free tomorrow morning?",
+      "meaning": "A: Sáng mai bạn rảnh không?",
+      "acceptedAnswers": [
+        "We are meeting tomorrow",
+        "Tomorrow we are meeting"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "tomorrow",
+        "meeting",
+        "We",
+        "are"
+      ]
+    },
+    {
+      "id": "en-a2-06-q04",
+      "lessonId": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prompt": "I will book an appointment cho biết điều gì?",
+      "hint": "Tách lời sẽ làm và việc đã hoàn tất.",
+      "explanation": "Người nói sẽ đặt; chưa xác nhận lịch đã được đặt.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you free tomorrow morning?",
+      "meaning": "A: Sáng mai bạn rảnh không?",
+      "options": [
+        "Người nói sẽ đặt lịch",
+        "Lịch chắc chắn đã đặt xong",
+        "Buổi hẹn đã diễn ra"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-a2-06-q05",
+      "lessonId": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prompt": "An appointment thường là gì?",
+      "hint": "Từ này dùng cho lịch đã sắp xếp.",
+      "explanation": "Appointment là cuộc hẹn, không phải lời dự báo thời tiết.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: Are you free tomorrow morning?",
+      "meaning": "A: Sáng mai bạn rảnh không?",
+      "options": [
+        "Dự báo",
+        "Một chiếc túi",
+        "Cuộc hẹn"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-a2-06-q06",
+      "lessonId": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "type": "vocab",
+      "format": "cloze",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prompt": "Điền từ nghĩa là “tối nay”: I am going to cook ___.",
+      "hint": "Không dùng tomorrow cho tối nay.",
+      "explanation": "Tonight là tối nay; tomorrow là ngày mai.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: Are you free tomorrow morning?",
+      "meaning": "A: Sáng mai bạn rảnh không?",
+      "acceptedAnswers": [
+        "tonight"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-06-q07",
+      "lessonId": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prompt": "B có hẹn với nha sĩ lúc mấy giờ sáng? Gõ HH:MM.",
+      "hint": "Cuộc hẹn nha sĩ và cuộc gặp sau đó khác nhau.",
+      "explanation": "B nói at ten, trong bối cảnh tomorrow morning.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Are you free tomorrow morning?",
+      "meaning": "A: Sáng mai bạn rảnh không?",
+      "acceptedAnswers": [
+        "10:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Are you free tomorrow morning?\nB: No. I am seeing the dentist at ten.\nA: Then let us meet at two in the afternoon.\nB: Fine. I will bring your book.\nA: Thanks. I am going to read it this weekend.",
+      "translation": "A: Sáng mai bạn rảnh không?\nB: Không. Tôi có hẹn với nha sĩ lúc mười giờ.\nA: Vậy gặp lúc hai giờ chiều nhé.\nB: Được. Tôi sẽ mang sách của bạn đến.\nA: Cảm ơn. Tôi định đọc nó vào cuối tuần này."
+    },
+    {
+      "id": "en-a2-06-q08",
+      "lessonId": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prompt": "A và B chốt gặp nhau lúc mấy giờ chiều? Gõ HH:MM.",
+      "hint": "Two in the afternoon là hai giờ chiều.",
+      "explanation": "Giờ chốt là 14:00, không phải giờ nha sĩ 10:00.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Are you free tomorrow morning?",
+      "meaning": "A: Sáng mai bạn rảnh không?",
+      "acceptedAnswers": [
+        "14:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Are you free tomorrow morning?\nB: No. I am seeing the dentist at ten.\nA: Then let us meet at two in the afternoon.\nB: Fine. I will bring your book.\nA: Thanks. I am going to read it this weekend.",
+      "translation": "A: Sáng mai bạn rảnh không?\nB: Không. Tôi có hẹn với nha sĩ lúc mười giờ.\nA: Vậy gặp lúc hai giờ chiều nhé.\nB: Được. Tôi sẽ mang sách của bạn đến.\nA: Cảm ơn. Tôi định đọc nó vào cuối tuần này."
+    },
+    {
+      "id": "en-a2-06-q09",
+      "lessonId": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prompt": "Hoa gặp Linh lúc mấy giờ sáng thứ Năm? Gõ HH:MM.",
+      "hint": "Tìm lịch đã thống nhất.",
+      "explanation": "At nine on Thursday morning là 09:00.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Are you free tomorrow morning?",
+      "meaning": "A: Sáng mai bạn rảnh không?",
+      "acceptedAnswers": [
+        "09:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "On Wednesday evening, Hoa checks her plans. She is meeting Linh at the library at nine on Thursday morning. They agreed on the time yesterday. Hoa is going to look for a book about plants. She has not chosen a title yet. Her brother says, \"I will carry your bag if it is heavy.\" He has not promised to buy a book."
+    },
+    {
+      "id": "en-a2-06-q10",
+      "lessonId": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prompt": "Hoa đã chọn tên sách cụ thể chưa?",
+      "hint": "She has not chosen a title yet.",
+      "explanation": "Định tìm sách về cây chưa phải đã chọn tên.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Are you free tomorrow morning?",
+      "meaning": "A: Sáng mai bạn rảnh không?",
+      "options": [
+        "Đã chọn rồi",
+        "Chưa chọn",
+        "Đã mua hai cuốn"
+      ],
+      "answer": 1,
+      "passage": "On Wednesday evening, Hoa checks her plans. She is meeting Linh at the library at nine on Thursday morning. They agreed on the time yesterday. Hoa is going to look for a book about plants. She has not chosen a title yet. Her brother says, \"I will carry your bag if it is heavy.\" He has not promised to buy a book."
+    },
+    {
+      "id": "en-a2-06-q11",
+      "lessonId": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prompt": "Em trai đề nghị làm gì nếu túi nặng?",
+      "hint": "Đọc động từ carry.",
+      "explanation": "Đề nghị xách túi; không hứa mua sách.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Are you free tomorrow morning?",
+      "meaning": "A: Sáng mai bạn rảnh không?",
+      "options": [
+        "Xách túi",
+        "Mua sách",
+        "Gọi nha sĩ"
+      ],
+      "answer": 0,
+      "passage": "On Wednesday evening, Hoa checks her plans. She is meeting Linh at the library at nine on Thursday morning. They agreed on the time yesterday. Hoa is going to look for a book about plants. She has not chosen a title yet. Her brother says, \"I will carry your bag if it is heavy.\" He has not promised to buy a book."
+    },
+    {
+      "id": "en-a2-06-q12",
+      "lessonId": "en-a2-06",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "prompt": "Một cuộc hẹn đã sắp xếp có nhất thiết chỉ diễn đạt bằng hiện tại tiếp diễn không?",
+      "hint": "Các dạng tương lai có phần chồng nghĩa.",
+      "explanation": "Going to hoặc những dạng khác cũng có thể tự nhiên tùy cách nhìn và ngữ cảnh.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you free tomorrow morning?",
+      "meaning": "A: Sáng mai bạn rảnh không?",
+      "options": [
+        "Có, mọi dạng khác đều sai",
+        "Chỉ được dùng quá khứ đơn",
+        "Không, phải xét ngữ cảnh"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-a2-07-q01",
+      "lessonId": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prompt": "Điền arrive hoặc arrives: If she ___ early, we will start at nine.",
+      "hint": "She là ngôi thứ ba số ít ở hiện tại đơn.",
+      "explanation": "Vế if dùng arrives; sau will động từ giữ dạng gốc.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What will we do if it rains on Sunday?",
+      "meaning": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?",
+      "acceptedAnswers": [
+        "arrives"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-07-q02",
+      "lessonId": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prompt": "If it rains tomorrow, we will stay indoors cho biết gì?",
+      "hint": "Đây là điều kiện, không xác nhận thời tiết.",
+      "explanation": "Chỉ nêu phương án nếu mưa.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What will we do if it rains on Sunday?",
+      "meaning": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?",
+      "options": [
+        "Ngày mai chắc chắn mưa",
+        "Nếu mưa thì ở trong nhà",
+        "Đã ở trong nhà hôm qua"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-a2-07-q03",
+      "lessonId": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prompt": "Sắp xếp câu điều kiện “Nếu bạn cần giúp, hãy gọi tôi”.",
+      "hint": "Vế chính có thể là câu mệnh lệnh.",
+      "explanation": "If you need help, call me. Không bắt buộc thêm will.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What will we do if it rains on Sunday?",
+      "meaning": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?",
+      "acceptedAnswers": [
+        "If you need help call me",
+        "Call me if you need help"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "me",
+        "help",
+        "If",
+        "call",
+        "you",
+        "need"
+      ]
+    },
+    {
+      "id": "en-a2-07-q04",
+      "lessonId": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prompt": "Điền rain hoặc rains: We will go unless it ___.",
+      "hint": "Unless mang nghĩa trừ khi trong mẫu này.",
+      "explanation": "It rains ở hiện tại đơn; không thêm not để giữ nghĩa trừ khi mưa.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What will we do if it rains on Sunday?",
+      "meaning": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?",
+      "acceptedAnswers": [
+        "rains"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-07-q05",
+      "lessonId": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prompt": "Indoors là ở đâu?",
+      "hint": "Phân biệt trong nhà và ngoài trời.",
+      "explanation": "Indoors là ở trong nhà.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: What will we do if it rains on Sunday?",
+      "meaning": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?",
+      "options": [
+        "Trong nhà",
+        "Ngoài trời",
+        "Ở cổng công viên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-a2-07-q06",
+      "lessonId": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "type": "vocab",
+      "format": "cloze",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prompt": "Điền từ nghĩa là “cái ô”: Please take an ___.",
+      "hint": "Danh từ bắt đầu bằng nguyên âm trong phát âm.",
+      "explanation": "An umbrella là một cái ô.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: What will we do if it rains on Sunday?",
+      "meaning": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?",
+      "acceptedAnswers": [
+        "umbrella"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-07-q07",
+      "lessonId": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prompt": "Nếu mưa Chủ nhật, buổi học có hủy không?",
+      "hint": "B nói rõ will not cancel.",
+      "explanation": "Họ chuyển vào phòng trong nhà và vẫn học.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: What will we do if it rains on Sunday?",
+      "meaning": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?",
+      "options": [
+        "Có, hủy hẳn",
+        "Không có thông tin",
+        "Không, chuyển vào trong nhà"
+      ],
+      "answer": 2,
+      "audio": "A: What will we do if it rains on Sunday?\nB: We will use the indoor room. We will not cancel the class.\nA: And if the weather is dry?\nB: We can work in the garden. I will send a message at eight on Sunday morning.",
+      "translation": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?\nB: Dùng phòng trong nhà. Không hủy buổi học.\nA: Nếu trời khô ráo thì sao?\nB: Có thể làm việc trong vườn. Tôi sẽ nhắn lúc tám giờ sáng Chủ nhật."
+    },
+    {
+      "id": "en-a2-07-q08",
+      "lessonId": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prompt": "B sẽ nhắn lúc mấy giờ sáng Chủ nhật? Gõ HH:MM.",
+      "hint": "Tìm thời gian gửi tin, không phải giờ gặp.",
+      "explanation": "At eight on Sunday morning là 08:00.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: What will we do if it rains on Sunday?",
+      "meaning": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?",
+      "acceptedAnswers": [
+        "08:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: What will we do if it rains on Sunday?\nB: We will use the indoor room. We will not cancel the class.\nA: And if the weather is dry?\nB: We can work in the garden. I will send a message at eight on Sunday morning.",
+      "translation": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?\nB: Dùng phòng trong nhà. Không hủy buổi học.\nA: Nếu trời khô ráo thì sao?\nB: Có thể làm việc trong vườn. Tôi sẽ nhắn lúc tám giờ sáng Chủ nhật."
+    },
+    {
+      "id": "en-a2-07-q09",
+      "lessonId": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prompt": "Người tổ chức xác nhận địa điểm lúc mấy giờ sáng thứ Bảy? Gõ HH:MM.",
+      "hint": "Đừng nhầm giờ xác nhận và giờ gặp.",
+      "explanation": "Xác nhận lúc chín; gặp lúc mười.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: What will we do if it rains on Sunday?",
+      "meaning": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?",
+      "acceptedAnswers": [
+        "09:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Saturday walk: If the weather is dry at nine in the morning, the group will meet at the park gate at ten. If it rains, they will meet at the library at ten instead. The organiser will confirm the place at nine. It is Friday now, and the meeting place has not been confirmed. Contact Lan if you need help finding the gate."
+    },
+    {
+      "id": "en-a2-07-q10",
+      "lessonId": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prompt": "Nếu mưa, nhóm gặp ở đâu?",
+      "hint": "Đọc nhánh if it rains.",
+      "explanation": "Họ gặp ở thư viện lúc mười giờ.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: What will we do if it rains on Sunday?",
+      "meaning": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?",
+      "options": [
+        "Thư viện",
+        "Cổng công viên",
+        "Nhà Lan"
+      ],
+      "answer": 0,
+      "passage": "Saturday walk: If the weather is dry at nine in the morning, the group will meet at the park gate at ten. If it rains, they will meet at the library at ten instead. The organiser will confirm the place at nine. It is Friday now, and the meeting place has not been confirmed. Contact Lan if you need help finding the gate."
+    },
+    {
+      "id": "en-a2-07-q11",
+      "lessonId": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prompt": "Ở thời điểm thứ Sáu trong bài, địa điểm đã được chốt chưa?",
+      "hint": "Has not been confirmed nghĩa chưa xác nhận.",
+      "explanation": "Hai phương án vẫn phụ thuộc thời tiết và tin xác nhận sau.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: What will we do if it rains on Sunday?",
+      "meaning": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?",
+      "options": [
+        "Đã chốt công viên",
+        "Chưa chốt",
+        "Đã hủy chuyến"
+      ],
+      "answer": 1,
+      "passage": "Saturday walk: If the weather is dry at nine in the morning, the group will meet at the park gate at ten. If it rains, they will meet at the library at ten instead. The organiser will confirm the place at nine. It is Friday now, and the meeting place has not been confirmed. Contact Lan if you need help finding the gate."
+    },
+    {
+      "id": "en-a2-07-q12",
+      "lessonId": "en-a2-07",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "prompt": "Chọn câu đúng trong mẫu mệnh đề thời gian tương lai đã học.",
+      "hint": "Sau when chỉ thời điểm tương lai dùng hiện tại đơn.",
+      "explanation": "When I arrive, I will call you.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What will we do if it rains on Sunday?",
+      "meaning": "A: Nếu Chủ nhật mưa thì chúng ta làm gì?",
+      "options": [
+        "When I will arrive, I will call you.",
+        "When I arrives, I will call you.",
+        "When I arrive, I will call you."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-a2-08-q01",
+      "lessonId": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prompt": "Điền few hoặc little: We have a ___ water left.",
+      "hint": "Water ở đây không đếm từng đơn vị.",
+      "explanation": "A little water; a few dùng với danh từ đếm được số nhiều.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: We have four guests and two hosts. Do we have enough chairs?",
+      "meaning": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?",
+      "acceptedAnswers": [
+        "little"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-08-q02",
+      "lessonId": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prompt": "Điền few hoặc little: There are a ___ chairs outside.",
+      "hint": "Chairs là danh từ đếm được số nhiều.",
+      "explanation": "A few chairs diễn đạt một ít ghế.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: We have four guests and two hosts. Do we have enough chairs?",
+      "meaning": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?",
+      "acceptedAnswers": [
+        "few"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-08-q03",
+      "lessonId": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prompt": "Sắp xếp cụm “đủ lớn cho sáu người”.",
+      "hint": "Enough đứng sau tính từ big.",
+      "explanation": "Big enough for six people, không phải enough big.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: We have four guests and two hosts. Do we have enough chairs?",
+      "meaning": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?",
+      "acceptedAnswers": [
+        "big enough for six people"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "six",
+        "for",
+        "enough",
+        "people",
+        "big"
+      ]
+    },
+    {
+      "id": "en-a2-08-q04",
+      "lessonId": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prompt": "Chọn cụm đúng.",
+      "hint": "Too đứng trước tính từ; too many trước danh từ đếm được.",
+      "explanation": "Too many chairs là quá nhiều ghế.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: We have four guests and two hosts. Do we have enough chairs?",
+      "meaning": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?",
+      "options": [
+        "too much chairs",
+        "too many chairs",
+        "too chairs many"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-a2-08-q05",
+      "lessonId": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prompt": "A few chairs có luôn nghĩa là đủ ghế không?",
+      "hint": "Cần biết số người cần ghế.",
+      "explanation": "Lượng nhỏ có thể đủ hoặc thiếu tùy nhu cầu.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: We have four guests and two hosts. Do we have enough chairs?",
+      "meaning": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?",
+      "options": [
+        "Luôn đủ",
+        "Luôn thiếu",
+        "Không, phải xét nhu cầu"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-a2-08-q06",
+      "lessonId": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "type": "vocab",
+      "format": "cloze",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prompt": "Điền từ nghĩa là “bột mì”: We need 200 grams of ___.",
+      "hint": "Không nhầm flour với flower.",
+      "explanation": "Flour là bột mì; flower là hoa.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: We have four guests and two hosts. Do we have enough chairs?",
+      "meaning": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?",
+      "acceptedAnswers": [
+        "flour"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-08-q07",
+      "lessonId": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prompt": "Theo hội thoại, cần mua/mượn thêm mấy ghế? Gõ số.",
+      "hint": "Có sáu người nhưng mới bốn ghế.",
+      "explanation": "B nói need two more.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: We have four guests and two hosts. Do we have enough chairs?",
+      "meaning": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: We have four guests and two hosts. Do we have enough chairs?\nB: We have four chairs, so we need two more.\nA: How much water is there?\nB: Three litres. That is enough for lunch. We do not need more.",
+      "translation": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?\nB: Có bốn ghế nên cần thêm hai cái.\nA: Có bao nhiêu nước?\nB: Ba lít. Đủ cho bữa trưa. Không cần thêm."
+    },
+    {
+      "id": "en-a2-08-q08",
+      "lessonId": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prompt": "Có cần thêm nước cho bữa trưa không?",
+      "hint": "B đánh giá lượng nước đã có.",
+      "explanation": "Ba lít được nói là đủ, không cần thêm.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: We have four guests and two hosts. Do we have enough chairs?",
+      "meaning": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?",
+      "options": [
+        "Không",
+        "Có, thêm hai lít",
+        "Không có thông tin"
+      ],
+      "answer": 0,
+      "audio": "A: We have four guests and two hosts. Do we have enough chairs?\nB: We have four chairs, so we need two more.\nA: How much water is there?\nB: Three litres. That is enough for lunch. We do not need more.",
+      "translation": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?\nB: Có bốn ghế nên cần thêm hai cái.\nA: Có bao nhiêu nước?\nB: Ba lít. Đủ cho bữa trưa. Không cần thêm."
+    },
+    {
+      "id": "en-a2-08-q09",
+      "lessonId": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prompt": "Mai thiếu bao nhiêu gram đường? Gõ số.",
+      "hint": "Công thức cần 100, Mai có 80.",
+      "explanation": "100−80=20 gram.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: We have four guests and two hosts. Do we have enough chairs?",
+      "meaning": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Recipe for four portions: Use 200 grams of flour, 100 grams of sugar and 300 millilitres of water. Mai has 250 grams of flour, 80 grams of sugar and 500 millilitres of water. She has enough flour and water, but not enough sugar. She will buy 20 grams of sugar. She will not use all the water she has."
+    },
+    {
+      "id": "en-a2-08-q10",
+      "lessonId": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prompt": "Nguyên liệu nào đang thiếu?",
+      "hint": "So nhu cầu với lượng đang có.",
+      "explanation": "Bột và nước đủ; đường chỉ có 80/100 gram.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: We have four guests and two hosts. Do we have enough chairs?",
+      "meaning": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?",
+      "options": [
+        "Bột mì",
+        "Đường",
+        "Nước"
+      ],
+      "answer": 1,
+      "passage": "Recipe for four portions: Use 200 grams of flour, 100 grams of sugar and 300 millilitres of water. Mai has 250 grams of flour, 80 grams of sugar and 500 millilitres of water. She has enough flour and water, but not enough sugar. She will buy 20 grams of sugar. She will not use all the water she has."
+    },
+    {
+      "id": "en-a2-08-q11",
+      "lessonId": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prompt": "Công thức cần bao nhiêu ml nước? Gõ số.",
+      "hint": "Đề hỏi công thức, không hỏi lượng Mai đang có.",
+      "explanation": "Cần 300 ml; Mai đang có 500 ml.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: We have four guests and two hosts. Do we have enough chairs?",
+      "meaning": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?",
+      "acceptedAnswers": [
+        "300"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Recipe for four portions: Use 200 grams of flour, 100 grams of sugar and 300 millilitres of water. Mai has 250 grams of flour, 80 grams of sugar and 500 millilitres of water. She has enough flour and water, but not enough sugar. She will buy 20 grams of sugar. She will not use all the water she has."
+    },
+    {
+      "id": "en-a2-08-q12",
+      "lessonId": "en-a2-08",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "prompt": "Chọn câu hỏi về số túi bột mì đúng.",
+      "hint": "Bags là đơn vị đếm được; đề hỏi túi.",
+      "explanation": "How many bags of flour? xét bags là danh từ số nhiều đếm được.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: We have four guests and two hosts. Do we have enough chairs?",
+      "meaning": "A: Có bốn khách và hai chủ nhà. Chúng ta có đủ ghế không?",
+      "options": [
+        "How much bags of flour?",
+        "How many flour?",
+        "How many bags of flour?"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-a2-09-q01",
+      "lessonId": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prompt": "Điền because hoặc so: We stayed home ___ it rained.",
+      "hint": "Sau chỗ trống là nguyên nhân.",
+      "explanation": "Because it rained giải thích vì sao ở nhà.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Why did you take a taxi this morning?",
+      "meaning": "A: Vì sao sáng nay bạn đi taxi?",
+      "acceptedAnswers": [
+        "because"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-09-q02",
+      "lessonId": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prompt": "Điền because hoặc so: It rained, ___ we stayed home.",
+      "hint": "Vế sau là kết quả.",
+      "explanation": "So nối kết quả sau nguyên nhân.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Why did you take a taxi this morning?",
+      "meaning": "A: Vì sao sáng nay bạn đi taxi?",
+      "acceptedAnswers": [
+        "so"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-09-q03",
+      "lessonId": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prompt": "Chọn câu chuẩn theo mẫu đang học.",
+      "hint": "Không ghép although và but cho cùng hai vế.",
+      "explanation": "Although it was cold, we went out có đủ hai mệnh đề, không thêm but.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Why did you take a taxi this morning?",
+      "meaning": "A: Vì sao sáng nay bạn đi taxi?",
+      "options": [
+        "Although it was cold, we went out.",
+        "Although it was cold, but we went out.",
+        "Although the cold, we went out."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-a2-09-q04",
+      "lessonId": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prompt": "Sắp xếp “Phòng nhỏ nhưng yên tĩnh”.",
+      "hint": "But nối hai tính từ đối lập trong cụm này.",
+      "explanation": "The room is small but quiet.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Why did you take a taxi this morning?",
+      "meaning": "A: Vì sao sáng nay bạn đi taxi?",
+      "acceptedAnswers": [
+        "The room is small but quiet"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "quiet",
+        "small",
+        "The",
+        "but",
+        "room",
+        "is"
+      ]
+    },
+    {
+      "id": "en-a2-09-q05",
+      "lessonId": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prompt": "Delayed có luôn nghĩa cancelled không?",
+      "hint": "Chậm lại và hủy là hai việc khác nhau.",
+      "explanation": "Một việc bị chậm có thể vẫn diễn ra; không tự coi là hủy.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: Why did you take a taxi this morning?",
+      "meaning": "A: Vì sao sáng nay bạn đi taxi?",
+      "options": [
+        "Luôn giống nhau",
+        "Delayed nghĩa đã bắt đầu",
+        "Không, phải phân biệt chậm với hủy"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-a2-09-q06",
+      "lessonId": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "type": "vocab",
+      "format": "cloze",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prompt": "Điền từ nghĩa là “lý do”: What is the ___ for the change?",
+      "hint": "Tìm danh từ nêu nguyên nhân.",
+      "explanation": "Reason là lý do; result là kết quả.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: Why did you take a taxi this morning?",
+      "meaning": "A: Vì sao sáng nay bạn đi taxi?",
+      "acceptedAnswers": [
+        "reason"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-09-q07",
+      "lessonId": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prompt": "B đến sự kiện muộn không?",
+      "hint": "Đọc/nghe câu cuối.",
+      "explanation": "Arrived on time nghĩa đến đúng giờ.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Why did you take a taxi this morning?",
+      "meaning": "A: Vì sao sáng nay bạn đi taxi?",
+      "options": [
+        "Có",
+        "Không",
+        "Sự kiện bị hủy"
+      ],
+      "answer": 1,
+      "audio": "A: Why did you take a taxi this morning?\nB: Because there was a lot of traffic, I left home early. But the bus did not arrive.\nA: Were you late for the event?\nB: No. I took a taxi, so I arrived on time.",
+      "translation": "A: Vì sao sáng nay bạn đi taxi?\nB: Vì đường đông nên tôi đi sớm. Nhưng xe buýt không đến.\nA: Bạn có đến sự kiện muộn không?\nB: Không. Tôi đi taxi nên đến đúng giờ."
+    },
+    {
+      "id": "en-a2-09-q08",
+      "lessonId": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prompt": "B dùng phương tiện nào cuối cùng? Gõ một từ tiếng Anh.",
+      "hint": "Xe buýt không đến.",
+      "explanation": "B nói I took a taxi.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Why did you take a taxi this morning?",
+      "meaning": "A: Vì sao sáng nay bạn đi taxi?",
+      "acceptedAnswers": [
+        "taxi"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Why did you take a taxi this morning?\nB: Because there was a lot of traffic, I left home early. But the bus did not arrive.\nA: Were you late for the event?\nB: No. I took a taxi, so I arrived on time.",
+      "translation": "A: Vì sao sáng nay bạn đi taxi?\nB: Vì đường đông nên tôi đi sớm. Nhưng xe buýt không đến.\nA: Bạn có đến sự kiện muộn không?\nB: Không. Tôi đi taxi nên đến đúng giờ."
+    },
+    {
+      "id": "en-a2-09-q09",
+      "lessonId": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prompt": "Sự kiện bắt đầu mấy giờ sáng Chủ nhật? Gõ HH:MM.",
+      "hint": "Tìm starts at.",
+      "explanation": "At ten on Sunday morning là 10:00.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Why did you take a taxi this morning?",
+      "meaning": "A: Vì sao sáng nay bạn đi taxi?",
+      "acceptedAnswers": [
+        "10:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "The outdoor reading event starts at ten on Sunday morning. It will take place in the garden, although the weather is cool. The organiser has moved the chairs under a roof because rain is possible. The event has not been cancelled. Families can bring a blanket, but they do not have to bring chairs. All twenty chairs are ready."
+    },
+    {
+      "id": "en-a2-09-q10",
+      "lessonId": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prompt": "Vì sao chuyển ghế dưới mái che?",
+      "hint": "Tìm because.",
+      "explanation": "Vì có khả năng mưa, không phải đã chắc chắn hủy sự kiện.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Why did you take a taxi this morning?",
+      "meaning": "A: Vì sao sáng nay bạn đi taxi?",
+      "options": [
+        "Vì có thể mưa",
+        "Vì thiếu tất cả ghế",
+        "Vì sự kiện đã hủy"
+      ],
+      "answer": 0,
+      "passage": "The outdoor reading event starts at ten on Sunday morning. It will take place in the garden, although the weather is cool. The organiser has moved the chairs under a roof because rain is possible. The event has not been cancelled. Families can bring a blanket, but they do not have to bring chairs. All twenty chairs are ready."
+    },
+    {
+      "id": "en-a2-09-q11",
+      "lessonId": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prompt": "Có bao nhiêu ghế đã sẵn sàng? Gõ số.",
+      "hint": "All twenty chairs.",
+      "explanation": "Hai mươi ghế đã sẵn sàng.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Why did you take a taxi this morning?",
+      "meaning": "A: Vì sao sáng nay bạn đi taxi?",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "The outdoor reading event starts at ten on Sunday morning. It will take place in the garden, although the weather is cool. The organiser has moved the chairs under a roof because rain is possible. The event has not been cancelled. Families can bring a blanket, but they do not have to bring chairs. All twenty chairs are ready."
+    },
+    {
+      "id": "en-a2-09-q12",
+      "lessonId": "en-a2-09",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Nối ý đúng: because, so, but và although",
+      "prompt": "Gia đình có bắt buộc mang ghế không?",
+      "hint": "Do not have to nêu không bắt buộc.",
+      "explanation": "Ghế đã chuẩn bị; không có yêu cầu phải mang.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Why did you take a taxi this morning?",
+      "meaning": "A: Vì sao sáng nay bạn đi taxi?",
+      "options": [
+        "Có",
+        "Bị cấm tuyệt đối mang ghế",
+        "Không bắt buộc"
+      ],
+      "answer": 2,
+      "passage": "The outdoor reading event starts at ten on Sunday morning. It will take place in the garden, although the weather is cool. The organiser has moved the chairs under a roof because rain is possible. The event has not been cancelled. Families can bring a blanket, but they do not have to bring chairs. All twenty chairs are ready."
+    },
+    {
+      "id": "en-a2-10-q01",
+      "lessonId": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prompt": "Cuộc gặp thứ Bảy bắt đầu lúc mấy giờ sáng? Gõ HH:MM.",
+      "hint": "Đây là giờ của hội thoại, không phải bài đọc.",
+      "explanation": "At nine on Saturday morning là 09:00.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: We are meeting at the community room at nine on Saturday morning.",
+      "meaning": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.",
+      "acceptedAnswers": [
+        "09:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: We are meeting at the community room at nine on Saturday morning.\nB: Are we still eating outdoors?\nA: Only if it is dry. If it rains, we will eat in the room.\nB: Six people are coming. We have four plates. I will bring two more.\nA: Thanks. I have already packed the food, but I have not fetched the blankets yet.",
+      "translation": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.\nB: Vẫn ăn ngoài trời à?\nA: Chỉ khi trời khô ráo. Nếu mưa, chúng ta ăn trong phòng.\nB: Có sáu người đến. Đang có bốn đĩa. Tôi sẽ mang thêm hai cái.\nA: Cảm ơn. Tôi đã xếp đồ ăn rồi nhưng chưa đi lấy tấm trải."
+    },
+    {
+      "id": "en-a2-10-q02",
+      "lessonId": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prompt": "Nếu mưa thứ Bảy, họ ăn ở đâu?",
+      "hint": "Tìm kết quả sau if it rains.",
+      "explanation": "Họ ăn trong phòng sinh hoạt chung.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: We are meeting at the community room at nine on Saturday morning.",
+      "meaning": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.",
+      "options": [
+        "Trong vườn",
+        "Trong phòng",
+        "Ở nhà Mai"
+      ],
+      "answer": 1,
+      "audio": "A: We are meeting at the community room at nine on Saturday morning.\nB: Are we still eating outdoors?\nA: Only if it is dry. If it rains, we will eat in the room.\nB: Six people are coming. We have four plates. I will bring two more.\nA: Thanks. I have already packed the food, but I have not fetched the blankets yet.",
+      "translation": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.\nB: Vẫn ăn ngoài trời à?\nA: Chỉ khi trời khô ráo. Nếu mưa, chúng ta ăn trong phòng.\nB: Có sáu người đến. Đang có bốn đĩa. Tôi sẽ mang thêm hai cái.\nA: Cảm ơn. Tôi đã xếp đồ ăn rồi nhưng chưa đi lấy tấm trải."
+    },
+    {
+      "id": "en-a2-10-q03",
+      "lessonId": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prompt": "B hứa mang thêm mấy đĩa? Gõ số.",
+      "hint": "Có sáu người và bốn đĩa sẵn.",
+      "explanation": "B sẽ mang thêm hai; chưa nói đã mang đến.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: We are meeting at the community room at nine on Saturday morning.",
+      "meaning": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: We are meeting at the community room at nine on Saturday morning.\nB: Are we still eating outdoors?\nA: Only if it is dry. If it rains, we will eat in the room.\nB: Six people are coming. We have four plates. I will bring two more.\nA: Thanks. I have already packed the food, but I have not fetched the blankets yet.",
+      "translation": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.\nB: Vẫn ăn ngoài trời à?\nA: Chỉ khi trời khô ráo. Nếu mưa, chúng ta ăn trong phòng.\nB: Có sáu người đến. Đang có bốn đĩa. Tôi sẽ mang thêm hai cái.\nA: Cảm ơn. Tôi đã xếp đồ ăn rồi nhưng chưa đi lấy tấm trải."
+    },
+    {
+      "id": "en-a2-10-q04",
+      "lessonId": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prompt": "A đã lấy tấm trải chưa?",
+      "hint": "Haven’t fetched…yet.",
+      "explanation": "Đồ ăn đã xếp, tấm trải chưa lấy.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: We are meeting at the community room at nine on Saturday morning.",
+      "meaning": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.",
+      "options": [
+        "Đã lấy tất cả",
+        "Đã lấy đúng hai tấm",
+        "Chưa lấy"
+      ],
+      "answer": 2,
+      "audio": "A: We are meeting at the community room at nine on Saturday morning.\nB: Are we still eating outdoors?\nA: Only if it is dry. If it rains, we will eat in the room.\nB: Six people are coming. We have four plates. I will bring two more.\nA: Thanks. I have already packed the food, but I have not fetched the blankets yet.",
+      "translation": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.\nB: Vẫn ăn ngoài trời à?\nA: Chỉ khi trời khô ráo. Nếu mưa, chúng ta ăn trong phòng.\nB: Có sáu người đến. Đang có bốn đĩa. Tôi sẽ mang thêm hai cái.\nA: Cảm ơn. Tôi đã xếp đồ ăn rồi nhưng chưa đi lấy tấm trải."
+    },
+    {
+      "id": "en-a2-10-q05",
+      "lessonId": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prompt": "Cuộc gặp Chủ nhật lúc mấy giờ chiều? Gõ HH:MM.",
+      "hint": "Two in the afternoon; không dùng giờ thứ Bảy.",
+      "explanation": "Giờ của bài đọc là 14:00.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: We are meeting at the community room at nine on Saturday morning.",
+      "meaning": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.",
+      "acceptedAnswers": [
+        "14:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Sunday family reading group: Ten people have confirmed. The organisers have eight chairs and will borrow two more from Mai. They are meeting at the library at two in the afternoon. Although the garden is open, they will use the indoor room because rain is possible. Linh has packed twelve bottles of water. Each person needs one bottle, so there will be two spare bottles. Nam will fetch the books at one in the afternoon, before the group meets."
+    },
+    {
+      "id": "en-a2-10-q06",
+      "lessonId": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prompt": "Cần mượn thêm mấy ghế? Gõ số.",
+      "hint": "Mười người, tám ghế đã có.",
+      "explanation": "Mượn thêm hai để đủ mười.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: We are meeting at the community room at nine on Saturday morning.",
+      "meaning": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Sunday family reading group: Ten people have confirmed. The organisers have eight chairs and will borrow two more from Mai. They are meeting at the library at two in the afternoon. Although the garden is open, they will use the indoor room because rain is possible. Linh has packed twelve bottles of water. Each person needs one bottle, so there will be two spare bottles. Nam will fetch the books at one in the afternoon, before the group meets."
+    },
+    {
+      "id": "en-a2-10-q07",
+      "lessonId": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prompt": "Ai đã xếp chai nước? Gõ tên.",
+      "hint": "Tìm người đứng trước has packed.",
+      "explanation": "Linh has packed twelve bottles.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: We are meeting at the community room at nine on Saturday morning.",
+      "meaning": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.",
+      "acceptedAnswers": [
+        "Linh"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Sunday family reading group: Ten people have confirmed. The organisers have eight chairs and will borrow two more from Mai. They are meeting at the library at two in the afternoon. Although the garden is open, they will use the indoor room because rain is possible. Linh has packed twelve bottles of water. Each person needs one bottle, so there will be two spare bottles. Nam will fetch the books at one in the afternoon, before the group meets."
+    },
+    {
+      "id": "en-a2-10-q08",
+      "lessonId": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prompt": "Vì sao chọn phòng trong nhà?",
+      "hint": "Vườn vẫn mở nhưng có nguy cơ mưa.",
+      "explanation": "Because rain is possible nêu lý do; không phải vườn đã đóng.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: We are meeting at the community room at nine on Saturday morning.",
+      "meaning": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.",
+      "options": [
+        "Vì có thể mưa",
+        "Vì vườn đóng cửa",
+        "Vì phòng chắc chắn rẻ hơn"
+      ],
+      "answer": 0,
+      "passage": "Sunday family reading group: Ten people have confirmed. The organisers have eight chairs and will borrow two more from Mai. They are meeting at the library at two in the afternoon. Although the garden is open, they will use the indoor room because rain is possible. Linh has packed twelve bottles of water. Each person needs one bottle, so there will be two spare bottles. Nam will fetch the books at one in the afternoon, before the group meets."
+    },
+    {
+      "id": "en-a2-10-q09",
+      "lessonId": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prompt": "Có mấy chai dự phòng sau khi mỗi người nhận một chai? Gõ số.",
+      "hint": "12 chai trừ 10 người.",
+      "explanation": "Có hai chai dự phòng.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: We are meeting at the community room at nine on Saturday morning.",
+      "meaning": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Sunday family reading group: Ten people have confirmed. The organisers have eight chairs and will borrow two more from Mai. They are meeting at the library at two in the afternoon. Although the garden is open, they will use the indoor room because rain is possible. Linh has packed twelve bottles of water. Each person needs one bottle, so there will be two spare bottles. Nam will fetch the books at one in the afternoon, before the group meets."
+    },
+    {
+      "id": "en-a2-10-q10",
+      "lessonId": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prompt": "Nam lấy sách lúc nào so với cuộc gặp?",
+      "hint": "One trước two in the afternoon.",
+      "explanation": "Nam lấy sách lúc một giờ chiều, trước cuộc gặp hai giờ.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: We are meeting at the community room at nine on Saturday morning.",
+      "meaning": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.",
+      "options": [
+        "Sau cuộc gặp",
+        "Trước cuộc gặp",
+        "Cùng lúc cuộc gặp"
+      ],
+      "answer": 1,
+      "passage": "Sunday family reading group: Ten people have confirmed. The organisers have eight chairs and will borrow two more from Mai. They are meeting at the library at two in the afternoon. Although the garden is open, they will use the indoor room because rain is possible. Linh has packed twelve bottles of water. Each person needs one bottle, so there will be two spare bottles. Nam will fetch the books at one in the afternoon, before the group meets."
+    },
+    {
+      "id": "en-a2-10-q11",
+      "lessonId": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prompt": "Điền rain hoặc rains: If it ___, we will eat indoors.",
+      "hint": "It là ngôi thứ ba số ít ở hiện tại đơn.",
+      "explanation": "Vế if dùng rains trong mẫu điều kiện này.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: We are meeting at the community room at nine on Saturday morning.",
+      "meaning": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.",
+      "acceptedAnswers": [
+        "rains"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-10-q12",
+      "lessonId": "en-a2-10",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "prompt": "Chọn câu chuẩn theo quan hệ nhượng bộ.",
+      "hint": "Although không ghép but cho cùng hai vế trong mẫu chuẩn.",
+      "explanation": "Although the garden is open, we will stay indoors giữ hai mệnh đề hoàn chỉnh.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: We are meeting at the community room at nine on Saturday morning.",
+      "meaning": "A: Chúng ta gặp ở phòng sinh hoạt chung lúc chín giờ sáng thứ Bảy.",
+      "options": [
+        "Although the garden is open, but we will stay indoors.",
+        "Because the garden is open, so we will stay indoors.",
+        "Although the garden is open, we will stay indoors."
+      ],
+      "answer": 2
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "reason": "Exact-phrase G2P correction and teaching neutral guo choice; not human reviewed",
+  "bindings": {
+    "zh-found-21-listening": {
+      "assetId": "2637cb694c438a739cf28d0bc4497a45306ce4e2a162136e8d411018d29c3236",
+      "segments": [
+        "8a4995ee7ea91da6717424be2d89180942b298c11c7511aec6bc645fcb1a4958",
+        "8f5379792ab2ab1ed2aa3b98c93becef0176032925146ce894d8cf057f47739f",
+        "79bed2c46d5c6c006e69c8c47e933b1916fa34444810d64c01bdaa1154628c73",
+        "f13341652328da1b95232c530ef3a4faa783d1e5fb02ac193585765fb43907e6"
+      ],
+      "status": "generated-unreviewed",
+      "contentHash": "8bd817f199c6df7f8fe51e6b4d31861b746a896f91ef01b4b50d3bc92715e071"
+    }
+  }
+}

@@ -1,0 +1,3169 @@
+{
+  "schemaVersion": 2,
+  "id": "foundation-batch-09",
+  "version": "1.0.0",
+  "provenance": {
+    "author": "Lexora · AI biên soạn và tự đối chiếu, chưa có người duyệt độc lập",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "oxford-grammar-advanced",
+      "mit-learning-chinese-2011"
+    ],
+    "createdAt": "2026-12-02",
+    "note": "Bài giảng, tình huống và đề nguyên gốc cho người Việt; chỉ đối chiếu quy tắc nguồn, không sao chép bài tập. Chưa ánh xạ HSK."
+  },
+  "objectives": [
+    {
+      "id": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "prerequisites": [
+        "zh-found-30"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt điểm đầu/cuối với khoảng cách; đọc đúng ki-lô-mét, mét và thời gian đi lại.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "prerequisites": [
+        "zh-found-31"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Xác định người gửi/người nhận, phân biệt tặng–cho mượn–trả; dùng 给 đúng vị trí.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "prerequisites": [
+        "zh-found-32"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Chọn 来/去 theo nơi người nói hoặc điểm nhìn được nêu; phân biệt vào/ra với về phía/ra xa.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prerequisites": [
+        "zh-found-33"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Đưa vật được xác định lên trước động từ; nói nơi đặt, việc làm xong và vị trí phủ định trước 把.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prerequisites": [
+        "zh-found-34"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Kết hợp tuyến đường, vai người nhận, điểm nhìn hướng và kết quả xử lý vật trong nhiệm vụ nhiều bước.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "zh-found-31-w01",
+      "language": "zh",
+      "headword": "从",
+      "pronunciation": "cóng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "từ; đánh dấu điểm bắt đầu",
+      "meaningVi": "từ; đánh dấu điểm bắt đầu",
+      "exampleIds": [
+        "zh-found-31-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-从-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-31-w02",
+      "language": "zh",
+      "headword": "到",
+      "pronunciation": "dào",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đến; điểm kết thúc một tuyến",
+      "meaningVi": "đến; điểm kết thúc một tuyến",
+      "exampleIds": [
+        "zh-found-31-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-dao-route-endpoint",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-31-w03",
+      "language": "zh",
+      "headword": "离",
+      "pronunciation": "lí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "cách; quan hệ khoảng cách",
+      "meaningVi": "cách; quan hệ khoảng cách",
+      "exampleIds": [
+        "zh-found-31-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-离-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-31-w04",
+      "language": "zh",
+      "headword": "距离",
+      "pronunciation": "jùlí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "khoảng cách",
+      "meaningVi": "khoảng cách",
+      "exampleIds": [
+        "zh-found-31-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-距离-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-31-w05",
+      "language": "zh",
+      "headword": "近",
+      "pronunciation": "jìn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "gần về khoảng cách",
+      "meaningVi": "gần về khoảng cách",
+      "exampleIds": [
+        "zh-found-31-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-近-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-31-w06",
+      "language": "zh",
+      "headword": "远",
+      "pronunciation": "yuǎn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "xa về khoảng cách",
+      "meaningVi": "xa về khoảng cách",
+      "exampleIds": [
+        "zh-found-31-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-远-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-31-w07",
+      "language": "zh",
+      "headword": "公里",
+      "pronunciation": "gōnglǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "ki-lô-mét",
+      "meaningVi": "ki-lô-mét",
+      "exampleIds": [
+        "zh-found-31-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-公里-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-31-w08",
+      "language": "zh",
+      "headword": "地铁",
+      "pronunciation": "dìtiě",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tàu điện ngầm",
+      "meaningVi": "tàu điện ngầm",
+      "exampleIds": [
+        "zh-found-31-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-地铁-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-31-w09",
+      "language": "zh",
+      "headword": "出发",
+      "pronunciation": "chūfā",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "xuất phát",
+      "meaningVi": "xuất phát",
+      "exampleIds": [
+        "zh-found-31-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-出发-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-31-w10",
+      "language": "zh",
+      "headword": "大约",
+      "pronunciation": "dàyuē",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "khoảng; ước lượng",
+      "meaningVi": "khoảng; ước lượng",
+      "exampleIds": [
+        "zh-found-31-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-大约-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-32-w01",
+      "language": "zh",
+      "headword": "给",
+      "pronunciation": "gěi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "cho; giới thiệu người nhận",
+      "meaningVi": "cho; giới thiệu người nhận",
+      "exampleIds": [
+        "zh-found-32-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-给-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-32-w02",
+      "language": "zh",
+      "headword": "送",
+      "pronunciation": "sòng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tặng trong ngữ cảnh quà",
+      "meaningVi": "tặng trong ngữ cảnh quà",
+      "exampleIds": [
+        "zh-found-32-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-送-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-32-w03",
+      "language": "zh",
+      "headword": "借",
+      "pronunciation": "jiè",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mượn/cho mượn tùy cấu trúc",
+      "meaningVi": "mượn/cho mượn tùy cấu trúc",
+      "exampleIds": [
+        "zh-found-32-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-借-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-32-w04",
+      "language": "zh",
+      "headword": "还",
+      "pronunciation": "huán",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "trả lại",
+      "meaningVi": "trả lại",
+      "exampleIds": [
+        "zh-found-32-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-huan-return-object",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-32-w05",
+      "language": "zh",
+      "headword": "收",
+      "pronunciation": "shōu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nhận; tiếp nhận",
+      "meaningVi": "nhận; tiếp nhận",
+      "exampleIds": [
+        "zh-found-32-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-收-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-32-w06",
+      "language": "zh",
+      "headword": "寄",
+      "pronunciation": "jì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "gửi qua bưu điện",
+      "meaningVi": "gửi qua bưu điện",
+      "exampleIds": [
+        "zh-found-32-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-寄-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-32-w07",
+      "language": "zh",
+      "headword": "包裹",
+      "pronunciation": "bāoguǒ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "bưu kiện",
+      "meaningVi": "bưu kiện",
+      "exampleIds": [
+        "zh-found-32-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-包裹-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-32-w08",
+      "language": "zh",
+      "headword": "地址",
+      "pronunciation": "dìzhǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "địa chỉ",
+      "meaningVi": "địa chỉ",
+      "exampleIds": [
+        "zh-found-32-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-地址-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-32-w09",
+      "language": "zh",
+      "headword": "号码",
+      "pronunciation": "hàomǎ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "số; mã số trong ngữ cảnh",
+      "meaningVi": "số; mã số trong ngữ cảnh",
+      "exampleIds": [
+        "zh-found-32-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-号码-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-32-w10",
+      "language": "zh",
+      "headword": "收件人",
+      "pronunciation": "shōujiànrén",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "người nhận thư/bưu kiện",
+      "meaningVi": "người nhận thư/bưu kiện",
+      "exampleIds": [
+        "zh-found-32-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-收件人-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-33-w01",
+      "language": "zh",
+      "headword": "进来",
+      "pronunciation": "jìnlái",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "vào về phía người nói/điểm nhìn",
+      "meaningVi": "vào về phía người nói/điểm nhìn",
+      "exampleIds": [
+        "zh-found-33-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-进来-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-33-w02",
+      "language": "zh",
+      "headword": "进去",
+      "pronunciation": "jìnqù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "vào ra xa người nói/điểm nhìn",
+      "meaningVi": "vào ra xa người nói/điểm nhìn",
+      "exampleIds": [
+        "zh-found-33-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-进去-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-33-w03",
+      "language": "zh",
+      "headword": "出来",
+      "pronunciation": "chūlái",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "ra về phía người nói/điểm nhìn",
+      "meaningVi": "ra về phía người nói/điểm nhìn",
+      "exampleIds": [
+        "zh-found-33-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-出来-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-33-w04",
+      "language": "zh",
+      "headword": "出去",
+      "pronunciation": "chūqù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "ra xa người nói/điểm nhìn",
+      "meaningVi": "ra xa người nói/điểm nhìn",
+      "exampleIds": [
+        "zh-found-33-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-出去-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-33-w05",
+      "language": "zh",
+      "headword": "上来",
+      "pronunciation": "shànglái",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "lên về phía người nói/điểm nhìn",
+      "meaningVi": "lên về phía người nói/điểm nhìn",
+      "exampleIds": [
+        "zh-found-33-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-上来-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-33-w06",
+      "language": "zh",
+      "headword": "上去",
+      "pronunciation": "shàngqù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "lên ra xa người nói/điểm nhìn",
+      "meaningVi": "lên ra xa người nói/điểm nhìn",
+      "exampleIds": [
+        "zh-found-33-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-上去-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-33-w07",
+      "language": "zh",
+      "headword": "回来",
+      "pronunciation": "huílái",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "quay về phía người nói/điểm nhìn",
+      "meaningVi": "quay về phía người nói/điểm nhìn",
+      "exampleIds": [
+        "zh-found-33-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-回来-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-33-w08",
+      "language": "zh",
+      "headword": "回去",
+      "pronunciation": "huíqù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "quay về nơi xa điểm nhìn hiện tại",
+      "meaningVi": "quay về nơi xa điểm nhìn hiện tại",
+      "exampleIds": [
+        "zh-found-33-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-回去-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-33-w09",
+      "language": "zh",
+      "headword": "拿",
+      "pronunciation": "ná",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "cầm/lấy/mang theo ngữ cảnh",
+      "meaningVi": "cầm/lấy/mang theo ngữ cảnh",
+      "exampleIds": [
+        "zh-found-33-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-拿-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-33-w10",
+      "language": "zh",
+      "headword": "过来",
+      "pronunciation": "guòlái",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đi qua/đến về phía người nói",
+      "meaningVi": "đi qua/đến về phía người nói",
+      "exampleIds": [
+        "zh-found-33-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-过来-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-34-w01",
+      "language": "zh",
+      "headword": "把",
+      "pronunciation": "bǎ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "dấu cấu trúc nêu vật được xử lý",
+      "meaningVi": "dấu cấu trúc nêu vật được xử lý",
+      "exampleIds": [
+        "zh-found-34-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-ba-disposal-construction",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-34-w02",
+      "language": "zh",
+      "headword": "放",
+      "pronunciation": "fàng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đặt; để",
+      "meaningVi": "đặt; để",
+      "exampleIds": [
+        "zh-found-34-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-放-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-34-w03",
+      "language": "zh",
+      "headword": "关",
+      "pronunciation": "guān",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đóng; tắt theo đối tượng",
+      "meaningVi": "đóng; tắt theo đối tượng",
+      "exampleIds": [
+        "zh-found-34-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-关-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-34-w04",
+      "language": "zh",
+      "headword": "打开",
+      "pronunciation": "dǎkāi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mở ra",
+      "meaningVi": "mở ra",
+      "exampleIds": [
+        "zh-found-34-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-打开-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-34-w05",
+      "language": "zh",
+      "headword": "关上",
+      "pronunciation": "guānshàng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đóng lại",
+      "meaningVi": "đóng lại",
+      "exampleIds": [
+        "zh-found-34-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-关上-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-34-w06",
+      "language": "zh",
+      "headword": "放好",
+      "pronunciation": "fànghǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đặt/sắp cho ổn, gọn",
+      "meaningVi": "đặt/sắp cho ổn, gọn",
+      "exampleIds": [
+        "zh-found-34-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-放好-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-34-w07",
+      "language": "zh",
+      "headword": "收好",
+      "pronunciation": "shōuhǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "cất giữ cho gọn/kỹ",
+      "meaningVi": "cất giữ cho gọn/kỹ",
+      "exampleIds": [
+        "zh-found-34-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-收好-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-34-w08",
+      "language": "zh",
+      "headword": "整理",
+      "pronunciation": "zhěnglǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "sắp xếp; chỉnh lý",
+      "meaningVi": "sắp xếp; chỉnh lý",
+      "exampleIds": [
+        "zh-found-34-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-整理-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-34-w09",
+      "language": "zh",
+      "headword": "文件",
+      "pronunciation": "wénjiàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tài liệu; hồ sơ",
+      "meaningVi": "tài liệu; hồ sơ",
+      "exampleIds": [
+        "zh-found-34-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-文件-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-34-w10",
+      "language": "zh",
+      "headword": "抽屉",
+      "pronunciation": "chōuti",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "ngăn kéo",
+      "meaningVi": "ngăn kéo",
+      "exampleIds": [
+        "zh-found-34-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-抽屉-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-35-w01",
+      "language": "zh",
+      "headword": "图书馆",
+      "pronunciation": "túshūguǎn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "thư viện",
+      "meaningVi": "thư viện",
+      "exampleIds": [
+        "zh-found-35-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-图书馆-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-35-w02",
+      "language": "zh",
+      "headword": "门口",
+      "pronunciation": "ménkǒu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "cửa; khu vực lối vào",
+      "meaningVi": "cửa; khu vực lối vào",
+      "exampleIds": [
+        "zh-found-35-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-门口-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-35-w03",
+      "language": "zh",
+      "headword": "大厅",
+      "pronunciation": "dàtīng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "sảnh lớn",
+      "meaningVi": "sảnh lớn",
+      "exampleIds": [
+        "zh-found-35-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-大厅-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-35-w04",
+      "language": "zh",
+      "headword": "楼上",
+      "pronunciation": "lóushàng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tầng trên",
+      "meaningVi": "tầng trên",
+      "exampleIds": [
+        "zh-found-35-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-楼上-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-35-w05",
+      "language": "zh",
+      "headword": "楼下",
+      "pronunciation": "lóuxià",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tầng dưới",
+      "meaningVi": "tầng dưới",
+      "exampleIds": [
+        "zh-found-35-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-楼下-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-35-w06",
+      "language": "zh",
+      "headword": "钥匙",
+      "pronunciation": "yàoshi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "chìa khóa",
+      "meaningVi": "chìa khóa",
+      "exampleIds": [
+        "zh-found-35-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-钥匙-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-35-w07",
+      "language": "zh",
+      "headword": "交给",
+      "pronunciation": "jiāo gěi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "giao cho",
+      "meaningVi": "giao cho",
+      "exampleIds": [
+        "zh-found-35-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-交给-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-35-w08",
+      "language": "zh",
+      "headword": "带",
+      "pronunciation": "dài",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mang theo",
+      "meaningVi": "mang theo",
+      "exampleIds": [
+        "zh-found-35-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-带-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-35-w09",
+      "language": "zh",
+      "headword": "确认",
+      "pronunciation": "quèrèn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "xác nhận",
+      "meaningVi": "xác nhận",
+      "exampleIds": [
+        "zh-found-35-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-确认-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-35-w10",
+      "language": "zh",
+      "headword": "路线",
+      "pronunciation": "lùxiàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tuyến đường",
+      "meaningVi": "tuyến đường",
+      "exampleIds": [
+        "zh-found-35-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-路线-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "zh-found-31-w01-ex",
+      "text": "我从家走到学校。",
+      "translationVi": "Tôi đi bộ từ nhà đến trường.",
+      "pinyin": "Wǒ cóng jiā zǒu dào xuéxiào."
+    },
+    {
+      "id": "zh-found-31-w02-ex",
+      "text": "从这里到车站很近。",
+      "translationVi": "Từ đây đến ga gần.",
+      "pinyin": "Cóng zhèlǐ dào chēzhàn hěn jìn."
+    },
+    {
+      "id": "zh-found-31-w03-ex",
+      "text": "我家离学校很近。",
+      "translationVi": "Nhà tôi gần trường.",
+      "pinyin": "Wǒ jiā lí xuéxiào hěn jìn."
+    },
+    {
+      "id": "zh-found-31-w04-ex",
+      "text": "我们先看地图上的距离。",
+      "translationVi": "Trước hết chúng tôi xem khoảng cách trên bản đồ.",
+      "pinyin": "Wǒmen xiān kàn dìtú shàng de jùlí."
+    },
+    {
+      "id": "zh-found-31-w05-ex",
+      "text": "车站很近。",
+      "translationVi": "Ga ở gần.",
+      "pinyin": "Chēzhàn hěn jìn."
+    },
+    {
+      "id": "zh-found-31-w06-ex",
+      "text": "酒店离车站不远。",
+      "translationVi": "Khách sạn cách ga không xa.",
+      "pinyin": "Jiǔdiàn lí chēzhàn bù yuǎn."
+    },
+    {
+      "id": "zh-found-31-w07-ex",
+      "text": "学校离我家五公里。",
+      "translationVi": "Trường cách nhà tôi năm ki-lô-mét.",
+      "pinyin": "Xuéxiào lí wǒ jiā wǔ gōnglǐ."
+    },
+    {
+      "id": "zh-found-31-w08-ex",
+      "text": "我们坐地铁去。",
+      "translationVi": "Chúng tôi đi tàu điện ngầm.",
+      "pinyin": "Wǒmen zuò dìtiě qù."
+    },
+    {
+      "id": "zh-found-31-w09-ex",
+      "text": "她早上八点出发。",
+      "translationVi": "Cô ấy xuất phát lúc tám giờ sáng.",
+      "pinyin": "Tā zǎoshang bā diǎn chūfā."
+    },
+    {
+      "id": "zh-found-31-w10-ex",
+      "text": "走路大约要八分钟。",
+      "translationVi": "Đi bộ mất khoảng tám phút.",
+      "pinyin": "Zǒu lù dàyuē yào bā fēnzhōng."
+    },
+    {
+      "id": "zh-found-32-w01-ex",
+      "text": "我给老师发消息。",
+      "translationVi": "Tôi nhắn tin cho thầy cô.",
+      "pinyin": "Wǒ gěi lǎoshī fā xiāoxi."
+    },
+    {
+      "id": "zh-found-32-w02-ex",
+      "text": "我送给她一本书。",
+      "translationVi": "Tôi tặng cô ấy một cuốn sách.",
+      "pinyin": "Wǒ sòng gěi tā yī běn shū."
+    },
+    {
+      "id": "zh-found-32-w03-ex",
+      "text": "他借给我一本书。",
+      "translationVi": "Anh ấy cho tôi mượn một cuốn sách.",
+      "pinyin": "Tā jiè gěi wǒ yī běn shū."
+    },
+    {
+      "id": "zh-found-32-w04-ex",
+      "text": "我明天还给你。",
+      "translationVi": "Ngày mai tôi trả lại cho bạn.",
+      "pinyin": "Wǒ míngtiān huán gěi nǐ."
+    },
+    {
+      "id": "zh-found-32-w05-ex",
+      "text": "我收到了包裹。",
+      "translationVi": "Tôi đã nhận được bưu kiện.",
+      "pinyin": "Wǒ shōudào le bāoguǒ."
+    },
+    {
+      "id": "zh-found-32-w06-ex",
+      "text": "她给老师寄了一个包裹。",
+      "translationVi": "Cô ấy gửi một bưu kiện cho thầy cô.",
+      "pinyin": "Tā gěi lǎoshī jì le yī ge bāoguǒ."
+    },
+    {
+      "id": "zh-found-32-w07-ex",
+      "text": "包裹里有两本书。",
+      "translationVi": "Trong bưu kiện có hai cuốn sách.",
+      "pinyin": "Bāoguǒ lǐ yǒu liǎng běn shū."
+    },
+    {
+      "id": "zh-found-32-w08-ex",
+      "text": "请确认地址。",
+      "translationVi": "Xin xác nhận địa chỉ.",
+      "pinyin": "Qǐng quèrèn dìzhǐ."
+    },
+    {
+      "id": "zh-found-32-w09-ex",
+      "text": "这个电话号码对吗？",
+      "translationVi": "Số điện thoại này đúng không?",
+      "pinyin": "Zhè ge diànhuà hàomǎ duì ma?"
+    },
+    {
+      "id": "zh-found-32-w10-ex",
+      "text": "收件人是王老师。",
+      "translationVi": "Người nhận là thầy/cô Vương.",
+      "pinyin": "Shōujiànrén shì Wáng lǎoshī."
+    },
+    {
+      "id": "zh-found-33-w01-ex",
+      "text": "我在屋里，请进来。",
+      "translationVi": "Tôi ở trong nhà, xin vào đây.",
+      "pinyin": "Wǒ zài wū lǐ, qǐng jìnlái."
+    },
+    {
+      "id": "zh-found-33-w02-ex",
+      "text": "我在门外，你先进去。",
+      "translationVi": "Tôi ở ngoài cửa, bạn vào trước đi.",
+      "pinyin": "Wǒ zài mén wài, nǐ xiān jìnqù."
+    },
+    {
+      "id": "zh-found-33-w03-ex",
+      "text": "我在外面，你出来一下。",
+      "translationVi": "Tôi ở ngoài, bạn ra đây một chút.",
+      "pinyin": "Wǒ zài wàimian, nǐ chūlái yīxià."
+    },
+    {
+      "id": "zh-found-33-w04-ex",
+      "text": "我在屋里，他出去了。",
+      "translationVi": "Tôi ở trong nhà, anh ấy ra ngoài rồi.",
+      "pinyin": "Wǒ zài wū lǐ, tā chūqù le."
+    },
+    {
+      "id": "zh-found-33-w05-ex",
+      "text": "我在二楼，你上来吧。",
+      "translationVi": "Tôi ở tầng hai, bạn lên đây nhé.",
+      "pinyin": "Wǒ zài èr lóu, nǐ shànglái ba."
+    },
+    {
+      "id": "zh-found-33-w06-ex",
+      "text": "我在一楼，你上去找老师。",
+      "translationVi": "Tôi ở tầng một, bạn lên tìm thầy cô đi.",
+      "pinyin": "Wǒ zài yī lóu, nǐ shàngqù zhǎo lǎoshī."
+    },
+    {
+      "id": "zh-found-33-w07-ex",
+      "text": "我在家等你回来。",
+      "translationVi": "Tôi ở nhà đợi bạn về.",
+      "pinyin": "Wǒ zài jiā děng nǐ huílái."
+    },
+    {
+      "id": "zh-found-33-w08-ex",
+      "text": "我在学校，你先回去吧。",
+      "translationVi": "Tôi ở trường, bạn về trước đi nhé.",
+      "pinyin": "Wǒ zài xuéxiào, nǐ xiān huíqù ba."
+    },
+    {
+      "id": "zh-found-33-w09-ex",
+      "text": "请拿书进来。",
+      "translationVi": "Xin mang sách vào đây.",
+      "pinyin": "Qǐng ná shū jìnlái."
+    },
+    {
+      "id": "zh-found-33-w10-ex",
+      "text": "我在门口，请过来。",
+      "translationVi": "Tôi ở cửa, xin qua đây.",
+      "pinyin": "Wǒ zài ménkǒu, qǐng guòlái."
+    },
+    {
+      "id": "zh-found-34-w01-ex",
+      "text": "请把书放好。",
+      "translationVi": "Xin đặt/cất sách cho gọn.",
+      "pinyin": "Qǐng bǎ shū fànghǎo."
+    },
+    {
+      "id": "zh-found-34-w02-ex",
+      "text": "请放在桌上。",
+      "translationVi": "Xin đặt lên bàn.",
+      "pinyin": "Qǐng fàng zài zhuō shàng."
+    },
+    {
+      "id": "zh-found-34-w03-ex",
+      "text": "我关了门。",
+      "translationVi": "Tôi đã đóng cửa.",
+      "pinyin": "Wǒ guān le mén."
+    },
+    {
+      "id": "zh-found-34-w04-ex",
+      "text": "请打开这本书。",
+      "translationVi": "Xin mở cuốn sách này.",
+      "pinyin": "Qǐng dǎkāi zhè běn shū."
+    },
+    {
+      "id": "zh-found-34-w05-ex",
+      "text": "请把门关上。",
+      "translationVi": "Xin đóng cửa lại.",
+      "pinyin": "Qǐng bǎ mén guānshàng."
+    },
+    {
+      "id": "zh-found-34-w06-ex",
+      "text": "我把文件放好了。",
+      "translationVi": "Tôi đã đặt tài liệu cho gọn rồi.",
+      "pinyin": "Wǒ bǎ wénjiàn fànghǎo le."
+    },
+    {
+      "id": "zh-found-34-w07-ex",
+      "text": "请把钥匙收好。",
+      "translationVi": "Xin cất chìa khóa cho kỹ.",
+      "pinyin": "Qǐng bǎ yàoshi shōuhǎo."
+    },
+    {
+      "id": "zh-found-34-w08-ex",
+      "text": "她整理了桌子。",
+      "translationVi": "Cô ấy đã dọn/sắp xếp bàn.",
+      "pinyin": "Tā zhěnglǐ le zhuōzi."
+    },
+    {
+      "id": "zh-found-34-w09-ex",
+      "text": "文件在抽屉里。",
+      "translationVi": "Tài liệu ở trong ngăn kéo.",
+      "pinyin": "Wénjiàn zài chōuti lǐ."
+    },
+    {
+      "id": "zh-found-34-w10-ex",
+      "text": "请把笔放进抽屉里。",
+      "translationVi": "Xin đặt bút vào ngăn kéo.",
+      "pinyin": "Qǐng bǎ bǐ fàng jìn chōuti lǐ."
+    },
+    {
+      "id": "zh-found-35-w01-ex",
+      "text": "我们在图书馆见。",
+      "translationVi": "Chúng ta gặp ở thư viện.",
+      "pinyin": "Wǒmen zài túshūguǎn jiàn."
+    },
+    {
+      "id": "zh-found-35-w02-ex",
+      "text": "我在门口等你。",
+      "translationVi": "Tôi đợi bạn ở cửa.",
+      "pinyin": "Wǒ zài ménkǒu děng nǐ."
+    },
+    {
+      "id": "zh-found-35-w03-ex",
+      "text": "老师在大厅里。",
+      "translationVi": "Thầy cô ở trong sảnh.",
+      "pinyin": "Lǎoshī zài dàtīng lǐ."
+    },
+    {
+      "id": "zh-found-35-w04-ex",
+      "text": "她在楼上看书。",
+      "translationVi": "Cô ấy đọc sách ở tầng trên.",
+      "pinyin": "Tā zài lóushàng kàn shū."
+    },
+    {
+      "id": "zh-found-35-w05-ex",
+      "text": "我们在楼下等。",
+      "translationVi": "Chúng tôi đợi ở tầng dưới.",
+      "pinyin": "Wǒmen zài lóuxià děng."
+    },
+    {
+      "id": "zh-found-35-w06-ex",
+      "text": "钥匙在包里。",
+      "translationVi": "Chìa khóa ở trong túi.",
+      "pinyin": "Yàoshi zài bāo lǐ."
+    },
+    {
+      "id": "zh-found-35-w07-ex",
+      "text": "请把书交给老师。",
+      "translationVi": "Xin giao sách cho thầy cô.",
+      "pinyin": "Qǐng bǎ shū jiāo gěi lǎoshī."
+    },
+    {
+      "id": "zh-found-35-w08-ex",
+      "text": "请带两本书。",
+      "translationVi": "Xin mang theo hai cuốn sách.",
+      "pinyin": "Qǐng dài liǎng běn shū."
+    },
+    {
+      "id": "zh-found-35-w09-ex",
+      "text": "先确认收件人。",
+      "translationVi": "Trước hết xác nhận người nhận.",
+      "pinyin": "Xiān quèrèn shōujiànrén."
+    },
+    {
+      "id": "zh-found-35-w10-ex",
+      "text": "请看地图上的路线。",
+      "translationVi": "Xin xem tuyến đường trên bản đồ.",
+      "pinyin": "Qǐng kàn dìtú shàng de lùxiàn."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh-found-31-grammar",
+      "title": "Điểm đầu, điểm cuối và độ dài",
+      "form": "从A到B；A离B＋距离/近/远；先V1，再V2",
+      "usage": "Dùng 从/到 mô tả tuyến, 离 mô tả khoảng cách; không tráo đơn vị độ dài và thời gian.",
+      "exceptions": "公里/千米 cùng chỉ ki-lô-mét. 大约 là ước lượng; chưa tính thời gian chờ nếu văn bản không nêu.",
+      "commonErrorsVi": "Không nói 我家从学校很近 khi muốn nói nhà gần trường; không kết luận đã đến chỉ vì đã 出发.",
+      "examples": [
+        {
+          "text": "A: 从酒店到火车站远吗？\nB: 两公里。坐地铁大约要五分钟。\nA: 地铁站离酒店多远？\nB: 三百米，走路大约要五分钟。",
+          "translationVi": "A: Từ khách sạn đến ga tàu hỏa có xa không?\nB: Hai ki-lô-mét. Đi tàu điện ngầm mất khoảng năm phút.\nA: Ga tàu điện ngầm cách khách sạn bao xa?\nB: Ba trăm mét, đi bộ mất khoảng năm phút."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-32-grammar",
+      "title": "Người cho và người nhận",
+      "form": "S给＋人＋V＋物；S＋送/借/还给＋人＋物",
+      "usage": "Tìm vai người gửi/người nhận trước, rồi đọc vật và thời gian. 送给, 借给, 还给 có quan hệ sở hữu khác nhau.",
+      "exceptions": "还给 đọc huán; 还在 đọc hái. 借 không đứng riêng luôn đồng nghĩa cho mượn.",
+      "commonErrorsVi": "Không đổi 小陈借给我 thành tôi cho Tiểu Trần mượn; không lấy địa chỉ làm người nhận.",
+      "examples": [
+        {
+          "text": "A: 这本书是送给谁的？\nB: 给小李。他明天过生日。\nA: 谁要送这本书？\nB: 我送，今天晚上送给他。",
+          "translationVi": "A: Cuốn sách này là để tặng ai?\nB: Tặng Tiểu Lý. Ngày mai sinh nhật anh ấy.\nA: Ai sẽ tặng cuốn sách này?\nB: Tôi tặng, tối nay sẽ tặng anh ấy."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-33-grammar",
+      "title": "Hướng và điểm quy chiếu",
+      "form": "V＋进/出/上/下/回＋来/去；请进来/出去",
+      "usage": "Xét vào/ra/lên/xuống trước, rồi xét về phía hay ra xa điểm nhìn.",
+      "exceptions": "Điểm nhìn có thể được chọn theo diễn ngôn; thiếu bối cảnh thì không bắt chỉ một lựa chọn. Nghĩa mở rộng chưa thuộc bài.",
+      "commonErrorsVi": "Không chọn 来 chỉ vì đích là nhà; không chọn 去 chỉ vì đi xa về số ki-lô-mét.",
+      "examples": [
+        {
+          "text": "A: 我在二楼教室里，你在哪儿？\nB: 我在一楼。你下来吗？\nA: 我不下去，你上来吧。\nB: 好。我拿水上去。",
+          "translationVi": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?\nB: Tôi ở tầng một. Bạn xuống đây không?\nA: Tôi không xuống đó, bạn lên đây nhé.\nB: Được. Tôi mang nước lên phía bạn."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-34-grammar",
+      "title": "Vật được xử lý và kết quả",
+      "form": "S＋把＋O＋V＋结果/地点；S＋没/没有＋把＋O＋V…；能＋把…？",
+      "usage": "Nêu vật cụ thể hoặc đã được ngữ cảnh xác định, rồi nói hành động/kết quả đối với vật đó.",
+      "exceptions": "Không phải mọi tân ngữ đều phải có 这/那; không phải mọi câu 把 đều có 完. Những dạng khác ngoài bài cần học thêm.",
+      "commonErrorsVi": "Không dùng 我把这本书喜欢; không đặt 没 sau vật theo mẫu đang học.",
+      "examples": [
+        {
+          "text": "A: 请把文件放在桌上，把笔放进抽屉里。\nB: 好。门也关上吗？\nA: 对，请把门关好。\nB: 文件和笔都放好了，但是我还没把门关好。",
+          "translationVi": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.\nB: Được. Cửa cũng đóng lại à?\nA: Đúng, xin đóng cửa cho kỹ.\nB: Tài liệu và bút đã đặt xong rồi, nhưng tôi chưa đóng cửa cho kỹ."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-35-grammar",
+      "title": "Bốn vai trong một nhiệm vụ",
+      "form": "从A到B；给＋人；进/出/上/下＋来/去；把＋物＋V＋结果",
+      "usage": "Gắn mỗi cấu trúc với đúng chức năng, nghe thông tin được sửa và phân biệt yêu cầu với xác nhận hoàn tất.",
+      "exceptions": "Lời yêu cầu không chứng minh kết quả; còn thiếu điểm nhìn thì chưa chọn duy nhất 来/去.",
+      "commonErrorsVi": "Không gộp dữ kiện bài nghe và đọc; không xem lúc xuất phát là lúc người nhận đã nhận đồ.",
+      "examples": [
+        {
+          "text": "A: 我在图书馆一楼大厅里，你到哪儿了？\nB: 我到门口了。你在二楼吗？\nA: 不是，一楼。请进来，把包放在桌上。\nB: 好。书交给谁？\nA: 交给王老师，不是交给我。",
+          "translationVi": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?\nB: Tôi đến cửa rồi. Bạn ở tầng hai à?\nA: Không, tầng một. Xin vào đây, đặt túi lên bàn.\nB: Được. Giao sách cho ai?\nA: Giao cho thầy/cô Vương, không phải giao cho tôi."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "zh-found-31-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 从酒店到火车站远吗？\nB: 两公里。坐地铁大约要五分钟。\nA: 地铁站离酒店多远？\nB: 三百米，走路大约要五分钟。",
+      "translationVi": "A: Từ khách sạn đến ga tàu hỏa có xa không?\nB: Hai ki-lô-mét. Đi tàu điện ngầm mất khoảng năm phút.\nA: Ga tàu điện ngầm cách khách sạn bao xa?\nB: Ba trăm mét, đi bộ mất khoảng năm phút.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Cóng jiǔdiàn dào huǒchēzhàn yuǎn ma?\nB: Liǎng gōnglǐ. Zuò dìtiě dàyuē yào wǔ fēnzhōng.\nA: Dìtiězhàn lí jiǔdiàn duō yuǎn?\nB: Sān bǎi mǐ, zǒu lù dàyuē yào wǔ fēnzhōng.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-31-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "小周早上八点从家出发。她家离学校五公里。她坐公共汽车到学校，大约要二十分钟。车站离她家六百米，走路大约要八分钟。她先走到车站，再坐车。今天她还不知道要等车多久。",
+      "translationVi": "Tiểu Châu xuất phát từ nhà lúc tám giờ sáng. Nhà cô ấy cách trường năm ki-lô-mét. Cô ấy đi xe buýt đến trường, mất khoảng hai mươi phút. Bến xe cách nhà cô ấy sáu trăm mét, đi bộ khoảng tám phút. Cô ấy đi bộ đến bến trước rồi đi xe. Hôm nay cô ấy chưa biết phải chờ xe bao lâu.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Xiǎozhōu zǎoshang bā diǎn cóng jiā chūfā. Tā jiā lí xuéxiào wǔ gōnglǐ. Tā zuò gōnggòng qìchē dào xuéxiào, dàyuē yào èrshí fēnzhōng. Chēzhàn lí tā jiā liù bǎi mǐ, zǒu lù dàyuē yào bā fēnzhōng. Tā xiān zǒu dào chēzhàn, zài zuò chē. Jīntiān tā hái bù zhīdào yào děng chē duō jiǔ.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-32-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 这本书是送给谁的？\nB: 给小李。他明天过生日。\nA: 谁要送这本书？\nB: 我送，今天晚上送给他。",
+      "translationVi": "A: Cuốn sách này là để tặng ai?\nB: Tặng Tiểu Lý. Ngày mai sinh nhật anh ấy.\nA: Ai sẽ tặng cuốn sách này?\nB: Tôi tặng, tối nay sẽ tặng anh ấy.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Zhè běn shū shì sòng gěi shéi de?\nB: Gěi Xiǎolǐ. Tā míngtiān guò shēngrì.\nA: Shéi yào sòng zhè běn shū?\nB: Wǒ sòng, jīntiān wǎnshang sòng gěi tā.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-32-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "陈姐借给小周一本书。小周说：“我周五还给你。”另外，陈姐给王老师寄了一个包裹，收件人是王老师，不是小周。包裹里有两本练习册。她已经确认了地址，但是还没确认电话号码。",
+      "translationVi": "Chị Trần cho Tiểu Châu mượn một cuốn sách. Tiểu Châu nói: “Thứ Sáu tôi trả lại cho chị.” Ngoài ra, chị Trần gửi một bưu kiện cho thầy/cô Vương; người nhận là thầy/cô Vương, không phải Tiểu Châu. Trong bưu kiện có hai cuốn vở bài tập. Chị ấy đã xác nhận địa chỉ nhưng chưa xác nhận số điện thoại.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Chén jiě jiè gěi Xiǎozhōu yī běn shū. Xiǎozhōu shuō: “Wǒ Zhōuwǔ huán gěi nǐ.” Lìngwài, Chén jiě gěi Wáng lǎoshī jì le yī ge bāoguǒ, shōujiànrén shì Wáng lǎoshī, bù shì Xiǎozhōu. Bāoguǒ lǐ yǒu liǎng běn liànxícè. Tā yǐjīng quèrèn le dìzhǐ, dànshì hái méi quèrèn diànhuà hàomǎ.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-33-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 我在二楼教室里，你在哪儿？\nB: 我在一楼。你下来吗？\nA: 我不下去，你上来吧。\nB: 好。我拿水上去。",
+      "translationVi": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?\nB: Tôi ở tầng một. Bạn xuống đây không?\nA: Tôi không xuống đó, bạn lên đây nhé.\nB: Được. Tôi mang nước lên phía bạn.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Wǒ zài èr lóu jiàoshì lǐ, nǐ zài nǎr?\nB: Wǒ zài yī lóu. Nǐ xiàlái ma?\nA: Wǒ bù xiàqù, nǐ shànglái ba.\nB: Hǎo. Wǒ ná shuǐ shàngqù.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-33-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "爸爸在屋里，小安在院子里。爸爸说：“饭好了，进来吃饭吧。”小安进来以后，爸爸走到院子里。他发现小安的书还在外面的桌上，就说：“小安，我在外面，你出来拿书吧。”小安走出来，拿到了自己的书。",
+      "translationVi": "Bố ở trong nhà, Tiểu An ở sân. Bố nói: “Cơm xong rồi, vào đây ăn cơm nhé.” Sau khi Tiểu An vào, bố đi ra sân. Bố phát hiện sách của Tiểu An vẫn ở trên bàn ngoài sân nên nói: “Tiểu An, bố ở ngoài, con ra đây lấy sách nhé.” Tiểu An đi ra, lấy được sách của mình.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Bàba zài wū lǐ, Xiǎo Ān zài yuànzi lǐ. Bàba shuō: “Fàn hǎo le, jìnlái chī fàn ba.” Xiǎo Ān jìnlái yǐhòu, bàba zǒu dào yuànzi lǐ. Tā fāxiàn Xiǎo Ān de shū hái zài wàimian de zhuō shàng, jiù shuō: “Xiǎo Ān, wǒ zài wàimian, nǐ chūlái ná shū ba.” Xiǎo Ān zǒu chūlái, nádào le zìjǐ de shū.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-34-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 请把文件放在桌上，把笔放进抽屉里。\nB: 好。门也关上吗？\nA: 对，请把门关好。\nB: 文件和笔都放好了，但是我还没把门关好。",
+      "translationVi": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.\nB: Được. Cửa cũng đóng lại à?\nA: Đúng, xin đóng cửa cho kỹ.\nB: Tài liệu và bút đã đặt xong rồi, nhưng tôi chưa đóng cửa cho kỹ.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Qǐng bǎ wénjiàn fàng zài zhuō shàng, bǎ bǐ fàng jìn chōuti lǐ.\nB: Hǎo. Mén yě guānshàng ma?\nA: Duì, qǐng bǎ mén guānhǎo.\nB: Wénjiàn hé bǐ dōu fànghǎo le, dànshì wǒ hái méi bǎ mén guānhǎo.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-34-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "下课以后，小林把三本书放进书包里，把练习写完了。她没有把手机放进书包，因为她还要给妈妈打电话。她把门关上以后，发现钥匙还在桌上，就请老师帮忙。老师还在教室里。",
+      "translationVi": "Sau giờ học, Tiểu Lâm đặt ba cuốn sách vào cặp và viết xong bài luyện. Cô ấy không bỏ điện thoại vào cặp vì còn phải gọi mẹ. Sau khi đóng cửa, cô ấy phát hiện chìa khóa vẫn trên bàn nên nhờ thầy cô giúp. Thầy cô vẫn ở trong phòng học.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Xià kè yǐhòu, Xiǎolín bǎ sān běn shū fàng jìn shūbāo lǐ, bǎ liànxí xiěwán le. Tā méiyǒu bǎ shǒujī fàng jìn shūbāo, yīnwèi tā hái yào gěi māma dǎ diànhuà. Tā bǎ mén guānshàng yǐhòu, fāxiàn yàoshi hái zài zhuō shàng, jiù qǐng lǎoshī bāngmáng. Lǎoshī hái zài jiàoshì lǐ.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-35-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 我在图书馆一楼大厅里，你到哪儿了？\nB: 我到门口了。你在二楼吗？\nA: 不是，一楼。请进来，把包放在桌上。\nB: 好。书交给谁？\nA: 交给王老师，不是交给我。",
+      "translationVi": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?\nB: Tôi đến cửa rồi. Bạn ở tầng hai à?\nA: Không, tầng một. Xin vào đây, đặt túi lên bàn.\nB: Được. Giao sách cho ai?\nA: Giao cho thầy/cô Vương, không phải giao cho tôi.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Wǒ zài túshūguǎn yī lóu dàtīng lǐ, nǐ dào nǎr le?\nB: Wǒ dào ménkǒu le. Nǐ zài èr lóu ma?\nA: Bù shì, yī lóu. Qǐng jìnlái, bǎ bāo fàng zài zhuō shàng.\nB: Hǎo. Shū jiāo gěi shéi?\nA: Jiāo gěi Wáng lǎoshī, bù shì jiāo gěi wǒ.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-35-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "小周要给陈老师送两本练习册。学校离她家三公里，她先坐车，再走两百米到学校门口。陈老师在二楼教室里，发消息说：“请上来，我在这里等你。”小周到了以后，把练习册交给陈老师，把自己的包放在椅子上。离开以前，她把钥匙收进包里。她没有把包送给老师。",
+      "translationVi": "Tiểu Châu định mang hai vở bài tập cho thầy/cô Trần. Trường cách nhà cô ấy ba ki-lô-mét; cô ấy đi xe trước rồi đi bộ hai trăm mét đến cổng trường. Thầy/cô Trần ở trong phòng học tầng hai, nhắn: “Xin lên đây, tôi đợi bạn ở đây.” Sau khi đến, Tiểu Châu giao vở cho thầy/cô Trần và đặt túi của mình lên ghế. Trước khi đi, cô ấy cất chìa khóa vào túi. Cô ấy không tặng chiếc túi cho thầy cô.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Xiǎozhōu yào gěi Chén lǎoshī sòng liǎng běn liànxícè. Xuéxiào lí tā jiā sān gōnglǐ, tā xiān zuò chē, zài zǒu liǎng bǎi mǐ dào xuéxiào ménkǒu. Chén lǎoshī zài èr lóu jiàoshì lǐ, fā xiāoxi shuō: “Qǐng shànglái, wǒ zài zhèlǐ děng nǐ.” Xiǎozhōu dào le yǐhòu, bǎ liànxícè jiāo gěi Chén lǎoshī, bǎ zìjǐ de bāo fàng zài yǐzi shàng. Líkāi yǐqián, tā bǎ yàoshi shōu jìn bāo lǐ. Tā méiyǒu bǎ bāo sòng gěi lǎoshī.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 31,
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "summary": "Phân biệt điểm đầu/cuối với khoảng cách; đọc đúng ki-lô-mét, mét và thời gian đi lại.",
+      "objectives": [
+        "zh-found-31"
+      ],
+      "prerequisites": [
+        "zh-found-30"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Đường đi cần điểm đầu và điểm cuối",
+          "text": "从酒店到车站 có nghĩa từ khách sạn đến ga: 从 đứng trước nơi xuất phát, 到 trước điểm kết thúc. Có thể đặt cả cụm trước cách di chuyển: 我从家坐车到学校。 到 cũng là động từ đến nơi trong 我到了, nhưng ở cụm 从…到… nó đánh dấu điểm cuối. Không thêm 是 chỉ vì tiếng Việt nói “là từ…đến…”. Khi hỏi đường, trước hết xác nhận đang xuất phát từ đâu; một thời lượng chỉ đúng cho tuyến được mô tả. Trong hội thoại, 火车站 huǒchēzhàn là ga tàu hỏa, khác 地铁站 dìtiězhàn là ga tàu điện ngầm."
+        },
+        {
+          "title": "离 nêu quan hệ xa gần",
+          "text": "酒店离车站两公里 nói khách sạn cách ga hai ki-lô-mét. Có thể nói 我家离学校很近/很远: nhà tôi gần/xa trường. Mẫu A + 离 + B + khoảng cách/tính từ không đòi hỏi A đang di chuyển. Không dùng 从 thay 离 trong câu chỉ vị trí gần xa. Hỏi khoảng cách bằng 离…多远？; hỏi thời gian đi bằng 要多长时间？. Năm phút không phải đơn vị đo độ dài và hai ki-lô-mét không phải đơn vị thời gian."
+        },
+        {
+          "title": "Đổi đơn vị, giữ giới hạn ước lượng",
+          "text": "一公里 bằng 一千米, một ki-lô-mét bằng một nghìn mét. 公里 gōnglǐ và 千米 qiānmǐ là hai cách gọi ki-lô-mét; 米 mǐ là mét. 大约 dàyuē báo số ước lượng, không phải cam kết chính xác. Đi bộ đến bến rồi đi xe là hai chặng, có thể còn thời gian chờ. Nếu chỉ biết mỗi chặng khoảng bao lâu, không khẳng định giờ đến chính xác đến từng phút hoặc xe chắc chắn không chậm."
+        },
+        {
+          "title": "Đọc tuyến đường theo đúng người",
+          "text": "从A到B không mặc định A là nhà người nói. Trong một tin nhắn, 他家, 我家 và 酒店 có thể là ba điểm khác nhau. Tách câu hỏi “bến cách nhà bao xa” với “trường cách nhà bao xa”, rồi đối chiếu đúng mốc. Mẫu 先…再… chỉ làm việc trước rồi làm việc sau: 先走到车站，再坐车。 再 ở đây không có nghĩa người đó đã đi xe nhiều lần. Từ xuất phát 出发 chỉ lúc bắt đầu, chưa tự xác nhận đã đến nơi."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-31-w01",
+        "zh-found-31-w02",
+        "zh-found-31-w03",
+        "zh-found-31-w04",
+        "zh-found-31-w05",
+        "zh-found-31-w06",
+        "zh-found-31-w07",
+        "zh-found-31-w08",
+        "zh-found-31-w09",
+        "zh-found-31-w10"
+      ],
+      "grammarIds": [
+        "zh-found-31-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-31-listening"
+      ],
+      "readingIds": [
+        "zh-found-31-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-31-q01",
+        "zh-found-31-q02",
+        "zh-found-31-q03",
+        "zh-found-31-q04",
+        "zh-found-31-q05",
+        "zh-found-31-q06",
+        "zh-found-31-q07",
+        "zh-found-31-q08",
+        "zh-found-31-q09",
+        "zh-found-31-q10"
+      ]
+    },
+    {
+      "id": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 32,
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "summary": "Xác định người gửi/người nhận, phân biệt tặng–cho mượn–trả; dùng 给 đúng vị trí.",
+      "objectives": [
+        "zh-found-32"
+      ],
+      "prerequisites": [
+        "zh-found-31"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Cho ai làm gì hay đưa vật gì",
+          "text": "我给小林发消息 nghĩa tôi nhắn tin cho Tiểu Lâm: 给小林 nêu người nhận trước hành động 发消息. Trong 我送给小林一本书, 送给 nối việc tặng với người nhận, rồi mới nêu món quà. Hai mẫu đều có 给 nhưng cách tổ chức khác. Không đọc 给 như động từ riêng “đưa” ở mọi vị trí. Đặt câu hỏi ai làm, ai nhận, vật gì giúp tránh đổi vai khi đọc nhanh."
+        },
+        {
+          "title": "Tặng, cho mượn và trả không giống nhau",
+          "text": "送给 trong ngữ cảnh quà sinh nhật là tặng; 借给 là cho mượn; 还给 là trả lại và 还 ở đây đọc huán. 他还在学校 có 还 đọc hái, nghĩa vẫn/còn. 小陈借给我一本书 nói Tiểu Trần cho tôi mượn, không phải tôi cho Tiểu Trần mượn. Trong đời sống có thể 借 chỉ mượn hoặc cho mượn theo cấu trúc; bài dùng 借给 để người nhận rõ, không dạy một chữ 借 luôn chỉ một hướng."
+        },
+        {
+          "title": "Người nhận và nơi đến là hai vai khác",
+          "text": "给王老师寄包裹 nhấn người nhận Vương; 寄到学校 nhấn nơi đến là trường. 一个包裹 có thể gửi đến trường cho một người đang ở đó; tên địa điểm không thay cho tên người nhận trong mọi mẫu. 收件人 shōujiànrén là người nhận trên bưu kiện, không nhất thiết người gửi hoặc người trả tiền. Trước khi gửi, xác nhận 地址 và 电话号码 để tránh chỉ dựa vào tên người."
+        },
+        {
+          "title": "Vị trí của số lượng và đối tượng",
+          "text": "我给她寄了一个包裹 và 我寄给她一个包裹 là hai cách diễn đạt thông dụng trong phạm vi này. Khi bài sắp xếp dùng các token khác nhau, cần giữ những trật tự hợp lệ được biên soạn, không bắt mọi câu chỉ có một cách viết. Sau khi hỏi 这本书是送给谁的？, câu trả lời 给小李 dùng được vì món quà đã rõ trong hội thoại. Câu rút gọn không có nghĩa lúc nào cũng được bỏ người gửi và vật trong một thông báo độc lập."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-32-w01",
+        "zh-found-32-w02",
+        "zh-found-32-w03",
+        "zh-found-32-w04",
+        "zh-found-32-w05",
+        "zh-found-32-w06",
+        "zh-found-32-w07",
+        "zh-found-32-w08",
+        "zh-found-32-w09",
+        "zh-found-32-w10"
+      ],
+      "grammarIds": [
+        "zh-found-32-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-32-listening"
+      ],
+      "readingIds": [
+        "zh-found-32-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-32-q01",
+        "zh-found-32-q02",
+        "zh-found-32-q03",
+        "zh-found-32-q04",
+        "zh-found-32-q05",
+        "zh-found-32-q06",
+        "zh-found-32-q07",
+        "zh-found-32-q08",
+        "zh-found-32-q09",
+        "zh-found-32-q10"
+      ]
+    },
+    {
+      "id": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 33,
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "summary": "Chọn 来/去 theo nơi người nói hoặc điểm nhìn được nêu; phân biệt vào/ra với về phía/ra xa.",
+      "objectives": [
+        "zh-found-33"
+      ],
+      "prerequisites": [
+        "zh-found-32"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Hai thông tin trong một cụm hướng",
+          "text": "进 là vào, 出 là ra; 来 thường về phía người nói/điểm nhìn, 去 thường ra xa điểm nhìn đó. Vì vậy 进来 và 进去 đều là vào nhưng khác hướng tương đối. Người nói đứng trong phòng có thể mời người ngoài 请进来; người nói đứng ngoài bảo bạn vào phòng ở xa có thể nói 进去. Không dịch mọi 来 thành “đến đây” rồi bỏ qua phần 进/出."
+        },
+        {
+          "title": "Lên và xuống không tự cho biết gần xa",
+          "text": "Người ở tầng hai nói với bạn ở tầng một 上来: lên phía mình. Nếu người nói ở tầng một bảo bạn đi lên tầng hai, dùng 上去 theo điểm nhìn đã nêu. 回来 là quay về phía người nói/điểm quy chiếu; 回去 là quay về nơi xa điểm đó. Khi bối cảnh không nói người nói ở đâu, đôi khi không đủ dữ kiện để chọn một hướng duy nhất; bài tập sẽ nêu vị trí rõ."
+        },
+        {
+          "title": "Vật cũng di chuyển theo cùng điểm nhìn",
+          "text": "拿 ná là cầm/lấy/mang tùy bối cảnh; 拿进来 nêu mang vào phía người nói trong phòng. 拿出去 là mang ra khỏi chỗ đang xét và ra xa người nói. Đừng tự suy người sở hữu vật từ người đang mang: mang giúp một túi không chứng minh túi thuộc về người đó. Trong bài này dùng vật đã được nhắc hoặc lời yêu cầu ngắn, chưa bao phủ mọi vị trí tân ngữ trong bổ ngữ hướng phức hợp."
+        },
+        {
+          "title": "Âm đọc và giới hạn của bảng hướng",
+          "text": "Bài ghi thanh từ điển cho lái/qù ở mục từ; trong lời nói phần hướng thứ hai có thể nhẹ hơn. 起来 còn có nghĩa bắt đầu hoặc cảm giác trong một số mẫu khác, không phải luôn đứng lên về phía người nói. 过来/过去 cũng có nghĩa mở rộng ngoài di chuyển. Ở đây chỉ luyện nghĩa không gian với người nói/vật di chuyển xác định; không suy một bảng mũi tên là đủ cho mọi thành ngữ."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-33-w01",
+        "zh-found-33-w02",
+        "zh-found-33-w03",
+        "zh-found-33-w04",
+        "zh-found-33-w05",
+        "zh-found-33-w06",
+        "zh-found-33-w07",
+        "zh-found-33-w08",
+        "zh-found-33-w09",
+        "zh-found-33-w10"
+      ],
+      "grammarIds": [
+        "zh-found-33-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-33-listening"
+      ],
+      "readingIds": [
+        "zh-found-33-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-33-q01",
+        "zh-found-33-q02",
+        "zh-found-33-q03",
+        "zh-found-33-q04",
+        "zh-found-33-q05",
+        "zh-found-33-q06",
+        "zh-found-33-q07",
+        "zh-found-33-q08",
+        "zh-found-33-q09",
+        "zh-found-33-q10"
+      ]
+    },
+    {
+      "id": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 34,
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "summary": "Đưa vật được xác định lên trước động từ; nói nơi đặt, việc làm xong và vị trí phủ định trước 把.",
+      "objectives": [
+        "zh-found-34"
+      ],
+      "prerequisites": [
+        "zh-found-33"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Vật nào và đã xử lý ra sao",
+          "text": "我把这本书放在桌上 nói tôi đặt cuốn sách này lên bàn, tập trung vào vật cụ thể và kết quả vị trí. Mẫu cơ bản là chủ ngữ + 把 + vật + hành động kèm kết quả/nơi chốn. Không dịch 把 thành một từ “đem” riêng trong mọi câu và không chèn thêm động từ mang nếu văn bản không có. Trong 我看这本书, có thể chỉ nói đọc sách trung tính mà không cần 把."
+        },
+        {
+          "title": "Chọn một kết thúc rõ ràng",
+          "text": "Trong các câu độc lập nhập môn này, không dừng ở 我把这本书看 mà thêm phần cho biết xử lý thế nào: 看完了 đọc xong, 放在桌上 đặt trên bàn, 放进抽屉里 đặt vào ngăn kéo, 收好了 cất gọn rồi. Một động từ trần thường chưa đủ cho mẫu đang học. Không biến điều này thành luật “mọi câu 把 bắt buộc có 完”: vị trí, hướng, mức độ và lượng thực hiện cũng có thể hoàn thiện ý theo cấu trúc khác."
+        },
+        {
+          "title": "Phủ định và động từ tình thái đứng trước",
+          "text": "我没把门关好 là chưa/đã không đóng cửa cho kỹ trong lần đang nói; 别把书放在地上 là đừng đặt sách xuống đất. 没/没有 và 别 thường đứng trước 把 trong các mẫu này, không chen giữa vật và động từ theo trật tự tiếng Việt. 能把文件放好吗？ hỏi có thể sắp tài liệu cho gọn không, với 能 trước 把. Bài chỉ luyện vài mẫu rõ, không khẳng định mọi nghĩa phủ định hoặc thể đều đã được bao phủ."
+        },
+        {
+          "title": "Xác định không chỉ là có 这/那",
+          "text": "这本书 là vật đã chỉ rõ, 门 có thể là cánh cửa hai người đều đang nói đến. Trong thực tế tân ngữ 把 không phải lúc nào cũng có 这/那; một cụm số lượng cũng có thể chỉ vật cụ thể trong ngữ cảnh. Khi chưa biết vật nào, hãy giới thiệu trước rồi dùng 把 để nói cách xử lý. Không dùng mẫu này tùy ý với mọi động từ trạng thái: câu “tôi thích cuốn sách này” thường là 我喜欢这本书, không thay thành 我把这本书喜欢."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-34-w01",
+        "zh-found-34-w02",
+        "zh-found-34-w03",
+        "zh-found-34-w04",
+        "zh-found-34-w05",
+        "zh-found-34-w06",
+        "zh-found-34-w07",
+        "zh-found-34-w08",
+        "zh-found-34-w09",
+        "zh-found-34-w10"
+      ],
+      "grammarIds": [
+        "zh-found-34-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-34-listening"
+      ],
+      "readingIds": [
+        "zh-found-34-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-34-q01",
+        "zh-found-34-q02",
+        "zh-found-34-q03",
+        "zh-found-34-q04",
+        "zh-found-34-q05",
+        "zh-found-34-q06",
+        "zh-found-34-q07",
+        "zh-found-34-q08",
+        "zh-found-34-q09",
+        "zh-found-34-q10",
+        "zh-found-34-q11"
+      ]
+    },
+    {
+      "id": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 35,
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "summary": "Kết hợp tuyến đường, vai người nhận, điểm nhìn hướng và kết quả xử lý vật trong nhiệm vụ nhiều bước.",
+      "objectives": [
+        "zh-found-35"
+      ],
+      "prerequisites": [
+        "zh-found-34"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Chia nhiệm vụ thành bốn câu hỏi",
+          "text": "Trước khi trả lời, ghi: xuất phát từ đâu, ai nhận, người nói đang ở đâu, vật cuối cùng ở đâu. Địa điểm đi đến không tự là người nhận; người đang cầm không tự là chủ vật. 从家到图书馆 chỉ tuyến, 给老师 chỉ người nhận, 进来 chỉ hướng theo điểm nhìn, 把书放好 chỉ cách xử lý sách. Các phần trả lời những câu hỏi khác nhau nên không đổi cho nhau chỉ vì cùng nằm trong một tin nhắn."
+        },
+        {
+          "title": "Nghe sửa thông tin, giữ dữ kiện cuối",
+          "text": "Khi người nghe nhắc lại 二楼 nhưng người nói sửa thành 一楼, hãy ghi thông tin xác nhận sau cùng. Chưa biết hướng vào/ra thì xem câu người nói đang đứng ở đâu; không chọn 来 theo thói quen dịch. Khi có số đo, phân biệt số mét với số phút. Hai văn bản nghe và đọc trong bài là hai nhiệm vụ riêng, không mang giờ, tầng hoặc người nhận của bài nghe sang bài đọc."
+        },
+        {
+          "title": "Kế hoạch, yêu cầu và kết quả",
+          "text": "请把包放在桌上 là lời yêu cầu, chưa chứng minh túi đã ở bàn. 我把包放好了 mới báo đã đặt xong. 我要给老师送书 là dự định, 老师收到了书 mới xác nhận thầy cô nhận được. Trong một nhiệm vụ giao đồ, không đánh dấu đã hoàn tất chỉ vì người gửi đã xuất phát; có thể còn chặng đi bộ, chờ hoặc bước xác nhận người nhận."
+        },
+        {
+          "title": "Tự ôn để dùng ngoài bài trắc nghiệm",
+          "text": "Sau khi luyện, tự nói một chỉ dẫn ngắn cho người nhà: bạn ở đâu, người kia cần đi hướng nào, mang gì, đưa cho ai và cất ở đâu. Đối chiếu cấu trúc đã giảng; nếu chưa chắc nghĩa chữ hoặc điểm nhìn, hỏi lại thay vì tự đoán. Bài này chỉ chấm tập đáp án đóng và không kiểm phát âm tự do. Học xong nội bộ không đồng nghĩa đạt một cấp HSK, không suy số bài thành năng lực giao tiếp trong mọi hoàn cảnh."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-35-w01",
+        "zh-found-35-w02",
+        "zh-found-35-w03",
+        "zh-found-35-w04",
+        "zh-found-35-w05",
+        "zh-found-35-w06",
+        "zh-found-35-w07",
+        "zh-found-35-w08",
+        "zh-found-35-w09",
+        "zh-found-35-w10"
+      ],
+      "grammarIds": [
+        "zh-found-35-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-35-listening"
+      ],
+      "readingIds": [
+        "zh-found-35-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-35-q01",
+        "zh-found-35-q02",
+        "zh-found-35-q03",
+        "zh-found-35-q04",
+        "zh-found-35-q05",
+        "zh-found-35-q06",
+        "zh-found-35-q07",
+        "zh-found-35-q08",
+        "zh-found-35-q09",
+        "zh-found-35-q10",
+        "zh-found-35-q11",
+        "zh-found-35-q12"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zh-found-31-q01",
+      "lessonId": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "prompt": "Điền một chữ: 我家___学校很近。 (Nhà tôi gần trường.)",
+      "hint": "Câu này mô tả khoảng cách, không phải tuyến di chuyển.",
+      "explanation": "A离B很近 nêu hai điểm gần nhau.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 从酒店到火车站远吗？",
+      "meaning": "A: Từ khách sạn đến ga tàu hỏa có xa không?",
+      "acceptedAnswers": [
+        "离"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-31-q02",
+      "lessonId": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "prompt": "Sắp xếp cụm “từ khách sạn đến ga”.",
+      "hint": "从 đứng trước điểm đầu, 到 trước điểm cuối.",
+      "explanation": "从酒店到车站 là tuyến khách sạn→ga.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 从酒店到火车站远吗？",
+      "meaning": "A: Từ khách sạn đến ga tàu hỏa có xa không?",
+      "acceptedAnswers": [
+        "从酒店到车站",
+        "从 酒店 到 车站"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "车站",
+        "从",
+        "到",
+        "酒店"
+      ]
+    },
+    {
+      "id": "zh-found-31-q03",
+      "lessonId": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "prompt": "大约要五分钟 cho biết điều gì?",
+      "hint": "大约 đánh dấu ước lượng.",
+      "explanation": "Mất khoảng năm phút; không bảo đảm đúng từng giây.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 从酒店到火车站远吗？",
+      "meaning": "A: Từ khách sạn đến ga tàu hỏa có xa không?",
+      "options": [
+        "Chắc chắn đúng năm phút",
+        "Mất khoảng năm phút",
+        "Khoảng cách năm ki-lô-mét"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-31-q04",
+      "lessonId": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "prompt": "Một 公里 bằng bao nhiêu 米? Gõ số.",
+      "hint": "Ôn quy đổi ki-lô-mét và mét.",
+      "explanation": "一公里等于一千米: một ki-lô-mét bằng một nghìn mét.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 从酒店到火车站远吗？",
+      "meaning": "A: Từ khách sạn đến ga tàu hỏa có xa không?",
+      "acceptedAnswers": [
+        "1000"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-31-q05",
+      "lessonId": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "prompt": "Khách sạn cách ga tàu điện ngầm bao nhiêu mét? Gõ số.",
+      "hint": "Đề hỏi 地铁站, không hỏi ga cuối tuyến.",
+      "explanation": "B nói 三百米, ba trăm mét.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 从酒店到火车站远吗？",
+      "meaning": "A: Từ khách sạn đến ga tàu hỏa có xa không?",
+      "acceptedAnswers": [
+        "300"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 从酒店到火车站远吗？\nB: 两公里。坐地铁大约要五分钟。\nA: 地铁站离酒店多远？\nB: 三百米，走路大约要五分钟。",
+      "translation": "A: Từ khách sạn đến ga tàu hỏa có xa không?\nB: Hai ki-lô-mét. Đi tàu điện ngầm mất khoảng năm phút.\nA: Ga tàu điện ngầm cách khách sạn bao xa?\nB: Ba trăm mét, đi bộ mất khoảng năm phút.",
+      "audioPinyin": "A: Cóng jiǔdiàn dào huǒchēzhàn yuǎn ma?\nB: Liǎng gōnglǐ. Zuò dìtiě dàyuē yào wǔ fēnzhōng.\nA: Dìtiězhàn lí jiǔdiàn duō yuǎn?\nB: Sān bǎi mǐ, zǒu lù dàyuē yào wǔ fēnzhōng."
+    },
+    {
+      "id": "zh-found-31-q06",
+      "lessonId": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "prompt": "Tuyến từ khách sạn đến ga tàu hỏa dài mấy ki-lô-mét? Gõ số.",
+      "hint": "Tìm câu trả lời đầu tiên của B.",
+      "explanation": "两公里 là hai ki-lô-mét.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 从酒店到火车站远吗？",
+      "meaning": "A: Từ khách sạn đến ga tàu hỏa có xa không?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 从酒店到火车站远吗？\nB: 两公里。坐地铁大约要五分钟。\nA: 地铁站离酒店多远？\nB: 三百米，走路大约要五分钟。",
+      "translation": "A: Từ khách sạn đến ga tàu hỏa có xa không?\nB: Hai ki-lô-mét. Đi tàu điện ngầm mất khoảng năm phút.\nA: Ga tàu điện ngầm cách khách sạn bao xa?\nB: Ba trăm mét, đi bộ mất khoảng năm phút.",
+      "audioPinyin": "A: Cóng jiǔdiàn dào huǒchēzhàn yuǎn ma?\nB: Liǎng gōnglǐ. Zuò dìtiě dàyuē yào wǔ fēnzhōng.\nA: Dìtiězhàn lí jiǔdiàn duō yuǎn?\nB: Sān bǎi mǐ, zǒu lù dàyuē yào wǔ fēnzhōng."
+    },
+    {
+      "id": "zh-found-31-q07",
+      "lessonId": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "prompt": "Nhà Tiểu Châu cách trường mấy ki-lô-mét? Gõ số.",
+      "hint": "Không lấy khoảng cách nhà đến bến.",
+      "explanation": "她家离学校五公里.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 从酒店到火车站远吗？",
+      "meaning": "A: Từ khách sạn đến ga tàu hỏa có xa không?",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小周早上八点从家出发。她家离学校五公里。她坐公共汽车到学校，大约要二十分钟。车站离她家六百米，走路大约要八分钟。她先走到车站，再坐车。今天她还不知道要等车多久。"
+    },
+    {
+      "id": "zh-found-31-q08",
+      "lessonId": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "prompt": "Chặng đi bộ đến bến mất khoảng mấy phút? Gõ số.",
+      "hint": "Tìm 走路, không lấy thời gian đi xe.",
+      "explanation": "Đi bộ khoảng 八分钟, tám phút.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 从酒店到火车站远吗？",
+      "meaning": "A: Từ khách sạn đến ga tàu hỏa có xa không?",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小周早上八点从家出发。她家离学校五公里。她坐公共汽车到学校，大约要二十分钟。车站离她家六百米，走路大约要八分钟。她先走到车站，再坐车。今天她还不知道要等车多久。"
+    },
+    {
+      "id": "zh-found-31-q09",
+      "lessonId": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "prompt": "Cô ấy đi đến bến bằng cách nào?",
+      "hint": "Đọc bước sau 先.",
+      "explanation": "她先走到车站: cô ấy đi bộ đến bến trước.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 从酒店到火车站远吗？",
+      "meaning": "A: Từ khách sạn đến ga tàu hỏa có xa không?",
+      "options": [
+        "Đi bộ",
+        "Đi tàu điện ngầm",
+        "Đi máy bay"
+      ],
+      "answer": 0,
+      "passage": "小周早上八点从家出发。她家离学校五公里。她坐公共汽车到学校，大约要二十分钟。车站离她家六百米，走路大约要八分钟。她先走到车站，再坐车。今天她还不知道要等车多久。"
+    },
+    {
+      "id": "zh-found-31-q10",
+      "lessonId": "zh-found-31",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "prompt": "Có thể khẳng định chính xác giờ đến trường không?",
+      "hint": "Bài chưa nêu thời gian chờ xe.",
+      "explanation": "Các thời lượng đều ước lượng và còn thời gian chờ chưa biết.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 从酒店到火车站远吗？",
+      "meaning": "A: Từ khách sạn đến ga tàu hỏa có xa không?",
+      "options": [
+        "Có, chắc chắn 08:20",
+        "Có, chắc chắn 08:28",
+        "Chưa đủ dữ kiện"
+      ],
+      "answer": 2,
+      "passage": "小周早上八点从家出发。她家离学校五公里。她坐公共汽车到学校，大约要二十分钟。车站离她家六百米，走路大约要八分钟。她先走到车站，再坐车。今天她还不知道要等车多久。"
+    },
+    {
+      "id": "zh-found-32-q01",
+      "lessonId": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "prompt": "小陈借给我一本书 nghĩa là gì?",
+      "hint": "给我 chỉ người nhận sách mượn.",
+      "explanation": "Tiểu Trần là người cho mượn; tôi là người mượn.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这本书是送给谁的？",
+      "meaning": "A: Cuốn sách này là để tặng ai?",
+      "options": [
+        "Tôi cho Tiểu Trần mượn sách",
+        "Tiểu Trần cho tôi mượn sách",
+        "Tôi đã tặng sách cho Tiểu Trần"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-32-q02",
+      "lessonId": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "prompt": "Sắp xếp câu “Tôi nhắn tin cho cô ấy”.",
+      "hint": "给她 có thể đứng trước hành động hoặc sau cụm 发消息.",
+      "explanation": "Hai trật tự được liệt kê đều truyền đạt người nhận là cô ấy.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这本书是送给谁的？",
+      "meaning": "A: Cuốn sách này là để tặng ai?",
+      "acceptedAnswers": [
+        "我给她发消息",
+        "我 给 她 发 消息",
+        "我发消息给她",
+        "我 发 消息 给 她"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "她",
+        "发",
+        "我",
+        "给",
+        "消息"
+      ]
+    },
+    {
+      "id": "zh-found-32-q03",
+      "lessonId": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "prompt": "还给 đọc chữ 还 thế nào?",
+      "hint": "Đây là trả lại, không phải vẫn còn.",
+      "explanation": "还给 đọc huán gěi; 还在 đọc hái zài.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 这本书是送给谁的？",
+      "meaning": "A: Cuốn sách này là để tặng ai?",
+      "options": [
+        "huán",
+        "hái",
+        "hǎi"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-32-q04",
+      "lessonId": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "prompt": "收件人 chỉ ai?",
+      "hint": "Tên này nằm ở mục người nhận bưu kiện.",
+      "explanation": "Không mặc định người nhận cũng là người gửi.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 这本书是送给谁的？",
+      "meaning": "A: Cuốn sách này là để tặng ai?",
+      "options": [
+        "Người gửi mọi bưu kiện",
+        "Người bán sách",
+        "Người nhận thư/bưu kiện"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-32-q05",
+      "lessonId": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "prompt": "Sách sẽ tặng cho ai? Chép tên hai chữ.",
+      "hint": "Ai nhận, không phải ai gửi.",
+      "explanation": "B trả lời 给小李.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 这本书是送给谁的？",
+      "meaning": "A: Cuốn sách này là để tặng ai?",
+      "acceptedAnswers": [
+        "小李"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 这本书是送给谁的？\nB: 给小李。他明天过生日。\nA: 谁要送这本书？\nB: 我送，今天晚上送给他。",
+      "translation": "A: Cuốn sách này là để tặng ai?\nB: Tặng Tiểu Lý. Ngày mai sinh nhật anh ấy.\nA: Ai sẽ tặng cuốn sách này?\nB: Tôi tặng, tối nay sẽ tặng anh ấy.",
+      "audioPinyin": "A: Zhè běn shū shì sòng gěi shéi de?\nB: Gěi Xiǎolǐ. Tā míngtiān guò shēngrì.\nA: Shéi yào sòng zhè běn shū?\nB: Wǒ sòng, jīntiān wǎnshang sòng gěi tā."
+    },
+    {
+      "id": "zh-found-32-q06",
+      "lessonId": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "prompt": "Khi nào B dự định tặng sách?",
+      "hint": "Ngày sinh nhật và lúc tặng khác nhau.",
+      "explanation": "Tặng tối nay; sinh nhật ngày mai.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 这本书是送给谁的？",
+      "meaning": "A: Cuốn sách này là để tặng ai?",
+      "options": [
+        "Ngày mai buổi sáng",
+        "Tối nay",
+        "Thứ Sáu"
+      ],
+      "answer": 1,
+      "audio": "A: 这本书是送给谁的？\nB: 给小李。他明天过生日。\nA: 谁要送这本书？\nB: 我送，今天晚上送给他。",
+      "translation": "A: Cuốn sách này là để tặng ai?\nB: Tặng Tiểu Lý. Ngày mai sinh nhật anh ấy.\nA: Ai sẽ tặng cuốn sách này?\nB: Tôi tặng, tối nay sẽ tặng anh ấy.",
+      "audioPinyin": "A: Zhè běn shū shì sòng gěi shéi de?\nB: Gěi Xiǎolǐ. Tā míngtiān guò shēngrì.\nA: Shéi yào sòng zhè běn shū?\nB: Wǒ sòng, jīntiān wǎnshang sòng gěi tā."
+    },
+    {
+      "id": "zh-found-32-q07",
+      "lessonId": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "prompt": "Tiểu Châu nói trả sách vào thứ nào? Chép hai chữ chỉ thứ trong bài.",
+      "hint": "Tìm lời 小周 nói về lúc trả sách.",
+      "explanation": "她说周五还给你: hẹn trả thứ Sáu; 周五 là hai chữ xuất hiện trong lời nói.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 这本书是送给谁的？",
+      "meaning": "A: Cuốn sách này là để tặng ai?",
+      "acceptedAnswers": [
+        "周五"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "陈姐借给小周一本书。小周说：“我周五还给你。”另外，陈姐给王老师寄了一个包裹，收件人是王老师，不是小周。包裹里有两本练习册。她已经确认了地址，但是还没确认电话号码。"
+    },
+    {
+      "id": "zh-found-32-q08",
+      "lessonId": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "prompt": "Ai là người nhận bưu kiện? Chép ba chữ.",
+      "hint": "Đừng lấy người mượn sách làm người nhận bưu kiện.",
+      "explanation": "收件人是王老师.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 这本书是送给谁的？",
+      "meaning": "A: Cuốn sách này là để tặng ai?",
+      "acceptedAnswers": [
+        "王老师"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "陈姐借给小周一本书。小周说：“我周五还给你。”另外，陈姐给王老师寄了一个包裹，收件人是王老师，不是小周。包裹里有两本练习册。她已经确认了地址，但是还没确认电话号码。"
+    },
+    {
+      "id": "zh-found-32-q09",
+      "lessonId": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "prompt": "Trong bưu kiện có mấy vở bài tập? Gõ số.",
+      "hint": "两本 là hai cuốn.",
+      "explanation": "Có hai vở bài tập, khác với một cuốn sách mượn.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 这本书是送给谁的？",
+      "meaning": "A: Cuốn sách này là để tặng ai?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "陈姐借给小周一本书。小周说：“我周五还给你。”另外，陈姐给王老师寄了一个包裹，收件人是王老师，不是小周。包裹里有两本练习册。她已经确认了地址，但是还没确认电话号码。"
+    },
+    {
+      "id": "zh-found-32-q10",
+      "lessonId": "zh-found-32",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "prompt": "Thông tin nào còn chưa được xác nhận?",
+      "hint": "Đã xác nhận địa chỉ nhưng chưa xác nhận mục còn lại.",
+      "explanation": "电话号码 chưa được xác nhận.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 这本书是送给谁的？",
+      "meaning": "A: Cuốn sách này là để tặng ai?",
+      "options": [
+        "Số điện thoại",
+        "Địa chỉ",
+        "Người nhận"
+      ],
+      "answer": 0,
+      "passage": "陈姐借给小周一本书。小周说：“我周五还给你。”另外，陈姐给王老师寄了一个包裹，收件人是王老师，不是小周。包裹里有两本练习册。她已经确认了地址，但是还没确认电话号码。"
+    },
+    {
+      "id": "zh-found-33-q01",
+      "lessonId": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "prompt": "Người nói ở trong phòng mời người ngoài vào phía mình. Chọn cụm phù hợp.",
+      "hint": "Xét điểm nhìn ở trong phòng.",
+      "explanation": "进来: vào và về phía người nói.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我在二楼教室里，你在哪儿？",
+      "meaning": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?",
+      "options": [
+        "进来",
+        "出去",
+        "上去"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-33-q02",
+      "lessonId": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "prompt": "Người nói ở ngoài cửa bảo bạn đi vào trong phòng, ra xa chỗ mình. Điền 来 hoặc 去: 你先进___。",
+      "hint": "Người nói vẫn ở ngoài.",
+      "explanation": "进去 phù hợp với chuyển động vào phòng ra xa điểm nhìn ngoài cửa.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我在二楼教室里，你在哪儿？",
+      "meaning": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?",
+      "acceptedAnswers": [
+        "去"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-33-q03",
+      "lessonId": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "prompt": "Sắp xếp lời mời “Bạn lên đây nhé”.",
+      "hint": "Người nói đang ở tầng trên.",
+      "explanation": "你上来吧 là lời mời lên phía người nói.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我在二楼教室里，你在哪儿？",
+      "meaning": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?",
+      "acceptedAnswers": [
+        "你上来吧",
+        "你 上来 吧"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "吧",
+        "上来",
+        "你"
+      ]
+    },
+    {
+      "id": "zh-found-33-q04",
+      "lessonId": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "prompt": "Trong nghĩa không gian cơ bản đang học, 回去 thường diễn đạt hướng nào?",
+      "hint": "Chỉ nói hướng tương đối, không tự xác nhận số km hay quyền sở hữu.",
+      "explanation": "Nó thường nêu quay về nơi xa điểm nhìn được chọn.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 我在二楼教室里，你在哪儿？",
+      "meaning": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?",
+      "options": [
+        "Luôn đi đến nhà của người nói",
+        "Quay về nơi xa điểm nhìn hiện tại",
+        "Luôn đi bộ hơn một ki-lô-mét"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-33-q05",
+      "lessonId": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "prompt": "A ở tầng mấy? Gõ số.",
+      "hint": "A tự nêu vị trí đầu hội thoại.",
+      "explanation": "我在二楼教室里: A ở tầng hai.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我在二楼教室里，你在哪儿？",
+      "meaning": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 我在二楼教室里，你在哪儿？\nB: 我在一楼。你下来吗？\nA: 我不下去，你上来吧。\nB: 好。我拿水上去。",
+      "translation": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?\nB: Tôi ở tầng một. Bạn xuống đây không?\nA: Tôi không xuống đó, bạn lên đây nhé.\nB: Được. Tôi mang nước lên phía bạn.",
+      "audioPinyin": "A: Wǒ zài èr lóu jiàoshì lǐ, nǐ zài nǎr?\nB: Wǒ zài yī lóu. Nǐ xiàlái ma?\nA: Wǒ bù xiàqù, nǐ shànglái ba.\nB: Hǎo. Wǒ ná shuǐ shàngqù."
+    },
+    {
+      "id": "zh-found-33-q06",
+      "lessonId": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "prompt": "Cuối hội thoại, B dự định làm gì?",
+      "hint": "Đọc quyết định sau câu 好.",
+      "explanation": "B sẽ mang nước lên phía A.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我在二楼教室里，你在哪儿？",
+      "meaning": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?",
+      "options": [
+        "Mang sách xuống tầng một",
+        "Ở nguyên tầng một",
+        "Mang nước lên tầng hai"
+      ],
+      "answer": 2,
+      "audio": "A: 我在二楼教室里，你在哪儿？\nB: 我在一楼。你下来吗？\nA: 我不下去，你上来吧。\nB: 好。我拿水上去。",
+      "translation": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?\nB: Tôi ở tầng một. Bạn xuống đây không?\nA: Tôi không xuống đó, bạn lên đây nhé.\nB: Được. Tôi mang nước lên phía bạn.",
+      "audioPinyin": "A: Wǒ zài èr lóu jiàoshì lǐ, nǐ zài nǎr?\nB: Wǒ zài yī lóu. Nǐ xiàlái ma?\nA: Wǒ bù xiàqù, nǐ shànglái ba.\nB: Hǎo. Wǒ ná shuǐ shàngqù."
+    },
+    {
+      "id": "zh-found-33-q07",
+      "lessonId": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "prompt": "Lần đầu bố nói 进来, bố đang ở đâu?",
+      "hint": "Dùng vị trí trước câu gọi đầu tiên.",
+      "explanation": "爸爸在屋里: bố ở trong nhà.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我在二楼教室里，你在哪儿？",
+      "meaning": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?",
+      "options": [
+        "Trong nhà",
+        "Ngoài sân",
+        "Ở trường"
+      ],
+      "answer": 0,
+      "passage": "爸爸在屋里，小安在院子里。爸爸说：“饭好了，进来吃饭吧。”小安进来以后，爸爸走到院子里。他发现小安的书还在外面的桌上，就说：“小安，我在外面，你出来拿书吧。”小安走出来，拿到了自己的书。"
+    },
+    {
+      "id": "zh-found-33-q08",
+      "lessonId": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "prompt": "Lần bố nói 出来拿书, bố đang ở đâu?",
+      "hint": "Điểm nhìn đã đổi sau khi bố ra sân.",
+      "explanation": "Bố nói 我在外面: bố ở ngoài.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我在二楼教室里，你在哪儿？",
+      "meaning": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?",
+      "options": [
+        "Trong phòng ngủ",
+        "Ngoài sân",
+        "Tầng hai"
+      ],
+      "answer": 1,
+      "passage": "爸爸在屋里，小安在院子里。爸爸说：“饭好了，进来吃饭吧。”小安进来以后，爸爸走到院子里。他发现小安的书还在外面的桌上，就说：“小安，我在外面，你出来拿书吧。”小安走出来，拿到了自己的书。"
+    },
+    {
+      "id": "zh-found-33-q09",
+      "lessonId": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "prompt": "Cuốn sách là của ai? Chép hai chữ tên.",
+      "hint": "Bài nói 小安的书 và 自己的书.",
+      "explanation": "Sách của Tiểu An; người đang cầm không phải căn cứ duy nhất về sở hữu.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我在二楼教室里，你在哪儿？",
+      "meaning": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?",
+      "acceptedAnswers": [
+        "小安"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "爸爸在屋里，小安在院子里。爸爸说：“饭好了，进来吃饭吧。”小安进来以后，爸爸走到院子里。他发现小安的书还在外面的桌上，就说：“小安，我在外面，你出来拿书吧。”小安走出来，拿到了自己的书。"
+    },
+    {
+      "id": "zh-found-33-q10",
+      "lessonId": "zh-found-33",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "prompt": "Chỉ biết “người đó vào phòng”, không biết điểm nhìn. Có luôn chọn riêng 进来 hoặc 进去 được không?",
+      "hint": "Cần biết người nói/điểm quy chiếu ở đâu.",
+      "explanation": "Thiếu bối cảnh nên cả hai có thể đúng trong hai điểm nhìn khác nhau.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我在二楼教室里，你在哪儿？",
+      "meaning": "A: Tôi ở trong phòng học tầng hai, bạn ở đâu?",
+      "options": [
+        "Luôn là 进来",
+        "Luôn là 进去",
+        "Chưa đủ bối cảnh"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-34-q01",
+      "lessonId": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prompt": "Chọn câu tự nhiên nói “Tôi thích cuốn sách này”.",
+      "hint": "Không phải động từ nào cũng chuyển sang 把.",
+      "explanation": "喜欢 thường dùng trực tiếp với tân ngữ trong câu này.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 请把文件放在桌上，把笔放进抽屉里。",
+      "meaning": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.",
+      "options": [
+        "我喜欢这本书。",
+        "我把这本书喜欢。",
+        "我把喜欢这本书。"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-34-q02",
+      "lessonId": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prompt": "Điền 没 hoặc 得: 我___把门关好。 (Tôi chưa/đã không đóng cửa cho kỹ.)",
+      "hint": "Phủ định đứng trước 把.",
+      "explanation": "我没把门关好 giữ đúng vị trí phủ định.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 请把文件放在桌上，把笔放进抽屉里。",
+      "meaning": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.",
+      "acceptedAnswers": [
+        "没"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-34-q03",
+      "lessonId": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prompt": "Sắp xếp “Xin đóng cửa lại”.",
+      "hint": "请 + 把 + vật + hành động có kết quả.",
+      "explanation": "请把门关上 là yêu cầu đóng cửa, chưa xác nhận đã đóng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 请把文件放在桌上，把笔放进抽屉里。",
+      "meaning": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.",
+      "acceptedAnswers": [
+        "请把门关上",
+        "请 把 门 关上"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "门",
+        "关上",
+        "把",
+        "请"
+      ]
+    },
+    {
+      "id": "zh-found-34-q04",
+      "lessonId": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prompt": "收好钥匙 nhấn điều gì?",
+      "hint": "好 sau V nói kết quả xử lý ổn/gọn.",
+      "explanation": "Cất/giữ chìa khóa cho kỹ, không phải tự tạo ra một chìa mới.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 请把文件放在桌上，把笔放进抽屉里。",
+      "meaning": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.",
+      "options": [
+        "Làm mới chìa khóa",
+        "Chỉ nhìn chìa khóa",
+        "Cất chìa khóa cho kỹ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-34-q05",
+      "lessonId": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prompt": "Bút được yêu cầu đặt vào đâu? Chép hai chữ.",
+      "hint": "Đừng nhầm vị trí tài liệu.",
+      "explanation": "笔放进抽屉里: bút vào ngăn kéo.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 请把文件放在桌上，把笔放进抽屉里。",
+      "meaning": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.",
+      "acceptedAnswers": [
+        "抽屉"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 请把文件放在桌上，把笔放进抽屉里。\nB: 好。门也关上吗？\nA: 对，请把门关好。\nB: 文件和笔都放好了，但是我还没把门关好。",
+      "translation": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.\nB: Được. Cửa cũng đóng lại à?\nA: Đúng, xin đóng cửa cho kỹ.\nB: Tài liệu và bút đã đặt xong rồi, nhưng tôi chưa đóng cửa cho kỹ.",
+      "audioPinyin": "A: Qǐng bǎ wénjiàn fàng zài zhuō shàng, bǎ bǐ fàng jìn chōuti lǐ.\nB: Hǎo. Mén yě guānshàng ma?\nA: Duì, qǐng bǎ mén guānhǎo.\nB: Wénjiàn hé bǐ dōu fànghǎo le, dànshì wǒ hái méi bǎ mén guānhǎo."
+    },
+    {
+      "id": "zh-found-34-q06",
+      "lessonId": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prompt": "Cuối hội thoại, việc nào còn chưa xong?",
+      "hint": "Chú ý 还没 và đối tượng 门.",
+      "explanation": "B chưa đóng cửa cho kỹ; tài liệu và bút đã đặt xong.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 请把文件放在桌上，把笔放进抽屉里。",
+      "meaning": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.",
+      "options": [
+        "Đặt tài liệu",
+        "Đóng cửa cho kỹ",
+        "Đặt bút"
+      ],
+      "answer": 1,
+      "audio": "A: 请把文件放在桌上，把笔放进抽屉里。\nB: 好。门也关上吗？\nA: 对，请把门关好。\nB: 文件和笔都放好了，但是我还没把门关好。",
+      "translation": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.\nB: Được. Cửa cũng đóng lại à?\nA: Đúng, xin đóng cửa cho kỹ.\nB: Tài liệu và bút đã đặt xong rồi, nhưng tôi chưa đóng cửa cho kỹ.",
+      "audioPinyin": "A: Qǐng bǎ wénjiàn fàng zài zhuō shàng, bǎ bǐ fàng jìn chōuti lǐ.\nB: Hǎo. Mén yě guānshàng ma?\nA: Duì, qǐng bǎ mén guānhǎo.\nB: Wénjiàn hé bǐ dōu fànghǎo le, dànshì wǒ hái méi bǎ mén guānhǎo."
+    },
+    {
+      "id": "zh-found-34-q07",
+      "lessonId": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prompt": "Tiểu Lâm đặt mấy cuốn sách vào cặp? Gõ số.",
+      "hint": "Tìm số trước 本书.",
+      "explanation": "三本书 là ba cuốn sách.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 请把文件放在桌上，把笔放进抽屉里。",
+      "meaning": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "下课以后，小林把三本书放进书包里，把练习写完了。她没有把手机放进书包，因为她还要给妈妈打电话。她把门关上以后，发现钥匙还在桌上，就请老师帮忙。老师还在教室里。"
+    },
+    {
+      "id": "zh-found-34-q08",
+      "lessonId": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prompt": "Vì sao cô ấy chưa bỏ điện thoại vào cặp?",
+      "hint": "Tìm nguyên nhân sau 因为.",
+      "explanation": "Cô ấy còn phải gọi điện cho mẹ.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 请把文件放在桌上，把笔放进抽屉里。",
+      "meaning": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.",
+      "options": [
+        "Vì điện thoại hỏng",
+        "Vì không có cặp",
+        "Vì còn phải gọi mẹ"
+      ],
+      "answer": 2,
+      "passage": "下课以后，小林把三本书放进书包里，把练习写完了。她没有把手机放进书包，因为她还要给妈妈打电话。她把门关上以后，发现钥匙还在桌上，就请老师帮忙。老师还在教室里。"
+    },
+    {
+      "id": "zh-found-34-q09",
+      "lessonId": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prompt": "Chìa khóa còn ở đâu? Chép hai chữ chỉ vị trí.",
+      "hint": "Câu sau 发现 nêu nơi còn chìa khóa.",
+      "explanation": "钥匙还在桌上: chìa khóa còn trên bàn.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 请把文件放在桌上，把笔放进抽屉里。",
+      "meaning": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.",
+      "acceptedAnswers": [
+        "桌上"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "下课以后，小林把三本书放进书包里，把练习写完了。她没有把手机放进书包，因为她还要给妈妈打电话。她把门关上以后，发现钥匙还在桌上，就请老师帮忙。老师还在教室里。"
+    },
+    {
+      "id": "zh-found-34-q10",
+      "lessonId": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prompt": "Ai vẫn ở trong phòng học?",
+      "hint": "Đọc câu cuối.",
+      "explanation": "老师还在教室里: thầy cô vẫn ở trong lớp.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 请把文件放在桌上，把笔放进抽屉里。",
+      "meaning": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.",
+      "options": [
+        "Thầy cô",
+        "Mẹ của Tiểu Lâm",
+        "Nhân viên bưu điện"
+      ],
+      "answer": 0,
+      "passage": "下课以后，小林把三本书放进书包里，把练习写完了。她没有把手机放进书包，因为她还要给妈妈打电话。她把门关上以后，发现钥匙还在桌上，就请老师帮忙。老师还在教室里。"
+    },
+    {
+      "id": "zh-found-34-q11",
+      "lessonId": "zh-found-34",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "prompt": "Câu nào là yêu cầu, chưa xác nhận hành động đã xong?",
+      "hint": "请 là dấu hiệu yêu cầu trong các câu này.",
+      "explanation": "请把文件放好 là lời nhờ; các câu còn lại xác nhận đã hoặc chưa thực hiện.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 请把文件放在桌上，把笔放进抽屉里。",
+      "meaning": "A: Xin đặt tài liệu lên bàn và bút vào ngăn kéo.",
+      "options": [
+        "我把文件放好了。",
+        "请把文件放好。",
+        "我没把文件放好。"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-35-q01",
+      "lessonId": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prompt": "A xác nhận mình ở tầng mấy? Gõ số.",
+      "hint": "B nhắc tầng hai nhưng A sửa.",
+      "explanation": "A nói 不是，一楼: không phải, tầng một.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我在图书馆一楼大厅里，你到哪儿了？",
+      "meaning": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 我在图书馆一楼大厅里，你到哪儿了？\nB: 我到门口了。你在二楼吗？\nA: 不是，一楼。请进来，把包放在桌上。\nB: 好。书交给谁？\nA: 交给王老师，不是交给我。",
+      "translation": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?\nB: Tôi đến cửa rồi. Bạn ở tầng hai à?\nA: Không, tầng một. Xin vào đây, đặt túi lên bàn.\nB: Được. Giao sách cho ai?\nA: Giao cho thầy/cô Vương, không phải giao cho tôi.",
+      "audioPinyin": "A: Wǒ zài túshūguǎn yī lóu dàtīng lǐ, nǐ dào nǎr le?\nB: Wǒ dào ménkǒu le. Nǐ zài èr lóu ma?\nA: Bù shì, yī lóu. Qǐng jìnlái, bǎ bāo fàng zài zhuō shàng.\nB: Hǎo. Shū jiāo gěi shéi?\nA: Jiāo gěi Wáng lǎoshī, bù shì jiāo gěi wǒ."
+    },
+    {
+      "id": "zh-found-35-q02",
+      "lessonId": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prompt": "Sách cần giao cho ai? Chép ba chữ.",
+      "hint": "Đừng lấy người nói A làm người nhận.",
+      "explanation": "A nói giao cho 王老师, không phải cho A.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我在图书馆一楼大厅里，你到哪儿了？",
+      "meaning": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?",
+      "acceptedAnswers": [
+        "王老师"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 我在图书馆一楼大厅里，你到哪儿了？\nB: 我到门口了。你在二楼吗？\nA: 不是，一楼。请进来，把包放在桌上。\nB: 好。书交给谁？\nA: 交给王老师，不是交给我。",
+      "translation": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?\nB: Tôi đến cửa rồi. Bạn ở tầng hai à?\nA: Không, tầng một. Xin vào đây, đặt túi lên bàn.\nB: Được. Giao sách cho ai?\nA: Giao cho thầy/cô Vương, không phải giao cho tôi.",
+      "audioPinyin": "A: Wǒ zài túshūguǎn yī lóu dàtīng lǐ, nǐ dào nǎr le?\nB: Wǒ dào ménkǒu le. Nǐ zài èr lóu ma?\nA: Bù shì, yī lóu. Qǐng jìnlái, bǎ bāo fàng zài zhuō shàng.\nB: Hǎo. Shū jiāo gěi shéi?\nA: Jiāo gěi Wáng lǎoshī, bù shì jiāo gěi wǒ."
+    },
+    {
+      "id": "zh-found-35-q03",
+      "lessonId": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prompt": "Vì sao A dùng 进来?",
+      "hint": "A ở trong sảnh, B đang ở cửa ngoài.",
+      "explanation": "Hướng vào là về phía A đang ở trong.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我在图书馆一楼大厅里，你到哪儿了？",
+      "meaning": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?",
+      "options": [
+        "Vì B vào phía A ở trong sảnh",
+        "Vì B phải lên tầng hai",
+        "Vì A đang ở nhà B"
+      ],
+      "answer": 0,
+      "audio": "A: 我在图书馆一楼大厅里，你到哪儿了？\nB: 我到门口了。你在二楼吗？\nA: 不是，一楼。请进来，把包放在桌上。\nB: 好。书交给谁？\nA: 交给王老师，不是交给我。",
+      "translation": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?\nB: Tôi đến cửa rồi. Bạn ở tầng hai à?\nA: Không, tầng một. Xin vào đây, đặt túi lên bàn.\nB: Được. Giao sách cho ai?\nA: Giao cho thầy/cô Vương, không phải giao cho tôi.",
+      "audioPinyin": "A: Wǒ zài túshūguǎn yī lóu dàtīng lǐ, nǐ dào nǎr le?\nB: Wǒ dào ménkǒu le. Nǐ zài èr lóu ma?\nA: Bù shì, yī lóu. Qǐng jìnlái, bǎ bāo fàng zài zhuō shàng.\nB: Hǎo. Shū jiāo gěi shéi?\nA: Jiāo gěi Wáng lǎoshī, bù shì jiāo gěi wǒ."
+    },
+    {
+      "id": "zh-found-35-q04",
+      "lessonId": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prompt": "Đã có xác nhận túi được đặt lên bàn chưa?",
+      "hint": "Lời yêu cầu và lời đồng ý khác báo việc xong.",
+      "explanation": "A mới yêu cầu, B nói 好 rồi hỏi người nhận; chưa báo đã đặt túi.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我在图书馆一楼大厅里，你到哪儿了？",
+      "meaning": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?",
+      "options": [
+        "Đã xác nhận đặt xong",
+        "Đã xác nhận túi trên ghế",
+        "Chưa có xác nhận hoàn tất"
+      ],
+      "answer": 2,
+      "audio": "A: 我在图书馆一楼大厅里，你到哪儿了？\nB: 我到门口了。你在二楼吗？\nA: 不是，一楼。请进来，把包放在桌上。\nB: 好。书交给谁？\nA: 交给王老师，不是交给我。",
+      "translation": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?\nB: Tôi đến cửa rồi. Bạn ở tầng hai à?\nA: Không, tầng một. Xin vào đây, đặt túi lên bàn.\nB: Được. Giao sách cho ai?\nA: Giao cho thầy/cô Vương, không phải giao cho tôi.",
+      "audioPinyin": "A: Wǒ zài túshūguǎn yī lóu dàtīng lǐ, nǐ dào nǎr le?\nB: Wǒ dào ménkǒu le. Nǐ zài èr lóu ma?\nA: Bù shì, yī lóu. Qǐng jìnlái, bǎ bāo fàng zài zhuō shàng.\nB: Hǎo. Shū jiāo gěi shéi?\nA: Jiāo gěi Wáng lǎoshī, bù shì jiāo gěi wǒ."
+    },
+    {
+      "id": "zh-found-35-q05",
+      "lessonId": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prompt": "Trường cách nhà Tiểu Châu mấy ki-lô-mét? Gõ số.",
+      "hint": "Khoảng cách toàn tuyến khác chặng đi bộ.",
+      "explanation": "学校离她家三公里.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我在图书馆一楼大厅里，你到哪儿了？",
+      "meaning": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小周要给陈老师送两本练习册。学校离她家三公里，她先坐车，再走两百米到学校门口。陈老师在二楼教室里，发消息说：“请上来，我在这里等你。”小周到了以后，把练习册交给陈老师，把自己的包放在椅子上。离开以前，她把钥匙收进包里。她没有把包送给老师。"
+    },
+    {
+      "id": "zh-found-35-q06",
+      "lessonId": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prompt": "Sau khi đi xe, cô ấy đi bộ bao nhiêu mét? Gõ số.",
+      "hint": "Đề hỏi mét, không hỏi ki-lô-mét.",
+      "explanation": "再走两百米: đi bộ hai trăm mét.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我在图书馆一楼大厅里，你到哪儿了？",
+      "meaning": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?",
+      "acceptedAnswers": [
+        "200"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小周要给陈老师送两本练习册。学校离她家三公里，她先坐车，再走两百米到学校门口。陈老师在二楼教室里，发消息说：“请上来，我在这里等你。”小周到了以后，把练习册交给陈老师，把自己的包放在椅子上。离开以前，她把钥匙收进包里。她没有把包送给老师。"
+    },
+    {
+      "id": "zh-found-35-q07",
+      "lessonId": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prompt": "Cô ấy mang mấy vở bài tập cho thầy/cô Trần? Gõ số.",
+      "hint": "两本练习册 nêu số lượng.",
+      "explanation": "Hai cuốn, không phải ba của khoảng cách.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我在图书馆一楼大厅里，你到哪儿了？",
+      "meaning": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小周要给陈老师送两本练习册。学校离她家三公里，她先坐车，再走两百米到学校门口。陈老师在二楼教室里，发消息说：“请上来，我在这里等你。”小周到了以后，把练习册交给陈老师，把自己的包放在椅子上。离开以前，她把钥匙收进包里。她没有把包送给老师。"
+    },
+    {
+      "id": "zh-found-35-q08",
+      "lessonId": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prompt": "Vì sao thầy/cô Trần nói 上来?",
+      "hint": "Thầy cô ở tầng hai, Tiểu Châu đi lên phía đó.",
+      "explanation": "Lên về phía người đang ở tầng trên.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我在图书馆一楼大厅里，你到哪儿了？",
+      "meaning": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?",
+      "options": [
+        "Vì thầy cô ở tầng một",
+        "Vì thầy cô ở tầng hai đợi cô ấy",
+        "Vì họ đã cùng về nhà"
+      ],
+      "answer": 1,
+      "passage": "小周要给陈老师送两本练习册。学校离她家三公里，她先坐车，再走两百米到学校门口。陈老师在二楼教室里，发消息说：“请上来，我在这里等你。”小周到了以后，把练习册交给陈老师，把自己的包放在椅子上。离开以前，她把钥匙收进包里。她没有把包送给老师。"
+    },
+    {
+      "id": "zh-found-35-q09",
+      "lessonId": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prompt": "Túi được đặt ở đâu? Chép ba chữ chỉ vị trí.",
+      "hint": "Bài đọc có vị trí khác bài nghe.",
+      "explanation": "Cô ấy đặt túi trên ghế, không phải bàn.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我在图书馆一楼大厅里，你到哪儿了？",
+      "meaning": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?",
+      "acceptedAnswers": [
+        "椅子上"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小周要给陈老师送两本练习册。学校离她家三公里，她先坐车，再走两百米到学校门口。陈老师在二楼教室里，发消息说：“请上来，我在这里等你。”小周到了以后，把练习册交给陈老师，把自己的包放在椅子上。离开以前，她把钥匙收进包里。她没有把包送给老师。"
+    },
+    {
+      "id": "zh-found-35-q10",
+      "lessonId": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prompt": "Trước khi rời đi, chìa khóa được cất ở đâu? Chép hai chữ.",
+      "hint": "Theo hành động 收进.",
+      "explanation": "Chìa khóa được cất vào trong túi.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我在图书馆一楼大厅里，你到哪儿了？",
+      "meaning": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?",
+      "acceptedAnswers": [
+        "包里"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小周要给陈老师送两本练习册。学校离她家三公里，她先坐车，再走两百米到学校门口。陈老师在二楼教室里，发消息说：“请上来，我在这里等你。”小周到了以后，把练习册交给陈老师，把自己的包放在椅子上。离开以前，她把钥匙收进包里。她没有把包送给老师。"
+    },
+    {
+      "id": "zh-found-35-q11",
+      "lessonId": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prompt": "Sắp xếp “Xin giao sách cho thầy cô”.",
+      "hint": "Vật sau 把, người nhận sau 交给.",
+      "explanation": "请把书交给老师 nêu sách là vật, thầy cô là người nhận.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我在图书馆一楼大厅里，你到哪儿了？",
+      "meaning": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?",
+      "acceptedAnswers": [
+        "请把书交给老师",
+        "请 把 书 交给 老师"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "老师",
+        "书",
+        "请",
+        "交给",
+        "把"
+      ]
+    },
+    {
+      "id": "zh-found-35-q12",
+      "lessonId": "zh-found-35",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "prompt": "Chiếc túi có được tặng cho thầy cô không?",
+      "hint": "Câu cuối phủ định rõ.",
+      "explanation": "Không: 她没有把包送给老师.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我在图书馆一楼大厅里，你到哪儿了？",
+      "meaning": "A: Tôi ở sảnh tầng một thư viện, bạn đến đâu rồi?",
+      "options": [
+        "Không",
+        "Có, cùng hai vở bài tập",
+        "Bài không cho biết"
+      ],
+      "answer": 0,
+      "passage": "小周要给陈老师送两本练习册。学校离她家三公里，她先坐车，再走两百米到学校门口。陈老师在二楼教室里，发消息说：“请上来，我在这里等你。”小周到了以后，把练习册交给陈老师，把自己的包放在椅子上。离开以前，她把钥匙收进包里。她没有把包送给老师。"
+    }
+  ]
+}

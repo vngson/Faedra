@@ -1,0 +1,5613 @@
+{
+  "schemaVersion": 2,
+  "id": "foundation-batch-04",
+  "version": "1.0.0",
+  "provenance": {
+    "author": "Lexora · AI biên soạn, tự đối chiếu; chưa được giáo viên kiểm định độc lập",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "british-council-core",
+      "mit-foundation-grammar"
+    ],
+    "createdAt": "2026-11-28",
+    "note": "Bài giảng và câu hỏi mới; tài liệu tham chiếu không được sao chép. Từ vựng/phiên âm biên soạn riêng, không trích xuất hàng loạt từ từ điển."
+  },
+  "objectives": [],
+  "lexemes": [
+    {
+      "id": "en-found-16-w01",
+      "language": "en",
+      "headword": "run",
+      "sense": "chạy",
+      "meaningVi": "chạy",
+      "pronunciation": "/rʌn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-16-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-run-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-16-w02",
+      "language": "en",
+      "headword": "make",
+      "sense": "làm; tạo",
+      "meaningVi": "làm; tạo",
+      "pronunciation": "/meɪk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-16-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-make-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-16-w03",
+      "language": "en",
+      "headword": "write",
+      "sense": "viết",
+      "meaningVi": "viết",
+      "pronunciation": "/raɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-16-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-write-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-16-w04",
+      "language": "en",
+      "headword": "listen",
+      "sense": "nghe có chủ ý",
+      "meaningVi": "nghe có chủ ý",
+      "pronunciation": "/ˈlɪsən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-16-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-listen-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-16-w05",
+      "language": "en",
+      "headword": "music",
+      "sense": "âm nhạc",
+      "meaningVi": "âm nhạc",
+      "pronunciation": "/ˈmjuːzɪk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-16-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-music-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-16-w06",
+      "language": "en",
+      "headword": "wait",
+      "sense": "chờ",
+      "meaningVi": "chờ",
+      "pronunciation": "/weɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-16-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-wait-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-16-w07",
+      "language": "en",
+      "headword": "sleep",
+      "sense": "ngủ",
+      "meaningVi": "ngủ",
+      "pronunciation": "/sliːp/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-16-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-sleep-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-16-w08",
+      "language": "en",
+      "headword": "talk",
+      "sense": "nói chuyện",
+      "meaningVi": "nói chuyện",
+      "pronunciation": "/tɔːk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-16-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-talk-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-16-w09",
+      "language": "en",
+      "headword": "now",
+      "sense": "bây giờ",
+      "meaningVi": "bây giờ",
+      "pronunciation": "/naʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-16-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-now-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-16-w10",
+      "language": "en",
+      "headword": "today",
+      "sense": "hôm nay",
+      "meaningVi": "hôm nay",
+      "pronunciation": "/təˈdeɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-16-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-today-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-16-w11",
+      "language": "en",
+      "headword": "answer",
+      "sense": "câu trả lời",
+      "meaningVi": "câu trả lời",
+      "pronunciation": "/ˈɑːnsə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-16-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-answer-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-16-w12",
+      "language": "en",
+      "headword": "email",
+      "sense": "thư điện tử",
+      "meaningVi": "thư điện tử",
+      "pronunciation": "/ˈiːmeɪl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-16-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-email-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-17-w01",
+      "language": "en",
+      "headword": "yesterday",
+      "sense": "hôm qua",
+      "meaningVi": "hôm qua",
+      "pronunciation": "/ˈjestədeɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-17-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-yesterday-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-17-w02",
+      "language": "en",
+      "headword": "visit",
+      "sense": "thăm",
+      "meaningVi": "thăm",
+      "pronunciation": "/ˈvɪzɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-17-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-visit-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-17-w03",
+      "language": "en",
+      "headword": "went",
+      "sense": "đã đi (quá khứ của go)",
+      "meaningVi": "đã đi (quá khứ của go)",
+      "pronunciation": "/went/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-17-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-went-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-17-w04",
+      "language": "en",
+      "headword": "bought",
+      "sense": "đã mua (quá khứ của buy)",
+      "meaningVi": "đã mua (quá khứ của buy)",
+      "pronunciation": "/bɔːt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-17-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-bought-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-17-w05",
+      "language": "en",
+      "headword": "ate",
+      "sense": "đã ăn (quá khứ của eat)",
+      "meaningVi": "đã ăn (quá khứ của eat)",
+      "pronunciation": "/et/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-17-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-ate-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-17-w06",
+      "language": "en",
+      "headword": "had",
+      "sense": "đã có/dùng bữa (quá khứ của have)",
+      "meaningVi": "đã có/dùng bữa (quá khứ của have)",
+      "pronunciation": "/hæd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-17-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-had-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-17-w07",
+      "language": "en",
+      "headword": "saw",
+      "sense": "đã thấy (quá khứ của see)",
+      "meaningVi": "đã thấy (quá khứ của see)",
+      "pronunciation": "/sɔː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-17-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-saw-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-17-w08",
+      "language": "en",
+      "headword": "tired",
+      "sense": "mệt",
+      "meaningVi": "mệt",
+      "pronunciation": "/taɪəd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-17-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-tired-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-17-w09",
+      "language": "en",
+      "headword": "last week",
+      "sense": "tuần trước",
+      "meaningVi": "tuần trước",
+      "pronunciation": "/lɑːst wiːk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-17-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-last week-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-17-w10",
+      "language": "en",
+      "headword": "ago",
+      "sense": "trước đây (sau khoảng thời gian)",
+      "meaningVi": "trước đây (sau khoảng thời gian)",
+      "pronunciation": "/əˈɡəʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-17-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-ago-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-17-w11",
+      "language": "en",
+      "headword": "lunch",
+      "sense": "bữa trưa",
+      "meaningVi": "bữa trưa",
+      "pronunciation": "/lʌntʃ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-17-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-lunch-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-17-w12",
+      "language": "en",
+      "headword": "home",
+      "sense": "nhà; về nhà trong go home",
+      "meaningVi": "nhà; về nhà trong go home",
+      "pronunciation": "/həʊm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-17-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-home-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-18-w01",
+      "language": "en",
+      "headword": "tonight",
+      "sense": "tối nay",
+      "meaningVi": "tối nay",
+      "pronunciation": "/təˈnaɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-18-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-tonight-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-18-w02",
+      "language": "en",
+      "headword": "tomorrow",
+      "sense": "ngày mai",
+      "meaningVi": "ngày mai",
+      "pronunciation": "/təˈmɒrəʊ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-18-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-tomorrow-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-18-w03",
+      "language": "en",
+      "headword": "plan",
+      "sense": "kế hoạch",
+      "meaningVi": "kế hoạch",
+      "pronunciation": "/plæn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-18-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-plan-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-18-w04",
+      "language": "en",
+      "headword": "travel",
+      "sense": "đi lại; du lịch",
+      "meaningVi": "đi lại; du lịch",
+      "pronunciation": "/ˈtrævəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-18-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-travel-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-18-w05",
+      "language": "en",
+      "headword": "train",
+      "sense": "tàu hỏa",
+      "meaningVi": "tàu hỏa",
+      "pronunciation": "/treɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-18-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-train-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-18-w06",
+      "language": "en",
+      "headword": "ticket",
+      "sense": "vé",
+      "meaningVi": "vé",
+      "pronunciation": "/ˈtɪkɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-18-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-ticket-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-18-w07",
+      "language": "en",
+      "headword": "rain",
+      "sense": "mưa",
+      "meaningVi": "mưa",
+      "pronunciation": "/reɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-18-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-rain-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-18-w08",
+      "language": "en",
+      "headword": "cloud",
+      "sense": "mây",
+      "meaningVi": "mây",
+      "pronunciation": "/klaʊd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-18-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-cloud-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-18-w09",
+      "language": "en",
+      "headword": "dark",
+      "sense": "tối; sẫm",
+      "meaningVi": "tối; sẫm",
+      "pronunciation": "/dɑːk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-18-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-dark-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-18-w10",
+      "language": "en",
+      "headword": "stay",
+      "sense": "ở lại",
+      "meaningVi": "ở lại",
+      "pronunciation": "/steɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-18-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-stay-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-18-w11",
+      "language": "en",
+      "headword": "meet",
+      "sense": "gặp (có hẹn)",
+      "meaningVi": "gặp (có hẹn)",
+      "pronunciation": "/miːt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-18-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-meet-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-18-w12",
+      "language": "en",
+      "headword": "next week",
+      "sense": "tuần sau",
+      "meaningVi": "tuần sau",
+      "pronunciation": "/nekst wiːk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-18-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-next week-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-19-w01",
+      "language": "en",
+      "headword": "notice",
+      "sense": "thông báo",
+      "meaningVi": "thông báo",
+      "pronunciation": "/ˈnəʊtɪs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-19-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-notice-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-19-w02",
+      "language": "en",
+      "headword": "subject",
+      "sense": "chủ đề/tiêu đề email",
+      "meaningVi": "chủ đề/tiêu đề email",
+      "pronunciation": "/ˈsʌbdʒɪkt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-19-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-subject-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-19-w03",
+      "language": "en",
+      "headword": "reply",
+      "sense": "trả lời",
+      "meaningVi": "trả lời",
+      "pronunciation": "/rɪˈplaɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-19-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-reply-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-19-w04",
+      "language": "en",
+      "headword": "bring",
+      "sense": "mang đến",
+      "meaningVi": "mang đến",
+      "pronunciation": "/brɪŋ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-19-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-bring-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-19-w05",
+      "language": "en",
+      "headword": "cancel",
+      "sense": "hủy",
+      "meaningVi": "hủy",
+      "pronunciation": "/ˈkænsəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-19-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-cancel-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-19-w06",
+      "language": "en",
+      "headword": "change",
+      "sense": "thay đổi",
+      "meaningVi": "thay đổi",
+      "pronunciation": "/tʃeɪndʒ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-19-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-change-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-19-w07",
+      "language": "en",
+      "headword": "room number",
+      "sense": "số phòng",
+      "meaningVi": "số phòng",
+      "pronunciation": "/ruːm ˈnʌmbə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-19-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-room number-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-19-w08",
+      "language": "en",
+      "headword": "meeting",
+      "sense": "cuộc họp/gặp theo lịch",
+      "meaningVi": "cuộc họp/gặp theo lịch",
+      "pronunciation": "/ˈmiːtɪŋ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-19-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-meeting-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-19-w09",
+      "language": "en",
+      "headword": "until",
+      "sense": "cho đến",
+      "meaningVi": "cho đến",
+      "pronunciation": "/ənˈtɪl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-19-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-until-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-19-w10",
+      "language": "en",
+      "headword": "closed",
+      "sense": "đóng cửa",
+      "meaningVi": "đóng cửa",
+      "pronunciation": "/kləʊzd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-19-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-closed-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-19-w11",
+      "language": "en",
+      "headword": "confirm",
+      "sense": "xác nhận",
+      "meaningVi": "xác nhận",
+      "pronunciation": "/kənˈfɜːm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-19-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-confirm-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-19-w12",
+      "language": "en",
+      "headword": "station",
+      "sense": "nhà ga/trạm",
+      "meaningVi": "nhà ga/trạm",
+      "pronunciation": "/ˈsteɪʃən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-19-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-station-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-20-w01",
+      "language": "en",
+      "headword": "arrive",
+      "sense": "đến nơi",
+      "meaningVi": "đến nơi",
+      "pronunciation": "/əˈraɪv/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-20-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-arrive-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-20-w02",
+      "language": "en",
+      "headword": "early",
+      "sense": "sớm",
+      "meaningVi": "sớm",
+      "pronunciation": "/ˈɜːli/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-20-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-early-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-20-w03",
+      "language": "en",
+      "headword": "late",
+      "sense": "muộn",
+      "meaningVi": "muộn",
+      "pronunciation": "/leɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-20-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-late-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-20-w04",
+      "language": "en",
+      "headword": "library",
+      "sense": "thư viện",
+      "meaningVi": "thư viện",
+      "pronunciation": "/ˈlaɪbrəri/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-20-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-library-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-20-w05",
+      "language": "en",
+      "headword": "market",
+      "sense": "chợ",
+      "meaningVi": "chợ",
+      "pronunciation": "/ˈmɑːkɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-20-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-market-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-20-w06",
+      "language": "en",
+      "headword": "practice",
+      "sense": "sự luyện tập; thực hành (Anh–Mỹ)",
+      "meaningVi": "sự luyện tập; thực hành (Anh–Mỹ)",
+      "pronunciation": "/ˈpræktɪs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-20-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-practice-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-20-w07",
+      "language": "en",
+      "headword": "check",
+      "sense": "kiểm tra",
+      "meaningVi": "kiểm tra",
+      "pronunciation": "/tʃek/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-20-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-check-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-20-w08",
+      "language": "en",
+      "headword": "remember",
+      "sense": "nhớ",
+      "meaningVi": "nhớ",
+      "pronunciation": "/rɪˈmembə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-20-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-remember-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-20-w09",
+      "language": "en",
+      "headword": "forget",
+      "sense": "quên",
+      "meaningVi": "quên",
+      "pronunciation": "/fəˈɡet/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-20-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-forget-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-20-w10",
+      "language": "en",
+      "headword": "together",
+      "sense": "cùng nhau",
+      "meaningVi": "cùng nhau",
+      "pronunciation": "/təˈɡeðə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-20-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-together-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-20-w11",
+      "language": "en",
+      "headword": "quietly",
+      "sense": "nhẹ nhàng; yên lặng",
+      "meaningVi": "nhẹ nhàng; yên lặng",
+      "pronunciation": "/ˈkwaɪətli/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-20-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-quietly-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-found-20-w12",
+      "language": "en",
+      "headword": "ready",
+      "sense": "sẵn sàng",
+      "meaningVi": "sẵn sàng",
+      "pronunciation": "/ˈredi/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "exampleIds": [
+        "en-found-20-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-ready-lexical",
+      "sources": [
+        "british-council-core"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-16-w01",
+      "language": "zh",
+      "headword": "汉字",
+      "sense": "chữ Hán",
+      "meaningVi": "chữ Hán",
+      "pronunciation": "Hànzì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-16-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-汉字-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-16-w02",
+      "language": "zh",
+      "headword": "字",
+      "sense": "chữ",
+      "meaningVi": "chữ",
+      "pronunciation": "zì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-16-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-字-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-16-w03",
+      "language": "zh",
+      "headword": "词",
+      "sense": "từ",
+      "meaningVi": "từ",
+      "pronunciation": "cí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-16-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-词-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-16-w04",
+      "language": "zh",
+      "headword": "部首",
+      "sense": "bộ thủ tra chữ",
+      "meaningVi": "bộ thủ tra chữ",
+      "pronunciation": "bùshǒu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-16-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-部首-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-16-w05",
+      "language": "zh",
+      "headword": "木",
+      "sense": "cây; gỗ",
+      "meaningVi": "cây; gỗ",
+      "pronunciation": "mù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-16-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-木-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-16-w06",
+      "language": "zh",
+      "headword": "林",
+      "sense": "rừng; lùm cây",
+      "meaningVi": "rừng; lùm cây",
+      "pronunciation": "lín",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-16-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-林-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-16-w07",
+      "language": "zh",
+      "headword": "森",
+      "sense": "rậm; trong từ 森林",
+      "meaningVi": "rậm; trong từ 森林",
+      "pronunciation": "sēn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-16-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-森-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-16-w08",
+      "language": "zh",
+      "headword": "日",
+      "sense": "ngày; mặt trời trong nghĩa chữ",
+      "meaningVi": "ngày; mặt trời trong nghĩa chữ",
+      "pronunciation": "rì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-16-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-日-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-16-w09",
+      "language": "zh",
+      "headword": "月",
+      "sense": "tháng; mặt trăng",
+      "meaningVi": "tháng; mặt trăng",
+      "pronunciation": "yuè",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-16-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-月-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-16-w10",
+      "language": "zh",
+      "headword": "休",
+      "sense": "nghỉ; trong từ 休息",
+      "meaningVi": "nghỉ; trong từ 休息",
+      "pronunciation": "xiū",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-16-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-休-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-16-w11",
+      "language": "zh",
+      "headword": "河",
+      "sense": "sông",
+      "meaningVi": "sông",
+      "pronunciation": "hé",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-16-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-河-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-16-w12",
+      "language": "zh",
+      "headword": "打电话",
+      "sense": "gọi điện thoại",
+      "meaningVi": "gọi điện thoại",
+      "pronunciation": "dǎ diànhuà",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-16-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-打电话-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-17-w01",
+      "language": "zh",
+      "headword": "横",
+      "sense": "nét ngang",
+      "meaningVi": "nét ngang",
+      "pronunciation": "héng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-17-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-横-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-17-w02",
+      "language": "zh",
+      "headword": "竖",
+      "sense": "nét dọc",
+      "meaningVi": "nét dọc",
+      "pronunciation": "shù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-17-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-竖-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-17-w03",
+      "language": "zh",
+      "headword": "撇",
+      "sense": "nét phẩy trái",
+      "meaningVi": "nét phẩy trái",
+      "pronunciation": "piě",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-17-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-撇-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-17-w04",
+      "language": "zh",
+      "headword": "捺",
+      "sense": "nét mác phải",
+      "meaningVi": "nét mác phải",
+      "pronunciation": "nà",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-17-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-捺-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-17-w05",
+      "language": "zh",
+      "headword": "点",
+      "sense": "nét chấm (nghĩa viết chữ)",
+      "meaningVi": "nét chấm (nghĩa viết chữ)",
+      "pronunciation": "diǎn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-17-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-点-stroke",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-17-w06",
+      "language": "zh",
+      "headword": "提",
+      "sense": "nét hất",
+      "meaningVi": "nét hất",
+      "pronunciation": "tí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-17-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-提-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-17-w07",
+      "language": "zh",
+      "headword": "折",
+      "sense": "gập; phần gập trong tên nét",
+      "meaningVi": "gập; phần gập trong tên nét",
+      "pronunciation": "zhé",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-17-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-折-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-17-w08",
+      "language": "zh",
+      "headword": "钩",
+      "sense": "móc trong tên nét",
+      "meaningVi": "móc trong tên nét",
+      "pronunciation": "gōu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-17-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-钩-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-17-w09",
+      "language": "zh",
+      "headword": "口",
+      "sense": "miệng; chữ 口",
+      "meaningVi": "miệng; chữ 口",
+      "pronunciation": "kǒu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-17-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-口-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-17-w10",
+      "language": "zh",
+      "headword": "人",
+      "sense": "người",
+      "meaningVi": "người",
+      "pronunciation": "rén",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-17-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-人-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-17-w11",
+      "language": "zh",
+      "headword": "写",
+      "sense": "viết",
+      "meaningVi": "viết",
+      "pronunciation": "xiě",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-17-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-写-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-17-w12",
+      "language": "zh",
+      "headword": "笔画",
+      "sense": "nét bút",
+      "meaningVi": "nét bút",
+      "pronunciation": "bǐhuà",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-17-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-笔画-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-18-w01",
+      "language": "zh",
+      "headword": "菜单",
+      "sense": "thực đơn",
+      "meaningVi": "thực đơn",
+      "pronunciation": "càidān",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-18-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-菜单-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-18-w02",
+      "language": "zh",
+      "headword": "面",
+      "sense": "mì (trong món ăn)",
+      "meaningVi": "mì (trong món ăn)",
+      "pronunciation": "miàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-18-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-面-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-18-w03",
+      "language": "zh",
+      "headword": "米饭",
+      "sense": "cơm",
+      "meaningVi": "cơm",
+      "pronunciation": "mǐfàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-18-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-米饭-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-18-w04",
+      "language": "zh",
+      "headword": "碗",
+      "sense": "bát; lượng đựng trong bát",
+      "meaningVi": "bát; lượng đựng trong bát",
+      "pronunciation": "wǎn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-18-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-碗-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-18-w05",
+      "language": "zh",
+      "headword": "茶",
+      "sense": "trà",
+      "meaningVi": "trà",
+      "pronunciation": "chá",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-18-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-茶-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-18-w06",
+      "language": "zh",
+      "headword": "辣",
+      "sense": "cay",
+      "meaningVi": "cay",
+      "pronunciation": "là",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-18-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-辣-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-18-w07",
+      "language": "zh",
+      "headword": "一共",
+      "sense": "tổng cộng (thanh gốc)",
+      "meaningVi": "tổng cộng (thanh gốc)",
+      "pronunciation": "yīgòng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-18-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-一共-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-18-w08",
+      "language": "zh",
+      "headword": "块",
+      "sense": "tệ (cách nói thông dụng)",
+      "meaningVi": "tệ (cách nói thông dụng)",
+      "pronunciation": "kuài",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-18-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-块-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-18-w09",
+      "language": "zh",
+      "headword": "现金",
+      "sense": "tiền mặt",
+      "meaningVi": "tiền mặt",
+      "pronunciation": "xiànjīn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-18-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-现金-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-18-w10",
+      "language": "zh",
+      "headword": "刷卡",
+      "sense": "quẹt/dùng thẻ",
+      "meaningVi": "quẹt/dùng thẻ",
+      "pronunciation": "shuā kǎ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-18-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-刷卡-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-18-w11",
+      "language": "zh",
+      "headword": "给",
+      "sense": "đưa/cho",
+      "meaningVi": "đưa/cho",
+      "pronunciation": "gěi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-18-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-给-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-18-w12",
+      "language": "zh",
+      "headword": "请",
+      "sense": "xin; mời",
+      "meaningVi": "xin; mời",
+      "pronunciation": "qǐng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-18-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-请-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-19-w01",
+      "language": "zh",
+      "headword": "消息",
+      "sense": "tin nhắn; tin tức",
+      "meaningVi": "tin nhắn; tin tức",
+      "pronunciation": "xiāoxi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-19-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-消息-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-19-w02",
+      "language": "zh",
+      "headword": "见",
+      "sense": "gặp",
+      "meaningVi": "gặp",
+      "pronunciation": "jiàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-19-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-见-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-19-w03",
+      "language": "zh",
+      "headword": "门口",
+      "sense": "cửa/cổng, khu vực lối vào",
+      "meaningVi": "cửa/cổng, khu vực lối vào",
+      "pronunciation": "ménkǒu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-19-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-门口-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-19-w04",
+      "language": "zh",
+      "headword": "改",
+      "sense": "đổi; sửa",
+      "meaningVi": "đổi; sửa",
+      "pronunciation": "gǎi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-19-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-改-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-19-w05",
+      "language": "zh",
+      "headword": "带",
+      "sense": "mang theo",
+      "meaningVi": "mang theo",
+      "pronunciation": "dài",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-19-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-带-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-19-w06",
+      "language": "zh",
+      "headword": "不用",
+      "sense": "không cần",
+      "meaningVi": "không cần",
+      "pronunciation": "bù yòng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-19-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-不用-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-19-w07",
+      "language": "zh",
+      "headword": "安静",
+      "sense": "yên lặng",
+      "meaningVi": "yên lặng",
+      "pronunciation": "ānjìng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-19-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-安静-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-19-w08",
+      "language": "zh",
+      "headword": "禁止",
+      "sense": "cấm",
+      "meaningVi": "cấm",
+      "pronunciation": "jìnzhǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-19-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-禁止-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-19-w09",
+      "language": "zh",
+      "headword": "吸烟",
+      "sense": "hút thuốc",
+      "meaningVi": "hút thuốc",
+      "pronunciation": "xī yān",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-19-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-吸烟-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-19-w10",
+      "language": "zh",
+      "headword": "入口",
+      "sense": "lối vào",
+      "meaningVi": "lối vào",
+      "pronunciation": "rùkǒu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-19-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-入口-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-19-w11",
+      "language": "zh",
+      "headword": "出口",
+      "sense": "lối ra",
+      "meaningVi": "lối ra",
+      "pronunciation": "chūkǒu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-19-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-出口-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-19-w12",
+      "language": "zh",
+      "headword": "图书馆",
+      "sense": "thư viện",
+      "meaningVi": "thư viện",
+      "pronunciation": "túshūguǎn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-19-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-图书馆-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-20-w01",
+      "language": "zh",
+      "headword": "准备",
+      "sense": "chuẩn bị",
+      "meaningVi": "chuẩn bị",
+      "pronunciation": "zhǔnbèi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-20-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-准备-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-20-w02",
+      "language": "zh",
+      "headword": "练习",
+      "sense": "luyện tập",
+      "meaningVi": "luyện tập",
+      "pronunciation": "liànxí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-20-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-练习-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-20-w03",
+      "language": "zh",
+      "headword": "复习",
+      "sense": "ôn tập",
+      "meaningVi": "ôn tập",
+      "pronunciation": "fùxí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-20-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-复习-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-20-w04",
+      "language": "zh",
+      "headword": "问题",
+      "sense": "câu hỏi; vấn đề",
+      "meaningVi": "câu hỏi; vấn đề",
+      "pronunciation": "wèntí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-20-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-问题-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-20-w05",
+      "language": "zh",
+      "headword": "回答",
+      "sense": "trả lời",
+      "meaningVi": "trả lời",
+      "pronunciation": "huídá",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-20-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-回答-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-20-w06",
+      "language": "zh",
+      "headword": "听",
+      "sense": "nghe",
+      "meaningVi": "nghe",
+      "pronunciation": "tīng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-20-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-听-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-20-w07",
+      "language": "zh",
+      "headword": "读",
+      "sense": "đọc thành tiếng/đọc",
+      "meaningVi": "đọc thành tiếng/đọc",
+      "pronunciation": "dú",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-20-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-读-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-20-w08",
+      "language": "zh",
+      "headword": "说",
+      "sense": "nói",
+      "meaningVi": "nói",
+      "pronunciation": "shuō",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-20-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-说-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-20-w09",
+      "language": "zh",
+      "headword": "对",
+      "sense": "đúng",
+      "meaningVi": "đúng",
+      "pronunciation": "duì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-20-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-对-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-20-w10",
+      "language": "zh",
+      "headword": "错",
+      "sense": "sai",
+      "meaningVi": "sai",
+      "pronunciation": "cuò",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-20-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-错-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-20-w11",
+      "language": "zh",
+      "headword": "一起",
+      "sense": "cùng nhau (thanh gốc)",
+      "meaningVi": "cùng nhau (thanh gốc)",
+      "pronunciation": "yīqǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-20-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-一起-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-20-w12",
+      "language": "zh",
+      "headword": "帮助",
+      "sense": "giúp đỡ",
+      "meaningVi": "giúp đỡ",
+      "pronunciation": "bāngzhù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "exampleIds": [
+        "zh-found-20-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-帮助-lexical",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "en-found-16-w01-ex",
+      "text": "He is running.",
+      "translationVi": "Anh ấy đang chạy."
+    },
+    {
+      "id": "en-found-16-w02-ex",
+      "text": "She is making tea.",
+      "translationVi": "Cô ấy đang pha trà."
+    },
+    {
+      "id": "en-found-16-w03-ex",
+      "text": "I am writing an email.",
+      "translationVi": "Tôi đang viết thư điện tử."
+    },
+    {
+      "id": "en-found-16-w04-ex",
+      "text": "We are listening to music.",
+      "translationVi": "Chúng tôi đang nghe nhạc."
+    },
+    {
+      "id": "en-found-16-w05-ex",
+      "text": "He likes music.",
+      "translationVi": "Anh ấy thích âm nhạc."
+    },
+    {
+      "id": "en-found-16-w06-ex",
+      "text": "They are waiting for the bus.",
+      "translationVi": "Họ đang chờ xe buýt."
+    },
+    {
+      "id": "en-found-16-w07-ex",
+      "text": "The child is sleeping.",
+      "translationVi": "Đứa trẻ đang ngủ."
+    },
+    {
+      "id": "en-found-16-w08-ex",
+      "text": "Lan is talking to Nam.",
+      "translationVi": "Lan đang nói chuyện với Nam."
+    },
+    {
+      "id": "en-found-16-w09-ex",
+      "text": "I am studying now.",
+      "translationVi": "Bây giờ tôi đang học."
+    },
+    {
+      "id": "en-found-16-w10-ex",
+      "text": "Today I am working here.",
+      "translationVi": "Hôm nay tôi làm việc ở đây."
+    },
+    {
+      "id": "en-found-16-w11-ex",
+      "text": "I know the answer.",
+      "translationVi": "Tôi biết câu trả lời."
+    },
+    {
+      "id": "en-found-16-w12-ex",
+      "text": "She is reading an email.",
+      "translationVi": "Cô ấy đang đọc thư điện tử."
+    },
+    {
+      "id": "en-found-17-w01-ex",
+      "text": "I worked yesterday.",
+      "translationVi": "Tôi đã làm việc hôm qua."
+    },
+    {
+      "id": "en-found-17-w02-ex",
+      "text": "We visited Lan.",
+      "translationVi": "Chúng tôi đã thăm Lan."
+    },
+    {
+      "id": "en-found-17-w03-ex",
+      "text": "She went home.",
+      "translationVi": "Cô ấy đã về nhà."
+    },
+    {
+      "id": "en-found-17-w04-ex",
+      "text": "I bought a book.",
+      "translationVi": "Tôi đã mua một quyển sách."
+    },
+    {
+      "id": "en-found-17-w05-ex",
+      "text": "He ate at home.",
+      "translationVi": "Anh ấy đã ăn ở nhà."
+    },
+    {
+      "id": "en-found-17-w06-ex",
+      "text": "We had lunch.",
+      "translationVi": "Chúng tôi đã ăn trưa."
+    },
+    {
+      "id": "en-found-17-w07-ex",
+      "text": "I saw Nam.",
+      "translationVi": "Tôi đã thấy Nam."
+    },
+    {
+      "id": "en-found-17-w08-ex",
+      "text": "She was tired.",
+      "translationVi": "Cô ấy đã mệt."
+    },
+    {
+      "id": "en-found-17-w09-ex",
+      "text": "I visited her last week.",
+      "translationVi": "Tôi đã thăm cô ấy tuần trước."
+    },
+    {
+      "id": "en-found-17-w10-ex",
+      "text": "Two days ago.",
+      "translationVi": "Hai ngày trước."
+    },
+    {
+      "id": "en-found-17-w11-ex",
+      "text": "We had lunch at noon.",
+      "translationVi": "Chúng tôi đã ăn trưa lúc trưa."
+    },
+    {
+      "id": "en-found-17-w12-ex",
+      "text": "He went home.",
+      "translationVi": "Anh ấy đã về nhà."
+    },
+    {
+      "id": "en-found-18-w01-ex",
+      "text": "I am going to study tonight.",
+      "translationVi": "Tôi định học tối nay."
+    },
+    {
+      "id": "en-found-18-w02-ex",
+      "text": "She is going to work tomorrow.",
+      "translationVi": "Cô ấy định làm việc ngày mai."
+    },
+    {
+      "id": "en-found-18-w03-ex",
+      "text": "This is my plan.",
+      "translationVi": "Đây là kế hoạch của tôi."
+    },
+    {
+      "id": "en-found-18-w04-ex",
+      "text": "We are going to travel.",
+      "translationVi": "Chúng tôi định đi du lịch."
+    },
+    {
+      "id": "en-found-18-w05-ex",
+      "text": "We are going to take the train.",
+      "translationVi": "Chúng tôi định đi tàu."
+    },
+    {
+      "id": "en-found-18-w06-ex",
+      "text": "I am going to buy a ticket.",
+      "translationVi": "Tôi định mua vé."
+    },
+    {
+      "id": "en-found-18-w07-ex",
+      "text": "It is going to rain.",
+      "translationVi": "Trời sắp mưa."
+    },
+    {
+      "id": "en-found-18-w08-ex",
+      "text": "Look at those clouds.",
+      "translationVi": "Nhìn những đám mây kia."
+    },
+    {
+      "id": "en-found-18-w09-ex",
+      "text": "The clouds are dark.",
+      "translationVi": "Mây đen/sẫm màu."
+    },
+    {
+      "id": "en-found-18-w10-ex",
+      "text": "We are going to stay at home.",
+      "translationVi": "Chúng tôi định ở nhà."
+    },
+    {
+      "id": "en-found-18-w11-ex",
+      "text": "I am going to meet Lan.",
+      "translationVi": "Tôi định gặp Lan."
+    },
+    {
+      "id": "en-found-18-w12-ex",
+      "text": "He is going to travel next week.",
+      "translationVi": "Anh ấy định đi du lịch tuần sau."
+    },
+    {
+      "id": "en-found-19-w01-ex",
+      "text": "Read the notice.",
+      "translationVi": "Hãy đọc thông báo."
+    },
+    {
+      "id": "en-found-19-w02-ex",
+      "text": "Subject: New classroom.",
+      "translationVi": "Tiêu đề: Phòng học mới."
+    },
+    {
+      "id": "en-found-19-w03-ex",
+      "text": "Please reply by Friday.",
+      "translationVi": "Xin phản hồi chậm nhất thứ Sáu."
+    },
+    {
+      "id": "en-found-19-w04-ex",
+      "text": "Bring your book.",
+      "translationVi": "Hãy mang sách theo."
+    },
+    {
+      "id": "en-found-19-w05-ex",
+      "text": "We need to cancel the meeting.",
+      "translationVi": "Chúng tôi cần hủy buổi họp."
+    },
+    {
+      "id": "en-found-19-w06-ex",
+      "text": "The time has changed.",
+      "translationVi": "Giờ đã thay đổi."
+    },
+    {
+      "id": "en-found-19-w07-ex",
+      "text": "Check the room number.",
+      "translationVi": "Kiểm tra số phòng."
+    },
+    {
+      "id": "en-found-19-w08-ex",
+      "text": "The meeting is at three.",
+      "translationVi": "Buổi họp lúc ba giờ."
+    },
+    {
+      "id": "en-found-19-w09-ex",
+      "text": "Open until six.",
+      "translationVi": "Mở đến sáu giờ."
+    },
+    {
+      "id": "en-found-19-w10-ex",
+      "text": "The library is closed today.",
+      "translationVi": "Thư viện đóng cửa hôm nay."
+    },
+    {
+      "id": "en-found-19-w11-ex",
+      "text": "Please confirm the time.",
+      "translationVi": "Xin xác nhận thời gian."
+    },
+    {
+      "id": "en-found-19-w12-ex",
+      "text": "Meet at the station.",
+      "translationVi": "Gặp ở nhà ga."
+    },
+    {
+      "id": "en-found-20-w01-ex",
+      "text": "Please arrive at eight.",
+      "translationVi": "Xin đến lúc tám giờ."
+    },
+    {
+      "id": "en-found-20-w02-ex",
+      "text": "Lan arrives early.",
+      "translationVi": "Lan đến sớm."
+    },
+    {
+      "id": "en-found-20-w03-ex",
+      "text": "Do not be late.",
+      "translationVi": "Đừng đến muộn."
+    },
+    {
+      "id": "en-found-20-w04-ex",
+      "text": "We meet at the library.",
+      "translationVi": "Chúng tôi gặp ở thư viện."
+    },
+    {
+      "id": "en-found-20-w05-ex",
+      "text": "I went to the market.",
+      "translationVi": "Tôi đã đi chợ."
+    },
+    {
+      "id": "en-found-20-w06-ex",
+      "text": "Daily practice helps.",
+      "translationVi": "Luyện tập hằng ngày có ích."
+    },
+    {
+      "id": "en-found-20-w07-ex",
+      "text": "Check the new time.",
+      "translationVi": "Kiểm tra giờ mới."
+    },
+    {
+      "id": "en-found-20-w08-ex",
+      "text": "Remember your book.",
+      "translationVi": "Nhớ mang sách."
+    },
+    {
+      "id": "en-found-20-w09-ex",
+      "text": "Do not forget your pen.",
+      "translationVi": "Đừng quên bút."
+    },
+    {
+      "id": "en-found-20-w10-ex",
+      "text": "We study together.",
+      "translationVi": "Chúng tôi học cùng nhau."
+    },
+    {
+      "id": "en-found-20-w11-ex",
+      "text": "Please speak quietly.",
+      "translationVi": "Xin nói nhỏ."
+    },
+    {
+      "id": "en-found-20-w12-ex",
+      "text": "Are you ready?",
+      "translationVi": "Bạn sẵn sàng chưa?"
+    },
+    {
+      "id": "zh-found-16-w01-ex",
+      "text": "我学汉字。",
+      "translationVi": "Tôi học chữ Hán."
+    },
+    {
+      "id": "zh-found-16-w02-ex",
+      "text": "这个字很大。",
+      "translationVi": "Chữ này rất to."
+    },
+    {
+      "id": "zh-found-16-w03-ex",
+      "text": "学生是一个词。",
+      "translationVi": "学生 là một từ."
+    },
+    {
+      "id": "zh-found-16-w04-ex",
+      "text": "我查这个字的部首。",
+      "translationVi": "Tôi tra bộ thủ của chữ này."
+    },
+    {
+      "id": "zh-found-16-w05-ex",
+      "text": "这是木头。",
+      "translationVi": "Đây là gỗ."
+    },
+    {
+      "id": "zh-found-16-w06-ex",
+      "text": "这里有树林。",
+      "translationVi": "Ở đây có rừng cây."
+    },
+    {
+      "id": "zh-found-16-w07-ex",
+      "text": "森林很大。",
+      "translationVi": "Khu rừng rất lớn."
+    },
+    {
+      "id": "zh-found-16-w08-ex",
+      "text": "日字有四画。",
+      "translationVi": "Chữ 日 có bốn nét."
+    },
+    {
+      "id": "zh-found-16-w09-ex",
+      "text": "三月上课。",
+      "translationVi": "Tháng ba vào học."
+    },
+    {
+      "id": "zh-found-16-w10-ex",
+      "text": "我想休息。",
+      "translationVi": "Tôi muốn nghỉ."
+    },
+    {
+      "id": "zh-found-16-w11-ex",
+      "text": "学校旁边有一条河。",
+      "translationVi": "Cạnh trường có một dòng sông."
+    },
+    {
+      "id": "zh-found-16-w12-ex",
+      "text": "我给他打电话。",
+      "translationVi": "Tôi gọi điện cho anh ấy."
+    },
+    {
+      "id": "zh-found-17-w01-ex",
+      "text": "十的第一画是横。",
+      "translationVi": "Nét đầu của 十 là ngang."
+    },
+    {
+      "id": "zh-found-17-w02-ex",
+      "text": "十的第二画是竖。",
+      "translationVi": "Nét thứ hai của 十 là dọc."
+    },
+    {
+      "id": "zh-found-17-w03-ex",
+      "text": "人的第一画是撇。",
+      "translationVi": "Nét đầu của 人 là phẩy."
+    },
+    {
+      "id": "zh-found-17-w04-ex",
+      "text": "人的第二画是捺。",
+      "translationVi": "Nét thứ hai của 人 là mác."
+    },
+    {
+      "id": "zh-found-17-w05-ex",
+      "text": "这是一个点。",
+      "translationVi": "Đây là một nét chấm."
+    },
+    {
+      "id": "zh-found-17-w06-ex",
+      "text": "请看这个提。",
+      "translationVi": "Hãy xem nét hất này."
+    },
+    {
+      "id": "zh-found-17-w07-ex",
+      "text": "横折是一画。",
+      "translationVi": "Ngang-gập là một nét."
+    },
+    {
+      "id": "zh-found-17-w08-ex",
+      "text": "这个字有钩。",
+      "translationVi": "Chữ này có nét móc."
+    },
+    {
+      "id": "zh-found-17-w09-ex",
+      "text": "口有三画。",
+      "translationVi": "口 có ba nét."
+    },
+    {
+      "id": "zh-found-17-w10-ex",
+      "text": "人有两画。",
+      "translationVi": "人 có hai nét."
+    },
+    {
+      "id": "zh-found-17-w11-ex",
+      "text": "我写汉字。",
+      "translationVi": "Tôi viết chữ Hán."
+    },
+    {
+      "id": "zh-found-17-w12-ex",
+      "text": "这个字有几画？",
+      "translationVi": "Chữ này có mấy nét?"
+    },
+    {
+      "id": "zh-found-18-w01-ex",
+      "text": "请给我菜单。",
+      "translationVi": "Cho tôi xin thực đơn."
+    },
+    {
+      "id": "zh-found-18-w02-ex",
+      "text": "我要一碗面。",
+      "translationVi": "Tôi muốn một bát mì."
+    },
+    {
+      "id": "zh-found-18-w03-ex",
+      "text": "我要米饭。",
+      "translationVi": "Tôi muốn cơm."
+    },
+    {
+      "id": "zh-found-18-w04-ex",
+      "text": "两碗面。",
+      "translationVi": "Hai bát mì."
+    },
+    {
+      "id": "zh-found-18-w05-ex",
+      "text": "一杯茶。",
+      "translationVi": "Một cốc trà."
+    },
+    {
+      "id": "zh-found-18-w06-ex",
+      "text": "不要辣。",
+      "translationVi": "Đừng cho cay."
+    },
+    {
+      "id": "zh-found-18-w07-ex",
+      "text": "一共三十元。",
+      "translationVi": "Tổng cộng ba mươi tệ."
+    },
+    {
+      "id": "zh-found-18-w08-ex",
+      "text": "十五块。",
+      "translationVi": "Mười lăm tệ."
+    },
+    {
+      "id": "zh-found-18-w09-ex",
+      "text": "可以用现金吗？",
+      "translationVi": "Có thể dùng tiền mặt không?"
+    },
+    {
+      "id": "zh-found-18-w10-ex",
+      "text": "这里可以刷卡。",
+      "translationVi": "Ở đây có thể thanh toán thẻ."
+    },
+    {
+      "id": "zh-found-18-w11-ex",
+      "text": "请给我水。",
+      "translationVi": "Cho tôi xin nước."
+    },
+    {
+      "id": "zh-found-18-w12-ex",
+      "text": "请坐。",
+      "translationVi": "Mời ngồi."
+    },
+    {
+      "id": "zh-found-19-w01-ex",
+      "text": "我看消息。",
+      "translationVi": "Tôi đọc tin nhắn."
+    },
+    {
+      "id": "zh-found-19-w02-ex",
+      "text": "明天见。",
+      "translationVi": "Hẹn mai gặp."
+    },
+    {
+      "id": "zh-found-19-w03-ex",
+      "text": "在学校门口见。",
+      "translationVi": "Gặp ở cổng trường."
+    },
+    {
+      "id": "zh-found-19-w04-ex",
+      "text": "改到三点。",
+      "translationVi": "Đổi sang ba giờ."
+    },
+    {
+      "id": "zh-found-19-w05-ex",
+      "text": "请带笔。",
+      "translationVi": "Xin mang bút."
+    },
+    {
+      "id": "zh-found-19-w06-ex",
+      "text": "不用带书。",
+      "translationVi": "Không cần mang sách."
+    },
+    {
+      "id": "zh-found-19-w07-ex",
+      "text": "请安静。",
+      "translationVi": "Xin giữ yên lặng."
+    },
+    {
+      "id": "zh-found-19-w08-ex",
+      "text": "禁止吸烟。",
+      "translationVi": "Cấm hút thuốc."
+    },
+    {
+      "id": "zh-found-19-w09-ex",
+      "text": "这里禁止吸烟。",
+      "translationVi": "Ở đây cấm hút thuốc."
+    },
+    {
+      "id": "zh-found-19-w10-ex",
+      "text": "入口在左边。",
+      "translationVi": "Lối vào ở bên trái."
+    },
+    {
+      "id": "zh-found-19-w11-ex",
+      "text": "出口在右边。",
+      "translationVi": "Lối ra ở bên phải."
+    },
+    {
+      "id": "zh-found-19-w12-ex",
+      "text": "图书馆里请安静。",
+      "translationVi": "Trong thư viện xin giữ yên lặng."
+    },
+    {
+      "id": "zh-found-20-w01-ex",
+      "text": "我准备一本书。",
+      "translationVi": "Tôi chuẩn bị một quyển sách."
+    },
+    {
+      "id": "zh-found-20-w02-ex",
+      "text": "我们每天练习。",
+      "translationVi": "Chúng tôi luyện tập hằng ngày."
+    },
+    {
+      "id": "zh-found-20-w03-ex",
+      "text": "我明天复习。",
+      "translationVi": "Ngày mai tôi ôn tập."
+    },
+    {
+      "id": "zh-found-20-w04-ex",
+      "text": "我有一个问题。",
+      "translationVi": "Tôi có một câu hỏi."
+    },
+    {
+      "id": "zh-found-20-w05-ex",
+      "text": "请回答问题。",
+      "translationVi": "Xin trả lời câu hỏi."
+    },
+    {
+      "id": "zh-found-20-w06-ex",
+      "text": "我听老师说话。",
+      "translationVi": "Tôi nghe giáo viên nói."
+    },
+    {
+      "id": "zh-found-20-w07-ex",
+      "text": "请读这个词。",
+      "translationVi": "Xin đọc từ này."
+    },
+    {
+      "id": "zh-found-20-w08-ex",
+      "text": "请说慢一点儿。",
+      "translationVi": "Xin nói chậm một chút."
+    },
+    {
+      "id": "zh-found-20-w09-ex",
+      "text": "这个回答对。",
+      "translationVi": "Câu trả lời này đúng."
+    },
+    {
+      "id": "zh-found-20-w10-ex",
+      "text": "这个字写错了。",
+      "translationVi": "Chữ này viết sai rồi."
+    },
+    {
+      "id": "zh-found-20-w11-ex",
+      "text": "我们一起复习。",
+      "translationVi": "Chúng ta cùng ôn tập."
+    },
+    {
+      "id": "zh-found-20-w12-ex",
+      "text": "谢谢你的帮助。",
+      "translationVi": "Cảm ơn sự giúp đỡ của bạn."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-found-16-grammar",
+      "title": "Be + V-ing",
+      "form": "S + am/is/are (+ not) + V-ing; Am/Is/Are + S + V-ing?",
+      "usage": "Dùng cho việc đang xảy ra hoặc tạm thời trong ngữ cảnh. So với thói quen dùng hiện tại đơn.",
+      "exceptions": "Know/like/want thường là trạng thái trong nghĩa cơ bản. Make → making; sit → sitting; lie → lying.",
+      "commonErrorsVi": "Sai: She cooking; Do you are reading?; I am knowing. Đúng: She is cooking; Are you reading?; I know.",
+      "examples": [
+        {
+          "text": "A: Are you studying now?\nB: No. I am writing an email.\nA: Is Lan working?\nB: Yes, she is working at the library today.",
+          "translationVi": "A: Bạn đang học à?\nB: Không. Tôi đang viết thư điện tử.\nA: Lan đang làm việc à?\nB: Đúng, hôm nay cô ấy đang làm ở thư viện."
+        }
+      ]
+    },
+    {
+      "id": "en-found-17-grammar",
+      "title": "Quá khứ đơn và be",
+      "form": "S + V-ed/V2; Did + S + V?; S + didn’t + V; S + was/were",
+      "usage": "Dùng cho sự việc kết thúc trong bối cảnh quá khứ. Be tự đặt câu hỏi/phủ định, không dùng did trong mẫu cơ bản.",
+      "exceptions": "Read viết giống nhưng đổi âm; ate có biến thể /eɪt/; động từ bất quy tắc không suy từ thêm ed.",
+      "commonErrorsVi": "Sai: Did she went?; I didn’t bought; They was. Đúng: Did she go?; I didn’t buy; They were.",
+      "examples": [
+        {
+          "text": "A: Did you go to the library yesterday?\nB: Yes. I bought a book there.\nA: Was Lan with you?\nB: No, she was at home.",
+          "translationVi": "A: Hôm qua bạn có đến thư viện không?\nB: Có. Tôi mua sách ở đó.\nA: Lan có đi cùng bạn không?\nB: Không, cô ấy ở nhà."
+        }
+      ]
+    },
+    {
+      "id": "en-found-18-grammar",
+      "title": "Be going to + động từ",
+      "form": "S + am/is/are (+ not) + going to + V; Am/Is/Are + S + going to + V?",
+      "usage": "Nói dự định có trước hoặc dự đoán dựa dấu hiệu trong các tình huống bài. Chọn be theo chủ ngữ.",
+      "exceptions": "Going to + danh từ nơi chốn có thể là hành động đi; không gán mọi going to vào cùng chức năng. Will và going to có chồng lấn tùy ngữ cảnh.",
+      "commonErrorsVi": "Sai: I going to study; Does she going...? Đúng: I am going to study; Is she going to...?",
+      "examples": [
+        {
+          "text": "A: Are you going to travel tomorrow?\nB: No. I am going to stay at home.\nA: What are you going to do?\nB: I am going to read and cook.",
+          "translationVi": "A: Ngày mai bạn định đi du lịch à?\nB: Không, tôi định ở nhà.\nA: Bạn định làm gì?\nB: Tôi định đọc sách và nấu ăn."
+        }
+      ]
+    },
+    {
+      "id": "en-found-19-grammar",
+      "title": "Đọc yêu cầu thay vì dịch từng từ",
+      "form": "Please + V; do not need to + V; from A to B; at + giờ",
+      "usage": "Tách điều cần làm, điều không cần và điều bị cấm. Theo dõi đối tượng thay đổi: phòng, giờ hay ngày.",
+      "exceptions": "Do not need to không đồng nghĩa must not. By có thể cần giờ cụ thể trong văn bản thật; không suy deadline chính xác khi không được nêu.",
+      "commonErrorsVi": "Không chọn giờ cũ chỉ vì xuất hiện trước; không cho rằng moved from Room 2 to Room 4 nghĩa lớp bị hủy.",
+      "examples": [
+        {
+          "text": "A: Is the reading club at two today?\nB: No, at three. The room is still Room 2.\nA: Do we need food?\nB: No. Please bring your book.",
+          "translationVi": "A: Hôm nay nhóm đọc lúc hai giờ à?\nB: Không, ba giờ. Phòng vẫn là Phòng 2.\nA: Có cần đồ ăn không?\nB: Không. Hãy mang sách."
+        }
+      ]
+    },
+    {
+      "id": "en-found-20-grammar",
+      "title": "Tổng hợp có ngữ cảnh",
+      "form": "be / do-does-did / can / be going to theo chức năng",
+      "usage": "Đọc nghĩa và chủ ngữ trước khi chọn trợ động từ. Các mẫu ở đây là nội dung nền tảng được lấy mẫu, không phải toàn bộ hệ ngữ pháp.",
+      "exceptions": "Read quá khứ khác âm; danh từ không đếm được và ngoại lệ nhiều/ít vẫn cần ngữ cảnh. Nhiều cách diễn đạt hợp lệ phải được chấp nhận nếu đề không giới hạn.",
+      "commonErrorsVi": "Đừng chọn chỉ theo từ xuất hiện gần chỗ trống; phân biệt tên người sở hữu, người đang nói và người được hỏi.",
+      "examples": [
+        {
+          "text": "A: Are you going to the reading group tomorrow?\nB: Yes. It is at eight thirty, not eight.\nA: Which room?\nB: Room 6. Bring one book and two pens.",
+          "translationVi": "A: Ngày mai bạn đi nhóm đọc chứ?\nB: Có. Lúc tám rưỡi, không phải tám giờ.\nA: Phòng nào?\nB: Phòng 6. Mang một quyển sách và hai chiếc bút."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-16-grammar",
+      "title": "Từ ghép và lượng từ cho chữ/từ",
+      "form": "一个字; 一个词; 两个汉字; 学生 = hai chữ, một từ",
+      "usage": "Đếm chữ và từ theo câu hỏi. 学生 có 学 + 生 nhưng là một đơn vị từ vựng nghĩa học sinh/sinh viên trong ngữ cảnh.",
+      "exceptions": "Bộ thủ là hệ phân loại; bộ phận gợi âm/nghĩa không đảm bảo đoán phát âm hiện đại. 东西 nghĩa đồ vật là ví dụ không dịch ghép từng chữ.",
+      "commonErrorsVi": "Không đồng nhất số chữ với số từ; không coi mọi bộ phận nhìn thấy đều là bộ thủ hoặc mọi chữ đều là tranh vẽ.",
+      "examples": [
+        {
+          "text": "A: 学生是几个字？\nB: 两个汉字，一个词。\nA: 木和林一样吗？\nB: 不一样。林有两个木。",
+          "translationVi": "A: 学生 có mấy chữ?\nB: Hai chữ Hán, một từ.\nA: 木 và 林 giống nhau không?\nB: Không. 林 có hai phần 木."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-17-grammar",
+      "title": "Số nét và thứ tự",
+      "form": "chữ + 有 + số + 画; 第一画/第二画 + 是 + tên nét",
+      "usage": "Hỏi số nét khác hỏi nét đầu. 口 có ba nét dù hình nhìn giống bốn cạnh vì 横折 là một lần đi bút.",
+      "exceptions": "Quy tắc ngang trước dọc/trái trước phải có ngoại lệ; chữ phức tạp cần mẫu chuẩn, không đoán từ quy tắc chung.",
+      "commonErrorsVi": "Không đếm cạnh thành nét; không khẳng định bài trắc nghiệm đã đánh giá chữ viết tay. 木 có 4 nét theo thứ tự nêu, không phải ghép tùy ý.",
+      "examples": [
+        {
+          "text": "A: 口有几画？\nB: 三画。\nA: 为什么不是四画？\nB: 横折是一画。",
+          "translationVi": "A: 口 có mấy nét?\nB: Ba nét.\nA: Vì sao không phải bốn?\nB: Ngang-gập là một nét."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-18-grammar",
+      "title": "Yêu cầu và tổng tiền",
+      "form": "我要/我想要 + số-lượng từ-món; 请给我...; 一共多少钱？",
+      "usage": "Dùng lượng từ theo món/vật chứa: 碗面, 杯茶. So sánh đơn giá và tổng trong dữ kiện được cung cấp.",
+      "exceptions": "要 đa nghĩa; 不要辣 không tự là thông báo dị ứng. 一 trong 一共 có biến điệu khi nói; mục từ ghi thanh gốc.",
+      "commonErrorsVi": "Không bỏ lượng từ khi đang luyện yêu cầu đầy đủ; không đọc 30元 thành ba mươi nghìn; không xem đơn giá là tổng mọi phần.",
+      "examples": [
+        {
+          "text": "A: 我要两碗面，一杯茶。面不要辣。\nB: 面十五元一碗，茶五元一杯。一共三十五元。\nA: 可以用现金吗？\nB: 可以。",
+          "translationVi": "A: Tôi muốn hai bát mì, một cốc trà. Mì không cay.\nB: Mì mười lăm tệ một bát, trà năm tệ một cốc. Tổng ba mươi lăm tệ.\nA: Tôi dùng tiền mặt được không?\nB: Được."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-19-grammar",
+      "title": "Đọc thay đổi và yêu cầu",
+      "form": "不是 A，是 B; 改到 + thời gian; 请带...; 不用 + V",
+      "usage": "Xác định thời gian/địa điểm mới sau sửa. Phân biệt không cần làm và không được phép làm.",
+      "exceptions": "Tin nhắn có thể lược chủ ngữ; 不用 không khẳng định bị cấm. 明天 cần mốc ngày gửi để đổi thành ngày lịch.",
+      "commonErrorsVi": "Không chọn giờ cũ ở phần 不是; không hiểu 不用带书 thành cấm mang sách; không tự thêm mốc ngày chưa có.",
+      "examples": [
+        {
+          "text": "A: 明天两点见吗？\nB: 不是两点，改到下午三点。在学校门口见。\nA: 要带书吗？\nB: 不用带书，请带笔。",
+          "translationVi": "A: Mai gặp lúc hai giờ à?\nB: Không phải hai giờ, đổi sang ba giờ chiều. Gặp ở cổng trường.\nA: Cần mang sách không?\nB: Không cần sách, hãy mang bút."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-20-grammar",
+      "title": "Ôn theo chức năng",
+      "form": "是/有/在; 不/没; thời gian trước V; số-lượng từ-danh từ",
+      "usage": "Đọc câu hỏi và ngữ cảnh trước khi chọn cấu trúc, không chọn một từ chỉ vì cùng bản dịch tiếng Việt.",
+      "exceptions": "Câu hỏi dùng từ hỏi khác 吗; 了 có nhiều vai trò; phiên âm chuẩn có thể giữ thanh từ điển. Số lượng/lịch khác nhau giữa hai tình huống.",
+      "commonErrorsVi": "Tránh nhầm 二 trong mã với 两 trước lượng từ, hoặc nhầm sách của ai với người nào đang có sách.",
+      "examples": [
+        {
+          "text": "A: 你明天下午三点能来吗？\nB: 能。我带两本书。\nA: 在图书馆门口见。\nB: 好。我的包里还有三支笔。",
+          "translationVi": "A: Chiều mai ba giờ bạn đến được không?\nB: Được. Tôi mang hai quyển sách.\nA: Gặp ở cửa thư viện.\nB: Được. Trong túi tôi còn có ba cây bút."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "en-found-16-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Are you studying now?\nB: No. I am writing an email.\nA: Is Lan working?\nB: Yes, she is working at the library today.",
+      "translationVi": "A: Bạn đang học à?\nB: Không. Tôi đang viết thư điện tử.\nA: Lan đang làm việc à?\nB: Đúng, hôm nay cô ấy đang làm ở thư viện.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-16-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Nam usually studies at home. Today he is sitting at the library and reading a book. Lan is not reading; she is writing an email.",
+      "translationVi": "Nam thường học ở nhà. Hôm nay anh ấy đang ngồi ở thư viện đọc sách. Lan không đang đọc; cô ấy đang viết thư điện tử.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-17-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Did you go to the library yesterday?\nB: Yes. I bought a book there.\nA: Was Lan with you?\nB: No, she was at home.",
+      "translationVi": "A: Hôm qua bạn có đến thư viện không?\nB: Có. Tôi mua sách ở đó.\nA: Lan có đi cùng bạn không?\nB: Không, cô ấy ở nhà.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-17-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Yesterday Nam went to the market. He bought two apples but did not buy any milk. Lan was at home. They had lunch together at noon.",
+      "translationVi": "Hôm qua Nam đi chợ. Anh ấy mua hai quả táo nhưng không mua sữa. Lan ở nhà. Họ ăn trưa cùng nhau lúc trưa.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-18-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Are you going to travel tomorrow?\nB: No. I am going to stay at home.\nA: What are you going to do?\nB: I am going to read and cook.",
+      "translationVi": "A: Ngày mai bạn định đi du lịch à?\nB: Không, tôi định ở nhà.\nA: Bạn định làm gì?\nB: Tôi định đọc sách và nấu ăn.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-18-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Next week Lan is going to visit Nam. She is going to take the train on Monday. She is not going to buy a ticket at the station; she already has one.",
+      "translationVi": "Tuần sau Lan định thăm Nam. Cô ấy định đi tàu vào thứ Hai. Cô ấy không định mua vé ở ga vì đã có vé rồi.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-19-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Is the reading club at two today?\nB: No, at three. The room is still Room 2.\nA: Do we need food?\nB: No. Please bring your book.",
+      "translationVi": "A: Hôm nay nhóm đọc lúc hai giờ à?\nB: Không, ba giờ. Phòng vẫn là Phòng 2.\nA: Có cần đồ ăn không?\nB: Không. Hãy mang sách.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-19-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Subject: Reading club on Friday\nHi Lan,\nOur club is now at 3 p.m., not 2 p.m. We will meet in Room 4 instead of Room 2. Please bring your book. You do not need to bring food. Please reply to confirm.\nMai",
+      "translationVi": "Tiêu đề: Nhóm đọc thứ Sáu\nChào Lan,\nNhóm chuyển sang 3 giờ chiều, không phải 2 giờ. Chúng ta gặp ở Phòng 4 thay Phòng 2. Hãy mang sách. Không cần mang đồ ăn. Xin trả lời để xác nhận.\nMai",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-20-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Are you going to the reading group tomorrow?\nB: Yes. It is at eight thirty, not eight.\nA: Which room?\nB: Room 6. Bring one book and two pens.",
+      "translationVi": "A: Ngày mai bạn đi nhóm đọc chứ?\nB: Có. Lúc tám rưỡi, không phải tám giờ.\nA: Phòng nào?\nB: Phòng 6. Mang một quyển sách và hai chiếc bút.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-found-20-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "An usually walks to the library on Friday. Yesterday she took the bus because it was raining. Today she is reading at home. Tomorrow she is going to meet Lan at 8:30 a.m. in Room 6. Her bag is under the desk.",
+      "translationVi": "An thường đi bộ đến thư viện vào thứ Sáu. Hôm qua cô ấy đi xe buýt vì trời đang mưa. Hôm nay cô ấy đang đọc ở nhà. Ngày mai cô ấy định gặp Lan lúc 8:30 sáng ở Phòng 6. Túi cô ấy ở dưới bàn.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-found-16-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 学生是几个字？\nB: 两个汉字，一个词。\nA: 木和林一样吗？\nB: 不一样。林有两个木。",
+      "translationVi": "A: 学生 có mấy chữ?\nB: Hai chữ Hán, một từ.\nA: 木 và 林 giống nhau không?\nB: Không. 林 có hai phần 木.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Xuésheng shì jǐ ge zì?\nB: Liǎng ge Hànzì, yī ge cí.\nA: Mù hé lín yīyàng ma?\nB: Bù yīyàng. Lín yǒu liǎng ge mù.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-16-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "安今天学三个字：木、林、森。林有两个木，森有三个木。她也学一个词：学生。学生有两个汉字。",
+      "translationVi": "Hôm nay An học ba chữ: 木, 林, 森. 林 có hai phần 木, 森 có ba phần 木. Cô ấy cũng học một từ: 学生. 学生 có hai chữ Hán.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Ān jīntiān xué sān ge zì: mù, lín, sēn. Lín yǒu liǎng ge mù, sēn yǒu sān ge mù. Tā yě xué yī ge cí: xuésheng. Xuésheng yǒu liǎng ge Hànzì.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-17-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 口有几画？\nB: 三画。\nA: 为什么不是四画？\nB: 横折是一画。",
+      "translationVi": "A: 口 có mấy nét?\nB: Ba nét.\nA: Vì sao không phải bốn?\nB: Ngang-gập là một nét.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Kǒu yǒu jǐ huà?\nB: Sān huà.\nA: Wèishénme bù shì sì huà?\nB: Héngzhé shì yī huà.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-17-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "今天写一、二、三、十、口、木。十的第一画是横，第二画是竖。木有四画。口有三画。",
+      "translationVi": "Hôm nay viết 一, 二, 三, 十, 口, 木. Nét đầu của 十 là ngang, nét thứ hai là dọc. 木 có bốn nét. 口 có ba nét.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Jīntiān xiě yī, èr, sān, shí, kǒu, mù. Shí de dì yī huà shì héng, dì èr huà shì shù. Mù yǒu sì huà. Kǒu yǒu sān huà.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-18-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 我要两碗面，一杯茶。面不要辣。\nB: 面十五元一碗，茶五元一杯。一共三十五元。\nA: 可以用现金吗？\nB: 可以。",
+      "translationVi": "A: Tôi muốn hai bát mì, một cốc trà. Mì không cay.\nB: Mì mười lăm tệ một bát, trà năm tệ một cốc. Tổng ba mươi lăm tệ.\nA: Tôi dùng tiền mặt được không?\nB: Được.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Wǒ yào liǎng wǎn miàn, yī bēi chá. Miàn bù yào là.\nB: Miàn shíwǔ yuán yī wǎn, chá wǔ yuán yī bēi. Yīgòng sānshíwǔ yuán.\nA: Kěyǐ yòng xiànjīn ma?\nB: Kěyǐ.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-18-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "菜单：面15元一碗，米饭3元一碗，茶5元一杯。小李买一碗面和两杯茶，一共25元。这里可以刷卡。",
+      "translationVi": "Thực đơn: mì 15 tệ/bát, cơm 3 tệ/bát, trà 5 tệ/cốc. Tiểu Lý mua một bát mì và hai cốc trà, tổng 25 tệ. Ở đây có thể thanh toán thẻ.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Càidān: miàn shíwǔ yuán yī wǎn, mǐfàn sān yuán yī wǎn, chá wǔ yuán yī bēi. Xiǎo Lǐ mǎi yī wǎn miàn hé liǎng bēi chá, yīgòng èrshíwǔ yuán. Zhèlǐ kěyǐ shuā kǎ.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-19-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 明天两点见吗？\nB: 不是两点，改到下午三点。在学校门口见。\nA: 要带书吗？\nB: 不用带书，请带笔。",
+      "translationVi": "A: Mai gặp lúc hai giờ à?\nB: Không phải hai giờ, đổi sang ba giờ chiều. Gặp ở cổng trường.\nA: Cần mang sách không?\nB: Không cần sách, hãy mang bút.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Míngtiān liǎng diǎn jiàn ma?\nB: Bù shì liǎng diǎn, gǎi dào xiàwǔ sān diǎn. Zài xuéxiào ménkǒu jiàn.\nA: Yào dài shū ma?\nB: Bù yòng dài shū, qǐng dài bǐ.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-19-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "安：星期五下午的学习小组改到三点半，不是三点。在图书馆门口见。请带一本书和两支笔。图书馆里请安静，禁止吸烟。",
+      "translationVi": "Gửi An: Nhóm học chiều thứ Sáu đổi sang ba rưỡi, không phải ba giờ. Gặp ở cửa thư viện. Mang một quyển sách và hai cây bút. Trong thư viện giữ yên lặng, cấm hút thuốc.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Ān: Xīngqīwǔ xiàwǔ de xuéxí xiǎozǔ gǎi dào sān diǎn bàn, bù shì sān diǎn. Zài túshūguǎn ménkǒu jiàn. Qǐng dài yī běn shū hé liǎng zhī bǐ. Túshūguǎn lǐ qǐng ānjìng, jìnzhǐ xī yān.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-20-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你明天下午三点能来吗？\nB: 能。我带两本书。\nA: 在图书馆门口见。\nB: 好。我的包里还有三支笔。",
+      "translationVi": "A: Chiều mai ba giờ bạn đến được không?\nB: Được. Tôi mang hai quyển sách.\nA: Gặp ở cửa thư viện.\nB: Được. Trong túi tôi còn có ba cây bút.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Nǐ míngtiān xiàwǔ sān diǎn néng lái ma?\nB: Néng. Wǒ dài liǎng běn shū.\nA: Zài túshūguǎn ménkǒu jiàn.\nB: Hǎo. Wǒ de bāo lǐ hái yǒu sān zhī bǐ.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-20-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "安是越南学生。她昨天买了两本书。今天没有课，她在家复习。明天下午三点半，她和小李在学校门口见。小李会说中文，也会开车。安的书在包里，包在椅子上。",
+      "translationVi": "An là sinh viên Việt Nam. Hôm qua cô ấy mua hai quyển sách. Hôm nay không có lớp, cô ấy ôn ở nhà. Chiều mai ba rưỡi cô ấy gặp Tiểu Lý ở cổng trường. Tiểu Lý biết nói tiếng Trung và biết lái xe. Sách An ở trong túi, túi ở trên ghế.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Ān shì Yuènán xuésheng. Tā zuótiān mǎi le liǎng běn shū. Jīntiān méiyǒu kè, tā zài jiā fùxí. Míngtiān xiàwǔ sān diǎn bàn, tā hé Xiǎo Lǐ zài xuéxiào ménkǒu jiàn. Xiǎo Lǐ huì shuō Zhōngwén, yě huì kāi chē. Ān de shū zài bāo lǐ, bāo zài yǐzi shàng.",
+      "pinyinConvention": "Thanh gốc để tra cứu; áp biến điệu khi nói."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-found-16",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Hiện tại tiếp diễn",
+      "summary": "Diễn tả việc đang xảy ra bằng be + V-ing và phân biệt thói quen.",
+      "objectives": [
+        "en-found-16"
+      ],
+      "prerequisites": [
+        "en-found-15"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Be là phần không thể bỏ",
+          "text": "I am reading; She is cooking; They are studying. Chủ ngữ quyết định am/is/are, động từ chính thêm ing. Phủ định thêm not sau be: She is not cooking. Câu hỏi đưa be lên trước: Are they studying? Không thêm do/does vào câu hỏi tiếp diễn và không viết I reading thiếu am."
+        },
+        {
+          "title": "Viết V-ing",
+          "text": "Thông thường thêm ing: read → reading. Động từ tận cùng e câm thường bỏ e: make → making. Một số từ ngắn phụ âm–nguyên âm–phụ âm nhấn cuối gấp đôi phụ âm: sit → sitting, run → running. Không gấp đôi w/x/y. Lie → lying là ngoại lệ. Quy tắc trọng âm cần học khi gặp từ dài, không tự áp “cứ một nguyên âm là gấp đôi”."
+        },
+        {
+          "title": "Đang xảy ra hay thường lệ",
+          "text": "I usually work at home, but today I am working at the library phân biệt thường lệ và tình huống tạm thời. Now giúp gợi ý tiếp diễn nhưng không quyết định mọi câu: I know the answer now thường không dùng am knowing. Like, want, understand trong nghĩa trạng thái cơ bản thường không tiếp diễn; một số động từ thay nghĩa sẽ khác, chưa chấm mở ở bài này."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-16-w01",
+        "en-found-16-w02",
+        "en-found-16-w03",
+        "en-found-16-w04",
+        "en-found-16-w05",
+        "en-found-16-w06",
+        "en-found-16-w07",
+        "en-found-16-w08",
+        "en-found-16-w09",
+        "en-found-16-w10",
+        "en-found-16-w11",
+        "en-found-16-w12"
+      ],
+      "grammarIds": [
+        "en-found-16-grammar"
+      ],
+      "listeningIds": [
+        "en-found-16-listening"
+      ],
+      "readingIds": [
+        "en-found-16-reading"
+      ],
+      "exerciseIds": [
+        "en-found-16-q01",
+        "en-found-16-q02",
+        "en-found-16-q03",
+        "en-found-16-q04",
+        "en-found-16-q05",
+        "en-found-16-q06",
+        "en-found-16-q07",
+        "en-found-16-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "en-found-17",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Quá khứ đơn nhập môn",
+      "summary": "Kể sự việc đã kết thúc, dùng did và nhận biết was/were.",
+      "objectives": [
+        "en-found-17"
+      ],
+      "prerequisites": [
+        "en-found-16"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Động từ thường và bất quy tắc",
+          "text": "Yesterday I worked at home; I visited my family last week. Động từ có quy tắc thường thêm ed: work/worked, study/studied. Bất quy tắc cần học theo nghĩa: go/went, buy/bought, eat/ate, have/had, see/saw. Không tự thêm ed vào went. Read hiện tại /riːd/, quá khứ cũng viết read nhưng đọc /red/."
+        },
+        {
+          "title": "Did trả động từ về nguyên dạng",
+          "text": "Did you go? — Yes, I did. I did not go; didn’t go. Sau did/didn’t không dùng went hoặc thêm ed. Be là trường hợp riêng: I/he/she/it was; you/we/they were. Was Lan at home? không cần did. I was tired là trạng thái quá khứ; I worked là hành động, không viết I was worked để kể đơn giản tôi đã làm việc."
+        },
+        {
+          "title": "Mốc quá khứ và phát âm",
+          "text": "Yesterday, last week, two days ago thường định vị việc đã kết thúc; last week không thêm in trước trong mẫu này. Đuôi ed có /t/, /d/, /ɪd/ tùy âm cuối; wanted /ˈwɒntɪd/ khác worked /wɜːkt/. Bài mới giới thiệu một số từ, chưa bao phủ toàn bộ động từ bất quy tắc hoặc các thì quá khứ khác."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-17-w01",
+        "en-found-17-w02",
+        "en-found-17-w03",
+        "en-found-17-w04",
+        "en-found-17-w05",
+        "en-found-17-w06",
+        "en-found-17-w07",
+        "en-found-17-w08",
+        "en-found-17-w09",
+        "en-found-17-w10",
+        "en-found-17-w11",
+        "en-found-17-w12"
+      ],
+      "grammarIds": [
+        "en-found-17-grammar"
+      ],
+      "listeningIds": [
+        "en-found-17-listening"
+      ],
+      "readingIds": [
+        "en-found-17-reading"
+      ],
+      "exerciseIds": [
+        "en-found-17-q01",
+        "en-found-17-q02",
+        "en-found-17-q03",
+        "en-found-17-q04",
+        "en-found-17-q05",
+        "en-found-17-q06",
+        "en-found-17-q07",
+        "en-found-17-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "en-found-18",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Kế hoạch với be going to",
+      "summary": "Nói dự định và dự đoán có dấu hiệu; dùng đủ be trong câu.",
+      "objectives": [
+        "en-found-18"
+      ],
+      "prerequisites": [
+        "en-found-17"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Dự định có trước lúc nói",
+          "text": "I am going to study tonight nói dự định học tối nay. She is going to visit her family. Going to ở cấu trúc này đi trước động từ nguyên dạng, không phải mọi going đều nghĩa đang đi đến nơi. I am going to school là đi đến trường với danh từ sau to; I am going to study là dự định làm việc học."
+        },
+        {
+          "title": "Hỏi và phủ định qua be",
+          "text": "Are you going to work tomorrow? — Yes, I am. He is not going to buy a car. Đảo am/is/are trong câu hỏi, không dùng do. Động từ sau going to giữ nguyên dạng: she is going to study, không phải studies. Gonna có thể xuất hiện trong khẩu ngữ nhưng không dùng như chính tả bắt buộc ở bài viết cơ bản."
+        },
+        {
+          "title": "Dự đoán và giới hạn so sánh",
+          "text": "Look at those dark clouds. It is going to rain diễn tả dự đoán có dấu hiệu đang thấy. Will có thể dùng cho dự đoán/quyết định và các ngữ cảnh khác; không dạy quy tắc tuyệt đối “going to là chắc chắn còn will luôn không chắc”. Bài này chỉ chấm cấu trúc và ý định được nêu rõ, chưa đánh giá toàn bộ cách nói tương lai."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-18-w01",
+        "en-found-18-w02",
+        "en-found-18-w03",
+        "en-found-18-w04",
+        "en-found-18-w05",
+        "en-found-18-w06",
+        "en-found-18-w07",
+        "en-found-18-w08",
+        "en-found-18-w09",
+        "en-found-18-w10",
+        "en-found-18-w11",
+        "en-found-18-w12"
+      ],
+      "grammarIds": [
+        "en-found-18-grammar"
+      ],
+      "listeningIds": [
+        "en-found-18-listening"
+      ],
+      "readingIds": [
+        "en-found-18-reading"
+      ],
+      "exerciseIds": [
+        "en-found-18-q01",
+        "en-found-18-q02",
+        "en-found-18-q03",
+        "en-found-18-q04",
+        "en-found-18-q05",
+        "en-found-18-q06",
+        "en-found-18-q07",
+        "en-found-18-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "en-found-19",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Đọc thông báo và email ngắn",
+      "summary": "Tìm mục đích, người nhận, thời gian thay đổi và hành động cần làm.",
+      "objectives": [
+        "en-found-19"
+      ],
+      "prerequisites": [
+        "en-found-18"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Đọc theo nhiệm vụ",
+          "text": "Trước khi tra mọi từ, xác định loại văn bản: notice thông báo, email thư điện tử, invitation lời mời, reminder nhắc việc. Đọc tiêu đề/người gửi để biết bối cảnh; sau đó tìm thời gian, địa điểm, yêu cầu. Không tự suy mọi thông báo là quảng cáo hoặc một lời nhắc đã xác nhận người đọc sẽ tham gia."
+        },
+        {
+          "title": "Phân biệt giờ cũ và giờ mới",
+          "text": "The class has moved from Room 2 to Room 4 chỉ thay phòng, không nhất thiết thay giờ. Now at 3 p.m., not 2 p.m. xác định giờ mới là 15:00. Pay attention to until/from/by: open until 6 p.m. thường mở đến 18:00; reply by Friday yêu cầu phản hồi muộn nhất theo mốc thứ Sáu được hiểu trong ngữ cảnh. Nếu thiếu ngày/buổi, không tự bịa dữ kiện."
+        },
+        {
+          "title": "Yêu cầu và phản hồi",
+          "text": "Please bring your book yêu cầu mang sách; You do not need to bring food là không cần mang đồ ăn, khác you must not bring food là cấm. Một phản hồi ngắn phù hợp nêu đã hiểu và trả lời đúng yêu cầu. Không sao chép email thật có thông tin cá nhân; các tên và địa điểm trong bài đều phục vụ tình huống tự biên soạn."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-19-w01",
+        "en-found-19-w02",
+        "en-found-19-w03",
+        "en-found-19-w04",
+        "en-found-19-w05",
+        "en-found-19-w06",
+        "en-found-19-w07",
+        "en-found-19-w08",
+        "en-found-19-w09",
+        "en-found-19-w10",
+        "en-found-19-w11",
+        "en-found-19-w12"
+      ],
+      "grammarIds": [
+        "en-found-19-grammar"
+      ],
+      "listeningIds": [
+        "en-found-19-listening"
+      ],
+      "readingIds": [
+        "en-found-19-reading"
+      ],
+      "exerciseIds": [
+        "en-found-19-q01",
+        "en-found-19-q02",
+        "en-found-19-q03",
+        "en-found-19-q04",
+        "en-found-19-q05",
+        "en-found-19-q06",
+        "en-found-19-q07",
+        "en-found-19-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "en-found-20",
+      "language": "en",
+      "level": "a1",
+      "track": "foundation",
+      "title": "Ôn tích lũy: một ngày học và lịch hẹn",
+      "summary": "Kết hợp tên/số, ngữ pháp và đọc–nghe; nhận biết vì sao chọn đáp án.",
+      "objectives": [
+        "en-found-20"
+      ],
+      "prerequisites": [
+        "en-found-19"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "british-council-core"
+      ],
+      "sections": [
+        {
+          "title": "Tự kiểm tra theo nhiệm vụ",
+          "text": "Trước khi làm bài, tự giới thiệu tên và đánh vần, nói lịch hằng ngày, mô tả một vật trong phòng rồi đọc lịch hẹn. Không nhìn đáp án trước khi thử. Nếu sai, xác định lỗi ở nghĩa từ, âm, chủ ngữ, thời gian hay thông tin văn bản. Làm đúng một lần chưa chứng minh nhớ bền; nên quay lại sau khoảng thời gian và giải thích được lựa chọn."
+        },
+        {
+          "title": "Chọn cấu trúc theo nghĩa",
+          "text": "I study every day là thói quen; I am studying now đang xảy ra; I studied yesterday đã kết thúc; I am going to study tonight là dự định. Be đi với tên/nghề/trạng thái hoặc làm trợ động từ trước ing, do/does/did đi với động từ thường trong mẫu hỏi/phủ định. Không dùng một từ chỉ thời gian để thay toàn bộ việc hiểu câu, vì trạng thái và ngữ cảnh có ngoại lệ."
+        },
+        {
+          "title": "Đọc và nghe với dữ kiện rõ",
+          "text": "Kiểm tra người nói/người được nhắc, giờ cũ–mới, số lượng–mã, vật–vị trí. Ghi đơn vị và buổi khi có, giữ số không đầu mã. Tình huống ở bài ôn là mới, không chép lại đáp án các bài trước. Điểm số chỉ phản ánh các mục đã lấy mẫu trong bài ôn này; không quy đổi sang CEFR hoặc TOEIC và không chấm nói/viết tự do."
+        }
+      ],
+      "lexemeIds": [
+        "en-found-20-w01",
+        "en-found-20-w02",
+        "en-found-20-w03",
+        "en-found-20-w04",
+        "en-found-20-w05",
+        "en-found-20-w06",
+        "en-found-20-w07",
+        "en-found-20-w08",
+        "en-found-20-w09",
+        "en-found-20-w10",
+        "en-found-20-w11",
+        "en-found-20-w12"
+      ],
+      "grammarIds": [
+        "en-found-20-grammar"
+      ],
+      "listeningIds": [
+        "en-found-20-listening"
+      ],
+      "readingIds": [
+        "en-found-20-reading"
+      ],
+      "exerciseIds": [
+        "en-found-20-q01",
+        "en-found-20-q02",
+        "en-found-20-q03",
+        "en-found-20-q04",
+        "en-found-20-q05",
+        "en-found-20-q06",
+        "en-found-20-q07",
+        "en-found-20-q08",
+        "en-found-20-q09",
+        "en-found-20-q10"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "zh-found-16",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Chữ, từ và bộ thủ",
+      "summary": "Phân biệt chữ Hán với từ; nhận biết bộ phận gợi nghĩa/âm mà không bịa từ nguyên.",
+      "objectives": [
+        "zh-found-16"
+      ],
+      "prerequisites": [
+        "zh-found-15"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "sections": [
+        {
+          "title": "Một chữ không luôn là một từ",
+          "text": "Hanzi là đơn vị chữ viết. 人 rén có thể là một từ “người”, còn 学生 xuésheng là một từ gồm hai chữ, nghĩa học sinh/sinh viên. Không dịch một văn bản bằng cách lấy nghĩa rời từng chữ rồi ghép tùy ý: 东西 dōngxi trong nghĩa đồ vật không phải “đông tây”. Một chữ cũng có thể nhiều âm và nghĩa; học từ kèm ngữ cảnh và Pinyin."
+        },
+        {
+          "title": "Bộ thủ và bộ phận không giống nhau hoàn toàn",
+          "text": "Bộ thủ dùng để tra và phân loại chữ trong hệ từ điển, không phải mọi bộ phận nhìn thấy đều được gọi là bộ thủ của chữ. 木 là cây/gỗ và xuất hiện trong 林/森; 亻 là dạng bên trái của 人 như 休; 氵 liên quan 水 trong nhiều chữ như 河; 扌 liên quan 手 như 打. Bộ phận thường gợi nhóm nghĩa nhưng không bảo đảm đoán đúng toàn bộ nghĩa."
+        },
+        {
+          "title": "Bố cục và hình thanh",
+          "text": "好 gồm 女 và 子 theo bố cục trái–phải; 明 gồm 日 và 月. 河 có 氵 gợi nhóm nghĩa nước và 可 liên quan âm trong lịch sử; âm hiện đại không nhất thiết trùng hoàn toàn. Câu chuyện nhớ chữ có thể hữu ích nhưng phải ghi là mẹo nhớ, không tuyên bố mọi chữ được tạo ra đúng theo chuyện đó. Chữ giản thể/phồn thể khác nhau cần học theo một hệ nhất quán, bài này dùng giản thể."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-16-w01",
+        "zh-found-16-w02",
+        "zh-found-16-w03",
+        "zh-found-16-w04",
+        "zh-found-16-w05",
+        "zh-found-16-w06",
+        "zh-found-16-w07",
+        "zh-found-16-w08",
+        "zh-found-16-w09",
+        "zh-found-16-w10",
+        "zh-found-16-w11",
+        "zh-found-16-w12"
+      ],
+      "grammarIds": [
+        "zh-found-16-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-16-listening"
+      ],
+      "readingIds": [
+        "zh-found-16-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-16-q01",
+        "zh-found-16-q02",
+        "zh-found-16-q03",
+        "zh-found-16-q04",
+        "zh-found-16-q05",
+        "zh-found-16-q06",
+        "zh-found-16-q07",
+        "zh-found-16-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "zh-found-17",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Nét và thứ tự viết chữ cơ bản",
+      "summary": "Viết một số chữ đơn giản; hiểu vì sao một nét gập không tách thành hai nét.",
+      "objectives": [
+        "zh-found-17"
+      ],
+      "prerequisites": [
+        "zh-found-16"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "sections": [
+        {
+          "title": "Nét là một lần đi bút",
+          "text": "横 héng ngang; 竖 shù dọc; 撇 piě phẩy trái; 捺 nà mác phải; 点 diǎn chấm; 提 tí hất lên; 折 zhé gập; 钩 gōu móc trong tên nét ghép. Một nét có thể đổi hướng mà không nhấc bút, như 横折, nên không đếm mỗi đoạn thẳng là một nét riêng. Học tên nét để mô tả thao tác, không dùng nét thay nghĩa chữ."
+        },
+        {
+          "title": "Thứ tự là quy ước, có ngoại lệ",
+          "text": "Một số quy tắc gợi ý: từ trên xuống, trái sang phải, ngang trước dọc trong nhiều chữ giao nhau, ngoài trước trong rồi đóng khung sau. Đây không phải bộ thuật toán áp cho mọi chữ mà không tra. Ví dụ 十: ngang rồi dọc; 木: ngang, dọc, phẩy, mác; 口: dọc, ngang-gập, ngang đóng đáy. Không đóng đáy khung trước khi viết phần bên trong ở những chữ có cấu trúc bao quanh như 国."
+        },
+        {
+          "title": "Luyện theo mẫu cụ thể",
+          "text": "一 có 1 nét, 二 có 2, 三 có 3, 十 có 2, 人 có 2 (phẩy rồi mác), 口 có 3, 木 có 4, 日 có 4. Viết chậm trong ô vuông, giữ tỉ lệ và khoảng trống, không chỉ nhớ số nét. Website hiện kiểm kiến thức thứ tự bằng đáp án đóng, chưa có nhận dạng chữ viết tay hay chứng minh thao tác viết đúng từ một câu trắc nghiệm."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-17-w01",
+        "zh-found-17-w02",
+        "zh-found-17-w03",
+        "zh-found-17-w04",
+        "zh-found-17-w05",
+        "zh-found-17-w06",
+        "zh-found-17-w07",
+        "zh-found-17-w08",
+        "zh-found-17-w09",
+        "zh-found-17-w10",
+        "zh-found-17-w11",
+        "zh-found-17-w12"
+      ],
+      "grammarIds": [
+        "zh-found-17-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-17-listening"
+      ],
+      "readingIds": [
+        "zh-found-17-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-17-q01",
+        "zh-found-17-q02",
+        "zh-found-17-q03",
+        "zh-found-17-q04",
+        "zh-found-17-q05",
+        "zh-found-17-q06",
+        "zh-found-17-q07",
+        "zh-found-17-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "zh-found-18",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Gọi món và mua sắm",
+      "summary": "Đặt yêu cầu rõ lượng/đơn vị, hỏi giá, kiểm tra tổng tiền và thanh toán.",
+      "objectives": [
+        "zh-found-18"
+      ],
+      "prerequisites": [
+        "zh-found-17"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "sections": [
+        {
+          "title": "Nói món và số lượng",
+          "text": "我要一碗面 hoặc 我想要一碗面 gọi một bát mì; 请给我一杯水 nhờ đưa một cốc nước. 可以...吗？giúp hỏi có thể làm theo yêu cầu hay không. Không nói mọi yêu cầu chỉ bằng 要 với giọng ra lệnh; 请, cảm ơn và ngữ điệu/ngữ cảnh góp phần lịch sự. Bài học không chấm tự động mức lịch sự của giọng nói."
+        },
+        {
+          "title": "Hỏi và kiểm tra giá",
+          "text": "这个多少钱？hỏi món/vật này bao nhiêu tiền. 一共多少钱？hỏi tổng tiền. 十五块 là 15 tệ trong lời nói, 十五元 trong văn cảnh chính thức. Phải phân biệt giá mỗi phần và giá tổng, không bỏ đơn vị tiền. 两碗面 mỗi bát 15元 có tổng 30元 trước đồ uống/phí khác được nêu; không tự cộng phí không có trong đề."
+        },
+        {
+          "title": "Thanh toán và ràng buộc thực tế",
+          "text": "可以用现金吗？hỏi dùng tiền mặt được không; 可以刷卡吗？hỏi quẹt thẻ. 不要辣 không cay/đừng cho cay trong tình huống gọi món không thay lời thông báo dị ứng. Nếu có dị ứng thật, cần nói chính xác chất và xác nhận với nhà hàng; bài này chỉ học sở thích cơ bản, không tạo lời khuyên an toàn thực phẩm hoặc cam kết món ăn an toàn."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-18-w01",
+        "zh-found-18-w02",
+        "zh-found-18-w03",
+        "zh-found-18-w04",
+        "zh-found-18-w05",
+        "zh-found-18-w06",
+        "zh-found-18-w07",
+        "zh-found-18-w08",
+        "zh-found-18-w09",
+        "zh-found-18-w10",
+        "zh-found-18-w11",
+        "zh-found-18-w12"
+      ],
+      "grammarIds": [
+        "zh-found-18-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-18-listening"
+      ],
+      "readingIds": [
+        "zh-found-18-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-18-q01",
+        "zh-found-18-q02",
+        "zh-found-18-q03",
+        "zh-found-18-q04",
+        "zh-found-18-q05",
+        "zh-found-18-q06",
+        "zh-found-18-q07",
+        "zh-found-18-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "zh-found-19",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Đọc tin nhắn, lịch hẹn và biển báo",
+      "summary": "Tìm người, thời gian thay đổi, địa điểm và điều cần làm.",
+      "objectives": [
+        "zh-found-19"
+      ],
+      "prerequisites": [
+        "zh-found-18"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "sections": [
+        {
+          "title": "Tách thông tin chính trước",
+          "text": "Tin nhắn ngắn thường lược chủ ngữ đã rõ. Đọc người gửi/người nhận, ngày/buổi, giờ, nơi và yêu cầu trước khi tra mọi từ. 明天下午三点在学校门口见 nói gặp lúc ba giờ chiều mai ở cổng trường. Không tự coi 明天 là ngày dương lịch cụ thể nếu bài không cung cấp ngày gửi."
+        },
+        {
+          "title": "Thay đổi và phủ định",
+          "text": "不是两点，是三点 nhấn ba giờ thay vì hai giờ. 改到三点 nói chuyển đến ba giờ. 不用带书 nghĩa không cần mang sách, khác 不可以带书 là không được phép mang. 请带笔 nhắc mang bút. Phải đọc phần sau lời phủ định, tránh chọn thông tin cũ chỉ vì nó xuất hiện trước."
+        },
+        {
+          "title": "Biển báo và rút gọn",
+          "text": "请安静 = xin giữ yên lặng, 禁止吸烟 = cấm hút thuốc, 入口/出口 = lối vào/lối ra. Trong thực tế, biển báo có thể thêm ngoại lệ hoặc giờ áp dụng; đừng suy mọi nơi có cùng quy định. Bài luyện là văn bản tự biên soạn, không phải giấy tờ hay thông báo khẩn cấp thật. Điểm đọc hiểu chỉ đo dữ kiện được cung cấp."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-19-w01",
+        "zh-found-19-w02",
+        "zh-found-19-w03",
+        "zh-found-19-w04",
+        "zh-found-19-w05",
+        "zh-found-19-w06",
+        "zh-found-19-w07",
+        "zh-found-19-w08",
+        "zh-found-19-w09",
+        "zh-found-19-w10",
+        "zh-found-19-w11",
+        "zh-found-19-w12"
+      ],
+      "grammarIds": [
+        "zh-found-19-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-19-listening"
+      ],
+      "readingIds": [
+        "zh-found-19-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-19-q01",
+        "zh-found-19-q02",
+        "zh-found-19-q03",
+        "zh-found-19-q04",
+        "zh-found-19-q05",
+        "zh-found-19-q06",
+        "zh-found-19-q07",
+        "zh-found-19-q08"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    },
+    {
+      "id": "zh-found-20",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Ôn tích lũy: một cuộc hẹn học",
+      "summary": "Kết hợp Pinyin, câu hỏi, phủ định, thời gian, lượng từ và đọc tin nhắn.",
+      "objectives": [
+        "zh-found-20"
+      ],
+      "prerequisites": [
+        "zh-found-19"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "mit-foundation-grammar"
+      ],
+      "sections": [
+        {
+          "title": "Tự đánh giá dựa vào nhiệm vụ",
+          "text": "Thử giới thiệu bản thân, hỏi tên/nơi ở, nêu lịch học, gọi món và đọc tin nhắn hẹn. Nếu không nhớ chữ, dùng Pinyin/bản dịch để ôn rồi thử lại sau; không đánh dấu đã biết chữ chỉ vì nhận ra bản dịch. Ôn từng lỗi cụ thể: mất dấu thanh, nhầm ü/u, thiếu lượng từ, nhầm 有/在 hoặc chọn thời gian cũ."
+        },
+        {
+          "title": "Giữ nghĩa khi chọn cấu trúc",
+          "text": "我是学生 nói danh tính; 我有书 nói sở hữu; 书在桌子上 nói vị trí; 桌子上有书 giới thiệu tồn tại. 不/没 theo ý nghĩa hành động/thói quen/sở hữu, 了 không mặc định là quá khứ. 会 nói kỹ năng trong nghĩa đã học, 能 điều kiện, 可以 cho phép. Các từ này có nhiều nghĩa và chồng lấn, không áp bảng một-một cho mọi câu."
+        },
+        {
+          "title": "Ôn âm và chữ có giới hạn rõ",
+          "text": "Pinyin ghi thanh gốc giúp tra từ, khi nói áp biến điệu đã học; thanh nhẹ không phải thanh 1. Từ nhiều chữ không bằng nhiều từ. Kiến thức nét của 口/木 không chứng minh viết được mọi chữ. Bài ôn lấy mẫu các mục nền tảng đã giảng, không phải đề HSK chính thức và không dùng điểm đúng để công nhận một cấp thi hay độ thành thạo nói/viết."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-20-w01",
+        "zh-found-20-w02",
+        "zh-found-20-w03",
+        "zh-found-20-w04",
+        "zh-found-20-w05",
+        "zh-found-20-w06",
+        "zh-found-20-w07",
+        "zh-found-20-w08",
+        "zh-found-20-w09",
+        "zh-found-20-w10",
+        "zh-found-20-w11",
+        "zh-found-20-w12"
+      ],
+      "grammarIds": [
+        "zh-found-20-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-20-listening"
+      ],
+      "readingIds": [
+        "zh-found-20-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-20-q01",
+        "zh-found-20-q02",
+        "zh-found-20-q03",
+        "zh-found-20-q04",
+        "zh-found-20-q05",
+        "zh-found-20-q06",
+        "zh-found-20-q07",
+        "zh-found-20-q08",
+        "zh-found-20-q09",
+        "zh-found-20-q10"
+      ],
+      "reviewNotes": "Đã tự đối chiếu cấu trúc/đáp án và nguồn tham chiếu. Chưa có người dạy ngôn ngữ duyệt; chưa xác nhận audio offline."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-found-16-q01",
+      "lessonId": "en-found-16",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Hiện tại tiếp diễn",
+      "prompt": "She ___ writing an email now.",
+      "hint": "Chủ ngữ she cần be nào?",
+      "explanation": "Chủ ngữ she cần be nào? Is + writing tạo hiện tại tiếp diễn.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you studying now?",
+      "meaning": "A: Bạn đang học à?",
+      "acceptedAnswers": [
+        "is"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-16-q02",
+      "lessonId": "en-found-16",
+      "type": "grammar",
+      "format": "typed",
+      "title": "Hiện tại tiếp diễn",
+      "prompt": "Viết V-ing của sit.",
+      "hint": "Động từ ngắn này gấp đôi phụ âm cuối",
+      "explanation": "Động từ ngắn này gấp đôi phụ âm cuối Sit → sitting.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you studying now?",
+      "meaning": "A: Bạn đang học à?",
+      "acceptedAnswers": [
+        "sitting"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-16-q03",
+      "lessonId": "en-found-16",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Hiện tại tiếp diễn",
+      "prompt": "Sắp xếp câu hỏi “Bạn đang đọc à?”.",
+      "hint": "Câu hỏi tiếp diễn đảo be",
+      "explanation": "Câu hỏi tiếp diễn đảo be Are you reading? không thêm do.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you studying now?",
+      "meaning": "A: Bạn đang học à?",
+      "acceptedAnswers": [
+        "Are you reading?"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "reading",
+        "you",
+        "Are"
+      ]
+    },
+    {
+      "id": "en-found-16-q04",
+      "lessonId": "en-found-16",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Hiện tại tiếp diễn",
+      "prompt": "Câu nào phù hợp trong nghĩa biết đáp án?",
+      "hint": "Know đang dùng nghĩa trạng thái",
+      "explanation": "Know đang dùng nghĩa trạng thái I know the answer dùng hiện tại đơn.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you studying now?",
+      "meaning": "A: Bạn đang học à?",
+      "options": [
+        "I am knowing the answer.",
+        "I know the answer.",
+        "I knowing the answer."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-16-q05",
+      "lessonId": "en-found-16",
+      "type": "listen",
+      "format": "typed",
+      "title": "Hiện tại tiếp diễn",
+      "prompt": "B đang viết gì? Gõ danh từ tiếng Anh.",
+      "hint": "Tìm hành động sau No của B",
+      "explanation": "Tìm hành động sau No của B I am writing an email.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Are you studying now?",
+      "meaning": "A: Bạn đang học à?",
+      "acceptedAnswers": [
+        "email"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Are you studying now?\nB: No. I am writing an email.\nA: Is Lan working?\nB: Yes, she is working at the library today.",
+      "translation": "A: Bạn đang học à?\nB: Không. Tôi đang viết thư điện tử.\nA: Lan đang làm việc à?\nB: Đúng, hôm nay cô ấy đang làm ở thư viện.",
+      "audioPinyin": ""
+    },
+    {
+      "id": "en-found-16-q06",
+      "lessonId": "en-found-16",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Hiện tại tiếp diễn",
+      "prompt": "Hôm nay Nam đang ở đâu?",
+      "hint": "Phân biệt usually và today",
+      "explanation": "Phân biệt usually và today Today Nam ở thư viện.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Are you studying now?",
+      "meaning": "A: Bạn đang học à?",
+      "options": [
+        "Ở nhà",
+        "Ở chợ",
+        "Ở thư viện"
+      ],
+      "answer": 2,
+      "passage": "Nam usually studies at home. Today he is sitting at the library and reading a book. Lan is not reading; she is writing an email."
+    },
+    {
+      "id": "en-found-16-q07",
+      "lessonId": "en-found-16",
+      "type": "grammar",
+      "format": "typed",
+      "title": "Hiện tại tiếp diễn",
+      "prompt": "Viết V-ing của make.",
+      "hint": "E câm bị bỏ trước ing",
+      "explanation": "E câm bị bỏ trước ing Make → making.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you studying now?",
+      "meaning": "A: Bạn đang học à?",
+      "acceptedAnswers": [
+        "making"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-16-q08",
+      "lessonId": "en-found-16",
+      "type": "reading",
+      "format": "typed",
+      "title": "Hiện tại tiếp diễn",
+      "prompt": "Lan đang làm gì? Gõ động từ dạng ing trong đoạn.",
+      "hint": "Đọc phần sau dấu chấm phẩy",
+      "explanation": "Đọc phần sau dấu chấm phẩy Lan đang writing an email.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Are you studying now?",
+      "meaning": "A: Bạn đang học à?",
+      "acceptedAnswers": [
+        "writing"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Nam usually studies at home. Today he is sitting at the library and reading a book. Lan is not reading; she is writing an email."
+    },
+    {
+      "id": "en-found-17-q01",
+      "lessonId": "en-found-17",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Quá khứ đơn nhập môn",
+      "prompt": "Did she ___ home? (go)",
+      "hint": "Did đã biểu thị quá khứ",
+      "explanation": "Did đã biểu thị quá khứ Sau did dùng go, không phải went.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Did you go to the library yesterday?",
+      "meaning": "A: Hôm qua bạn có đến thư viện không?",
+      "acceptedAnswers": [
+        "go"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-17-q02",
+      "lessonId": "en-found-17",
+      "type": "grammar",
+      "format": "typed",
+      "title": "Quá khứ đơn nhập môn",
+      "prompt": "Viết quá khứ của buy.",
+      "hint": "Đây là dạng bất quy tắc",
+      "explanation": "Đây là dạng bất quy tắc Buy → bought.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Did you go to the library yesterday?",
+      "meaning": "A: Hôm qua bạn có đến thư viện không?",
+      "acceptedAnswers": [
+        "bought"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-17-q03",
+      "lessonId": "en-found-17",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Quá khứ đơn nhập môn",
+      "prompt": "Sắp xếp “Họ đã ở nhà”.",
+      "hint": "Chủ ngữ they dùng were",
+      "explanation": "Chủ ngữ they dùng were They were at home kể trạng thái quá khứ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Did you go to the library yesterday?",
+      "meaning": "A: Hôm qua bạn có đến thư viện không?",
+      "acceptedAnswers": [
+        "They were at home."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "home",
+        "at",
+        "were",
+        "They"
+      ]
+    },
+    {
+      "id": "en-found-17-q04",
+      "lessonId": "en-found-17",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Quá khứ đơn nhập môn",
+      "prompt": "Câu phủ định nào đúng?",
+      "hint": "Sau didn’t giữ nguyên dạng",
+      "explanation": "Sau didn’t giữ nguyên dạng I didn’t buy milk là đúng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Did you go to the library yesterday?",
+      "meaning": "A: Hôm qua bạn có đến thư viện không?",
+      "options": [
+        "I didn’t buy milk.",
+        "I didn’t bought milk.",
+        "I not bought milk."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-17-q05",
+      "lessonId": "en-found-17",
+      "type": "listen",
+      "format": "typed",
+      "title": "Quá khứ đơn nhập môn",
+      "prompt": "Lan ở đâu hôm qua? Gõ một từ tiếng Anh.",
+      "hint": "Nghe câu trả lời sau Was Lan...",
+      "explanation": "Nghe câu trả lời sau Was Lan... She was at home.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Did you go to the library yesterday?",
+      "meaning": "A: Hôm qua bạn có đến thư viện không?",
+      "acceptedAnswers": [
+        "home"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Did you go to the library yesterday?\nB: Yes. I bought a book there.\nA: Was Lan with you?\nB: No, she was at home.",
+      "translation": "A: Hôm qua bạn có đến thư viện không?\nB: Có. Tôi mua sách ở đó.\nA: Lan có đi cùng bạn không?\nB: Không, cô ấy ở nhà.",
+      "audioPinyin": ""
+    },
+    {
+      "id": "en-found-17-q06",
+      "lessonId": "en-found-17",
+      "type": "reading",
+      "format": "typed",
+      "title": "Quá khứ đơn nhập môn",
+      "prompt": "Nam mua mấy quả táo? Gõ số.",
+      "hint": "Tìm two apples",
+      "explanation": "Tìm two apples Nam mua hai quả.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Did you go to the library yesterday?",
+      "meaning": "A: Hôm qua bạn có đến thư viện không?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Yesterday Nam went to the market. He bought two apples but did not buy any milk. Lan was at home. They had lunch together at noon."
+    },
+    {
+      "id": "en-found-17-q07",
+      "lessonId": "en-found-17",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Quá khứ đơn nhập môn",
+      "prompt": "Read quá khứ trong quy ước bài đọc thế nào?",
+      "hint": "Chính tả giữ nguyên nhưng âm thay đổi",
+      "explanation": "Chính tả giữ nguyên nhưng âm thay đổi Read quá khứ đọc /red/.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Did you go to the library yesterday?",
+      "meaning": "A: Hôm qua bạn có đến thư viện không?",
+      "options": [
+        "/riːd/ trong mọi thì",
+        "/reɪd/",
+        "/red/"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-found-17-q08",
+      "lessonId": "en-found-17",
+      "type": "reading",
+      "format": "typed",
+      "title": "Quá khứ đơn nhập môn",
+      "prompt": "Nam không mua đồ uống/thực phẩm nào? Gõ một từ tiếng Anh.",
+      "hint": "Tìm did not buy",
+      "explanation": "Tìm did not buy Nam không mua sữa.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Did you go to the library yesterday?",
+      "meaning": "A: Hôm qua bạn có đến thư viện không?",
+      "acceptedAnswers": [
+        "milk"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Yesterday Nam went to the market. He bought two apples but did not buy any milk. Lan was at home. They had lunch together at noon."
+    },
+    {
+      "id": "en-found-18-q01",
+      "lessonId": "en-found-18",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Kế hoạch với be going to",
+      "prompt": "She ___ going to visit Nam.",
+      "hint": "Going to cần dạng be đi trước",
+      "explanation": "Going to cần dạng be đi trước She dùng is.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you going to travel tomorrow?",
+      "meaning": "A: Ngày mai bạn định đi du lịch à?",
+      "acceptedAnswers": [
+        "is"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-18-q02",
+      "lessonId": "en-found-18",
+      "type": "grammar",
+      "format": "typed",
+      "title": "Kế hoạch với be going to",
+      "prompt": "Điền dạng study: She is going to ___ tonight.",
+      "hint": "Sau going to dùng động từ nguyên dạng",
+      "explanation": "Sau going to dùng động từ nguyên dạng Không thêm s hoặc ing.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you going to travel tomorrow?",
+      "meaning": "A: Ngày mai bạn định đi du lịch à?",
+      "acceptedAnswers": [
+        "study"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-18-q03",
+      "lessonId": "en-found-18",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Kế hoạch với be going to",
+      "prompt": "Sắp xếp “Bạn định làm việc à?”.",
+      "hint": "Đảo be lên đầu câu hỏi",
+      "explanation": "Đảo be lên đầu câu hỏi Are you going to work? đúng mẫu.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you going to travel tomorrow?",
+      "meaning": "A: Ngày mai bạn định đi du lịch à?",
+      "acceptedAnswers": [
+        "Are you going to work?"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "work",
+        "you",
+        "to",
+        "Are",
+        "going"
+      ]
+    },
+    {
+      "id": "en-found-18-q04",
+      "lessonId": "en-found-18",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Kế hoạch với be going to",
+      "prompt": "Trong I am going to school, school là gì?",
+      "hint": "Xem thành phần sau to",
+      "explanation": "Xem thành phần sau to School là nơi chốn, khác động từ study trong cấu trúc dự định.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you going to travel tomorrow?",
+      "meaning": "A: Ngày mai bạn định đi du lịch à?",
+      "options": [
+        "Động từ nguyên dạng",
+        "Danh từ chỉ nơi chốn",
+        "Dấu quá khứ"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-found-18-q05",
+      "lessonId": "en-found-18",
+      "type": "listen",
+      "format": "typed",
+      "title": "Kế hoạch với be going to",
+      "prompt": "Ngày mai B định ở đâu? Gõ một từ tiếng Anh.",
+      "hint": "Nghe câu phủ định travel rồi kế hoạch ở lại",
+      "explanation": "Nghe câu phủ định travel rồi kế hoạch ở lại B định stay at home.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Are you going to travel tomorrow?",
+      "meaning": "A: Ngày mai bạn định đi du lịch à?",
+      "acceptedAnswers": [
+        "home"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Are you going to travel tomorrow?\nB: No. I am going to stay at home.\nA: What are you going to do?\nB: I am going to read and cook.",
+      "translation": "A: Ngày mai bạn định đi du lịch à?\nB: Không, tôi định ở nhà.\nA: Bạn định làm gì?\nB: Tôi định đọc sách và nấu ăn.",
+      "audioPinyin": ""
+    },
+    {
+      "id": "en-found-18-q06",
+      "lessonId": "en-found-18",
+      "type": "reading",
+      "format": "typed",
+      "title": "Kế hoạch với be going to",
+      "prompt": "Lan định đi bằng phương tiện nào? Gõ từ tiếng Anh.",
+      "hint": "Tìm take the train",
+      "explanation": "Tìm take the train Lan định đi tàu.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Are you going to travel tomorrow?",
+      "meaning": "A: Ngày mai bạn định đi du lịch à?",
+      "acceptedAnswers": [
+        "train"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Next week Lan is going to visit Nam. She is going to take the train on Monday. She is not going to buy a ticket at the station; she already has one."
+    },
+    {
+      "id": "en-found-18-q07",
+      "lessonId": "en-found-18",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Kế hoạch với be going to",
+      "prompt": "Mây đen là dấu hiệu cho dự đoán nào phù hợp?",
+      "hint": "Dựa dấu hiệu thời tiết đang thấy",
+      "explanation": "Dựa dấu hiệu thời tiết đang thấy It is going to rain diễn tả dự đoán có dấu hiệu.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you going to travel tomorrow?",
+      "meaning": "A: Ngày mai bạn định đi du lịch à?",
+      "options": [
+        "It is going to rain.",
+        "It were rain.",
+        "It going to rains."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-18-q08",
+      "lessonId": "en-found-18",
+      "type": "reading",
+      "format": "typed",
+      "title": "Kế hoạch với be going to",
+      "prompt": "Lan định đi vào thứ mấy? Gõ một từ tiếng Anh.",
+      "hint": "Đọc lịch sau on",
+      "explanation": "Đọc lịch sau on She is going to take the train on Monday.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Are you going to travel tomorrow?",
+      "meaning": "A: Ngày mai bạn định đi du lịch à?",
+      "acceptedAnswers": [
+        "Monday"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Next week Lan is going to visit Nam. She is going to take the train on Monday. She is not going to buy a ticket at the station; she already has one."
+    },
+    {
+      "id": "en-found-19-q01",
+      "lessonId": "en-found-19",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đọc thông báo và email ngắn",
+      "prompt": "Trong email, giờ mới là mấy giờ? Gõ HH:MM.",
+      "hint": "Theo now ... not ..., không chọn giờ cũ",
+      "explanation": "Theo now ... not ..., không chọn giờ cũ 3 p.m. là 15:00.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is the reading club at two today?",
+      "meaning": "A: Hôm nay nhóm đọc lúc hai giờ à?",
+      "acceptedAnswers": [
+        "15:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Subject: Reading club on Friday\nHi Lan,\nOur club is now at 3 p.m., not 2 p.m. We will meet in Room 4 instead of Room 2. Please bring your book. You do not need to bring food. Please reply to confirm.\nMai"
+    },
+    {
+      "id": "en-found-19-q02",
+      "lessonId": "en-found-19",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đọc thông báo và email ngắn",
+      "prompt": "Phòng mới trong email là phòng số mấy? Gõ số.",
+      "hint": "Instead of chỉ sự thay thế",
+      "explanation": "Instead of chỉ sự thay thế Room 4 thay cho Room 2.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is the reading club at two today?",
+      "meaning": "A: Hôm nay nhóm đọc lúc hai giờ à?",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Subject: Reading club on Friday\nHi Lan,\nOur club is now at 3 p.m., not 2 p.m. We will meet in Room 4 instead of Room 2. Please bring your book. You do not need to bring food. Please reply to confirm.\nMai"
+    },
+    {
+      "id": "en-found-19-q03",
+      "lessonId": "en-found-19",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Đọc thông báo và email ngắn",
+      "prompt": "Lan được yêu cầu mang gì?",
+      "hint": "Tìm Please bring",
+      "explanation": "Tìm Please bring Email yêu cầu mang sách, không cần đồ ăn.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is the reading club at two today?",
+      "meaning": "A: Hôm nay nhóm đọc lúc hai giờ à?",
+      "options": [
+        "Đồ ăn",
+        "Sách",
+        "Vé tàu"
+      ],
+      "answer": 1,
+      "passage": "Subject: Reading club on Friday\nHi Lan,\nOur club is now at 3 p.m., not 2 p.m. We will meet in Room 4 instead of Room 2. Please bring your book. You do not need to bring food. Please reply to confirm.\nMai"
+    },
+    {
+      "id": "en-found-19-q04",
+      "lessonId": "en-found-19",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Đọc thông báo và email ngắn",
+      "prompt": "“You do not need to bring food” có nghĩa gì?",
+      "hint": "Phân biệt không cần và cấm",
+      "explanation": "Phân biệt không cần và cấm Câu nói không cần mang, không khẳng định bị cấm.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is the reading club at two today?",
+      "meaning": "A: Hôm nay nhóm đọc lúc hai giờ à?",
+      "options": [
+        "Không cần mang đồ ăn",
+        "Bị cấm mang đồ ăn",
+        "Bắt buộc mang đồ ăn"
+      ],
+      "answer": 0,
+      "passage": "Subject: Reading club on Friday\nHi Lan,\nOur club is now at 3 p.m., not 2 p.m. We will meet in Room 4 instead of Room 2. Please bring your book. You do not need to bring food. Please reply to confirm.\nMai"
+    },
+    {
+      "id": "en-found-19-q05",
+      "lessonId": "en-found-19",
+      "type": "listen",
+      "format": "typed",
+      "title": "Đọc thông báo và email ngắn",
+      "prompt": "Trong hội thoại, phòng có thay đổi không? Gõ số phòng vẫn giữ.",
+      "hint": "Hội thoại và email là hai tình huống riêng",
+      "explanation": "Hội thoại và email là hai tình huống riêng B nói still Room 2.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Is the reading club at two today?",
+      "meaning": "A: Hôm nay nhóm đọc lúc hai giờ à?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Is the reading club at two today?\nB: No, at three. The room is still Room 2.\nA: Do we need food?\nB: No. Please bring your book.",
+      "translation": "A: Hôm nay nhóm đọc lúc hai giờ à?\nB: Không, ba giờ. Phòng vẫn là Phòng 2.\nA: Có cần đồ ăn không?\nB: Không. Hãy mang sách.",
+      "audioPinyin": ""
+    },
+    {
+      "id": "en-found-19-q06",
+      "lessonId": "en-found-19",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Đọc thông báo và email ngắn",
+      "prompt": "Chép động từ nghĩa xác nhận trong email.",
+      "hint": "Tìm hành động yêu cầu sau reply",
+      "explanation": "Tìm hành động yêu cầu sau reply Reply to confirm nghĩa trả lời để xác nhận.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Is the reading club at two today?",
+      "meaning": "A: Hôm nay nhóm đọc lúc hai giờ à?",
+      "acceptedAnswers": [
+        "confirm"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-19-q07",
+      "lessonId": "en-found-19",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Đọc thông báo và email ngắn",
+      "prompt": "Sắp xếp lời yêu cầu mang sách.",
+      "hint": "Please đứng trước yêu cầu",
+      "explanation": "Please đứng trước yêu cầu Bring + vật cần mang.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Is the reading club at two today?",
+      "meaning": "A: Hôm nay nhóm đọc lúc hai giờ à?",
+      "acceptedAnswers": [
+        "Please bring your book."
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "book",
+        "your",
+        "Please",
+        "bring"
+      ]
+    },
+    {
+      "id": "en-found-19-q08",
+      "lessonId": "en-found-19",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đọc thông báo và email ngắn",
+      "prompt": "Email gửi cho ai? Gõ tên.",
+      "hint": "Dòng chào chỉ người nhận",
+      "explanation": "Dòng chào chỉ người nhận Hi Lan cho biết thư gửi Lan.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Is the reading club at two today?",
+      "meaning": "A: Hôm nay nhóm đọc lúc hai giờ à?",
+      "acceptedAnswers": [
+        "Lan"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Subject: Reading club on Friday\nHi Lan,\nOur club is now at 3 p.m., not 2 p.m. We will meet in Room 4 instead of Room 2. Please bring your book. You do not need to bring food. Please reply to confirm.\nMai"
+    },
+    {
+      "id": "en-found-20-q01",
+      "lessonId": "en-found-20",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Ôn tích lũy: một ngày học và lịch hẹn",
+      "prompt": "An usually ___ to the library. (walk)",
+      "hint": "Usually nói thói quen; An là ngôi ba số ít",
+      "explanation": "Usually nói thói quen; An là ngôi ba số ít Dùng walks.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you going to the reading group tomorrow?",
+      "meaning": "A: Ngày mai bạn đi nhóm đọc chứ?",
+      "acceptedAnswers": [
+        "walks"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-20-q02",
+      "lessonId": "en-found-20",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Ôn tích lũy: một ngày học và lịch hẹn",
+      "prompt": "Today she ___ reading at home.",
+      "hint": "Cấu trúc tiếp diễn cần be",
+      "explanation": "Cấu trúc tiếp diễn cần be She is reading.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you going to the reading group tomorrow?",
+      "meaning": "A: Ngày mai bạn đi nhóm đọc chứ?",
+      "acceptedAnswers": [
+        "is"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-20-q03",
+      "lessonId": "en-found-20",
+      "type": "grammar",
+      "format": "typed",
+      "title": "Ôn tích lũy: một ngày học và lịch hẹn",
+      "prompt": "Sửa động từ trong câu hỏi: Did An ___ the bus? (take)",
+      "hint": "Did mang dấu quá khứ",
+      "explanation": "Did mang dấu quá khứ Giữ take nguyên dạng, không dùng took sau did.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you going to the reading group tomorrow?",
+      "meaning": "A: Ngày mai bạn đi nhóm đọc chứ?",
+      "acceptedAnswers": [
+        "take"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-found-20-q04",
+      "lessonId": "en-found-20",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Ôn tích lũy: một ngày học và lịch hẹn",
+      "prompt": "Sắp xếp “Hai chai nước”.",
+      "hint": "Water đếm qua đơn vị chai",
+      "explanation": "Water đếm qua đơn vị chai Two bottles of water là đúng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you going to the reading group tomorrow?",
+      "meaning": "A: Ngày mai bạn đi nhóm đọc chứ?",
+      "acceptedAnswers": [
+        "two bottles of water"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "of",
+        "water",
+        "two",
+        "bottles"
+      ]
+    },
+    {
+      "id": "en-found-20-q05",
+      "lessonId": "en-found-20",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn tích lũy: một ngày học và lịch hẹn",
+      "prompt": "Giờ mới trong hội thoại, chưa nêu sáng/tối, là mấy giờ? Gõ H:MM.",
+      "hint": "Không tự thêm buổi khi hội thoại không nói",
+      "explanation": "Không tự thêm buổi khi hội thoại không nói Eight thirty, not eight là 8:30.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Are you going to the reading group tomorrow?",
+      "meaning": "A: Ngày mai bạn đi nhóm đọc chứ?",
+      "acceptedAnswers": [
+        "8:30",
+        "08:30"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Are you going to the reading group tomorrow?\nB: Yes. It is at eight thirty, not eight.\nA: Which room?\nB: Room 6. Bring one book and two pens.",
+      "translation": "A: Ngày mai bạn đi nhóm đọc chứ?\nB: Có. Lúc tám rưỡi, không phải tám giờ.\nA: Phòng nào?\nB: Phòng 6. Mang một quyển sách và hai chiếc bút.",
+      "audioPinyin": ""
+    },
+    {
+      "id": "en-found-20-q06",
+      "lessonId": "en-found-20",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn tích lũy: một ngày học và lịch hẹn",
+      "prompt": "Cần mang bao nhiêu chiếc bút? Gõ số.",
+      "hint": "Phân biệt one book và two pens",
+      "explanation": "Phân biệt one book và two pens Cần hai bút.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Are you going to the reading group tomorrow?",
+      "meaning": "A: Ngày mai bạn đi nhóm đọc chứ?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Are you going to the reading group tomorrow?\nB: Yes. It is at eight thirty, not eight.\nA: Which room?\nB: Room 6. Bring one book and two pens.",
+      "translation": "A: Ngày mai bạn đi nhóm đọc chứ?\nB: Có. Lúc tám rưỡi, không phải tám giờ.\nA: Phòng nào?\nB: Phòng 6. Mang một quyển sách và hai chiếc bút.",
+      "audioPinyin": ""
+    },
+    {
+      "id": "en-found-20-q07",
+      "lessonId": "en-found-20",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: một ngày học và lịch hẹn",
+      "prompt": "Ngày mai An định gặp ai? Gõ tên.",
+      "hint": "Tìm câu có tomorrow",
+      "explanation": "Tìm câu có tomorrow An định gặp Lan.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Are you going to the reading group tomorrow?",
+      "meaning": "A: Ngày mai bạn đi nhóm đọc chứ?",
+      "acceptedAnswers": [
+        "Lan"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "An usually walks to the library on Friday. Yesterday she took the bus because it was raining. Today she is reading at home. Tomorrow she is going to meet Lan at 8:30 a.m. in Room 6. Her bag is under the desk."
+    },
+    {
+      "id": "en-found-20-q08",
+      "lessonId": "en-found-20",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn tích lũy: một ngày học và lịch hẹn",
+      "prompt": "Túi của An ở đâu?",
+      "hint": "Đọc câu cuối",
+      "explanation": "Đọc câu cuối Her bag is under the desk.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Are you going to the reading group tomorrow?",
+      "meaning": "A: Ngày mai bạn đi nhóm đọc chứ?",
+      "options": [
+        "Trên bàn",
+        "Dưới bàn",
+        "Trên ghế"
+      ],
+      "answer": 1,
+      "passage": "An usually walks to the library on Friday. Yesterday she took the bus because it was raining. Today she is reading at home. Tomorrow she is going to meet Lan at 8:30 a.m. in Room 6. Her bag is under the desk."
+    },
+    {
+      "id": "en-found-20-q09",
+      "lessonId": "en-found-20",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Ôn tích lũy: một ngày học và lịch hẹn",
+      "prompt": "Nếu nghe “thirteen, one three”, số được xác nhận là gì?",
+      "hint": "Chuỗi chữ số giúp phân biệt teen/ty",
+      "explanation": "Chuỗi chữ số giúp phân biệt teen/ty One three là 13.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: Are you going to the reading group tomorrow?",
+      "meaning": "A: Ngày mai bạn đi nhóm đọc chứ?",
+      "options": [
+        "13",
+        "30",
+        "31"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-found-20-q10",
+      "lessonId": "en-found-20",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Ôn tích lũy: một ngày học và lịch hẹn",
+      "prompt": "Can you repeat that, please? thường thực hiện chức năng gì?",
+      "hint": "Đọc câu như một lời nói trong giao tiếp",
+      "explanation": "Đọc câu như một lời nói trong giao tiếp Đây là lời nhờ nhắc lại, không chỉ kiểm tra kỹ năng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Are you going to the reading group tomorrow?",
+      "meaning": "A: Ngày mai bạn đi nhóm đọc chứ?",
+      "options": [
+        "Kể quá khứ",
+        "Phủ định thói quen",
+        "Nhờ nhắc lại"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-16-q01",
+      "lessonId": "zh-found-16",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Chữ, từ và bộ thủ",
+      "prompt": "学生 trong nghĩa “học sinh/sinh viên” là gì?",
+      "hint": "Phân biệt số chữ và số từ",
+      "explanation": "Phân biệt số chữ và số từ 学生 có hai chữ, một từ trong nghĩa đang học.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 学生是几个字？",
+      "meaning": "A: 学生 có mấy chữ?",
+      "options": [
+        "Một chữ, hai từ",
+        "Hai chữ, một từ",
+        "Hai chữ, luôn hai từ"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-16-q02",
+      "lessonId": "zh-found-16",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Chữ, từ và bộ thủ",
+      "prompt": "Chữ nào gồm hai phần 木 theo bài?",
+      "hint": "So sánh số phần trong 林 và 森",
+      "explanation": "So sánh số phần trong 林 và 森 林 có hai 木.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 学生是几个字？",
+      "meaning": "A: 学生 có mấy chữ?",
+      "acceptedAnswers": [
+        "林"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-16-q03",
+      "lessonId": "zh-found-16",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Chữ, từ và bộ thủ",
+      "prompt": "Sắp xếp “hai chữ Hán”.",
+      "hint": "Dùng lượng từ 个",
+      "explanation": "Dùng lượng từ 个 两个汉字 nói số chữ, không phải số từ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 学生是几个字？",
+      "meaning": "A: 学生 có mấy chữ?",
+      "acceptedAnswers": [
+        "两个汉字",
+        "两 个 汉字"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "汉字",
+        "个",
+        "两"
+      ]
+    },
+    {
+      "id": "zh-found-16-q04",
+      "lessonId": "zh-found-16",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Chữ, từ và bộ thủ",
+      "prompt": "Gõ Pinyin có dấu, viết liền, của 部首.",
+      "hint": "Từ chỉ bộ thủ gồm hai âm tiết",
+      "explanation": "Từ chỉ bộ thủ gồm hai âm tiết 部首 đọc bùshǒu.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 学生是几个字？",
+      "meaning": "A: 学生 có mấy chữ?",
+      "acceptedAnswers": [
+        "bùshǒu"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-16-q05",
+      "lessonId": "zh-found-16",
+      "type": "listen",
+      "format": "typed",
+      "title": "Chữ, từ và bộ thủ",
+      "prompt": "Theo B, 学生 có mấy từ? Gõ số.",
+      "hint": "Lắng nghe phần 一个词",
+      "explanation": "Lắng nghe phần 一个词 Hai chữ nhưng một từ.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 学生是几个字？",
+      "meaning": "A: 学生 có mấy chữ?",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 学生是几个字？\nB: 两个汉字，一个词。\nA: 木和林一样吗？\nB: 不一样。林有两个木。",
+      "translation": "A: 学生 có mấy chữ?\nB: Hai chữ Hán, một từ.\nA: 木 và 林 giống nhau không?\nB: Không. 林 có hai phần 木.",
+      "audioPinyin": "A: Xuésheng shì jǐ ge zì?\nB: Liǎng ge Hànzì, yī ge cí.\nA: Mù hé lín yīyàng ma?\nB: Bù yīyàng. Lín yǒu liǎng ge mù."
+    },
+    {
+      "id": "zh-found-16-q06",
+      "lessonId": "zh-found-16",
+      "type": "reading",
+      "format": "typed",
+      "title": "Chữ, từ và bộ thủ",
+      "prompt": "森 có mấy phần 木? Gõ số.",
+      "hint": "Tìm 三个木",
+      "explanation": "Tìm 三个木 森 có ba phần 木.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 学生是几个字？",
+      "meaning": "A: 学生 có mấy chữ?",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安今天学三个字：木、林、森。林有两个木，森有三个木。她也学一个词：学生。学生有两个汉字。"
+    },
+    {
+      "id": "zh-found-16-q07",
+      "lessonId": "zh-found-16",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Chữ, từ và bộ thủ",
+      "prompt": "Nhận định nào đáng tin cậy?",
+      "hint": "Gợi âm/nghĩa không phải công thức tuyệt đối",
+      "explanation": "Gợi âm/nghĩa không phải công thức tuyệt đối Bộ phận có thể giúp nhớ nhưng không bảo đảm đoán đúng.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 学生是几个字？",
+      "meaning": "A: 学生 có mấy chữ?",
+      "options": [
+        "Bộ phận có thể gợi nghĩa/âm nhưng cần tra",
+        "Mọi chữ đều chỉ là tranh vẽ",
+        "Mỗi chữ chỉ có đúng một nghĩa"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-16-q08",
+      "lessonId": "zh-found-16",
+      "type": "reading",
+      "format": "typed",
+      "title": "Chữ, từ và bộ thủ",
+      "prompt": "Chép từ hai chữ An học ở cuối đoạn.",
+      "hint": "Phân biệt ba chữ ban đầu với một từ sau",
+      "explanation": "Phân biệt ba chữ ban đầu với một từ sau Từ đó là 学生.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 学生是几个字？",
+      "meaning": "A: 学生 có mấy chữ?",
+      "acceptedAnswers": [
+        "学生"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安今天学三个字：木、林、森。林有两个木，森有三个木。她也学一个词：学生。学生有两个汉字。"
+    },
+    {
+      "id": "zh-found-17-q01",
+      "lessonId": "zh-found-17",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Nét và thứ tự viết chữ cơ bản",
+      "prompt": "口 có mấy nét? Gõ số.",
+      "hint": "Một nét có thể gập mà không nhấc bút",
+      "explanation": "Một nét có thể gập mà không nhấc bút 口 có dọc, ngang-gập, ngang đóng đáy.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 口有几画？",
+      "meaning": "A: 口 có mấy nét?",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-17-q02",
+      "lessonId": "zh-found-17",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Nét và thứ tự viết chữ cơ bản",
+      "prompt": "Nét đầu của 十 theo mẫu là gì?",
+      "hint": "Nhớ mẫu 十 có hai nét",
+      "explanation": "Nhớ mẫu 十 có hai nét Ngang trước dọc.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 口有几画？",
+      "meaning": "A: 口 có mấy nét?",
+      "options": [
+        "横",
+        "竖",
+        "点"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-17-q03",
+      "lessonId": "zh-found-17",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Nét và thứ tự viết chữ cơ bản",
+      "prompt": "Sắp xếp “Tôi viết chữ Hán”.",
+      "hint": "Động từ 写 đứng sau chủ ngữ",
+      "explanation": "Động từ 写 đứng sau chủ ngữ 我写汉字 là tôi viết chữ Hán.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 口有几画？",
+      "meaning": "A: 口 có mấy nét?",
+      "acceptedAnswers": [
+        "我写汉字",
+        "我 写 汉字"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "汉字",
+        "写",
+        "我"
+      ]
+    },
+    {
+      "id": "zh-found-17-q04",
+      "lessonId": "zh-found-17",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Nét và thứ tự viết chữ cơ bản",
+      "prompt": "Gõ Pinyin của 撇.",
+      "hint": "Nét phẩy trái mang thanh 3",
+      "explanation": "Nét phẩy trái mang thanh 3 撇 đọc piě.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 口有几画？",
+      "meaning": "A: 口 có mấy nét?",
+      "acceptedAnswers": [
+        "piě"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-17-q05",
+      "lessonId": "zh-found-17",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Nét và thứ tự viết chữ cơ bản",
+      "prompt": "Vì sao 口 không được đếm thành bốn nét?",
+      "hint": "Nghe cách B giải thích",
+      "explanation": "Nghe cách B giải thích 横折 là một nét, không hai.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 口有几画？",
+      "meaning": "A: 口 có mấy nét?",
+      "options": [
+        "Vì bỏ cạnh đáy",
+        "Vì không có nét dọc",
+        "Vì ngang-gập là một nét"
+      ],
+      "answer": 2,
+      "audio": "A: 口有几画？\nB: 三画。\nA: 为什么不是四画？\nB: 横折是一画。",
+      "translation": "A: 口 có mấy nét?\nB: Ba nét.\nA: Vì sao không phải bốn?\nB: Ngang-gập là một nét.",
+      "audioPinyin": "A: Kǒu yǒu jǐ huà?\nB: Sān huà.\nA: Wèishénme bù shì sì huà?\nB: Héngzhé shì yī huà."
+    },
+    {
+      "id": "zh-found-17-q06",
+      "lessonId": "zh-found-17",
+      "type": "reading",
+      "format": "typed",
+      "title": "Nét và thứ tự viết chữ cơ bản",
+      "prompt": "木 có mấy nét? Gõ số.",
+      "hint": "Tìm 木有四画",
+      "explanation": "Tìm 木有四画 Chữ 木 có bốn nét.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 口有几画？",
+      "meaning": "A: 口 có mấy nét?",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "今天写一、二、三、十、口、木。十的第一画是横，第二画是竖。木有四画。口有三画。"
+    },
+    {
+      "id": "zh-found-17-q07",
+      "lessonId": "zh-found-17",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Nét và thứ tự viết chữ cơ bản",
+      "prompt": "Nhận định nào đúng?",
+      "hint": "Đừng biến quy tắc gợi ý thành luật tuyệt đối",
+      "explanation": "Đừng biến quy tắc gợi ý thành luật tuyệt đối Thứ tự chữ phức tạp cần mẫu chuẩn vì có ngoại lệ.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 口有几画？",
+      "meaning": "A: 口 có mấy nét?",
+      "options": [
+        "Mỗi cạnh luôn là một nét",
+        "Quy tắc chung có ngoại lệ, cần mẫu cụ thể",
+        "Làm đúng quiz chứng minh viết tay đẹp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-17-q08",
+      "lessonId": "zh-found-17",
+      "type": "reading",
+      "format": "typed",
+      "title": "Nét và thứ tự viết chữ cơ bản",
+      "prompt": "Nét thứ hai của 十 là gì? Chép một chữ.",
+      "hint": "Tìm 第二画",
+      "explanation": "Tìm 第二画 第二画是竖 là nét thứ hai dọc.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 口有几画？",
+      "meaning": "A: 口 có mấy nét?",
+      "acceptedAnswers": [
+        "竖"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "今天写一、二、三、十、口、木。十的第一画是横，第二画是竖。木有四画。口有三画。"
+    },
+    {
+      "id": "zh-found-18-q01",
+      "lessonId": "zh-found-18",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Gọi món và mua sắm",
+      "prompt": "我要两___面。 Điền lượng từ bát.",
+      "hint": "Món mì được đựng trong bát",
+      "explanation": "Món mì được đựng trong bát 两碗面 là hai bát mì.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我要两碗面，一杯茶。面不要辣。",
+      "meaning": "A: Tôi muốn hai bát mì, một cốc trà. Mì không cay.",
+      "acceptedAnswers": [
+        "碗"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-18-q02",
+      "lessonId": "zh-found-18",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Gọi món và mua sắm",
+      "prompt": "Gõ Pinyin có dấu, viết liền, của 现金.",
+      "hint": "Từ chỉ tiền mặt gồm thanh 4 và thanh 1",
+      "explanation": "Từ chỉ tiền mặt gồm thanh 4 và thanh 1 现金 đọc xiànjīn.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 我要两碗面，一杯茶。面不要辣。",
+      "meaning": "A: Tôi muốn hai bát mì, một cốc trà. Mì không cay.",
+      "acceptedAnswers": [
+        "xiànjīn"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-18-q03",
+      "lessonId": "zh-found-18",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Gọi món và mua sắm",
+      "prompt": "Sắp xếp “Cho tôi xin một cốc nước”.",
+      "hint": "请 mở đầu, 给 người nhận rồi vật",
+      "explanation": "请 mở đầu, 给 người nhận rồi vật 请给我一杯水 là yêu cầu.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我要两碗面，一杯茶。面不要辣。",
+      "meaning": "A: Tôi muốn hai bát mì, một cốc trà. Mì không cay.",
+      "acceptedAnswers": [
+        "请给我一杯水",
+        "请 给 我 一 杯 水"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "水",
+        "我",
+        "给",
+        "请",
+        "一",
+        "杯"
+      ]
+    },
+    {
+      "id": "zh-found-18-q04",
+      "lessonId": "zh-found-18",
+      "type": "listen",
+      "format": "typed",
+      "title": "Gọi món và mua sắm",
+      "prompt": "Tổng tiền hội thoại là bao nhiêu tệ? Gõ số.",
+      "hint": "Tính cả hai bát mì và một cốc trà",
+      "explanation": "Tính cả hai bát mì và một cốc trà 15×2+5=35.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我要两碗面，一杯茶。面不要辣。",
+      "meaning": "A: Tôi muốn hai bát mì, một cốc trà. Mì không cay.",
+      "acceptedAnswers": [
+        "35"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 我要两碗面，一杯茶。面不要辣。\nB: 面十五元一碗，茶五元一杯。一共三十五元。\nA: 可以用现金吗？\nB: 可以。",
+      "translation": "A: Tôi muốn hai bát mì, một cốc trà. Mì không cay.\nB: Mì mười lăm tệ một bát, trà năm tệ một cốc. Tổng ba mươi lăm tệ.\nA: Tôi dùng tiền mặt được không?\nB: Được.",
+      "audioPinyin": "A: Wǒ yào liǎng wǎn miàn, yī bēi chá. Miàn bù yào là.\nB: Miàn shíwǔ yuán yī wǎn, chá wǔ yuán yī bēi. Yīgòng sānshíwǔ yuán.\nA: Kěyǐ yòng xiànjīn ma?\nB: Kěyǐ."
+    },
+    {
+      "id": "zh-found-18-q05",
+      "lessonId": "zh-found-18",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Gọi món và mua sắm",
+      "prompt": "A muốn dùng cách thanh toán nào?",
+      "hint": "Nghe câu hỏi sau báo giá",
+      "explanation": "Nghe câu hỏi sau báo giá A hỏi dùng 现金 là tiền mặt.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我要两碗面，一杯茶。面不要辣。",
+      "meaning": "A: Tôi muốn hai bát mì, một cốc trà. Mì không cay.",
+      "options": [
+        "Tiền mặt",
+        "Thẻ",
+        "Chưa hỏi"
+      ],
+      "answer": 0,
+      "audio": "A: 我要两碗面，一杯茶。面不要辣。\nB: 面十五元一碗，茶五元一杯。一共三十五元。\nA: 可以用现金吗？\nB: 可以。",
+      "translation": "A: Tôi muốn hai bát mì, một cốc trà. Mì không cay.\nB: Mì mười lăm tệ một bát, trà năm tệ một cốc. Tổng ba mươi lăm tệ.\nA: Tôi dùng tiền mặt được không?\nB: Được.",
+      "audioPinyin": "A: Wǒ yào liǎng wǎn miàn, yī bēi chá. Miàn bù yào là.\nB: Miàn shíwǔ yuán yī wǎn, chá wǔ yuán yī bēi. Yīgòng sānshíwǔ yuán.\nA: Kěyǐ yòng xiànjīn ma?\nB: Kěyǐ."
+    },
+    {
+      "id": "zh-found-18-q06",
+      "lessonId": "zh-found-18",
+      "type": "reading",
+      "format": "typed",
+      "title": "Gọi món và mua sắm",
+      "prompt": "Tiểu Lý mua mấy cốc trà? Gõ số.",
+      "hint": "Đọc phần đơn của Tiểu Lý, không lấy hội thoại",
+      "explanation": "Đọc phần đơn của Tiểu Lý, không lấy hội thoại 两杯茶 là hai cốc.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我要两碗面，一杯茶。面不要辣。",
+      "meaning": "A: Tôi muốn hai bát mì, một cốc trà. Mì không cay.",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "菜单：面15元一碗，米饭3元一碗，茶5元一杯。小李买一碗面和两杯茶，一共25元。这里可以刷卡。"
+    },
+    {
+      "id": "zh-found-18-q07",
+      "lessonId": "zh-found-18",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Gọi món và mua sắm",
+      "prompt": "Câu nào hỏi tổng giá?",
+      "hint": "一共 nghĩa tổng cộng",
+      "explanation": "一共 nghĩa tổng cộng 一共多少钱？hỏi tổng tiền.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我要两碗面，一杯茶。面不要辣。",
+      "meaning": "A: Tôi muốn hai bát mì, một cốc trà. Mì không cay.",
+      "options": [
+        "你叫什么名字？",
+        "你在哪里？",
+        "一共多少钱？"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-18-q08",
+      "lessonId": "zh-found-18",
+      "type": "reading",
+      "format": "typed",
+      "title": "Gọi món và mua sắm",
+      "prompt": "Ở chỗ trong bài đọc có thể dùng thẻ không? Chép hai chữ chỉ thao tác thẻ.",
+      "hint": "这里可以刷卡 nói có thể thanh toán thẻ",
+      "explanation": "这里可以刷卡 nói có thể thanh toán thẻ Không nhầm với tiền mặt trong hội thoại.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我要两碗面，一杯茶。面不要辣。",
+      "meaning": "A: Tôi muốn hai bát mì, một cốc trà. Mì không cay.",
+      "acceptedAnswers": [
+        "刷卡"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "菜单：面15元一碗，米饭3元一碗，茶5元一杯。小李买一碗面和两杯茶，一共25元。这里可以刷卡。"
+    },
+    {
+      "id": "zh-found-19-q01",
+      "lessonId": "zh-found-19",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đọc tin nhắn, lịch hẹn và biển báo",
+      "prompt": "Giờ mới trong tin nhắn là mấy giờ? Gõ HH:MM.",
+      "hint": "Đọc phần sau 改到, kèm 下午",
+      "explanation": "Đọc phần sau 改到, kèm 下午 三点半 buổi chiều là 15:30.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 明天两点见吗？",
+      "meaning": "A: Mai gặp lúc hai giờ à?",
+      "acceptedAnswers": [
+        "15:30"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安：星期五下午的学习小组改到三点半，不是三点。在图书馆门口见。请带一本书和两支笔。图书馆里请安静，禁止吸烟。"
+    },
+    {
+      "id": "zh-found-19-q02",
+      "lessonId": "zh-found-19",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đọc tin nhắn, lịch hẹn và biển báo",
+      "prompt": "Tin nhắn hẹn ở cửa nơi nào? Chép ba chữ.",
+      "hint": "Không lấy địa điểm của hội thoại",
+      "explanation": "Không lấy địa điểm của hội thoại Tin nhắn hẹn cửa thư viện.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 明天两点见吗？",
+      "meaning": "A: Mai gặp lúc hai giờ à?",
+      "acceptedAnswers": [
+        "图书馆"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安：星期五下午的学习小组改到三点半，不是三点。在图书馆门口见。请带一本书和两支笔。图书馆里请安静，禁止吸烟。"
+    },
+    {
+      "id": "zh-found-19-q03",
+      "lessonId": "zh-found-19",
+      "type": "listen",
+      "format": "typed",
+      "title": "Đọc tin nhắn, lịch hẹn và biển báo",
+      "prompt": "Giờ mới trong hội thoại là mấy giờ? Gõ HH:MM.",
+      "hint": "Hai tình huống có giờ khác nhau",
+      "explanation": "Hai tình huống có giờ khác nhau Hội thoại đổi sang 下午三点.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 明天两点见吗？",
+      "meaning": "A: Mai gặp lúc hai giờ à?",
+      "acceptedAnswers": [
+        "15:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 明天两点见吗？\nB: 不是两点，改到下午三点。在学校门口见。\nA: 要带书吗？\nB: 不用带书，请带笔。",
+      "translation": "A: Mai gặp lúc hai giờ à?\nB: Không phải hai giờ, đổi sang ba giờ chiều. Gặp ở cổng trường.\nA: Cần mang sách không?\nB: Không cần sách, hãy mang bút.",
+      "audioPinyin": "A: Míngtiān liǎng diǎn jiàn ma?\nB: Bù shì liǎng diǎn, gǎi dào xiàwǔ sān diǎn. Zài xuéxiào ménkǒu jiàn.\nA: Yào dài shū ma?\nB: Bù yòng dài shū, qǐng dài bǐ."
+    },
+    {
+      "id": "zh-found-19-q04",
+      "lessonId": "zh-found-19",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Đọc tin nhắn, lịch hẹn và biển báo",
+      "prompt": "不用带书 nghĩa là gì?",
+      "hint": "Phân biệt không cần và cấm",
+      "explanation": "Phân biệt không cần và cấm 不用 nói không cần mang sách.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 明天两点见吗？",
+      "meaning": "A: Mai gặp lúc hai giờ à?",
+      "options": [
+        "Bị cấm mang sách",
+        "Không cần mang sách",
+        "Phải mang sách"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-19-q05",
+      "lessonId": "zh-found-19",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Đọc tin nhắn, lịch hẹn và biển báo",
+      "prompt": "Chép từ hai chữ nghĩa lối ra.",
+      "hint": "出 liên quan ra trong từ này",
+      "explanation": "出 liên quan ra trong từ này 出口 là lối ra, 入口 là lối vào.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 明天两点见吗？",
+      "meaning": "A: Mai gặp lúc hai giờ à?",
+      "acceptedAnswers": [
+        "出口"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-19-q06",
+      "lessonId": "zh-found-19",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Đọc tin nhắn, lịch hẹn và biển báo",
+      "prompt": "Sắp xếp lời yêu cầu mang bút.",
+      "hint": "请 trước hành động",
+      "explanation": "请 trước hành động 请带笔 là xin mang bút.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 明天两点见吗？",
+      "meaning": "A: Mai gặp lúc hai giờ à?",
+      "acceptedAnswers": [
+        "请带笔",
+        "请 带 笔"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "笔",
+        "请",
+        "带"
+      ]
+    },
+    {
+      "id": "zh-found-19-q07",
+      "lessonId": "zh-found-19",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đọc tin nhắn, lịch hẹn và biển báo",
+      "prompt": "Tin nhắn yêu cầu mang mấy cây bút? Gõ số.",
+      "hint": "Tìm 两支笔",
+      "explanation": "Tìm 两支笔 Cần hai cây bút.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 明天两点见吗？",
+      "meaning": "A: Mai gặp lúc hai giờ à?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安：星期五下午的学习小组改到三点半，不是三点。在图书馆门口见。请带一本书和两支笔。图书馆里请安静，禁止吸烟。"
+    },
+    {
+      "id": "zh-found-19-q08",
+      "lessonId": "zh-found-19",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Đọc tin nhắn, lịch hẹn và biển báo",
+      "prompt": "Hoạt động nào bị cấm ở thư viện trong tin nhắn?",
+      "hint": "Tìm 禁止",
+      "explanation": "Tìm 禁止 禁止吸烟 là cấm hút thuốc.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 明天两点见吗？",
+      "meaning": "A: Mai gặp lúc hai giờ à?",
+      "options": [
+        "Hút thuốc",
+        "Mang sách",
+        "Học nhóm"
+      ],
+      "answer": 0,
+      "passage": "安：星期五下午的学习小组改到三点半，不是三点。在图书馆门口见。请带一本书和两支笔。图书馆里请安静，禁止吸烟。"
+    },
+    {
+      "id": "zh-found-20-q01",
+      "lessonId": "zh-found-20",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Ôn tích lũy: một cuộc hẹn học",
+      "prompt": "安___越南学生。",
+      "hint": "Đây là câu danh tính",
+      "explanation": "Đây là câu danh tính Dùng 是 nối An với danh từ chỉ người.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你明天下午三点能来吗？",
+      "meaning": "A: Chiều mai ba giờ bạn đến được không?",
+      "acceptedAnswers": [
+        "是"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-20-q02",
+      "lessonId": "zh-found-20",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Ôn tích lũy: một cuộc hẹn học",
+      "prompt": "今天___课。 (Hôm nay không có lớp.)",
+      "hint": "Phủ định 有 khác 不 + tính từ",
+      "explanation": "Phủ định 有 khác 不 + tính từ Dùng 没有课.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你明天下午三点能来吗？",
+      "meaning": "A: Chiều mai ba giờ bạn đến được không?",
+      "acceptedAnswers": [
+        "没有"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-20-q03",
+      "lessonId": "zh-found-20",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Ôn tích lũy: một cuộc hẹn học",
+      "prompt": "Sắp xếp “Chiều mai tôi ôn tập”.",
+      "hint": "Thời gian trước hành động hoặc đầu câu",
+      "explanation": "Thời gian trước hành động hoặc đầu câu Cả hai vị trí thời gian đều hợp lệ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你明天下午三点能来吗？",
+      "meaning": "A: Chiều mai ba giờ bạn đến được không?",
+      "acceptedAnswers": [
+        "我明天下午复习",
+        "我 明天 下午 复习",
+        "明天下午我复习",
+        "明天 下午 我 复习"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "复习",
+        "明天",
+        "我",
+        "下午"
+      ]
+    },
+    {
+      "id": "zh-found-20-q04",
+      "lessonId": "zh-found-20",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Ôn tích lũy: một cuộc hẹn học",
+      "prompt": "Gõ thanh từ điển của 一, một âm tiết.",
+      "hint": "Đề không hỏi cách đọc bề mặt trong cụm",
+      "explanation": "Đề không hỏi cách đọc bề mặt trong cụm Thanh từ điển là yī.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你明天下午三点能来吗？",
+      "meaning": "A: Chiều mai ba giờ bạn đến được không?",
+      "acceptedAnswers": [
+        "yī"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-20-q05",
+      "lessonId": "zh-found-20",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn tích lũy: một cuộc hẹn học",
+      "prompt": "Trong hội thoại B mang mấy quyển sách? Gõ số.",
+      "hint": "Đừng nhầm số bút với sách",
+      "explanation": "Đừng nhầm số bút với sách 两本书 là hai quyển.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你明天下午三点能来吗？",
+      "meaning": "A: Chiều mai ba giờ bạn đến được không?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 你明天下午三点能来吗？\nB: 能。我带两本书。\nA: 在图书馆门口见。\nB: 好。我的包里还有三支笔。",
+      "translation": "A: Chiều mai ba giờ bạn đến được không?\nB: Được. Tôi mang hai quyển sách.\nA: Gặp ở cửa thư viện.\nB: Được. Trong túi tôi còn có ba cây bút.",
+      "audioPinyin": "A: Nǐ míngtiān xiàwǔ sān diǎn néng lái ma?\nB: Néng. Wǒ dài liǎng běn shū.\nA: Zài túshūguǎn ménkǒu jiàn.\nB: Hǎo. Wǒ de bāo lǐ hái yǒu sān zhī bǐ."
+    },
+    {
+      "id": "zh-found-20-q06",
+      "lessonId": "zh-found-20",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn tích lũy: một cuộc hẹn học",
+      "prompt": "Giờ hẹn hội thoại là mấy giờ? Gõ HH:MM.",
+      "hint": "Hội thoại nói 下午三点",
+      "explanation": "Hội thoại nói 下午三点 Không lấy ba rưỡi trong bài đọc.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你明天下午三点能来吗？",
+      "meaning": "A: Chiều mai ba giờ bạn đến được không?",
+      "acceptedAnswers": [
+        "15:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 你明天下午三点能来吗？\nB: 能。我带两本书。\nA: 在图书馆门口见。\nB: 好。我的包里还有三支笔。",
+      "translation": "A: Chiều mai ba giờ bạn đến được không?\nB: Được. Tôi mang hai quyển sách.\nA: Gặp ở cửa thư viện.\nB: Được. Trong túi tôi còn có ba cây bút.",
+      "audioPinyin": "A: Nǐ míngtiān xiàwǔ sān diǎn néng lái ma?\nB: Néng. Wǒ dài liǎng běn shū.\nA: Zài túshūguǎn ménkǒu jiàn.\nB: Hǎo. Wǒ de bāo lǐ hái yǒu sān zhī bǐ."
+    },
+    {
+      "id": "zh-found-20-q07",
+      "lessonId": "zh-found-20",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: một cuộc hẹn học",
+      "prompt": "An ôn ở đâu hôm nay? Chép một chữ chỉ địa điểm.",
+      "hint": "Tìm 今天...在家复习",
+      "explanation": "Tìm 今天...在家复习 Hôm nay An ôn ở nhà.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你明天下午三点能来吗？",
+      "meaning": "A: Chiều mai ba giờ bạn đến được không?",
+      "acceptedAnswers": [
+        "家"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安是越南学生。她昨天买了两本书。今天没有课，她在家复习。明天下午三点半，她和小李在学校门口见。小李会说中文，也会开车。安的书在包里，包在椅子上。"
+    },
+    {
+      "id": "zh-found-20-q08",
+      "lessonId": "zh-found-20",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: một cuộc hẹn học",
+      "prompt": "Giờ hẹn bài đọc là mấy giờ? Gõ HH:MM.",
+      "hint": "Bài đọc nói 下午三点半",
+      "explanation": "Bài đọc nói 下午三点半 Là 15:30.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你明天下午三点能来吗？",
+      "meaning": "A: Chiều mai ba giờ bạn đến được không?",
+      "acceptedAnswers": [
+        "15:30"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安是越南学生。她昨天买了两本书。今天没有课，她在家复习。明天下午三点半，她和小李在学校门口见。小李会说中文，也会开车。安的书在包里，包在椅子上。"
+    },
+    {
+      "id": "zh-found-20-q09",
+      "lessonId": "zh-found-20",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Ôn tích lũy: một cuộc hẹn học",
+      "prompt": "Cụm nào đúng để nói hai quyển sách?",
+      "hint": "Dùng 两 trước lượng từ 本",
+      "explanation": "Dùng 两 trước lượng từ 本 两本书 là cấu trúc chuẩn trong bài.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你明天下午三点能来吗？",
+      "meaning": "A: Chiều mai ba giờ bạn đến được không?",
+      "options": [
+        "两书",
+        "二十书",
+        "两本书"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-20-q10",
+      "lessonId": "zh-found-20",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Ôn tích lũy: một cuộc hẹn học",
+      "prompt": "Làm đúng bài ôn này chứng minh điều gì?",
+      "hint": "Chỉ kết luận trong phạm vi dữ liệu đo",
+      "explanation": "Chỉ kết luận trong phạm vi dữ liệu đo Nó phản ánh các câu được lấy mẫu, chưa xác nhận cả cấp HSK.",
+      "goal": "communication",
+      "skill": "Từ vựng và phát âm",
+      "phrase": "A: 你明天下午三点能来吗？",
+      "meaning": "A: Chiều mai ba giờ bạn đến được không?",
+      "options": [
+        "Đã trả lời đúng các mục được lấy mẫu",
+        "Đã được chứng nhận HSK",
+        "Đã viết tay đúng mọi chữ"
+      ],
+      "answer": 0
+    }
+  ]
+}

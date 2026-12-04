@@ -1,0 +1,1553 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "reviewer": "Lexora AI editorial transcription; no human/native acoustic review",
+  "convention": "Dictionary tones for 一/不/third tones; lexical neutral syllables and aspect particles shown contextually. Written Pinyin does not prescribe every connected-speech sandhi.",
+  "uniqueSentences": 282,
+  "examples": [
+    {
+      "id": "zh-found-01-w01-ex",
+      "text": "妈妈，你好！",
+      "pinyin": "Māma, nǐ hǎo!"
+    },
+    {
+      "id": "zh-found-01-w02-ex",
+      "text": "我的手麻了。",
+      "pinyin": "Wǒ de shǒu má le."
+    },
+    {
+      "id": "zh-found-01-w03-ex",
+      "text": "这是一匹马。",
+      "pinyin": "Zhè shì yī pǐ mǎ."
+    },
+    {
+      "id": "zh-found-01-w04-ex",
+      "text": "不要骂人。",
+      "pinyin": "Bù yào mà rén."
+    },
+    {
+      "id": "zh-found-01-w05-ex",
+      "text": "你好吗？",
+      "pinyin": "Nǐ hǎo ma?"
+    },
+    {
+      "id": "zh-found-01-w06-ex",
+      "text": "妈妈在家。",
+      "pinyin": "Māma zài jiā."
+    },
+    {
+      "id": "zh-found-01-w07-ex",
+      "text": "你好，我是安。",
+      "pinyin": "Nǐ hǎo, wǒ shì Ān."
+    },
+    {
+      "id": "zh-found-01-w08-ex",
+      "text": "我很好。",
+      "pinyin": "Wǒ hěn hǎo."
+    },
+    {
+      "id": "zh-found-02-w01-ex",
+      "text": "八个人。",
+      "pinyin": "Bā ge rén."
+    },
+    {
+      "id": "zh-found-02-w02-ex",
+      "text": "爸爸在家。",
+      "pinyin": "Bàba zài jiā."
+    },
+    {
+      "id": "zh-found-02-w03-ex",
+      "text": "我怕狗。",
+      "pinyin": "Wǒ pà gǒu."
+    },
+    {
+      "id": "zh-found-02-w04-ex",
+      "text": "这个字很大。",
+      "pinyin": "Zhè ge zì hěn dà."
+    },
+    {
+      "id": "zh-found-02-w05-ex",
+      "text": "他是老师。",
+      "pinyin": "Tā shì lǎoshī."
+    },
+    {
+      "id": "zh-found-02-w06-ex",
+      "text": "哥哥很好。",
+      "pinyin": "Gēge hěn hǎo."
+    },
+    {
+      "id": "zh-found-02-w07-ex",
+      "text": "他是客人。",
+      "pinyin": "Tā shì kèrén."
+    },
+    {
+      "id": "zh-found-02-w08-ex",
+      "text": "我不怕。",
+      "pinyin": "Wǒ bù pà."
+    },
+    {
+      "id": "zh-found-02-w09-ex",
+      "text": "妈妈很好。",
+      "pinyin": "Māma hěn hǎo."
+    },
+    {
+      "id": "zh-found-02-w10-ex",
+      "text": "你是学生吗？",
+      "pinyin": "Nǐ shì xuésheng ma?"
+    },
+    {
+      "id": "zh-found-03-w01-ex",
+      "text": "早！",
+      "pinyin": "Zǎo!"
+    },
+    {
+      "id": "zh-found-03-w02-ex",
+      "text": "这个菜很好。",
+      "pinyin": "Zhè ge cài hěn hǎo."
+    },
+    {
+      "id": "zh-found-03-w03-ex",
+      "text": "三个人。",
+      "pinyin": "Sān ge rén."
+    },
+    {
+      "id": "zh-found-03-w04-ex",
+      "text": "这是书。",
+      "pinyin": "Zhè shì shū."
+    },
+    {
+      "id": "zh-found-03-w05-ex",
+      "text": "车在这儿。",
+      "pinyin": "Chē zài zhèr."
+    },
+    {
+      "id": "zh-found-03-w06-ex",
+      "text": "这是我的书。",
+      "pinyin": "Zhè shì wǒ de shū."
+    },
+    {
+      "id": "zh-found-03-w07-ex",
+      "text": "这是一只鸡。",
+      "pinyin": "Zhè shì yī zhī jī."
+    },
+    {
+      "id": "zh-found-03-w08-ex",
+      "text": "七个人。",
+      "pinyin": "Qī ge rén."
+    },
+    {
+      "id": "zh-found-03-w09-ex",
+      "text": "学校在西边。",
+      "pinyin": "Xuéxiào zài xībian."
+    },
+    {
+      "id": "zh-found-03-w10-ex",
+      "text": "她是女老师。",
+      "pinyin": "Tā shì nǚ lǎoshī."
+    },
+    {
+      "id": "zh-found-03-w11-ex",
+      "text": "这件衣服是绿色的。",
+      "pinyin": "Zhè jiàn yīfu shì lǜsè de."
+    },
+    {
+      "id": "zh-found-04-w01-ex",
+      "text": "一个人。",
+      "pinyin": "Yī ge rén."
+    },
+    {
+      "id": "zh-found-04-w02-ex",
+      "text": "一个学生。",
+      "pinyin": "Yī ge xuésheng."
+    },
+    {
+      "id": "zh-found-04-w03-ex",
+      "text": "我学了一天。",
+      "pinyin": "Wǒ xué le yī tiān."
+    },
+    {
+      "id": "zh-found-04-w04-ex",
+      "text": "我们一起学。",
+      "pinyin": "Wǒmen yīqǐ xué."
+    },
+    {
+      "id": "zh-found-04-w05-ex",
+      "text": "这两个字一样。",
+      "pinyin": "Zhè liǎng ge zì yīyàng."
+    },
+    {
+      "id": "zh-found-04-w06-ex",
+      "text": "我不来。",
+      "pinyin": "Wǒ bù lái."
+    },
+    {
+      "id": "zh-found-04-w07-ex",
+      "text": "不要怕。",
+      "pinyin": "Bù yào pà."
+    },
+    {
+      "id": "zh-found-04-w08-ex",
+      "text": "你好，安！",
+      "pinyin": "Nǐ hǎo, Ān!"
+    },
+    {
+      "id": "zh-found-04-w09-ex",
+      "text": "我很好。",
+      "pinyin": "Wǒ hěn hǎo."
+    },
+    {
+      "id": "zh-found-04-w10-ex",
+      "text": "谢谢你。",
+      "pinyin": "Xièxie nǐ."
+    },
+    {
+      "id": "zh-found-05-w01-ex",
+      "text": "我是学生。",
+      "pinyin": "Wǒ shì xuésheng."
+    },
+    {
+      "id": "zh-found-05-w02-ex",
+      "text": "你是老师吗？",
+      "pinyin": "Nǐ shì lǎoshī ma?"
+    },
+    {
+      "id": "zh-found-05-w03-ex",
+      "text": "他是中国人。",
+      "pinyin": "Tā shì Zhōngguó rén."
+    },
+    {
+      "id": "zh-found-05-w04-ex",
+      "text": "她是越南人。",
+      "pinyin": "Tā shì Yuènán rén."
+    },
+    {
+      "id": "zh-found-05-w05-ex",
+      "text": "我们是学生。",
+      "pinyin": "Wǒmen shì xuésheng."
+    },
+    {
+      "id": "zh-found-05-w06-ex",
+      "text": "你们好吗？",
+      "pinyin": "Nǐmen hǎo ma?"
+    },
+    {
+      "id": "zh-found-05-w07-ex",
+      "text": "这是书。",
+      "pinyin": "Zhè shì shū."
+    },
+    {
+      "id": "zh-found-05-w08-ex",
+      "text": "他是中国人。",
+      "pinyin": "Tā shì Zhōngguó rén."
+    },
+    {
+      "id": "zh-found-05-w09-ex",
+      "text": "我在中国。",
+      "pinyin": "Wǒ zài Zhōngguó."
+    },
+    {
+      "id": "zh-found-05-w10-ex",
+      "text": "我在越南。",
+      "pinyin": "Wǒ zài Yuènán."
+    },
+    {
+      "id": "zh-found-05-w11-ex",
+      "text": "她是学生。",
+      "pinyin": "Tā shì xuésheng."
+    },
+    {
+      "id": "zh-found-05-w12-ex",
+      "text": "他是老师。",
+      "pinyin": "Tā shì lǎoshī."
+    },
+    {
+      "id": "zh-found-06-w01-ex",
+      "text": "他是谁？",
+      "pinyin": "Tā shì shéi?"
+    },
+    {
+      "id": "zh-found-06-w02-ex",
+      "text": "你看什么？",
+      "pinyin": "Nǐ kàn shénme?"
+    },
+    {
+      "id": "zh-found-06-w03-ex",
+      "text": "你要哪本书？",
+      "pinyin": "Nǐ yào nǎ běn shū?"
+    },
+    {
+      "id": "zh-found-06-w04-ex",
+      "text": "你在哪里？",
+      "pinyin": "Nǐ zài nǎlǐ?"
+    },
+    {
+      "id": "zh-found-06-w05-ex",
+      "text": "老师在哪儿？",
+      "pinyin": "Lǎoshī zài nǎr?"
+    },
+    {
+      "id": "zh-found-06-w06-ex",
+      "text": "我很好，你呢？",
+      "pinyin": "Wǒ hěn hǎo, nǐ ne?"
+    },
+    {
+      "id": "zh-found-06-w07-ex",
+      "text": "我在这儿。",
+      "pinyin": "Wǒ zài zhèr."
+    },
+    {
+      "id": "zh-found-06-w08-ex",
+      "text": "他在那儿。",
+      "pinyin": "Tā zài nàr."
+    },
+    {
+      "id": "zh-found-06-w09-ex",
+      "text": "我看书。",
+      "pinyin": "Wǒ kàn shū."
+    },
+    {
+      "id": "zh-found-06-w10-ex",
+      "text": "我叫安。",
+      "pinyin": "Wǒ jiào Ān."
+    },
+    {
+      "id": "zh-found-06-w11-ex",
+      "text": "你叫什么名字？",
+      "pinyin": "Nǐ jiào shénme míngzi?"
+    },
+    {
+      "id": "zh-found-06-w12-ex",
+      "text": "我很忙。",
+      "pinyin": "Wǒ hěn máng."
+    },
+    {
+      "id": "zh-found-07-w01-ex",
+      "text": "零、二、零。",
+      "pinyin": "Líng, èr, líng."
+    },
+    {
+      "id": "zh-found-07-w02-ex",
+      "text": "二十个人。",
+      "pinyin": "Èrshí ge rén."
+    },
+    {
+      "id": "zh-found-07-w03-ex",
+      "text": "两本书。",
+      "pinyin": "Liǎng běn shū."
+    },
+    {
+      "id": "zh-found-07-w04-ex",
+      "text": "四个人。",
+      "pinyin": "Sì ge rén."
+    },
+    {
+      "id": "zh-found-07-w05-ex",
+      "text": "五本书。",
+      "pinyin": "Wǔ běn shū."
+    },
+    {
+      "id": "zh-found-07-w06-ex",
+      "text": "六个人。",
+      "pinyin": "Liù ge rén."
+    },
+    {
+      "id": "zh-found-07-w07-ex",
+      "text": "九本书。",
+      "pinyin": "Jiǔ běn shū."
+    },
+    {
+      "id": "zh-found-07-w08-ex",
+      "text": "十个人。",
+      "pinyin": "Shí ge rén."
+    },
+    {
+      "id": "zh-found-07-w09-ex",
+      "text": "一百元。",
+      "pinyin": "Yī bǎi yuán."
+    },
+    {
+      "id": "zh-found-07-w10-ex",
+      "text": "二十元。",
+      "pinyin": "Èrshí yuán."
+    },
+    {
+      "id": "zh-found-07-w11-ex",
+      "text": "几个人？",
+      "pinyin": "Jǐ ge rén?"
+    },
+    {
+      "id": "zh-found-07-w12-ex",
+      "text": "多少钱？",
+      "pinyin": "Duōshao qián?"
+    },
+    {
+      "id": "zh-found-08-w01-ex",
+      "text": "我今天学习。",
+      "pinyin": "Wǒ jīntiān xuéxí."
+    },
+    {
+      "id": "zh-found-08-w02-ex",
+      "text": "我明天上课。",
+      "pinyin": "Wǒ míngtiān shàng kè."
+    },
+    {
+      "id": "zh-found-08-w03-ex",
+      "text": "昨天是星期一。",
+      "pinyin": "Zuótiān shì Xīngqīyī."
+    },
+    {
+      "id": "zh-found-08-w04-ex",
+      "text": "现在三点。",
+      "pinyin": "Xiànzài sān diǎn."
+    },
+    {
+      "id": "zh-found-08-w05-ex",
+      "text": "两点上课。",
+      "pinyin": "Liǎng diǎn shàng kè."
+    },
+    {
+      "id": "zh-found-08-w06-ex",
+      "text": "三点十分。",
+      "pinyin": "Sān diǎn shí fēn."
+    },
+    {
+      "id": "zh-found-08-w07-ex",
+      "text": "三点半。",
+      "pinyin": "Sān diǎn bàn."
+    },
+    {
+      "id": "zh-found-08-w08-ex",
+      "text": "上午九点上课。",
+      "pinyin": "Shàngwǔ jiǔ diǎn shàng kè."
+    },
+    {
+      "id": "zh-found-08-w09-ex",
+      "text": "下午两点见。",
+      "pinyin": "Xiàwǔ liǎng diǎn jiàn."
+    },
+    {
+      "id": "zh-found-08-w10-ex",
+      "text": "晚上在家学习。",
+      "pinyin": "Wǎnshang zài jiā xuéxí."
+    },
+    {
+      "id": "zh-found-08-w11-ex",
+      "text": "星期一上课。",
+      "pinyin": "Xīngqīyī shàng kè."
+    },
+    {
+      "id": "zh-found-08-w12-ex",
+      "text": "我们九点上课。",
+      "pinyin": "Wǒmen jiǔ diǎn shàng kè."
+    },
+    {
+      "id": "zh-found-09-w01-ex",
+      "text": "我有书。",
+      "pinyin": "Wǒ yǒu shū."
+    },
+    {
+      "id": "zh-found-09-w02-ex",
+      "text": "我没有车。",
+      "pinyin": "Wǒ méiyǒu chē."
+    },
+    {
+      "id": "zh-found-09-w03-ex",
+      "text": "这是我的书。",
+      "pinyin": "Zhè shì wǒ de shū."
+    },
+    {
+      "id": "zh-found-09-w04-ex",
+      "text": "我的书在家。",
+      "pinyin": "Wǒ de shū zài jiā."
+    },
+    {
+      "id": "zh-found-09-w05-ex",
+      "text": "桌子上有书。",
+      "pinyin": "Zhuōzi shàng yǒu shū."
+    },
+    {
+      "id": "zh-found-09-w06-ex",
+      "text": "这儿有两把椅子。",
+      "pinyin": "Zhèr yǒu liǎng bǎ yǐzi."
+    },
+    {
+      "id": "zh-found-09-w07-ex",
+      "text": "这是你的手机吗？",
+      "pinyin": "Zhè shì nǐ de shǒujī ma?"
+    },
+    {
+      "id": "zh-found-09-w08-ex",
+      "text": "我的朋友在家。",
+      "pinyin": "Wǒ de péngyou zài jiā."
+    },
+    {
+      "id": "zh-found-09-w09-ex",
+      "text": "他是我的同学。",
+      "pinyin": "Tā shì wǒ de tóngxué."
+    },
+    {
+      "id": "zh-found-09-w10-ex",
+      "text": "我有一个本子。",
+      "pinyin": "Wǒ yǒu yī ge běnzi."
+    },
+    {
+      "id": "zh-found-09-w11-ex",
+      "text": "这是老师的笔。",
+      "pinyin": "Zhè shì lǎoshī de bǐ."
+    },
+    {
+      "id": "zh-found-09-w12-ex",
+      "text": "我没有电脑。",
+      "pinyin": "Wǒ méiyǒu diànnǎo."
+    },
+    {
+      "id": "zh-found-10-w01-ex",
+      "text": "一个人。",
+      "pinyin": "Yī ge rén."
+    },
+    {
+      "id": "zh-found-10-w02-ex",
+      "text": "两本书。",
+      "pinyin": "Liǎng běn shū."
+    },
+    {
+      "id": "zh-found-10-w03-ex",
+      "text": "三张纸。",
+      "pinyin": "Sān zhāng zhǐ."
+    },
+    {
+      "id": "zh-found-10-w04-ex",
+      "text": "一只猫。",
+      "pinyin": "Yī zhī māo."
+    },
+    {
+      "id": "zh-found-10-w05-ex",
+      "text": "两杯水。",
+      "pinyin": "Liǎng bēi shuǐ."
+    },
+    {
+      "id": "zh-found-10-w06-ex",
+      "text": "我要一杯水。",
+      "pinyin": "Wǒ yào yī bēi shuǐ."
+    },
+    {
+      "id": "zh-found-10-w07-ex",
+      "text": "这张纸很大。",
+      "pinyin": "Zhè zhāng zhǐ hěn dà."
+    },
+    {
+      "id": "zh-found-10-w08-ex",
+      "text": "我有两张票。",
+      "pinyin": "Wǒ yǒu liǎng zhāng piào."
+    },
+    {
+      "id": "zh-found-10-w09-ex",
+      "text": "那只猫很小。",
+      "pinyin": "Nà zhī māo hěn xiǎo."
+    },
+    {
+      "id": "zh-found-10-w10-ex",
+      "text": "我有一只狗。",
+      "pinyin": "Wǒ yǒu yī zhī gǒu."
+    },
+    {
+      "id": "zh-found-10-w11-ex",
+      "text": "这个杯子是我的。",
+      "pinyin": "Zhè ge bēizi shì wǒ de."
+    },
+    {
+      "id": "zh-found-10-w12-ex",
+      "text": "我要两个苹果。",
+      "pinyin": "Wǒ yào liǎng ge píngguǒ."
+    },
+    {
+      "id": "zh-found-11-w01-ex",
+      "text": "书在桌子上。",
+      "pinyin": "Shū zài zhuōzi shàng."
+    },
+    {
+      "id": "zh-found-11-w02-ex",
+      "text": "手机在椅子上。",
+      "pinyin": "Shǒujī zài yǐzi shàng."
+    },
+    {
+      "id": "zh-found-11-w03-ex",
+      "text": "猫在桌子下。",
+      "pinyin": "Māo zài zhuōzi xià."
+    },
+    {
+      "id": "zh-found-11-w04-ex",
+      "text": "书在包里面。",
+      "pinyin": "Shū zài bāo lǐmian."
+    },
+    {
+      "id": "zh-found-11-w05-ex",
+      "text": "车在外面。",
+      "pinyin": "Chē zài wàimian."
+    },
+    {
+      "id": "zh-found-11-w06-ex",
+      "text": "学校前面有车。",
+      "pinyin": "Xuéxiào qiánmian yǒu chē."
+    },
+    {
+      "id": "zh-found-11-w07-ex",
+      "text": "家后面有树。",
+      "pinyin": "Jiā hòumian yǒu shù."
+    },
+    {
+      "id": "zh-found-11-w08-ex",
+      "text": "门在左边。",
+      "pinyin": "Mén zài zuǒbian."
+    },
+    {
+      "id": "zh-found-11-w09-ex",
+      "text": "窗户在右边。",
+      "pinyin": "Chuānghu zài yòubian."
+    },
+    {
+      "id": "zh-found-11-w10-ex",
+      "text": "学校旁边有商店。",
+      "pinyin": "Xuéxiào pángbiān yǒu shāngdiàn."
+    },
+    {
+      "id": "zh-found-11-w11-ex",
+      "text": "书在包里。",
+      "pinyin": "Shū zài bāo lǐ."
+    },
+    {
+      "id": "zh-found-11-w12-ex",
+      "text": "商店在学校旁边。",
+      "pinyin": "Shāngdiàn zài xuéxiào pángbiān."
+    },
+    {
+      "id": "zh-found-12-w01-ex",
+      "text": "我想学中文。",
+      "pinyin": "Wǒ xiǎng xué Zhōngwén."
+    },
+    {
+      "id": "zh-found-12-w02-ex",
+      "text": "我要一杯水。",
+      "pinyin": "Wǒ yào yī bēi shuǐ."
+    },
+    {
+      "id": "zh-found-12-w03-ex",
+      "text": "我会游泳。",
+      "pinyin": "Wǒ huì yóuyǒng."
+    },
+    {
+      "id": "zh-found-12-w04-ex",
+      "text": "我今天不能来。",
+      "pinyin": "Wǒ jīntiān bù néng lái."
+    },
+    {
+      "id": "zh-found-12-w05-ex",
+      "text": "我可以坐这儿吗？",
+      "pinyin": "Wǒ kěyǐ zuò zhèr ma?"
+    },
+    {
+      "id": "zh-found-12-w06-ex",
+      "text": "她会游泳。",
+      "pinyin": "Tā huì yóuyǒng."
+    },
+    {
+      "id": "zh-found-12-w07-ex",
+      "text": "我不会开车。",
+      "pinyin": "Wǒ bù huì kāi chē."
+    },
+    {
+      "id": "zh-found-12-w08-ex",
+      "text": "你明天能来吗？",
+      "pinyin": "Nǐ míngtiān néng lái ma?"
+    },
+    {
+      "id": "zh-found-12-w09-ex",
+      "text": "我想去学校。",
+      "pinyin": "Wǒ xiǎng qù xuéxiào."
+    },
+    {
+      "id": "zh-found-12-w10-ex",
+      "text": "请坐。",
+      "pinyin": "Qǐng zuò."
+    },
+    {
+      "id": "zh-found-12-w11-ex",
+      "text": "我想学汉字。",
+      "pinyin": "Wǒ xiǎng xué Hànzì."
+    },
+    {
+      "id": "zh-found-12-w12-ex",
+      "text": "这里不可以吃东西。",
+      "pinyin": "Zhèlǐ bù kěyǐ chī dōngxi."
+    },
+    {
+      "id": "zh-found-13-w01-ex",
+      "text": "我没买书。",
+      "pinyin": "Wǒ méi mǎi shū."
+    },
+    {
+      "id": "zh-found-13-w02-ex",
+      "text": "我还没吃饭。",
+      "pinyin": "Wǒ hái méi chī fàn."
+    },
+    {
+      "id": "zh-found-13-w03-ex",
+      "text": "我已经吃饭了。",
+      "pinyin": "Wǒ yǐjīng chī fàn le."
+    },
+    {
+      "id": "zh-found-13-w04-ex",
+      "text": "昨天我没去学校。",
+      "pinyin": "Zuótiān wǒ méi qù xuéxiào."
+    },
+    {
+      "id": "zh-found-13-w05-ex",
+      "text": "我没买票。",
+      "pinyin": "Wǒ méi mǎi piào."
+    },
+    {
+      "id": "zh-found-13-w06-ex",
+      "text": "我还没吃饭。",
+      "pinyin": "Wǒ hái méi chī fàn."
+    },
+    {
+      "id": "zh-found-13-w07-ex",
+      "text": "我不喝咖啡。",
+      "pinyin": "Wǒ bù hē kāfēi."
+    },
+    {
+      "id": "zh-found-13-w08-ex",
+      "text": "他不喝咖啡。",
+      "pinyin": "Tā bù hē kāfēi."
+    },
+    {
+      "id": "zh-found-13-w09-ex",
+      "text": "我不饿。",
+      "pinyin": "Wǒ bù è."
+    },
+    {
+      "id": "zh-found-13-w10-ex",
+      "text": "我没有钱。",
+      "pinyin": "Wǒ méiyǒu qián."
+    },
+    {
+      "id": "zh-found-13-w11-ex",
+      "text": "她常常看书。",
+      "pinyin": "Tā chángcháng kàn shū."
+    },
+    {
+      "id": "zh-found-13-w12-ex",
+      "text": "我不知道。",
+      "pinyin": "Wǒ bù zhīdào."
+    },
+    {
+      "id": "zh-found-14-w01-ex",
+      "text": "我买书了。",
+      "pinyin": "Wǒ mǎi shū le."
+    },
+    {
+      "id": "zh-found-14-w02-ex",
+      "text": "下雨了。",
+      "pinyin": "Xià yǔ le."
+    },
+    {
+      "id": "zh-found-14-w03-ex",
+      "text": "课开始了。",
+      "pinyin": "Kè kāishǐ le."
+    },
+    {
+      "id": "zh-found-14-w04-ex",
+      "text": "课结束了。",
+      "pinyin": "Kè jiéshù le."
+    },
+    {
+      "id": "zh-found-14-w05-ex",
+      "text": "他到了。",
+      "pinyin": "Tā dào le."
+    },
+    {
+      "id": "zh-found-14-w06-ex",
+      "text": "老师走了。",
+      "pinyin": "Lǎoshī zǒu le."
+    },
+    {
+      "id": "zh-found-14-w07-ex",
+      "text": "我看见他了。",
+      "pinyin": "Wǒ kànjiàn tā le."
+    },
+    {
+      "id": "zh-found-14-w08-ex",
+      "text": "我做了晚饭。",
+      "pinyin": "Wǒ zuò le wǎnfàn."
+    },
+    {
+      "id": "zh-found-14-w09-ex",
+      "text": "我吃了晚饭。",
+      "pinyin": "Wǒ chī le wǎnfàn."
+    },
+    {
+      "id": "zh-found-14-w10-ex",
+      "text": "昨天晚上我看了书。",
+      "pinyin": "Zuótiān wǎnshang wǒ kàn le shū."
+    },
+    {
+      "id": "zh-found-14-w11-ex",
+      "text": "现在下雨了。",
+      "pinyin": "Xiànzài xià yǔ le."
+    },
+    {
+      "id": "zh-found-14-w12-ex",
+      "text": "我不再喝咖啡。",
+      "pinyin": "Wǒ bù zài hē kāfēi."
+    },
+    {
+      "id": "zh-found-15-w01-ex",
+      "text": "这个包很大。",
+      "pinyin": "Zhè ge bāo hěn dà."
+    },
+    {
+      "id": "zh-found-15-w02-ex",
+      "text": "那只猫很小。",
+      "pinyin": "Nà zhī māo hěn xiǎo."
+    },
+    {
+      "id": "zh-found-15-w03-ex",
+      "text": "他比我高。",
+      "pinyin": "Tā bǐ wǒ gāo."
+    },
+    {
+      "id": "zh-found-15-w04-ex",
+      "text": "这把椅子很矮。",
+      "pinyin": "Zhè bǎ yǐzi hěn ǎi."
+    },
+    {
+      "id": "zh-found-15-w05-ex",
+      "text": "这本书很贵。",
+      "pinyin": "Zhè běn shū hěn guì."
+    },
+    {
+      "id": "zh-found-15-w06-ex",
+      "text": "那本书便宜。",
+      "pinyin": "Nà běn shū piányi."
+    },
+    {
+      "id": "zh-found-15-w07-ex",
+      "text": "今天很热。",
+      "pinyin": "Jīntiān hěn rè."
+    },
+    {
+      "id": "zh-found-15-w08-ex",
+      "text": "今天不冷。",
+      "pinyin": "Jīntiān bù lěng."
+    },
+    {
+      "id": "zh-found-15-w09-ex",
+      "text": "他走得很快。",
+      "pinyin": "Tā zǒu de hěn kuài."
+    },
+    {
+      "id": "zh-found-15-w10-ex",
+      "text": "请说慢一点儿。",
+      "pinyin": "Qǐng shuō màn yīdiǎnr."
+    },
+    {
+      "id": "zh-found-15-w11-ex",
+      "text": "这本书比那本贵。",
+      "pinyin": "Zhè běn shū bǐ nà běn guì."
+    },
+    {
+      "id": "zh-found-15-w12-ex",
+      "text": "两本书一样贵。",
+      "pinyin": "Liǎng běn shū yīyàng guì."
+    },
+    {
+      "id": "zh-found-16-w01-ex",
+      "text": "我学汉字。",
+      "pinyin": "Wǒ xué Hànzì."
+    },
+    {
+      "id": "zh-found-16-w02-ex",
+      "text": "这个字很大。",
+      "pinyin": "Zhè ge zì hěn dà."
+    },
+    {
+      "id": "zh-found-16-w03-ex",
+      "text": "学生是一个词。",
+      "pinyin": "Xuésheng shì yī ge cí."
+    },
+    {
+      "id": "zh-found-16-w04-ex",
+      "text": "我查这个字的部首。",
+      "pinyin": "Wǒ chá zhè ge zì de bùshǒu."
+    },
+    {
+      "id": "zh-found-16-w05-ex",
+      "text": "这是木头。",
+      "pinyin": "Zhè shì mùtou."
+    },
+    {
+      "id": "zh-found-16-w06-ex",
+      "text": "这里有树林。",
+      "pinyin": "Zhèlǐ yǒu shùlín."
+    },
+    {
+      "id": "zh-found-16-w07-ex",
+      "text": "森林很大。",
+      "pinyin": "Sēnlín hěn dà."
+    },
+    {
+      "id": "zh-found-16-w08-ex",
+      "text": "日字有四画。",
+      "pinyin": "Rì zì yǒu sì huà."
+    },
+    {
+      "id": "zh-found-16-w09-ex",
+      "text": "三月上课。",
+      "pinyin": "Sān yuè shàng kè."
+    },
+    {
+      "id": "zh-found-16-w10-ex",
+      "text": "我想休息。",
+      "pinyin": "Wǒ xiǎng xiūxi."
+    },
+    {
+      "id": "zh-found-16-w11-ex",
+      "text": "学校旁边有一条河。",
+      "pinyin": "Xuéxiào pángbiān yǒu yī tiáo hé."
+    },
+    {
+      "id": "zh-found-16-w12-ex",
+      "text": "我给他打电话。",
+      "pinyin": "Wǒ gěi tā dǎ diànhuà."
+    },
+    {
+      "id": "zh-found-17-w01-ex",
+      "text": "十的第一画是横。",
+      "pinyin": "Shí de dì yī huà shì héng."
+    },
+    {
+      "id": "zh-found-17-w02-ex",
+      "text": "十的第二画是竖。",
+      "pinyin": "Shí de dì èr huà shì shù."
+    },
+    {
+      "id": "zh-found-17-w03-ex",
+      "text": "人的第一画是撇。",
+      "pinyin": "Rén de dì yī huà shì piě."
+    },
+    {
+      "id": "zh-found-17-w04-ex",
+      "text": "人的第二画是捺。",
+      "pinyin": "Rén de dì èr huà shì nà."
+    },
+    {
+      "id": "zh-found-17-w05-ex",
+      "text": "这是一个点。",
+      "pinyin": "Zhè shì yī ge diǎn."
+    },
+    {
+      "id": "zh-found-17-w06-ex",
+      "text": "请看这个提。",
+      "pinyin": "Qǐng kàn zhè ge tí."
+    },
+    {
+      "id": "zh-found-17-w07-ex",
+      "text": "横折是一画。",
+      "pinyin": "Héngzhé shì yī huà."
+    },
+    {
+      "id": "zh-found-17-w08-ex",
+      "text": "这个字有钩。",
+      "pinyin": "Zhè ge zì yǒu gōu."
+    },
+    {
+      "id": "zh-found-17-w09-ex",
+      "text": "口有三画。",
+      "pinyin": "Kǒu yǒu sān huà."
+    },
+    {
+      "id": "zh-found-17-w10-ex",
+      "text": "人有两画。",
+      "pinyin": "Rén yǒu liǎng huà."
+    },
+    {
+      "id": "zh-found-17-w11-ex",
+      "text": "我写汉字。",
+      "pinyin": "Wǒ xiě Hànzì."
+    },
+    {
+      "id": "zh-found-17-w12-ex",
+      "text": "这个字有几画？",
+      "pinyin": "Zhè ge zì yǒu jǐ huà?"
+    },
+    {
+      "id": "zh-found-18-w01-ex",
+      "text": "请给我菜单。",
+      "pinyin": "Qǐng gěi wǒ càidān."
+    },
+    {
+      "id": "zh-found-18-w02-ex",
+      "text": "我要一碗面。",
+      "pinyin": "Wǒ yào yī wǎn miàn."
+    },
+    {
+      "id": "zh-found-18-w03-ex",
+      "text": "我要米饭。",
+      "pinyin": "Wǒ yào mǐfàn."
+    },
+    {
+      "id": "zh-found-18-w04-ex",
+      "text": "两碗面。",
+      "pinyin": "Liǎng wǎn miàn."
+    },
+    {
+      "id": "zh-found-18-w05-ex",
+      "text": "一杯茶。",
+      "pinyin": "Yī bēi chá."
+    },
+    {
+      "id": "zh-found-18-w06-ex",
+      "text": "不要辣。",
+      "pinyin": "Bù yào là."
+    },
+    {
+      "id": "zh-found-18-w07-ex",
+      "text": "一共三十元。",
+      "pinyin": "Yīgòng sānshí yuán."
+    },
+    {
+      "id": "zh-found-18-w08-ex",
+      "text": "十五块。",
+      "pinyin": "Shíwǔ kuài."
+    },
+    {
+      "id": "zh-found-18-w09-ex",
+      "text": "可以用现金吗？",
+      "pinyin": "Kěyǐ yòng xiànjīn ma?"
+    },
+    {
+      "id": "zh-found-18-w10-ex",
+      "text": "这里可以刷卡。",
+      "pinyin": "Zhèlǐ kěyǐ shuā kǎ."
+    },
+    {
+      "id": "zh-found-18-w11-ex",
+      "text": "请给我水。",
+      "pinyin": "Qǐng gěi wǒ shuǐ."
+    },
+    {
+      "id": "zh-found-18-w12-ex",
+      "text": "请坐。",
+      "pinyin": "Qǐng zuò."
+    },
+    {
+      "id": "zh-found-19-w01-ex",
+      "text": "我看消息。",
+      "pinyin": "Wǒ kàn xiāoxi."
+    },
+    {
+      "id": "zh-found-19-w02-ex",
+      "text": "明天见。",
+      "pinyin": "Míngtiān jiàn."
+    },
+    {
+      "id": "zh-found-19-w03-ex",
+      "text": "在学校门口见。",
+      "pinyin": "Zài xuéxiào ménkǒu jiàn."
+    },
+    {
+      "id": "zh-found-19-w04-ex",
+      "text": "改到三点。",
+      "pinyin": "Gǎi dào sān diǎn."
+    },
+    {
+      "id": "zh-found-19-w05-ex",
+      "text": "请带笔。",
+      "pinyin": "Qǐng dài bǐ."
+    },
+    {
+      "id": "zh-found-19-w06-ex",
+      "text": "不用带书。",
+      "pinyin": "Bù yòng dài shū."
+    },
+    {
+      "id": "zh-found-19-w07-ex",
+      "text": "请安静。",
+      "pinyin": "Qǐng ānjìng."
+    },
+    {
+      "id": "zh-found-19-w08-ex",
+      "text": "禁止吸烟。",
+      "pinyin": "Jìnzhǐ xī yān."
+    },
+    {
+      "id": "zh-found-19-w09-ex",
+      "text": "这里禁止吸烟。",
+      "pinyin": "Zhèlǐ jìnzhǐ xī yān."
+    },
+    {
+      "id": "zh-found-19-w10-ex",
+      "text": "入口在左边。",
+      "pinyin": "Rùkǒu zài zuǒbian."
+    },
+    {
+      "id": "zh-found-19-w11-ex",
+      "text": "出口在右边。",
+      "pinyin": "Chūkǒu zài yòubian."
+    },
+    {
+      "id": "zh-found-19-w12-ex",
+      "text": "图书馆里请安静。",
+      "pinyin": "Túshūguǎn lǐ qǐng ānjìng."
+    },
+    {
+      "id": "zh-found-20-w01-ex",
+      "text": "我准备一本书。",
+      "pinyin": "Wǒ zhǔnbèi yī běn shū."
+    },
+    {
+      "id": "zh-found-20-w02-ex",
+      "text": "我们每天练习。",
+      "pinyin": "Wǒmen měi tiān liànxí."
+    },
+    {
+      "id": "zh-found-20-w03-ex",
+      "text": "我明天复习。",
+      "pinyin": "Wǒ míngtiān fùxí."
+    },
+    {
+      "id": "zh-found-20-w04-ex",
+      "text": "我有一个问题。",
+      "pinyin": "Wǒ yǒu yī ge wèntí."
+    },
+    {
+      "id": "zh-found-20-w05-ex",
+      "text": "请回答问题。",
+      "pinyin": "Qǐng huídá wèntí."
+    },
+    {
+      "id": "zh-found-20-w06-ex",
+      "text": "我听老师说话。",
+      "pinyin": "Wǒ tīng lǎoshī shuō huà."
+    },
+    {
+      "id": "zh-found-20-w07-ex",
+      "text": "请读这个词。",
+      "pinyin": "Qǐng dú zhè ge cí."
+    },
+    {
+      "id": "zh-found-20-w08-ex",
+      "text": "请说慢一点儿。",
+      "pinyin": "Qǐng shuō màn yīdiǎnr."
+    },
+    {
+      "id": "zh-found-20-w09-ex",
+      "text": "这个回答对。",
+      "pinyin": "Zhè ge huídá duì."
+    },
+    {
+      "id": "zh-found-20-w10-ex",
+      "text": "这个字写错了。",
+      "pinyin": "Zhè ge zì xiě cuò le."
+    },
+    {
+      "id": "zh-found-20-w11-ex",
+      "text": "我们一起复习。",
+      "pinyin": "Wǒmen yīqǐ fùxí."
+    },
+    {
+      "id": "zh-found-20-w12-ex",
+      "text": "谢谢你的帮助。",
+      "pinyin": "Xièxie nǐ de bāngzhù."
+    },
+    {
+      "id": "zh-found-21-w01-ex",
+      "text": "我去过北京。",
+      "pinyin": "Wǒ qùguo Běijīng."
+    },
+    {
+      "id": "zh-found-21-w02-ex",
+      "text": "我以前住在这里。",
+      "pinyin": "Wǒ yǐqián zhù zài zhèlǐ."
+    },
+    {
+      "id": "zh-found-21-w03-ex",
+      "text": "我去过两次。",
+      "pinyin": "Wǒ qùguo liǎng cì."
+    },
+    {
+      "id": "zh-found-21-w04-ex",
+      "text": "我从来没去过。",
+      "pinyin": "Wǒ cónglái méi qùguo."
+    },
+    {
+      "id": "zh-found-21-w05-ex",
+      "text": "我想去北京。",
+      "pinyin": "Wǒ xiǎng qù Běijīng."
+    },
+    {
+      "id": "zh-found-21-w06-ex",
+      "text": "她去过上海。",
+      "pinyin": "Tā qùguo Shànghǎi."
+    },
+    {
+      "id": "zh-found-21-w07-ex",
+      "text": "我吃过饺子。",
+      "pinyin": "Wǒ chīguo jiǎozi."
+    },
+    {
+      "id": "zh-found-21-w08-ex",
+      "text": "我喜欢旅行。",
+      "pinyin": "Wǒ xǐhuan lǚxíng."
+    },
+    {
+      "id": "zh-found-21-w09-ex",
+      "text": "他来过一次。",
+      "pinyin": "Tā láiguo yī cì."
+    },
+    {
+      "id": "zh-found-21-w10-ex",
+      "text": "我从来没吃过。",
+      "pinyin": "Wǒ cónglái méi chīguo."
+    },
+    {
+      "id": "zh-found-22-w01-ex",
+      "text": "她正在写字。",
+      "pinyin": "Tā zhèngzài xiě zì."
+    },
+    {
+      "id": "zh-found-22-w02-ex",
+      "text": "门开着。",
+      "pinyin": "Mén kāizhe."
+    },
+    {
+      "id": "zh-found-22-w03-ex",
+      "text": "老师站着。",
+      "pinyin": "Lǎoshī zhànzhe."
+    },
+    {
+      "id": "zh-found-22-w04-ex",
+      "text": "学生坐着。",
+      "pinyin": "Xuésheng zuòzhe."
+    },
+    {
+      "id": "zh-found-22-w05-ex",
+      "text": "我正在开门。",
+      "pinyin": "Wǒ zhèngzài kāi mén."
+    },
+    {
+      "id": "zh-found-22-w06-ex",
+      "text": "请关门。",
+      "pinyin": "Qǐng guān mén."
+    },
+    {
+      "id": "zh-found-22-w07-ex",
+      "text": "她穿着红衣服。",
+      "pinyin": "Tā chuānzhe hóng yīfu."
+    },
+    {
+      "id": "zh-found-22-w08-ex",
+      "text": "我正在等朋友。",
+      "pinyin": "Wǒ zhèngzài děng péngyou."
+    },
+    {
+      "id": "zh-found-22-w09-ex",
+      "text": "你现在在哪里？",
+      "pinyin": "Nǐ xiànzài zài nǎlǐ?"
+    },
+    {
+      "id": "zh-found-22-w10-ex",
+      "text": "你在做什么？",
+      "pinyin": "Nǐ zài zuò shénme?"
+    },
+    {
+      "id": "zh-found-23-w01-ex",
+      "text": "我听懂了。",
+      "pinyin": "Wǒ tīngdǒng le."
+    },
+    {
+      "id": "zh-found-23-w02-ex",
+      "text": "我看完这本书了。",
+      "pinyin": "Wǒ kànwán zhè běn shū le."
+    },
+    {
+      "id": "zh-found-23-w03-ex",
+      "text": "她写完了。",
+      "pinyin": "Tā xiěwán le."
+    },
+    {
+      "id": "zh-found-23-w04-ex",
+      "text": "我做完作业了。",
+      "pinyin": "Wǒ zuòwán zuòyè le."
+    },
+    {
+      "id": "zh-found-23-w05-ex",
+      "text": "他找到钥匙了。",
+      "pinyin": "Tā zhǎodào yàoshi le."
+    },
+    {
+      "id": "zh-found-23-w06-ex",
+      "text": "我看见老师了。",
+      "pinyin": "Wǒ kànjiàn lǎoshī le."
+    },
+    {
+      "id": "zh-found-23-w07-ex",
+      "text": "我吃完饭了。",
+      "pinyin": "Wǒ chīwán fàn le."
+    },
+    {
+      "id": "zh-found-23-w08-ex",
+      "text": "钥匙在桌子上。",
+      "pinyin": "Yàoshi zài zhuōzi shàng."
+    },
+    {
+      "id": "zh-found-23-w09-ex",
+      "text": "我在做作业。",
+      "pinyin": "Wǒ zài zuò zuòyè."
+    },
+    {
+      "id": "zh-found-23-w10-ex",
+      "text": "请再说一次。",
+      "pinyin": "Qǐng zài shuō yī cì."
+    },
+    {
+      "id": "zh-found-24-w01-ex",
+      "text": "我等了一个小时。",
+      "pinyin": "Wǒ děng le yī ge xiǎoshí."
+    },
+    {
+      "id": "zh-found-24-w02-ex",
+      "text": "休息十分钟。",
+      "pinyin": "Xiūxi shí fēnzhōng."
+    },
+    {
+      "id": "zh-found-24-w03-ex",
+      "text": "我学习半个小时。",
+      "pinyin": "Wǒ xuéxí bàn ge xiǎoshí."
+    },
+    {
+      "id": "zh-found-24-w04-ex",
+      "text": "你等了多久？",
+      "pinyin": "Nǐ děng le duō jiǔ?"
+    },
+    {
+      "id": "zh-found-24-w05-ex",
+      "text": "你每天学多长时间？",
+      "pinyin": "Nǐ měi tiān xué duō cháng shíjiān?"
+    },
+    {
+      "id": "zh-found-24-w06-ex",
+      "text": "我每天学中文。",
+      "pinyin": "Wǒ měi tiān xué Zhōngwén."
+    },
+    {
+      "id": "zh-found-24-w07-ex",
+      "text": "我每次看书一个小时。",
+      "pinyin": "Wǒ měi cì kàn shū yī ge xiǎoshí."
+    },
+    {
+      "id": "zh-found-24-w08-ex",
+      "text": "我每周去两次。",
+      "pinyin": "Wǒ měi zhōu qù liǎng cì."
+    },
+    {
+      "id": "zh-found-24-w09-ex",
+      "text": "我学了三个月。",
+      "pinyin": "Wǒ xué le sān ge yuè."
+    },
+    {
+      "id": "zh-found-24-w10-ex",
+      "text": "她住了两年。",
+      "pinyin": "Tā zhù le liǎng nián."
+    },
+    {
+      "id": "zh-found-25-w01-ex",
+      "text": "往左走。",
+      "pinyin": "Wǎng zuǒ zǒu."
+    },
+    {
+      "id": "zh-found-25-w02-ex",
+      "text": "一直走到路口。",
+      "pinyin": "Yīzhí zǒu dào lùkǒu."
+    },
+    {
+      "id": "zh-found-25-w03-ex",
+      "text": "图书馆在左边。",
+      "pinyin": "Túshūguǎn zài zuǒbian."
+    },
+    {
+      "id": "zh-found-25-w04-ex",
+      "text": "银行在右边。",
+      "pinyin": "Yínháng zài yòubian."
+    },
+    {
+      "id": "zh-found-25-w05-ex",
+      "text": "在路口往左拐。",
+      "pinyin": "Zài lùkǒu wǎng zuǒ guǎi."
+    },
+    {
+      "id": "zh-found-25-w06-ex",
+      "text": "红绿灯在前面。",
+      "pinyin": "Hónglǜdēng zài qiánmian."
+    },
+    {
+      "id": "zh-found-25-w07-ex",
+      "text": "往右拐。",
+      "pinyin": "Wǎng yòu guǎi."
+    },
+    {
+      "id": "zh-found-25-w08-ex",
+      "text": "先看书，然后写字。",
+      "pinyin": "Xiān kàn shū, ránhòu xiě zì."
+    },
+    {
+      "id": "zh-found-25-w09-ex",
+      "text": "因为下雨，我们坐车。",
+      "pinyin": "Yīnwèi xià yǔ, wǒmen zuò chē."
+    },
+    {
+      "id": "zh-found-25-w10-ex",
+      "text": "下雨了，所以我在家。",
+      "pinyin": "Xià yǔ le, suǒyǐ wǒ zài jiā."
+    },
+    {
+      "id": "zh-found-25-w11-ex",
+      "text": "我坐公共汽车去学校。",
+      "pinyin": "Wǒ zuò gōnggòng qìchē qù xuéxiào."
+    },
+    {
+      "id": "zh-found-25-w12-ex",
+      "text": "今天下雨。",
+      "pinyin": "Jīntiān xià yǔ."
+    },
+    {
+      "id": "zh-pinyin-map-w01-ex",
+      "text": "阿姨，你好！",
+      "pinyin": "Āyí, nǐ hǎo!"
+    },
+    {
+      "id": "zh-pinyin-map-w02-ex",
+      "text": "这是一只鹅。",
+      "pinyin": "Zhè shì yī zhī é."
+    },
+    {
+      "id": "zh-pinyin-map-w03-ex",
+      "text": "我爱家人。",
+      "pinyin": "Wǒ ài jiārén."
+    },
+    {
+      "id": "zh-pinyin-map-w04-ex",
+      "text": "这是耳朵。",
+      "pinyin": "Zhè shì ěrduo."
+    },
+    {
+      "id": "zh-pinyin-map-w05-ex",
+      "text": "我的牙不疼。",
+      "pinyin": "Wǒ de yá bù téng."
+    },
+    {
+      "id": "zh-pinyin-map-w06-ex",
+      "text": "夜里很安静。",
+      "pinyin": "Yèlǐ hěn ānjìng."
+    },
+    {
+      "id": "zh-pinyin-map-w07-ex",
+      "text": "天上有云。",
+      "pinyin": "Tiān shàng yǒu yún."
+    },
+    {
+      "id": "zh-pinyin-map-w08-ex",
+      "text": "我想吃鱼。",
+      "pinyin": "Wǒ xiǎng chī yú."
+    },
+    {
+      "id": "zh-pinyin-map-w09-ex",
+      "text": "外面有雪。",
+      "pinyin": "Wàimian yǒu xuě."
+    },
+    {
+      "id": "zh-pinyin-map-w10-ex",
+      "text": "这条路很长。",
+      "pinyin": "Zhè tiáo lù hěn cháng."
+    },
+    {
+      "id": "zh-pinyin-map-w11-ex",
+      "text": "我洗脸。",
+      "pinyin": "Wǒ xǐ liǎn."
+    },
+    {
+      "id": "zh-pinyin-map-w12-ex",
+      "text": "今天有风。",
+      "pinyin": "Jīntiān yǒu fēng."
+    }
+  ],
+  "packRevisions": [
+    {
+      "pack": "foundation-batch-01",
+      "from": "1.0.2",
+      "to": "1.0.3",
+      "examples": 51,
+      "archive": "content\\archive\\foundation-batch-01-1.0.2.json",
+      "oldChecksum": "c559e134e101a2ea683e54d3f7c6c66ff77187e3e894c11732b25d5ba6ba5140",
+      "newChecksum": "12f2fc4abc9a781074064d22c055a2e87039d3e34127cd939c422704f43c58e8",
+      "answerKeysAndSourceTextUnchanged": true
+    },
+    {
+      "pack": "foundation-batch-02",
+      "from": "1.0.3",
+      "to": "1.0.4",
+      "examples": 60,
+      "archive": "content\\archive\\foundation-batch-02-1.0.3.json",
+      "oldChecksum": "e8b8841b756708e3c4bf8c32125ba3f0acdd6e2c4d4be765c9347ee447abe457",
+      "newChecksum": "50cfa592c20c9889f68965cb60f388cc0b669eec4d28c55055628cde5f4befd6",
+      "answerKeysAndSourceTextUnchanged": true
+    },
+    {
+      "pack": "foundation-batch-03",
+      "from": "1.0.3",
+      "to": "1.0.4",
+      "examples": 60,
+      "archive": "content\\archive\\foundation-batch-03-1.0.3.json",
+      "oldChecksum": "c5c061135bb7075879affa3ffb0e778db2e3d56068063891b96d675859111f29",
+      "newChecksum": "15f24be25da9d4a07d0acd6ec2e1a9cbdce1a8ad339657538b3dc811e08c4b26",
+      "answerKeysAndSourceTextUnchanged": true
+    },
+    {
+      "pack": "foundation-batch-04",
+      "from": "1.0.2",
+      "to": "1.0.3",
+      "examples": 60,
+      "archive": "content\\archive\\foundation-batch-04-1.0.2.json",
+      "oldChecksum": "91a3102fa5dd8be351db7faffe5ec5f0a33090854b9b6e5a65a78ab529070dbb",
+      "newChecksum": "f97ddee066fb124323d9903aacb2b8e130adbaa048a4b3a50b6be63b8da210be",
+      "answerKeysAndSourceTextUnchanged": true
+    },
+    {
+      "pack": "foundation-batch-06",
+      "from": "1.0.1",
+      "to": "1.0.2",
+      "examples": 52,
+      "archive": "content\\archive\\foundation-batch-06-1.0.1.json",
+      "oldChecksum": "c5aefbb8f3e14bec2db0586991f348a5cdce2e649c5a97e64e5139e93ef7bb05",
+      "newChecksum": "bdbb85ac0a304087f42fbd9230812bc69ecc1a1c1d828512ec21fb9fd7b5f42c",
+      "answerKeysAndSourceTextUnchanged": true
+    },
+    {
+      "pack": "pronunciation-supplement",
+      "from": "1.0.2",
+      "to": "1.0.3",
+      "examples": 12,
+      "archive": "content\\archive\\pronunciation-supplement-1.0.2.json",
+      "oldChecksum": "44745e163f54415c5b5b7f6cf389cf02325d9e7145526f201295bab32bba8cf1",
+      "newChecksum": "40f5336aa22f3d393fd042ea8d62084fa746dd55d0bfdc5e324d37d978fb865b",
+      "answerKeysAndSourceTextUnchanged": true
+    }
+  ],
+  "secondReview": {
+    "reviewer": "Separate AI agent mandarin_next",
+    "scope": "All 282 unique sentences; 295 linked examples",
+    "findings": "No blocking syllable/tone errors found under stated convention",
+    "humanReviewed": false,
+    "acousticReview": false
+  }
+}

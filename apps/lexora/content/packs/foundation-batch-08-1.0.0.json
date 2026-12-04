@@ -1,0 +1,3138 @@
+{
+  "schemaVersion": 2,
+  "id": "foundation-batch-08",
+  "version": "1.0.0",
+  "provenance": {
+    "author": "Lexora · AI biên soạn và tự đối chiếu, chưa có người duyệt độc lập",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "oxford-grammar-advanced",
+      "mit-learning-chinese-2011"
+    ],
+    "createdAt": "2026-12-02",
+    "note": "Tình huống, bài giảng và câu hỏi viết mới; nguồn chỉ đối chiếu kiến thức, không sao chép bài tập."
+  },
+  "objectives": [
+    {
+      "id": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "prerequisites": [
+        "zh-found-25"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "So sánh hai vật, diễn đạt không bằng và ngang bằng; đọc số liệu mà không suy đoán chất lượng.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "prerequisites": [
+        "zh-found-26"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt 因为…所以…, 虽然…但是… và 如果…就…; không biến dự kiến thành sự thật.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "prerequisites": [
+        "zh-found-27"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt kết quả thực tế với khả năng đạt kết quả; yêu cầu nói lại khi nghe không rõ.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "prerequisites": [
+        "zh-found-28"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Dùng V得很… để nhận xét cách thực hiện; nhận ra vị trí của ba trợ từ cùng đọc de.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prerequisites": [
+        "zh-found-29"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Kết hợp so sánh, điều kiện, khả năng và nhận xét; phân biệt kế hoạch, sự thật và điều chưa biết.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "zh-found-26-w01",
+      "language": "zh",
+      "headword": "外套",
+      "pronunciation": "wàitào",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "áo khoác",
+      "meaningVi": "áo khoác",
+      "exampleIds": [
+        "zh-found-26-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-外套-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-26-w02",
+      "language": "zh",
+      "headword": "价格",
+      "pronunciation": "jiàgé",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "giá cả",
+      "meaningVi": "giá cả",
+      "exampleIds": [
+        "zh-found-26-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-价格-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-26-w03",
+      "language": "zh",
+      "headword": "一样",
+      "pronunciation": "yīyàng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "giống nhau; ngang bằng về mặt được nêu",
+      "meaningVi": "giống nhau; ngang bằng về mặt được nêu",
+      "exampleIds": [
+        "zh-found-26-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-一样-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-26-w04",
+      "language": "zh",
+      "headword": "大小",
+      "pronunciation": "dàxiǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "kích cỡ",
+      "meaningVi": "kích cỡ",
+      "exampleIds": [
+        "zh-found-26-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-大小-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-26-w05",
+      "language": "zh",
+      "headword": "颜色",
+      "pronunciation": "yánsè",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "màu sắc",
+      "meaningVi": "màu sắc",
+      "exampleIds": [
+        "zh-found-26-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-颜色-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-26-w06",
+      "language": "zh",
+      "headword": "轻",
+      "pronunciation": "qīng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nhẹ về trọng lượng",
+      "meaningVi": "nhẹ về trọng lượng",
+      "exampleIds": [
+        "zh-found-26-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-轻-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-26-w07",
+      "language": "zh",
+      "headword": "重",
+      "pronunciation": "zhòng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nặng về trọng lượng",
+      "meaningVi": "nặng về trọng lượng",
+      "exampleIds": [
+        "zh-found-26-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-重-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-26-w08",
+      "language": "zh",
+      "headword": "一点儿",
+      "pronunciation": "yīdiǎnr",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "một chút; lượng chênh nhỏ",
+      "meaningVi": "một chút; lượng chênh nhỏ",
+      "exampleIds": [
+        "zh-found-26-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-一点儿-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-26-w09",
+      "language": "zh",
+      "headword": "便宜",
+      "pronunciation": "piányi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "rẻ",
+      "meaningVi": "rẻ",
+      "exampleIds": [
+        "zh-found-26-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-便宜-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-26-w10",
+      "language": "zh",
+      "headword": "合适",
+      "pronunciation": "héshì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "phù hợp; vừa vặn",
+      "meaningVi": "phù hợp; vừa vặn",
+      "exampleIds": [
+        "zh-found-26-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-合适-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-27-w01",
+      "language": "zh",
+      "headword": "因为",
+      "pronunciation": "yīnwèi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "vì; giới thiệu nguyên nhân",
+      "meaningVi": "vì; giới thiệu nguyên nhân",
+      "exampleIds": [
+        "zh-found-27-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-因为-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-27-w02",
+      "language": "zh",
+      "headword": "所以",
+      "pronunciation": "suǒyǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nên; nêu kết quả",
+      "meaningVi": "nên; nêu kết quả",
+      "exampleIds": [
+        "zh-found-27-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-所以-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-27-w03",
+      "language": "zh",
+      "headword": "虽然",
+      "pronunciation": "suīrán",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mặc dù",
+      "meaningVi": "mặc dù",
+      "exampleIds": [
+        "zh-found-27-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-虽然-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-27-w04",
+      "language": "zh",
+      "headword": "但是",
+      "pronunciation": "dànshì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nhưng",
+      "meaningVi": "nhưng",
+      "exampleIds": [
+        "zh-found-27-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-但是-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-27-w05",
+      "language": "zh",
+      "headword": "如果",
+      "pronunciation": "rúguǒ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nếu",
+      "meaningVi": "nếu",
+      "exampleIds": [
+        "zh-found-27-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-如果-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-27-w06",
+      "language": "zh",
+      "headword": "就",
+      "pronunciation": "jiù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "thì; trong vế kết quả điều kiện",
+      "meaningVi": "thì; trong vế kết quả điều kiện",
+      "exampleIds": [
+        "zh-found-27-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-就-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-27-w07",
+      "language": "zh",
+      "headword": "取消",
+      "pronunciation": "qǔxiāo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "hủy bỏ",
+      "meaningVi": "hủy bỏ",
+      "exampleIds": [
+        "zh-found-27-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-取消-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-27-w08",
+      "language": "zh",
+      "headword": "改",
+      "pronunciation": "gǎi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đổi; sửa",
+      "meaningVi": "đổi; sửa",
+      "exampleIds": [
+        "zh-found-27-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-改-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-27-w09",
+      "language": "zh",
+      "headword": "活动",
+      "pronunciation": "huódòng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "hoạt động",
+      "meaningVi": "hoạt động",
+      "exampleIds": [
+        "zh-found-27-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-活动-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-27-w10",
+      "language": "zh",
+      "headword": "确认",
+      "pronunciation": "quèrèn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "xác nhận",
+      "meaningVi": "xác nhận",
+      "exampleIds": [
+        "zh-found-27-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-确认-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-28-w01",
+      "language": "zh",
+      "headword": "听得懂",
+      "pronunciation": "tīng de dǒng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nghe hiểu được",
+      "meaningVi": "nghe hiểu được",
+      "exampleIds": [
+        "zh-found-28-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-听得懂-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-28-w02",
+      "language": "zh",
+      "headword": "听不懂",
+      "pronunciation": "tīng bu dǒng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nghe không hiểu",
+      "meaningVi": "nghe không hiểu",
+      "exampleIds": [
+        "zh-found-28-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-听不懂-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-28-w03",
+      "language": "zh",
+      "headword": "看得懂",
+      "pronunciation": "kàn de dǒng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đọc hiểu được",
+      "meaningVi": "đọc hiểu được",
+      "exampleIds": [
+        "zh-found-28-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-看得懂-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-28-w04",
+      "language": "zh",
+      "headword": "看不见",
+      "pronunciation": "kàn bu jiàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "không nhìn thấy được",
+      "meaningVi": "không nhìn thấy được",
+      "exampleIds": [
+        "zh-found-28-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-看不见-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-28-w05",
+      "language": "zh",
+      "headword": "做不完",
+      "pronunciation": "zuò bu wán",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "không làm xong nổi",
+      "meaningVi": "không làm xong nổi",
+      "exampleIds": [
+        "zh-found-28-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-做不完-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-28-w06",
+      "language": "zh",
+      "headword": "清楚",
+      "pronunciation": "qīngchu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "rõ ràng",
+      "meaningVi": "rõ ràng",
+      "exampleIds": [
+        "zh-found-28-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-清楚-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-28-w07",
+      "language": "zh",
+      "headword": "声音",
+      "pronunciation": "shēngyīn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "âm thanh; tiếng nói",
+      "meaningVi": "âm thanh; tiếng nói",
+      "exampleIds": [
+        "zh-found-28-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-声音-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-28-w08",
+      "language": "zh",
+      "headword": "遍",
+      "pronunciation": "biàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "lần; một lượt trọn vẹn",
+      "meaningVi": "lần; một lượt trọn vẹn",
+      "exampleIds": [
+        "zh-found-28-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-遍-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-28-w09",
+      "language": "zh",
+      "headword": "慢",
+      "pronunciation": "màn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "chậm",
+      "meaningVi": "chậm",
+      "exampleIds": [
+        "zh-found-28-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-慢-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-28-w10",
+      "language": "zh",
+      "headword": "句子",
+      "pronunciation": "jùzi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "câu",
+      "meaningVi": "câu",
+      "exampleIds": [
+        "zh-found-28-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-句子-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-29-w01",
+      "language": "zh",
+      "headword": "认真",
+      "pronunciation": "rènzhēn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nghiêm túc; chăm chú",
+      "meaningVi": "nghiêm túc; chăm chú",
+      "exampleIds": [
+        "zh-found-29-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-认真-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-29-w02",
+      "language": "zh",
+      "headword": "快",
+      "pronunciation": "kuài",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nhanh",
+      "meaningVi": "nhanh",
+      "exampleIds": [
+        "zh-found-29-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-快-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-29-w03",
+      "language": "zh",
+      "headword": "慢慢",
+      "pronunciation": "mànmàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "chậm rãi",
+      "meaningVi": "chậm rãi",
+      "exampleIds": [
+        "zh-found-29-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-慢慢-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-29-w04",
+      "language": "zh",
+      "headword": "漂亮",
+      "pronunciation": "piàoliang",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đẹp",
+      "meaningVi": "đẹp",
+      "exampleIds": [
+        "zh-found-29-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-漂亮-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-29-w05",
+      "language": "zh",
+      "headword": "怎么样",
+      "pronunciation": "zěnmeyàng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "thế nào; hỏi tình trạng/cách làm",
+      "meaningVi": "thế nào; hỏi tình trạng/cách làm",
+      "exampleIds": [
+        "zh-found-29-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-怎么样-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-29-w06",
+      "language": "zh",
+      "headword": "练习",
+      "pronunciation": "liànxí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "luyện tập",
+      "meaningVi": "luyện tập",
+      "exampleIds": [
+        "zh-found-29-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-练习-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-29-w07",
+      "language": "zh",
+      "headword": "进步",
+      "pronunciation": "jìnbù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tiến bộ",
+      "meaningVi": "tiến bộ",
+      "exampleIds": [
+        "zh-found-29-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-进步-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-29-w08",
+      "language": "zh",
+      "headword": "发音",
+      "pronunciation": "fāyīn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "phát âm",
+      "meaningVi": "phát âm",
+      "exampleIds": [
+        "zh-found-29-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-发音-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-29-w09",
+      "language": "zh",
+      "headword": "大声",
+      "pronunciation": "dàshēng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "to tiếng; lớn tiếng",
+      "meaningVi": "to tiếng; lớn tiếng",
+      "exampleIds": [
+        "zh-found-29-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-大声-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-29-w10",
+      "language": "zh",
+      "headword": "努力",
+      "pronunciation": "nǔlì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nỗ lực",
+      "meaningVi": "nỗ lực",
+      "exampleIds": [
+        "zh-found-29-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-努力-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-30-w01",
+      "language": "zh",
+      "headword": "会议室",
+      "pronunciation": "huìyìshì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "phòng họp",
+      "meaningVi": "phòng họp",
+      "exampleIds": [
+        "zh-found-30-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-会议室-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-30-w02",
+      "language": "zh",
+      "headword": "安静",
+      "pronunciation": "ānjìng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "yên tĩnh",
+      "meaningVi": "yên tĩnh",
+      "exampleIds": [
+        "zh-found-30-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-安静-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-30-w03",
+      "language": "zh",
+      "headword": "参加",
+      "pronunciation": "cānjiā",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tham gia",
+      "meaningVi": "tham gia",
+      "exampleIds": [
+        "zh-found-30-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-参加-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-30-w04",
+      "language": "zh",
+      "headword": "讨论",
+      "pronunciation": "tǎolùn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "thảo luận",
+      "meaningVi": "thảo luận",
+      "exampleIds": [
+        "zh-found-30-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-讨论-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-30-w05",
+      "language": "zh",
+      "headword": "解释",
+      "pronunciation": "jiěshì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "giải thích",
+      "meaningVi": "giải thích",
+      "exampleIds": [
+        "zh-found-30-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-解释-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-30-w06",
+      "language": "zh",
+      "headword": "消息",
+      "pronunciation": "xiāoxi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tin nhắn; tin tức",
+      "meaningVi": "tin nhắn; tin tức",
+      "exampleIds": [
+        "zh-found-30-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-消息-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-30-w07",
+      "language": "zh",
+      "headword": "另外",
+      "pronunciation": "lìngwài",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "còn lại; khác",
+      "meaningVi": "còn lại; khác",
+      "exampleIds": [
+        "zh-found-30-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-另外-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-30-w08",
+      "language": "zh",
+      "headword": "问题",
+      "pronunciation": "wèntí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "vấn đề; câu hỏi",
+      "meaningVi": "vấn đề; câu hỏi",
+      "exampleIds": [
+        "zh-found-30-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-问题-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-30-w09",
+      "language": "zh",
+      "headword": "一起",
+      "pronunciation": "yīqǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "cùng nhau",
+      "meaningVi": "cùng nhau",
+      "exampleIds": [
+        "zh-found-30-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-一起-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-30-w10",
+      "language": "zh",
+      "headword": "选",
+      "pronunciation": "xuǎn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "chọn",
+      "meaningVi": "chọn",
+      "exampleIds": [
+        "zh-found-30-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-选-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "zh-found-26-w01-ex",
+      "text": "这件外套很暖和。",
+      "translationVi": "Chiếc áo khoác này ấm.",
+      "pinyin": "Zhè jiàn wàitào hěn nuǎnhuo."
+    },
+    {
+      "id": "zh-found-26-w02-ex",
+      "text": "价格是八十块。",
+      "translationVi": "Giá là tám mươi tệ.",
+      "pinyin": "Jiàgé shì bāshí kuài."
+    },
+    {
+      "id": "zh-found-26-w03-ex",
+      "text": "这两件衣服一样大。",
+      "translationVi": "Hai chiếc áo này lớn bằng nhau.",
+      "pinyin": "Zhè liǎng jiàn yīfu yīyàng dà."
+    },
+    {
+      "id": "zh-found-26-w04-ex",
+      "text": "大小不一样。",
+      "translationVi": "Kích cỡ không giống nhau.",
+      "pinyin": "Dàxiǎo bù yīyàng."
+    },
+    {
+      "id": "zh-found-26-w05-ex",
+      "text": "我喜欢这个颜色。",
+      "translationVi": "Tôi thích màu này.",
+      "pinyin": "Wǒ xǐhuan zhè ge yánsè."
+    },
+    {
+      "id": "zh-found-26-w06-ex",
+      "text": "这个包比较轻。",
+      "translationVi": "Túi này tương đối nhẹ.",
+      "pinyin": "Zhè ge bāo bǐjiào qīng."
+    },
+    {
+      "id": "zh-found-26-w07-ex",
+      "text": "那个包很重。",
+      "translationVi": "Túi kia nặng.",
+      "pinyin": "Nà ge bāo hěn zhòng."
+    },
+    {
+      "id": "zh-found-26-w08-ex",
+      "text": "这件贵一点儿。",
+      "translationVi": "Chiếc này đắt hơn một chút.",
+      "pinyin": "Zhè jiàn guì yīdiǎnr."
+    },
+    {
+      "id": "zh-found-26-w09-ex",
+      "text": "蓝色的更便宜。",
+      "translationVi": "Chiếc màu xanh lam rẻ hơn.",
+      "pinyin": "Lánsè de gèng piányi."
+    },
+    {
+      "id": "zh-found-26-w10-ex",
+      "text": "这件很合适。",
+      "translationVi": "Chiếc này vừa vặn.",
+      "pinyin": "Zhè jiàn hěn héshì."
+    },
+    {
+      "id": "zh-found-27-w01-ex",
+      "text": "因为下雨，我们在家。",
+      "translationVi": "Vì trời mưa, chúng tôi ở nhà.",
+      "pinyin": "Yīnwèi xià yǔ, wǒmen zài jiā."
+    },
+    {
+      "id": "zh-found-27-w02-ex",
+      "text": "下雨了，所以不去公园。",
+      "translationVi": "Trời mưa rồi nên không đi công viên.",
+      "pinyin": "Xià yǔ le, suǒyǐ bù qù gōngyuán."
+    },
+    {
+      "id": "zh-found-27-w03-ex",
+      "text": "虽然很忙，他还学习。",
+      "translationVi": "Mặc dù bận, anh ấy vẫn học.",
+      "pinyin": "Suīrán hěn máng, tā hái xuéxí."
+    },
+    {
+      "id": "zh-found-27-w04-ex",
+      "text": "我想去，但是没有时间。",
+      "translationVi": "Tôi muốn đi nhưng không có thời gian.",
+      "pinyin": "Wǒ xiǎng qù, dànshì méiyǒu shíjiān."
+    },
+    {
+      "id": "zh-found-27-w05-ex",
+      "text": "如果下雨，我们就在家。",
+      "translationVi": "Nếu mưa, chúng tôi sẽ ở nhà.",
+      "pinyin": "Rúguǒ xià yǔ, wǒmen jiù zài jiā."
+    },
+    {
+      "id": "zh-found-27-w06-ex",
+      "text": "你来，我就去。",
+      "translationVi": "Bạn đến thì tôi đi.",
+      "pinyin": "Nǐ lái, wǒ jiù qù."
+    },
+    {
+      "id": "zh-found-27-w07-ex",
+      "text": "我们取消了活动。",
+      "translationVi": "Chúng tôi đã hủy hoạt động.",
+      "pinyin": "Wǒmen qǔxiāo le huódòng."
+    },
+    {
+      "id": "zh-found-27-w08-ex",
+      "text": "时间改到三点。",
+      "translationVi": "Giờ chuyển sang ba giờ.",
+      "pinyin": "Shíjiān gǎi dào sān diǎn."
+    },
+    {
+      "id": "zh-found-27-w09-ex",
+      "text": "今天有活动。",
+      "translationVi": "Hôm nay có hoạt động.",
+      "pinyin": "Jīntiān yǒu huódòng."
+    },
+    {
+      "id": "zh-found-27-w10-ex",
+      "text": "请确认时间。",
+      "translationVi": "Xin xác nhận thời gian.",
+      "pinyin": "Qǐng quèrèn shíjiān."
+    },
+    {
+      "id": "zh-found-28-w01-ex",
+      "text": "这个句子我听得懂。",
+      "translationVi": "Câu này tôi nghe hiểu được.",
+      "pinyin": "Zhè ge jùzi wǒ tīng de dǒng."
+    },
+    {
+      "id": "zh-found-28-w02-ex",
+      "text": "他说得太快，我听不懂。",
+      "translationVi": "Anh ấy nói quá nhanh, tôi không hiểu.",
+      "pinyin": "Tā shuō de tài kuài, wǒ tīng bu dǒng."
+    },
+    {
+      "id": "zh-found-28-w03-ex",
+      "text": "这本书我看得懂。",
+      "translationVi": "Cuốn sách này tôi đọc hiểu được.",
+      "pinyin": "Zhè běn shū wǒ kàn de dǒng."
+    },
+    {
+      "id": "zh-found-28-w04-ex",
+      "text": "太远了，我看不见。",
+      "translationVi": "Xa quá, tôi không nhìn thấy.",
+      "pinyin": "Tài yuǎn le, wǒ kàn bu jiàn."
+    },
+    {
+      "id": "zh-found-28-w05-ex",
+      "text": "作业太多，我做不完。",
+      "translationVi": "Bài tập quá nhiều, tôi không làm xong nổi.",
+      "pinyin": "Zuòyè tài duō, wǒ zuò bu wán."
+    },
+    {
+      "id": "zh-found-28-w06-ex",
+      "text": "请说清楚一点儿。",
+      "translationVi": "Xin nói rõ hơn một chút.",
+      "pinyin": "Qǐng shuō qīngchu yīdiǎnr."
+    },
+    {
+      "id": "zh-found-28-w07-ex",
+      "text": "声音太小了。",
+      "translationVi": "Tiếng nhỏ quá.",
+      "pinyin": "Shēngyīn tài xiǎo le."
+    },
+    {
+      "id": "zh-found-28-w08-ex",
+      "text": "请再读一遍。",
+      "translationVi": "Xin đọc lại một lượt.",
+      "pinyin": "Qǐng zài dú yī biàn."
+    },
+    {
+      "id": "zh-found-28-w09-ex",
+      "text": "请说慢一点儿。",
+      "translationVi": "Xin nói chậm hơn một chút.",
+      "pinyin": "Qǐng shuō màn yīdiǎnr."
+    },
+    {
+      "id": "zh-found-28-w10-ex",
+      "text": "这个句子很长。",
+      "translationVi": "Câu này dài.",
+      "pinyin": "Zhè ge jùzi hěn cháng."
+    },
+    {
+      "id": "zh-found-29-w01-ex",
+      "text": "她认真地听。",
+      "translationVi": "Cô ấy chăm chú nghe.",
+      "pinyin": "Tā rènzhēn de tīng."
+    },
+    {
+      "id": "zh-found-29-w02-ex",
+      "text": "他跑得很快。",
+      "translationVi": "Anh ấy chạy nhanh.",
+      "pinyin": "Tā pǎo de hěn kuài."
+    },
+    {
+      "id": "zh-found-29-w03-ex",
+      "text": "请慢慢地说。",
+      "translationVi": "Xin nói chậm rãi.",
+      "pinyin": "Qǐng mànmàn de shuō."
+    },
+    {
+      "id": "zh-found-29-w04-ex",
+      "text": "她写的字很漂亮。",
+      "translationVi": "Chữ cô ấy viết đẹp.",
+      "pinyin": "Tā xiě de zì hěn piàoliang."
+    },
+    {
+      "id": "zh-found-29-w05-ex",
+      "text": "她说得怎么样？",
+      "translationVi": "Cô ấy nói thế nào?",
+      "pinyin": "Tā shuō de zěnmeyàng?"
+    },
+    {
+      "id": "zh-found-29-w06-ex",
+      "text": "我每天练习写字。",
+      "translationVi": "Tôi luyện viết chữ mỗi ngày.",
+      "pinyin": "Wǒ měi tiān liànxí xiě zì."
+    },
+    {
+      "id": "zh-found-29-w07-ex",
+      "text": "你进步很大。",
+      "translationVi": "Bạn tiến bộ nhiều.",
+      "pinyin": "Nǐ jìnbù hěn dà."
+    },
+    {
+      "id": "zh-found-29-w08-ex",
+      "text": "他的发音很清楚。",
+      "translationVi": "Phát âm của anh ấy rõ.",
+      "pinyin": "Tā de fāyīn hěn qīngchu."
+    },
+    {
+      "id": "zh-found-29-w09-ex",
+      "text": "请大声地读。",
+      "translationVi": "Xin đọc to.",
+      "pinyin": "Qǐng dàshēng de dú."
+    },
+    {
+      "id": "zh-found-29-w10-ex",
+      "text": "她努力学习。",
+      "translationVi": "Cô ấy nỗ lực học.",
+      "pinyin": "Tā nǔlì xuéxí."
+    },
+    {
+      "id": "zh-found-30-w01-ex",
+      "text": "会议室很安静。",
+      "translationVi": "Phòng họp yên tĩnh.",
+      "pinyin": "Huìyìshì hěn ānjìng."
+    },
+    {
+      "id": "zh-found-30-w02-ex",
+      "text": "这里比较安静。",
+      "translationVi": "Ở đây tương đối yên tĩnh.",
+      "pinyin": "Zhèlǐ bǐjiào ānjìng."
+    },
+    {
+      "id": "zh-found-30-w03-ex",
+      "text": "你参加活动吗？",
+      "translationVi": "Bạn có tham gia hoạt động không?",
+      "pinyin": "Nǐ cānjiā huódòng ma?"
+    },
+    {
+      "id": "zh-found-30-w04-ex",
+      "text": "我们讨论这个问题。",
+      "translationVi": "Chúng tôi thảo luận vấn đề này.",
+      "pinyin": "Wǒmen tǎolùn zhè ge wèntí."
+    },
+    {
+      "id": "zh-found-30-w05-ex",
+      "text": "请解释一下。",
+      "translationVi": "Xin giải thích một chút.",
+      "pinyin": "Qǐng jiěshì yīxià."
+    },
+    {
+      "id": "zh-found-30-w06-ex",
+      "text": "请给我发消息。",
+      "translationVi": "Xin nhắn tin cho tôi.",
+      "pinyin": "Qǐng gěi wǒ fā xiāoxi."
+    },
+    {
+      "id": "zh-found-30-w07-ex",
+      "text": "另外两个人还没来。",
+      "translationVi": "Hai người còn lại chưa đến.",
+      "pinyin": "Lìngwài liǎng ge rén hái méi lái."
+    },
+    {
+      "id": "zh-found-30-w08-ex",
+      "text": "我有一个问题。",
+      "translationVi": "Tôi có một câu hỏi.",
+      "pinyin": "Wǒ yǒu yī ge wèntí."
+    },
+    {
+      "id": "zh-found-30-w09-ex",
+      "text": "我们一起学习。",
+      "translationVi": "Chúng tôi cùng học.",
+      "pinyin": "Wǒmen yīqǐ xuéxí."
+    },
+    {
+      "id": "zh-found-30-w10-ex",
+      "text": "我选这个房间。",
+      "translationVi": "Tôi chọn phòng này.",
+      "pinyin": "Wǒ xuǎn zhè ge fángjiān."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh-found-26-grammar",
+      "title": "Giá, độ lớn và mức chênh",
+      "form": "A比B贵二十块；A没有B贵；A跟/和B一样大",
+      "usage": "Chọn tính từ đúng tiêu chí; nói chênh lệch sau tính từ. 不比 phủ nhận hơn, 没有 nêu không bằng.",
+      "exceptions": "不比 không tự khẳng định kém hơn. 一样 có thể chỉ một thuộc tính, không phải mọi thuộc tính.",
+      "commonErrorsVi": "Không nói A是比B很贵 theo mẫu trung tính; không suy giá cao đồng nghĩa tốt.",
+      "examples": [
+        {
+          "text": "A: 这两件外套一样大吗？\nB: 一样大。红色的八十块，蓝色的一百块。\nA: 蓝色的比红色的贵二十块，对吗？\nB: 对。红色的更便宜。",
+          "translationVi": "A: Hai áo khoác này lớn bằng nhau không?\nB: Bằng nhau. Áo đỏ tám mươi tệ, áo xanh lam một trăm tệ.\nA: Áo xanh lam đắt hơn áo đỏ hai mươi tệ, đúng không?\nB: Đúng. Áo đỏ rẻ hơn."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-27-grammar",
+      "title": "Ba quan hệ giữa hai vế",
+      "form": "因为A，所以B；虽然A，但是B；如果A，主语就B",
+      "usage": "Nhận ra nguyên nhân, nhượng bộ và điều kiện. Điều kiện không tự xác nhận sự việc đã xảy ra.",
+      "exceptions": "Có thể lược một từ nối khi ngữ cảnh rõ; không áp quy tắc because/so tiếng Anh vào tiếng Trung.",
+      "commonErrorsVi": "Không thay 然后 cho 所以 khi muốn nêu lý do; không đặt 就 trước chủ ngữ của vế kết quả theo mẫu đang học.",
+      "examples": [
+        {
+          "text": "A: 今天的活动取消了吗？\nB: 没有。虽然下雨，但是我们还去图书馆。\nA: 还是下午两点见吗？\nB: 改到三点。请确认一下。",
+          "translationVi": "A: Hoạt động hôm nay hủy rồi à?\nB: Chưa hủy. Mặc dù mưa, chúng ta vẫn đến thư viện.\nA: Vẫn gặp lúc hai giờ chiều à?\nB: Chuyển sang ba giờ. Xin xác nhận lại."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-28-grammar",
+      "title": "Kết quả và khả năng",
+      "form": "V得/不 + bổ ngữ: 听得懂/听不懂；V + bổ ngữ + 了: 听懂了",
+      "usage": "Nêu khả năng đạt kết quả, khác với kể một lần đã hoặc chưa đạt kết quả.",
+      "exceptions": "Không phải mọi V+得 đều là khả năng: 说得很慢 mô tả cách nói. 不 trong bổ ngữ khả năng thường nhẹ bu.",
+      "commonErrorsVi": "Không dùng 不听懂 để thay 听不懂 trong mẫu khả năng; không đồng nhất 听见 với 听懂.",
+      "examples": [
+        {
+          "text": "A: 你听得见吗？\nB: 听得见，但是听不懂。请说慢一点儿。\nA: 我们下午四点在车站见。\nB: 请再说一遍，几点？\nA: 下午四点。\nB: 这次听懂了。",
+          "translationVi": "A: Bạn nghe thấy không?\nB: Nghe thấy nhưng không hiểu. Xin nói chậm hơn một chút.\nA: Chúng ta gặp ở ga lúc bốn giờ chiều.\nB: Xin nói lại một lượt, mấy giờ?\nA: Bốn giờ chiều.\nB: Lần này hiểu rồi."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-29-grammar",
+      "title": "Vị trí de",
+      "form": "修饰语+的+名词；状语+地+V；V+得+补语",
+      "usage": "Dùng 说得很慢 nhận xét cách nói; 慢慢地说 đặt cách thức trước động từ.",
+      "exceptions": "地 có thể lược trong nhiều trạng ngữ; 的/地/得 còn chức năng khác. Mẫu lặp động từ không phải lựa chọn duy nhất khi có tân ngữ.",
+      "commonErrorsVi": "写得不好 không đồng nghĩa 没写; không viết 我的说很慢 khi muốn nói 我说得很慢.",
+      "examples": [
+        {
+          "text": "A: 我说中文说得怎么样？\nB: 很清楚，但是有点儿快。\nA: 好，我慢慢地说。\nB: 现在很好。请再读一遍。",
+          "translationVi": "A: Tôi nói tiếng Trung thế nào?\nB: Rõ nhưng hơi nhanh.\nA: Được, tôi sẽ nói chậm rãi.\nB: Bây giờ tốt rồi. Xin đọc lại một lượt."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-30-grammar",
+      "title": "Ôn quan hệ và ý nghĩa",
+      "form": "比/没有/一样；因为/虽然/如果；V得/不懂；V得很慢",
+      "usage": "Đọc theo chủ ngữ và bối cảnh; phân biệt dữ kiện chắc chắn, điều kiện và nhận xét.",
+      "exceptions": "Không lấy một bài ôn làm chuẩn HSK; một tiêu chí so sánh không mô tả mọi mặt.",
+      "commonErrorsVi": "Không suy 写得慢 là 没写; không coi 如果下雨 là 已经下雨.",
+      "examples": [
+        {
+          "text": "A: 今天在一号会议室见吗？\nB: 改到二号。二号比一号安静。\nA: 我写得慢，今天的练习可能做不完。\nB: 没关系，我们先讨论问题。下午三点见。\nA: 好。如果我听不懂，就请你再解释一遍。",
+          "translationVi": "A: Hôm nay gặp ở phòng họp số một à?\nB: Đổi sang số hai. Phòng hai yên tĩnh hơn phòng một.\nA: Tôi viết chậm, bài luyện hôm nay có lẽ không làm xong nổi.\nB: Không sao, chúng ta thảo luận vấn đề trước. Ba giờ chiều gặp.\nA: Được. Nếu tôi nghe không hiểu thì nhờ bạn giải thích lại một lượt."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "zh-found-26-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 这两件外套一样大吗？\nB: 一样大。红色的八十块，蓝色的一百块。\nA: 蓝色的比红色的贵二十块，对吗？\nB: 对。红色的更便宜。",
+      "translationVi": "A: Hai áo khoác này lớn bằng nhau không?\nB: Bằng nhau. Áo đỏ tám mươi tệ, áo xanh lam một trăm tệ.\nA: Áo xanh lam đắt hơn áo đỏ hai mươi tệ, đúng không?\nB: Đúng. Áo đỏ rẻ hơn.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Zhè liǎng jiàn wàitào yīyàng dà ma?\nB: Yīyàng dà. Hóngsè de bāshí kuài, lánsè de yī bǎi kuài.\nA: Lánsè de bǐ hóngsè de guì èrshí kuài, duì ma?\nB: Duì. Hóngsè de gèng piányi.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-26-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "甲包一百块，重两公斤。乙包八十块，重一公斤。两个包一样大。小林想买轻一点儿的包，所以选乙包。她不知道哪个包更结实。",
+      "translationVi": "Túi A giá một trăm tệ, nặng hai ki-lô-gam. Túi B giá tám mươi tệ, nặng một ki-lô-gam. Hai túi lớn bằng nhau. Tiểu Lâm muốn mua túi nhẹ hơn một chút nên chọn túi B. Cô ấy không biết túi nào bền hơn.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Jiǎ bāo yī bǎi kuài, zhòng liǎng gōngjīn. Yǐ bāo bāshí kuài, zhòng yī gōngjīn. Liǎng ge bāo yīyàng dà. Xiǎolín xiǎng mǎi qīng yīdiǎnr de bāo, suǒyǐ xuǎn yǐ bāo. Tā bù zhīdào nǎ ge bāo gèng jiēshi.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-27-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 今天的活动取消了吗？\nB: 没有。虽然下雨，但是我们还去图书馆。\nA: 还是下午两点见吗？\nB: 改到三点。请确认一下。",
+      "translationVi": "A: Hoạt động hôm nay hủy rồi à?\nB: Chưa hủy. Mặc dù mưa, chúng ta vẫn đến thư viện.\nA: Vẫn gặp lúc hai giờ chiều à?\nB: Chuyển sang ba giờ. Xin xác nhận lại.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Jīntiān de huódòng qǔxiāo le ma?\nB: Méiyǒu. Suīrán xià yǔ, dànshì wǒmen hái qù túshūguǎn.\nA: Háishi xiàwǔ liǎng diǎn jiàn ma?\nB: Gǎi dào sān diǎn. Qǐng quèrèn yīxià.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-27-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "周六的计划：如果天气好，我们就去公园；如果下雨，我们就在家看书。今天是周五，我们还不知道明天的天气。小李因为要上班，所以不能参加。他请我们晚上给他发消息。",
+      "translationVi": "Kế hoạch thứ Bảy: nếu thời tiết đẹp, chúng tôi đến công viên; nếu trời mưa, chúng tôi ở nhà đọc sách. Hôm nay là thứ Sáu, chúng tôi chưa biết thời tiết ngày mai. Tiểu Lý vì phải đi làm nên không thể tham gia. Anh ấy nhờ chúng tôi nhắn tin cho anh ấy vào buổi tối.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Zhōuliù de jìhuà: Rúguǒ tiānqì hǎo, wǒmen jiù qù gōngyuán; rúguǒ xià yǔ, wǒmen jiù zài jiā kàn shū. Jīntiān shì Zhōuwǔ, wǒmen hái bù zhīdào míngtiān de tiānqì. Xiǎolǐ yīnwèi yào shàng bān, suǒyǐ bù néng cānjiā. Tā qǐng wǒmen wǎnshang gěi tā fā xiāoxi.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-28-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你听得见吗？\nB: 听得见，但是听不懂。请说慢一点儿。\nA: 我们下午四点在车站见。\nB: 请再说一遍，几点？\nA: 下午四点。\nB: 这次听懂了。",
+      "translationVi": "A: Bạn nghe thấy không?\nB: Nghe thấy nhưng không hiểu. Xin nói chậm hơn một chút.\nA: Chúng ta gặp ở ga lúc bốn giờ chiều.\nB: Xin nói lại một lượt, mấy giờ?\nA: Bốn giờ chiều.\nB: Lần này hiểu rồi.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Nǐ tīng de jiàn ma?\nB: Tīng de jiàn, dànshì tīng bu dǒng. Qǐng shuō màn yīdiǎnr.\nA: Wǒmen xiàwǔ sì diǎn zài chēzhàn jiàn.\nB: Qǐng zài shuō yī biàn, jǐ diǎn?\nA: Xiàwǔ sì diǎn.\nB: Zhè cì tīngdǒng le.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-28-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "小安今天有十道作业。八道题她做得完，另外两道题太难，她做不完。她看得懂题目，但是不知道怎么回答。她请老师解释，不是请老师写大一点儿。老师说明天可以一起讨论。",
+      "translationVi": "Hôm nay Tiểu An có mười câu bài tập. Cô ấy làm xong được tám câu, hai câu còn lại quá khó nên cô ấy không làm xong nổi. Cô ấy đọc hiểu đề nhưng không biết trả lời thế nào. Cô ấy nhờ thầy cô giải thích, không phải nhờ viết chữ to hơn. Thầy cô nói ngày mai có thể cùng thảo luận.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Xiǎo Ān jīntiān yǒu shí dào zuòyè. Bā dào tí tā zuò de wán, lìngwài liǎng dào tí tài nán, tā zuò bu wán. Tā kàn de dǒng tímù, dànshì bù zhīdào zěnme huídá. Tā qǐng lǎoshī jiěshì, bù shì qǐng lǎoshī xiě dà yīdiǎnr. Lǎoshī shuō míngtiān kěyǐ yīqǐ tǎolùn.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-29-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 我说中文说得怎么样？\nB: 很清楚，但是有点儿快。\nA: 好，我慢慢地说。\nB: 现在很好。请再读一遍。",
+      "translationVi": "A: Tôi nói tiếng Trung thế nào?\nB: Rõ nhưng hơi nhanh.\nA: Được, tôi sẽ nói chậm rãi.\nB: Bây giờ tốt rồi. Xin đọc lại một lượt.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Wǒ shuō Zhōngwén shuō de zěnmeyàng?\nB: Hěn qīngchu, dànshì yǒudiǎnr kuài.\nA: Hǎo, wǒ mànmàn de shuō.\nB: Xiànzài hěn hǎo. Qǐng zài dú yī biàn.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-29-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "小梅每天练习写字。她写得很慢，但是字很清楚。她的朋友小陈写得快，字却不太清楚。老师请小陈慢慢地写。老师没有说小梅没写作业。两个人都交了作业。",
+      "translationVi": "Tiểu Mai luyện viết chữ mỗi ngày. Cô ấy viết chậm nhưng chữ rõ. Bạn cô ấy là Tiểu Trần viết nhanh nhưng chữ lại không rõ lắm. Thầy cô nhờ Tiểu Trần viết chậm rãi. Thầy cô không nói Tiểu Mai chưa làm bài. Cả hai đều đã nộp bài.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Xiǎoméi měi tiān liànxí xiě zì. Tā xiě de hěn màn, dànshì zì hěn qīngchu. Tā de péngyou Xiǎochén xiě de kuài, zì què bù tài qīngchu. Lǎoshī qǐng Xiǎochén mànmàn de xiě. Lǎoshī méiyǒu shuō Xiǎoméi méi xiě zuòyè. Liǎng ge rén dōu jiāo le zuòyè.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-30-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 今天在一号会议室见吗？\nB: 改到二号。二号比一号安静。\nA: 我写得慢，今天的练习可能做不完。\nB: 没关系，我们先讨论问题。下午三点见。\nA: 好。如果我听不懂，就请你再解释一遍。",
+      "translationVi": "A: Hôm nay gặp ở phòng họp số một à?\nB: Đổi sang số hai. Phòng hai yên tĩnh hơn phòng một.\nA: Tôi viết chậm, bài luyện hôm nay có lẽ không làm xong nổi.\nB: Không sao, chúng ta thảo luận vấn đề trước. Ba giờ chiều gặp.\nA: Được. Nếu tôi nghe không hiểu thì nhờ bạn giải thích lại một lượt.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Jīntiān zài yī hào huìyìshì jiàn ma?\nB: Gǎi dào èr hào. Èr hào bǐ yī hào ānjìng.\nA: Wǒ xiě de màn, jīntiān de liànxí kěnéng zuò bu wán.\nB: Méi guānxi, wǒmen xiān tǎolùn wèntí. Xiàwǔ sān diǎn jiàn.\nA: Hǎo. Rúguǒ wǒ tīng bu dǒng, jiù qǐng nǐ zài jiěshì yī biàn.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-30-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "星期日我们在三号房间学习。三号和四号一样大，但是三号更便宜。小王因为要上班，所以下午四点才来。小林虽然写得慢，但是做完了练习。如果明天下雨，我们就在家学习；现在还不知道明天的天气。小陈看得懂课文，但是有两个问题要问老师。",
+      "translationVi": "Chủ nhật chúng tôi học ở phòng số ba. Phòng ba và bốn lớn bằng nhau nhưng phòng ba rẻ hơn. Tiểu Vương vì phải đi làm nên mãi bốn giờ chiều mới đến. Tiểu Lâm tuy viết chậm nhưng đã làm xong bài luyện. Nếu ngày mai mưa, chúng tôi sẽ học ở nhà; hiện chưa biết thời tiết ngày mai. Tiểu Trần đọc hiểu bài khóa nhưng có hai câu hỏi muốn hỏi thầy cô.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Xīngqīrì wǒmen zài sān hào fángjiān xuéxí. Sān hào hé sì hào yīyàng dà, dànshì sān hào gèng piányi. Xiǎowáng yīnwèi yào shàng bān, suǒyǐ xiàwǔ sì diǎn cái lái. Xiǎolín suīrán xiě de màn, dànshì zuòwán le liànxí. Rúguǒ míngtiān xià yǔ, wǒmen jiù zài jiā xuéxí; xiànzài hái bù zhīdào míngtiān de tiānqì. Xiǎochén kàn de dǒng kèwén, dànshì yǒu liǎng ge wèntí yào wèn lǎoshī.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 26,
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "summary": "So sánh hai vật, diễn đạt không bằng và ngang bằng; đọc số liệu mà không suy đoán chất lượng.",
+      "objectives": [
+        "zh-found-26"
+      ],
+      "prerequisites": [
+        "zh-found-25"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "So sánh không cần 是",
+          "text": "这件外套比那件贵 Zhè jiàn wàitào bǐ nà jiàn guì: chiếc áo khoác này đắt hơn chiếc kia. Mẫu A + 比 + B + tính từ không thêm 是 trước tính từ và thường không thêm 很 theo cách khẳng định trung tính. 贵 chỉ giá, không đồng nghĩa đẹp hoặc bền. Khi chọn đồ, ghi riêng giá, kích cỡ và trọng lượng; một món rẻ hơn có thể nặng hơn. Muốn nói mức chênh, đặt số lượng sau tính từ: 贵二十块 đắt hơn hai mươi tệ."
+        },
+        {
+          "title": "Không hơn và không bằng khác nhau",
+          "text": "A不比B贵 phủ nhận rằng A đắt hơn B: A có thể bằng hoặc rẻ hơn B. A没有B贵 nói A không đắt bằng B. Đừng coi hai phủ định luôn tương đương. Trong câu so sánh không bằng, dùng 没有/没 theo ngữ cảnh; mẫu đầy đủ 没有 dễ nhận ra cho người mới. Dữ kiện A=80, B=100 cho phép nói A没有B贵; dữ kiện A=100, B=100 chỉ bảo đảm A不比B贵, không cho kết luận A rẻ hơn."
+        },
+        {
+          "title": "Ngang bằng cần nói rõ mặt nào",
+          "text": "A跟B一样大 nghĩa A lớn bằng B; 一样 đứng trước tính từ đang xét. 跟 có thể thay bằng 和 trong mẫu này. Hai áo 一样贵 chỉ cùng giá, không bảo đảm 一样大 hay cùng chất liệu. A跟B不一样大 nói kích thước khác nhau mà chưa chỉ vật nào lớn hơn. Hỏi 比较 nào cũng cần xác định tiêu chí; không lấy sự khác màu làm bằng chứng khác kích thước."
+        },
+        {
+          "title": "Một chút và nhiều hơn",
+          "text": "比…贵一点儿 đắt hơn một chút, 比…贵得多 đắt hơn nhiều. 一点儿 đứng sau tính từ ở mẫu này. 有点儿贵 lại là hơi đắt và thường hàm ý không vừa mong muốn, không phải công thức thay thế cho mọi so sánh. Chưa học đầy đủ bổ ngữ 得 thì dùng số cụ thể hoặc 一点儿 để diễn đạt dễ kiểm tra. Khi nghe số tiền chênh lệch, đừng nhầm với giá tổng của món đồ."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-26-w01",
+        "zh-found-26-w02",
+        "zh-found-26-w03",
+        "zh-found-26-w04",
+        "zh-found-26-w05",
+        "zh-found-26-w06",
+        "zh-found-26-w07",
+        "zh-found-26-w08",
+        "zh-found-26-w09",
+        "zh-found-26-w10"
+      ],
+      "grammarIds": [
+        "zh-found-26-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-26-listening"
+      ],
+      "readingIds": [
+        "zh-found-26-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-26-q01",
+        "zh-found-26-q02",
+        "zh-found-26-q03",
+        "zh-found-26-q04",
+        "zh-found-26-q05",
+        "zh-found-26-q06",
+        "zh-found-26-q07",
+        "zh-found-26-q08",
+        "zh-found-26-q09",
+        "zh-found-26-q10"
+      ]
+    },
+    {
+      "id": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 27,
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "summary": "Phân biệt 因为…所以…, 虽然…但是… và 如果…就…; không biến dự kiến thành sự thật.",
+      "objectives": [
+        "zh-found-27"
+      ],
+      "prerequisites": [
+        "zh-found-26"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Vì sao hay điều gì xảy ra sau đó",
+          "text": "因为 nêu nguyên nhân, 所以 nêu hệ quả: 因为下雨，所以我们不去公园。 Tiếng Trung dùng được cả cặp, khác thói quen học tiếng Anh không ghép because và so cho cùng mối nối. 然后 chỉ trình tự “sau đó”, không tự khẳng định quan hệ nguyên nhân. Hai sự việc nối tiếp nhau chưa đủ để kết luận việc trước gây ra việc sau; đọc đúng từ nối mà người viết cung cấp."
+        },
+        {
+          "title": "Mặc dù không phải là vì",
+          "text": "虽然下雨，但是我们还去公园。 Trời mưa là điều có thật trong câu; việc vẫn đi trái với dự đoán thông thường. 但是/可是 có thể nối vế đối lập; không bắt mọi câu tự nhiên phải viết đủ cặp 虽然…但是…, nhưng bài luyện yêu cầu cặp nào thì giữ cặp đó. Câu này không đồng nghĩa vì mưa nên đi. 还 ở đây là vẫn, khác 还 có nghĩa còn hoặc thêm trong ngữ cảnh khác."
+        },
+        {
+          "title": "Nếu chưa phải là đã",
+          "text": "如果明天下雨，我们就在家学习。 Vế 如果 đặt điều kiện; chưa khẳng định ngày mai chắc chắn mưa. 就 thường đứng sau chủ ngữ vế kết quả, trước động từ: 我们就… Không chuyển câu này thành thông báo buổi học đã bị hủy. Nếu có hai kế hoạch tùy thời tiết, ghi rõ kế hoạch cho mỗi nhánh và kiểm tra điều kiện thực tế trước khi hành động."
+        },
+        {
+          "title": "Xin xác nhận khi đổi kế hoạch",
+          "text": "取消 qǔxiāo là hủy, 改 gǎi là đổi; 改到三点 là chuyển sang ba giờ, không phải tăng thêm ba giờ. 还是 háishi trong câu hỏi lựa chọn A还是B không phải 就 của điều kiện. Khi nghe đổi lịch, hỏi lại 是三点还是四点？ để chốt giờ; bài này chỉ luyện lựa chọn đơn giản, chưa bao phủ mọi chức năng của 还是 và 还."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-27-w01",
+        "zh-found-27-w02",
+        "zh-found-27-w03",
+        "zh-found-27-w04",
+        "zh-found-27-w05",
+        "zh-found-27-w06",
+        "zh-found-27-w07",
+        "zh-found-27-w08",
+        "zh-found-27-w09",
+        "zh-found-27-w10"
+      ],
+      "grammarIds": [
+        "zh-found-27-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-27-listening"
+      ],
+      "readingIds": [
+        "zh-found-27-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-27-q01",
+        "zh-found-27-q02",
+        "zh-found-27-q03",
+        "zh-found-27-q04",
+        "zh-found-27-q05",
+        "zh-found-27-q06",
+        "zh-found-27-q07",
+        "zh-found-27-q08",
+        "zh-found-27-q09",
+        "zh-found-27-q10"
+      ]
+    },
+    {
+      "id": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 28,
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "summary": "Phân biệt kết quả thực tế với khả năng đạt kết quả; yêu cầu nói lại khi nghe không rõ.",
+      "objectives": [
+        "zh-found-28"
+      ],
+      "prerequisites": [
+        "zh-found-27"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Đã hiểu hay có thể hiểu",
+          "text": "听懂了 là đã nghe và hiểu trong sự việc được kể; 听得懂 là có thể hiểu khi nghe. Thêm 得 giữa động từ và bổ ngữ kết quả để nói khả năng: 看得懂 đọc hiểu được, 做得完 làm xong được. 得 ở đây đọc nhẹ de, khác động từ 得到 dédào đạt được và 得 děi phải. Không dùng máy móc một cách đọc cho mọi chữ 得."
+        },
+        {
+          "title": "Phủ định khả năng nằm ở giữa",
+          "text": "听不懂 là nghe không hiểu; 看不见 là không nhìn thấy; 做不完 là không làm xong nổi. 不 trong các cụm này thường đọc nhẹ bu khi nói liền. 没听懂 lại kể rằng đã không nghe hiểu trong một lần thực tế. Người nói có thể thường 听得懂 nhưng lần này 没听懂 vì đường truyền hỏng. Khả năng và kết quả một sự việc không được đánh đồng khi chọn đáp án."
+        },
+        {
+          "title": "Nghe thấy khác với hiểu nghĩa",
+          "text": "听得见 là nghe thấy âm thanh, 听得懂 là hiểu nghĩa lời nói. Nếu âm lượng đủ nhưng từ quá khó, có thể nói 我听得见，但是听不懂。 Nếu âm thanh quá nhỏ, nói 听不见 hoặc 听不清楚 tùy mức độ. Không đánh giá kiến thức tiếng Trung chỉ bằng việc âm thanh có phát ra; người học cần xác nhận cả nghe thấy và hiểu nội dung."
+        },
+        {
+          "title": "Cách sửa một cuộc hội thoại",
+          "text": "请再说一遍 là xin nói lại một lần; 请说慢一点儿 là xin nói chậm hơn; 请写下来 là xin viết ra. Khi nêu giới hạn, nói rõ điều cần giúp: 听不清楚，请再说一遍。 Không phải mọi 听不懂 đều do thiếu âm lượng; có thể cần giải nghĩa từ. Mẫu khả năng không thay cho lời cho phép 可以: 看得懂 sách không có nghĩa được phép mang sách ra khỏi thư viện."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-28-w01",
+        "zh-found-28-w02",
+        "zh-found-28-w03",
+        "zh-found-28-w04",
+        "zh-found-28-w05",
+        "zh-found-28-w06",
+        "zh-found-28-w07",
+        "zh-found-28-w08",
+        "zh-found-28-w09",
+        "zh-found-28-w10"
+      ],
+      "grammarIds": [
+        "zh-found-28-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-28-listening"
+      ],
+      "readingIds": [
+        "zh-found-28-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-28-q01",
+        "zh-found-28-q02",
+        "zh-found-28-q03",
+        "zh-found-28-q04",
+        "zh-found-28-q05",
+        "zh-found-28-q06",
+        "zh-found-28-q07",
+        "zh-found-28-q08",
+        "zh-found-28-q09",
+        "zh-found-28-q10"
+      ]
+    },
+    {
+      "id": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 29,
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "summary": "Dùng V得很… để nhận xét cách thực hiện; nhận ra vị trí của ba trợ từ cùng đọc de.",
+      "objectives": [
+        "zh-found-29"
+      ],
+      "prerequisites": [
+        "zh-found-28"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Nhận xét cách thực hiện",
+          "text": "她说得很清楚 Tā shuō de hěn qīngchu: cô ấy nói rõ. 得 nối động từ 说 với phần nhận xét cách nói. Nó không phải động từ mang nghĩa được trong tiếng Việt và không cho biết có xin phép nói hay không. 他跑得很快 mô tả chạy nhanh; 他很快 mô tả anh ấy nhanh tùy ngữ cảnh nhưng không có cùng cấu trúc đầy đủ với động từ 跑."
+        },
+        {
+          "title": "Khi động từ có tân ngữ",
+          "text": "我说中文说得很慢 là mẫu lặp động từ: 说中文 xác định hoạt động, 说得很慢 nhận xét. Cũng có thể nói 我的中文说得很慢 hoặc 中文我说得很慢 theo ngữ cảnh. Bài dùng mẫu lặp để người mới dễ thấy tân ngữ không chen giữa 得 và phần nhận xét. Không chấm sai mọi câu không lặp động từ: đó là một cách tổ chức, không phải cách duy nhất trong tiếng Trung."
+        },
+        {
+          "title": "Không tốt khác với không làm",
+          "text": "写得不好 là viết không tốt; 没写 là đã không viết/chưa viết trong tình huống đang nói. Không đặt 不 trước 写 rồi nghĩ vẫn có nghĩa chất lượng viết kém. Hỏi chất lượng bằng 写得怎么样？; hỏi có làm hay chưa bằng 写了吗？. Trả lời đúng câu hỏi giúp người nghe phân biệt người học cần sửa cách viết hay cần bắt đầu thực hiện nhiệm vụ."
+        },
+        {
+          "title": "Ba chữ cùng âm nhẹ, ba vị trí",
+          "text": "的 thường nối phần bổ nghĩa với danh từ: 我的书, 漂亮的字. 地 thường nối trạng ngữ chỉ cách thức trước động từ: 慢慢地说. 得 đứng sau động từ để nối phần bổ ngữ: 说得很慢. Đây là ba mẫu nhập môn, không phải toàn bộ chức năng mỗi chữ. Không tự thay chữ này bằng chữ kia vì cùng âm de; khi gõ cần nhìn vị trí và từ loại đang bổ nghĩa."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-29-w01",
+        "zh-found-29-w02",
+        "zh-found-29-w03",
+        "zh-found-29-w04",
+        "zh-found-29-w05",
+        "zh-found-29-w06",
+        "zh-found-29-w07",
+        "zh-found-29-w08",
+        "zh-found-29-w09",
+        "zh-found-29-w10"
+      ],
+      "grammarIds": [
+        "zh-found-29-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-29-listening"
+      ],
+      "readingIds": [
+        "zh-found-29-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-29-q01",
+        "zh-found-29-q02",
+        "zh-found-29-q03",
+        "zh-found-29-q04",
+        "zh-found-29-q05",
+        "zh-found-29-q06",
+        "zh-found-29-q07",
+        "zh-found-29-q08",
+        "zh-found-29-q09",
+        "zh-found-29-q10"
+      ]
+    },
+    {
+      "id": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 30,
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "summary": "Kết hợp so sánh, điều kiện, khả năng và nhận xét; phân biệt kế hoạch, sự thật và điều chưa biết.",
+      "objectives": [
+        "zh-found-30"
+      ],
+      "prerequisites": [
+        "zh-found-29"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Trước khi đọc: chia thông tin",
+          "text": "Một tin nhắn có thể đồng thời nêu giờ cũ, giờ mới, lý do đổi và điều kiện của ngày mai. Tạo bốn ô: ai, ở đâu, khi nào, nếu gì. Đừng tự mang dữ kiện từ bài nghe sang bài đọc: mỗi văn bản có bối cảnh riêng. Các từ vẫn dùng trong batch này gồm 取消 hủy, 确认 xác nhận, 房间 phòng, 安静 yên tĩnh, 讨论 thảo luận. Ôn nghĩa trong ngữ cảnh thay vì cộng mọi lượt gặp thành từ mới."
+        },
+        {
+          "title": "Đánh dấu quan hệ giữa các ý",
+          "text": "Với 因为…所以…, gạch dưới lý do và hệ quả. Với 虽然…但是…, xác định điều trái dự đoán. Với 如果…就…, khoanh điều kiện chưa chắc xảy ra. Tiếng Việt thường lược các từ này nhưng khi học cần đọc rõ để không đổi một phương án dự phòng thành thông báo đã xác nhận. Khi phải chọn một phòng, dùng tiêu chí văn bản thực sự nêu, không tự thêm sở thích."
+        },
+        {
+          "title": "Tự chẩn đoán khi chưa hiểu",
+          "text": "Tự hỏi: tôi không nghe thấy âm, nghe không hiểu từ hay đã hiểu nhưng không làm xong bài? Dùng 听不见, 听不懂, 做不完 đúng loại trở ngại. Khi nhờ giúp, nói yêu cầu cụ thể: nói chậm, lặp lại hoặc giải thích. 写得慢 chỉ tốc độ viết, không chứng minh viết sai. Một lần nghe hiểu không có nghĩa mọi bài cùng mức đã thành thạo bền vững."
+        },
+        {
+          "title": "Cách tự kiểm sau bài ôn",
+          "text": "Lần đầu đọc giảng và tra từ; khi luyện, thử trả lời trước khi mở lời thoại. Ghi lại lỗi theo nguyên nhân: thời gian, so sánh, từ nối hay trật tự. Lượt dùng hỗ trợ vẫn hữu ích để học nhưng cần làm lại độc lập để kiểm tra nhớ. Bài này đánh giá tập câu đóng trong phạm vi đã dạy, không chứng nhận HSK hoặc khả năng giao tiếp tự do. Có thể tự viết tin nhắn mới rồi đối chiếu cấu trúc, chưa có chấm viết tự động đáng tin cậy."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-30-w01",
+        "zh-found-30-w02",
+        "zh-found-30-w03",
+        "zh-found-30-w04",
+        "zh-found-30-w05",
+        "zh-found-30-w06",
+        "zh-found-30-w07",
+        "zh-found-30-w08",
+        "zh-found-30-w09",
+        "zh-found-30-w10"
+      ],
+      "grammarIds": [
+        "zh-found-30-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-30-listening"
+      ],
+      "readingIds": [
+        "zh-found-30-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-30-q01",
+        "zh-found-30-q02",
+        "zh-found-30-q03",
+        "zh-found-30-q04",
+        "zh-found-30-q05",
+        "zh-found-30-q06",
+        "zh-found-30-q07",
+        "zh-found-30-q08",
+        "zh-found-30-q09",
+        "zh-found-30-q10",
+        "zh-found-30-q11",
+        "zh-found-30-q12"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zh-found-26-q01",
+      "lessonId": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "prompt": "A và B cùng giá. Câu nào chắc chắn đúng?",
+      "hint": "Phủ nhận hơn không đồng nghĩa rẻ hơn.",
+      "explanation": "A不比B贵 đúng cả khi cùng giá; 没有B贵 thường diễn đạt không đắt bằng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这两件外套一样大吗？",
+      "meaning": "A: Hai áo khoác này lớn bằng nhau không?",
+      "options": [
+        "A比B贵。",
+        "A不比B贵。",
+        "A没有B贵。"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-26-q02",
+      "lessonId": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "prompt": "Điền một chữ: 这件外套___那件贵。 (Chiếc này đắt hơn chiếc kia.)",
+      "hint": "Từ nối so sánh đứng giữa hai vật.",
+      "explanation": "比 nối A và B, tính từ 贵 ở sau B.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这两件外套一样大吗？",
+      "meaning": "A: Hai áo khoác này lớn bằng nhau không?",
+      "acceptedAnswers": [
+        "比"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-26-q03",
+      "lessonId": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "prompt": "Sắp xếp “Hai chiếc áo này lớn bằng nhau”.",
+      "hint": "一样 đứng trước tính từ.",
+      "explanation": "这两件衣服 là chủ ngữ; 一样大 là vị ngữ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这两件外套一样大吗？",
+      "meaning": "A: Hai áo khoác này lớn bằng nhau không?",
+      "acceptedAnswers": [
+        "这两件衣服一样大",
+        "这 两 件 衣服 一样 大"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "大",
+        "两",
+        "一样",
+        "衣服",
+        "件",
+        "这"
+      ]
+    },
+    {
+      "id": "zh-found-26-q04",
+      "lessonId": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "prompt": "有点儿贵 thường có ý gì?",
+      "hint": "Xét thái độ với giá.",
+      "explanation": "有点儿贵 là hơi đắt, thường cao hơn mong muốn; không phải đắt hơn một món cụ thể.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 这两件外套一样大吗？",
+      "meaning": "A: Hai áo khoác này lớn bằng nhau không?",
+      "options": [
+        "Hơi đắt",
+        "Rẻ nhất",
+        "Đắt hơn đúng hai tệ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-26-q05",
+      "lessonId": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "prompt": "Áo xanh lam đắt hơn áo đỏ bao nhiêu tệ? Gõ số.",
+      "hint": "Phân biệt giá tổng và mức chênh.",
+      "explanation": "一百 trừ 八十 bằng 二十.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 这两件外套一样大吗？",
+      "meaning": "A: Hai áo khoác này lớn bằng nhau không?",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 这两件外套一样大吗？\nB: 一样大。红色的八十块，蓝色的一百块。\nA: 蓝色的比红色的贵二十块，对吗？\nB: 对。红色的更便宜。",
+      "translation": "A: Hai áo khoác này lớn bằng nhau không?\nB: Bằng nhau. Áo đỏ tám mươi tệ, áo xanh lam một trăm tệ.\nA: Áo xanh lam đắt hơn áo đỏ hai mươi tệ, đúng không?\nB: Đúng. Áo đỏ rẻ hơn.",
+      "audioPinyin": "A: Zhè liǎng jiàn wàitào yīyàng dà ma?\nB: Yīyàng dà. Hóngsè de bāshí kuài, lánsè de yī bǎi kuài.\nA: Lánsè de bǐ hóngsè de guì èrshí kuài, duì ma?\nB: Duì. Hóngsè de gèng piányi."
+    },
+    {
+      "id": "zh-found-26-q06",
+      "lessonId": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "prompt": "Theo hội thoại, hai áo giống nhau ở mặt nào?",
+      "hint": "Nghe câu trả lời đầu của B.",
+      "explanation": "一样大 nêu cùng kích thước; hai màu và giá khác nhau.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 这两件外套一样大吗？",
+      "meaning": "A: Hai áo khoác này lớn bằng nhau không?",
+      "options": [
+        "Màu sắc",
+        "Giá",
+        "Kích thước"
+      ],
+      "answer": 2,
+      "audio": "A: 这两件外套一样大吗？\nB: 一样大。红色的八十块，蓝色的一百块。\nA: 蓝色的比红色的贵二十块，对吗？\nB: 对。红色的更便宜。",
+      "translation": "A: Hai áo khoác này lớn bằng nhau không?\nB: Bằng nhau. Áo đỏ tám mươi tệ, áo xanh lam một trăm tệ.\nA: Áo xanh lam đắt hơn áo đỏ hai mươi tệ, đúng không?\nB: Đúng. Áo đỏ rẻ hơn.",
+      "audioPinyin": "A: Zhè liǎng jiàn wàitào yīyàng dà ma?\nB: Yīyàng dà. Hóngsè de bāshí kuài, lánsè de yī bǎi kuài.\nA: Lánsè de bǐ hóngsè de guì èrshí kuài, duì ma?\nB: Duì. Hóngsè de gèng piányi."
+    },
+    {
+      "id": "zh-found-26-q07",
+      "lessonId": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "prompt": "Túi B nặng bao nhiêu ki-lô-gam? Gõ số.",
+      "hint": "乙 là B trong bài; 公斤 là ki-lô-gam.",
+      "explanation": "乙包重一公斤, không phải hai.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 这两件外套一样大吗？",
+      "meaning": "A: Hai áo khoác này lớn bằng nhau không?",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "甲包一百块，重两公斤。乙包八十块，重一公斤。两个包一样大。小林想买轻一点儿的包，所以选乙包。她不知道哪个包更结实。"
+    },
+    {
+      "id": "zh-found-26-q08",
+      "lessonId": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "prompt": "Vì sao Tiểu Lâm chọn B?",
+      "hint": "Tìm mong muốn trước 所以.",
+      "explanation": "Cô ấy muốn nhẹ hơn; bài không nói cô ấy biết độ bền.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 这两件外套一样大吗？",
+      "meaning": "A: Hai áo khoác này lớn bằng nhau không?",
+      "options": [
+        "Vì muốn túi nhẹ hơn",
+        "Vì B lớn hơn",
+        "Vì B chắc chắn bền hơn"
+      ],
+      "answer": 0,
+      "passage": "甲包一百块，重两公斤。乙包八十块，重一公斤。两个包一样大。小林想买轻一点儿的包，所以选乙包。她不知道哪个包更结实。"
+    },
+    {
+      "id": "zh-found-26-q09",
+      "lessonId": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "prompt": "Thông tin nào chưa biết?",
+      "hint": "Giữ giới hạn của văn bản.",
+      "explanation": "Câu cuối nói không biết túi nào bền hơn.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 这两件外套一样大吗？",
+      "meaning": "A: Hai áo khoác này lớn bằng nhau không?",
+      "options": [
+        "Giá túi A",
+        "Túi nào bền hơn",
+        "Trọng lượng túi B"
+      ],
+      "answer": 1,
+      "passage": "甲包一百块，重两公斤。乙包八十块，重一公斤。两个包一样大。小林想买轻一点儿的包，所以选乙包。她不知道哪个包更结实。"
+    },
+    {
+      "id": "zh-found-26-q10",
+      "lessonId": "zh-found-26",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "prompt": "Điền cụm hai chữ: A跟B___大。 (A lớn bằng B.)",
+      "hint": "Ngang bằng không dùng 比.",
+      "explanation": "一样 đứng trước 大 để nêu cùng độ lớn.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这两件外套一样大吗？",
+      "meaning": "A: Hai áo khoác này lớn bằng nhau không?",
+      "acceptedAnswers": [
+        "一样"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-27-q01",
+      "lessonId": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "prompt": "Điền từ kết quả trong cặp: 因为下雨，___我们不去公园。",
+      "hint": "Nguyên nhân đã có 因为.",
+      "explanation": "所以 nêu hệ quả của việc trời mưa.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 今天的活动取消了吗？",
+      "meaning": "A: Hoạt động hôm nay hủy rồi à?",
+      "acceptedAnswers": [
+        "所以"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-27-q02",
+      "lessonId": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "prompt": "如果明天下雨，我们就在家。 khẳng định điều gì?",
+      "hint": "Nếu là điều kiện, không phải dự báo chắc chắn.",
+      "explanation": "Câu nêu kế hoạch trong trường hợp mưa; chưa khẳng định ngày mai mưa.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 今天的活动取消了吗？",
+      "meaning": "A: Hoạt động hôm nay hủy rồi à?",
+      "options": [
+        "Ngày mai chắc chắn mưa",
+        "Hôm qua đã ở nhà",
+        "Nếu mưa thì sẽ ở nhà"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-27-q03",
+      "lessonId": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "prompt": "Sắp xếp “Mặc dù mưa, chúng tôi vẫn đi”.",
+      "hint": "Giữ vế nhượng bộ trước kết quả trái dự đoán.",
+      "explanation": "虽然…但是… nối nhượng bộ; 还 đứng trước 去.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 今天的活动取消了吗？",
+      "meaning": "A: Hoạt động hôm nay hủy rồi à?",
+      "acceptedAnswers": [
+        "虽然下雨但是我们还去",
+        "虽然 下雨 但是 我们 还 去"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "我们",
+        "但是",
+        "去",
+        "虽然",
+        "还",
+        "下雨"
+      ]
+    },
+    {
+      "id": "zh-found-27-q04",
+      "lessonId": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "prompt": "改到三点 là gì?",
+      "hint": "到 nêu mốc mới.",
+      "explanation": "Giờ mới là ba giờ, không phải thêm ba giờ.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 今天的活动取消了吗？",
+      "meaning": "A: Hoạt động hôm nay hủy rồi à?",
+      "options": [
+        "Chuyển sang ba giờ",
+        "Lùi thêm ba giờ bất kể giờ cũ",
+        "Hủy mọi cuộc hẹn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-27-q05",
+      "lessonId": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "prompt": "Giờ mới là mấy giờ chiều? Gõ HH:MM.",
+      "hint": "B sửa giờ hai thành ba.",
+      "explanation": "三点 trong cuộc hẹn chiều là 15:00.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 今天的活动取消了吗？",
+      "meaning": "A: Hoạt động hôm nay hủy rồi à?",
+      "acceptedAnswers": [
+        "15:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 今天的活动取消了吗？\nB: 没有。虽然下雨，但是我们还去图书馆。\nA: 还是下午两点见吗？\nB: 改到三点。请确认一下。",
+      "translation": "A: Hoạt động hôm nay hủy rồi à?\nB: Chưa hủy. Mặc dù mưa, chúng ta vẫn đến thư viện.\nA: Vẫn gặp lúc hai giờ chiều à?\nB: Chuyển sang ba giờ. Xin xác nhận lại.",
+      "audioPinyin": "A: Jīntiān de huódòng qǔxiāo le ma?\nB: Méiyǒu. Suīrán xià yǔ, dànshì wǒmen hái qù túshūguǎn.\nA: Háishi xiàwǔ liǎng diǎn jiàn ma?\nB: Gǎi dào sān diǎn. Qǐng quèrèn yīxià."
+    },
+    {
+      "id": "zh-found-27-q06",
+      "lessonId": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "prompt": "Hoạt động hôm nay có bị hủy không?",
+      "hint": "Câu đầu B trả lời 没有.",
+      "explanation": "Họ vẫn đến thư viện, chỉ đổi giờ.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 今天的活动取消了吗？",
+      "meaning": "A: Hoạt động hôm nay hủy rồi à?",
+      "options": [
+        "Có, hủy hẳn",
+        "Không, vẫn đi",
+        "Chưa có câu trả lời"
+      ],
+      "answer": 1,
+      "audio": "A: 今天的活动取消了吗？\nB: 没有。虽然下雨，但是我们还去图书馆。\nA: 还是下午两点见吗？\nB: 改到三点。请确认一下。",
+      "translation": "A: Hoạt động hôm nay hủy rồi à?\nB: Chưa hủy. Mặc dù mưa, chúng ta vẫn đến thư viện.\nA: Vẫn gặp lúc hai giờ chiều à?\nB: Chuyển sang ba giờ. Xin xác nhận lại.",
+      "audioPinyin": "A: Jīntiān de huódòng qǔxiāo le ma?\nB: Méiyǒu. Suīrán xià yǔ, dànshì wǒmen hái qù túshūguǎn.\nA: Háishi xiàwǔ liǎng diǎn jiàn ma?\nB: Gǎi dào sān diǎn. Qǐng quèrèn yīxià."
+    },
+    {
+      "id": "zh-found-27-q07",
+      "lessonId": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "prompt": "Nếu mưa, họ làm gì ở nhà? Chép hai chữ.",
+      "hint": "Tìm nhánh 如果下雨.",
+      "explanation": "在家看书 là đọc sách ở nhà.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 今天的活动取消了吗？",
+      "meaning": "A: Hoạt động hôm nay hủy rồi à?",
+      "acceptedAnswers": [
+        "看书"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "周六的计划：如果天气好，我们就去公园；如果下雨，我们就在家看书。今天是周五，我们还不知道明天的天气。小李因为要上班，所以不能参加。他请我们晚上给他发消息。"
+    },
+    {
+      "id": "zh-found-27-q08",
+      "lessonId": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "prompt": "Vì sao Tiểu Lý không tham gia?",
+      "hint": "Tìm cặp 因为…所以….",
+      "explanation": "Anh ấy phải đi làm; không phải vì chắc chắn trời mưa.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 今天的活动取消了吗？",
+      "meaning": "A: Hoạt động hôm nay hủy rồi à?",
+      "options": [
+        "Vì công viên đóng cửa",
+        "Vì đã đọc xong sách",
+        "Vì phải đi làm"
+      ],
+      "answer": 2,
+      "passage": "周六的计划：如果天气好，我们就去公园；如果下雨，我们就在家看书。今天是周五，我们还不知道明天的天气。小李因为要上班，所以不能参加。他请我们晚上给他发消息。"
+    },
+    {
+      "id": "zh-found-27-q09",
+      "lessonId": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "prompt": "Thời tiết thứ Bảy đã biết chưa?",
+      "hint": "Hôm nay là thứ Sáu; chú ý 还不知道.",
+      "explanation": "Bài nói chưa biết thời tiết ngày mai.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 今天的活动取消了吗？",
+      "meaning": "A: Hoạt động hôm nay hủy rồi à?",
+      "options": [
+        "Chưa biết",
+        "Chắc chắn mưa",
+        "Chắc chắn đẹp"
+      ],
+      "answer": 0,
+      "passage": "周六的计划：如果天气好，我们就去公园；如果下雨，我们就在家看书。今天是周五，我们还不知道明天的天气。小李因为要上班，所以不能参加。他请我们晚上给他发消息。"
+    },
+    {
+      "id": "zh-found-27-q10",
+      "lessonId": "zh-found-27",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "prompt": "Điền chủ ngữ 我们 vào đúng vị trí: 如果下雨，___就在家。",
+      "hint": "就 đứng sau chủ ngữ vế kết quả.",
+      "explanation": "我们就在家 là trật tự của mẫu đang học.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 今天的活动取消了吗？",
+      "meaning": "A: Hoạt động hôm nay hủy rồi à?",
+      "acceptedAnswers": [
+        "我们"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-28-q01",
+      "lessonId": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "prompt": "Cụm nào kể kết quả của một lần đã nghe hiểu?",
+      "hint": "Tìm kết quả thực tế, không chỉ khả năng.",
+      "explanation": "听懂了 là đã hiểu sau khi nghe; 听得懂 nói khả năng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你听得见吗？",
+      "meaning": "A: Bạn nghe thấy không?",
+      "options": [
+        "听得懂",
+        "听懂了",
+        "听不懂"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-28-q02",
+      "lessonId": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "prompt": "Điền một chữ: 这本书太难，我看___懂。 (Không đọc hiểu nổi.)",
+      "hint": "Phủ định khả năng đứng giữa V và kết quả.",
+      "explanation": "看不懂, không phải 不看懂 trong mẫu đang học.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你听得见吗？",
+      "meaning": "A: Bạn nghe thấy không?",
+      "acceptedAnswers": [
+        "不"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-28-q03",
+      "lessonId": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "prompt": "Sắp xếp lời nhờ nói lại một lượt.",
+      "hint": "再 đứng trước động từ.",
+      "explanation": "请再说一遍 là lời nhờ lịch sự.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你听得见吗？",
+      "meaning": "A: Bạn nghe thấy không?",
+      "acceptedAnswers": [
+        "请再说一遍",
+        "请 再 说 一 遍"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "遍",
+        "再",
+        "一",
+        "请",
+        "说"
+      ]
+    },
+    {
+      "id": "zh-found-28-q04",
+      "lessonId": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "prompt": "听得见 nhưng 听不懂 cho biết gì?",
+      "hint": "Tách tín hiệu âm thanh và hiểu nghĩa.",
+      "explanation": "Có nghe thấy âm nhưng chưa hiểu nghĩa.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 你听得见吗？",
+      "meaning": "A: Bạn nghe thấy không?",
+      "options": [
+        "Nghe thấy âm nhưng không hiểu",
+        "Không có âm thanh",
+        "Hiểu hoàn toàn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-28-q05",
+      "lessonId": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "prompt": "Giờ hẹn là mấy giờ chiều? Gõ HH:MM.",
+      "hint": "A nhắc lại giờ hai lần.",
+      "explanation": "下午四点 là 16:00.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你听得见吗？",
+      "meaning": "A: Bạn nghe thấy không?",
+      "acceptedAnswers": [
+        "16:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 你听得见吗？\nB: 听得见，但是听不懂。请说慢一点儿。\nA: 我们下午四点在车站见。\nB: 请再说一遍，几点？\nA: 下午四点。\nB: 这次听懂了。",
+      "translation": "A: Bạn nghe thấy không?\nB: Nghe thấy nhưng không hiểu. Xin nói chậm hơn một chút.\nA: Chúng ta gặp ở ga lúc bốn giờ chiều.\nB: Xin nói lại một lượt, mấy giờ?\nA: Bốn giờ chiều.\nB: Lần này hiểu rồi.",
+      "audioPinyin": "A: Nǐ tīng de jiàn ma?\nB: Tīng de jiàn, dànshì tīng bu dǒng. Qǐng shuō màn yīdiǎnr.\nA: Wǒmen xiàwǔ sì diǎn zài chēzhàn jiàn.\nB: Qǐng zài shuō yī biàn, jǐ diǎn?\nA: Xiàwǔ sì diǎn.\nB: Zhè cì tīngdǒng le."
+    },
+    {
+      "id": "zh-found-28-q06",
+      "lessonId": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "prompt": "Cuối hội thoại, B có hiểu giờ hẹn không?",
+      "hint": "Chú ý 这次 và 听懂了.",
+      "explanation": "B nói lần này đã hiểu.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你听得见吗？",
+      "meaning": "A: Bạn nghe thấy không?",
+      "options": [
+        "Vẫn không có âm thanh",
+        "Không có thông tin",
+        "Có, lần này đã hiểu"
+      ],
+      "answer": 2,
+      "audio": "A: 你听得见吗？\nB: 听得见，但是听不懂。请说慢一点儿。\nA: 我们下午四点在车站见。\nB: 请再说一遍，几点？\nA: 下午四点。\nB: 这次听懂了。",
+      "translation": "A: Bạn nghe thấy không?\nB: Nghe thấy nhưng không hiểu. Xin nói chậm hơn một chút.\nA: Chúng ta gặp ở ga lúc bốn giờ chiều.\nB: Xin nói lại một lượt, mấy giờ?\nA: Bốn giờ chiều.\nB: Lần này hiểu rồi.",
+      "audioPinyin": "A: Nǐ tīng de jiàn ma?\nB: Tīng de jiàn, dànshì tīng bu dǒng. Qǐng shuō màn yīdiǎnr.\nA: Wǒmen xiàwǔ sì diǎn zài chēzhàn jiàn.\nB: Qǐng zài shuō yī biàn, jǐ diǎn?\nA: Xiàwǔ sì diǎn.\nB: Zhè cì tīngdǒng le."
+    },
+    {
+      "id": "zh-found-28-q07",
+      "lessonId": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "prompt": "Tiểu An làm xong được bao nhiêu câu? Gõ số.",
+      "hint": "Đề hỏi khả năng, không khẳng định đã làm xong.",
+      "explanation": "八道题她做得完: làm xong được tám câu.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你听得见吗？",
+      "meaning": "A: Bạn nghe thấy không?",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小安今天有十道作业。八道题她做得完，另外两道题太难，她做不完。她看得懂题目，但是不知道怎么回答。她请老师解释，不是请老师写大一点儿。老师说明天可以一起讨论。"
+    },
+    {
+      "id": "zh-found-28-q08",
+      "lessonId": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "prompt": "Cô ấy cần hỗ trợ gì?",
+      "hint": "Đối chiếu 解释 và 不是.",
+      "explanation": "Cần giải thích cách trả lời, không cần chữ to hơn.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你听得见吗？",
+      "meaning": "A: Bạn nghe thấy không?",
+      "options": [
+        "Chữ to hơn",
+        "Giải thích bài khó",
+        "Đổi ga tàu"
+      ],
+      "answer": 1,
+      "passage": "小安今天有十道作业。八道题她做得完，另外两道题太难，她做不完。她看得懂题目，但是不知道怎么回答。她请老师解释，不是请老师写大一点儿。老师说明天可以一起讨论。"
+    },
+    {
+      "id": "zh-found-28-q09",
+      "lessonId": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "prompt": "Đã xác nhận An làm xong cả mười câu chưa?",
+      "hint": "Làm được không đồng nghĩa đã làm.",
+      "explanation": "Bài nói hai câu không làm xong nổi; không xác nhận hoàn tất cả mười.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你听得见吗？",
+      "meaning": "A: Bạn nghe thấy không?",
+      "options": [
+        "Chưa",
+        "Rồi",
+        "Đã nộp cho thầy cô"
+      ],
+      "answer": 0,
+      "passage": "小安今天有十道作业。八道题她做得完，另外两道题太难，她做不完。她看得懂题目，但是不知道怎么回答。她请老师解释，不是请老师写大一点儿。老师说明天可以一起讨论。"
+    },
+    {
+      "id": "zh-found-28-q10",
+      "lessonId": "zh-found-28",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "prompt": "得 trong 听得懂 đọc thế nào?",
+      "hint": "Đây là dấu hiệu bổ ngữ khả năng.",
+      "explanation": "得 ở mẫu này đọc nhẹ de, không phải dé hoặc děi.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你听得见吗？",
+      "meaning": "A: Bạn nghe thấy không?",
+      "options": [
+        "dé",
+        "de",
+        "děi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-29-q01",
+      "lessonId": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "prompt": "Điền một chữ de: 她说___很清楚。",
+      "hint": "Phần nhận xét đứng sau động từ.",
+      "explanation": "得 nối 说 với 很清楚.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我说中文说得怎么样？",
+      "meaning": "A: Tôi nói tiếng Trung thế nào?",
+      "acceptedAnswers": [
+        "得"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-29-q02",
+      "lessonId": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "prompt": "Điền một chữ de: 我___书在桌上。",
+      "hint": "Phần sở hữu bổ nghĩa cho danh từ 书.",
+      "explanation": "我的书 là sách của tôi.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我说中文说得怎么样？",
+      "meaning": "A: Tôi nói tiếng Trung thế nào?",
+      "acceptedAnswers": [
+        "的"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-29-q03",
+      "lessonId": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "prompt": "Điền chữ de làm dấu trạng ngữ: 请慢慢___说。",
+      "hint": "Cách thức đứng trước động từ.",
+      "explanation": "慢慢地说 đặt trạng ngữ trước 说; đề yêu cầu một chữ, dù 地 có thể lược ngoài bài.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我说中文说得怎么样？",
+      "meaning": "A: Tôi nói tiếng Trung thế nào?",
+      "acceptedAnswers": [
+        "地"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-29-q04",
+      "lessonId": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "prompt": "Sắp xếp “Cô ấy viết không tốt”.",
+      "hint": "Không tốt là nhận xét sau 得.",
+      "explanation": "她写得不好 không phủ nhận rằng có viết.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我说中文说得怎么样？",
+      "meaning": "A: Tôi nói tiếng Trung thế nào?",
+      "acceptedAnswers": [
+        "她写得不好",
+        "她 写 得 不 好"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "好",
+        "她",
+        "得",
+        "不",
+        "写"
+      ]
+    },
+    {
+      "id": "zh-found-29-q05",
+      "lessonId": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "prompt": "B nhận xét ban đầu A nói thế nào?",
+      "hint": "Nghe cả ưu điểm và điểm cần sửa.",
+      "explanation": "A nói rõ nhưng hơi nhanh.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我说中文说得怎么样？",
+      "meaning": "A: Tôi nói tiếng Trung thế nào?",
+      "options": [
+        "Rõ nhưng hơi nhanh",
+        "Không nói gì",
+        "Rất chậm và không rõ"
+      ],
+      "answer": 0,
+      "audio": "A: 我说中文说得怎么样？\nB: 很清楚，但是有点儿快。\nA: 好，我慢慢地说。\nB: 现在很好。请再读一遍。",
+      "translation": "A: Tôi nói tiếng Trung thế nào?\nB: Rõ nhưng hơi nhanh.\nA: Được, tôi sẽ nói chậm rãi.\nB: Bây giờ tốt rồi. Xin đọc lại một lượt.",
+      "audioPinyin": "A: Wǒ shuō Zhōngwén shuō de zěnmeyàng?\nB: Hěn qīngchu, dànshì yǒudiǎnr kuài.\nA: Hǎo, wǒ mànmàn de shuō.\nB: Xiànzài hěn hǎo. Qǐng zài dú yī biàn."
+    },
+    {
+      "id": "zh-found-29-q06",
+      "lessonId": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "prompt": "B nhờ đọc lại mấy lượt? Gõ số.",
+      "hint": "一遍 là một lượt.",
+      "explanation": "请再读一遍: xin đọc lại một lượt.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我说中文说得怎么样？",
+      "meaning": "A: Tôi nói tiếng Trung thế nào?",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 我说中文说得怎么样？\nB: 很清楚，但是有点儿快。\nA: 好，我慢慢地说。\nB: 现在很好。请再读一遍。",
+      "translation": "A: Tôi nói tiếng Trung thế nào?\nB: Rõ nhưng hơi nhanh.\nA: Được, tôi sẽ nói chậm rãi.\nB: Bây giờ tốt rồi. Xin đọc lại một lượt.",
+      "audioPinyin": "A: Wǒ shuō Zhōngwén shuō de zěnmeyàng?\nB: Hěn qīngchu, dànshì yǒudiǎnr kuài.\nA: Hǎo, wǒ mànmàn de shuō.\nB: Xiànzài hěn hǎo. Qǐng zài dú yī biàn."
+    },
+    {
+      "id": "zh-found-29-q07",
+      "lessonId": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "prompt": "Ai được nhờ viết chậm lại? Chép tên hai chữ.",
+      "hint": "Phân biệt hai người.",
+      "explanation": "老师请小陈慢慢地写: nhờ Tiểu Trần.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我说中文说得怎么样？",
+      "meaning": "A: Tôi nói tiếng Trung thế nào?",
+      "acceptedAnswers": [
+        "小陈"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小梅每天练习写字。她写得很慢，但是字很清楚。她的朋友小陈写得快，字却不太清楚。老师请小陈慢慢地写。老师没有说小梅没写作业。两个人都交了作业。"
+    },
+    {
+      "id": "zh-found-29-q08",
+      "lessonId": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "prompt": "Tiểu Mai đã nộp bài chưa?",
+      "hint": "Đọc câu cuối.",
+      "explanation": "两个人都交了作业: cả hai đã nộp.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我说中文说得怎么样？",
+      "meaning": "A: Tôi nói tiếng Trung thế nào?",
+      "options": [
+        "Chưa viết",
+        "Không biết",
+        "Đã nộp"
+      ],
+      "answer": 2,
+      "passage": "小梅每天练习写字。她写得很慢，但是字很清楚。她的朋友小陈写得快，字却不太清楚。老师请小陈慢慢地写。老师没有说小梅没写作业。两个人都交了作业。"
+    },
+    {
+      "id": "zh-found-29-q09",
+      "lessonId": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "prompt": "Vấn đề của chữ Tiểu Trần là gì?",
+      "hint": "Tốc độ cao không bảo đảm rõ.",
+      "explanation": "小陈写得快，字却不太清楚.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我说中文说得怎么样？",
+      "meaning": "A: Tôi nói tiếng Trung thế nào?",
+      "options": [
+        "Viết quá chậm",
+        "Không rõ lắm",
+        "Không biết chữ nào"
+      ],
+      "answer": 1,
+      "passage": "小梅每天练习写字。她写得很慢，但是字很清楚。她的朋友小陈写得快，字却不太清楚。老师请小陈慢慢地写。老师没有说小梅没写作业。两个人都交了作业。"
+    },
+    {
+      "id": "zh-found-29-q10",
+      "lessonId": "zh-found-29",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "prompt": "Câu nào chỉ việc chưa/không viết, không đánh giá chất lượng?",
+      "hint": "Phân biệt hành động và nhận xét.",
+      "explanation": "没写 phủ định việc viết; 写得不好 đánh giá cách viết.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我说中文说得怎么样？",
+      "meaning": "A: Tôi nói tiếng Trung thế nào?",
+      "options": [
+        "没写。",
+        "写得不好。",
+        "写得很慢。"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-30-q01",
+      "lessonId": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prompt": "Phòng họp mới mang số mấy? Gõ số.",
+      "hint": "B đổi địa điểm, không hủy.",
+      "explanation": "改到二号: chuyển sang phòng số hai.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 今天在一号会议室见吗？",
+      "meaning": "A: Hôm nay gặp ở phòng họp số một à?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 今天在一号会议室见吗？\nB: 改到二号。二号比一号安静。\nA: 我写得慢，今天的练习可能做不完。\nB: 没关系，我们先讨论问题。下午三点见。\nA: 好。如果我听不懂，就请你再解释一遍。",
+      "translation": "A: Hôm nay gặp ở phòng họp số một à?\nB: Đổi sang số hai. Phòng hai yên tĩnh hơn phòng một.\nA: Tôi viết chậm, bài luyện hôm nay có lẽ không làm xong nổi.\nB: Không sao, chúng ta thảo luận vấn đề trước. Ba giờ chiều gặp.\nA: Được. Nếu tôi nghe không hiểu thì nhờ bạn giải thích lại một lượt.",
+      "audioPinyin": "A: Jīntiān zài yī hào huìyìshì jiàn ma?\nB: Gǎi dào èr hào. Èr hào bǐ yī hào ānjìng.\nA: Wǒ xiě de màn, jīntiān de liànxí kěnéng zuò bu wán.\nB: Méi guānxi, wǒmen xiān tǎolùn wèntí. Xiàwǔ sān diǎn jiàn.\nA: Hǎo. Rúguǒ wǒ tīng bu dǒng, jiù qǐng nǐ zài jiěshì yī biàn."
+    },
+    {
+      "id": "zh-found-30-q02",
+      "lessonId": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prompt": "Vì sao đổi phòng?",
+      "hint": "So sánh theo tiếng ồn.",
+      "explanation": "二号比一号安静: số hai yên tĩnh hơn.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 今天在一号会议室见吗？",
+      "meaning": "A: Hôm nay gặp ở phòng họp số một à?",
+      "options": [
+        "Vì phòng hai lớn hơn",
+        "Vì phòng hai yên tĩnh hơn",
+        "Vì phòng một chắc chắn đắt hơn"
+      ],
+      "answer": 1,
+      "audio": "A: 今天在一号会议室见吗？\nB: 改到二号。二号比一号安静。\nA: 我写得慢，今天的练习可能做不完。\nB: 没关系，我们先讨论问题。下午三点见。\nA: 好。如果我听不懂，就请你再解释一遍。",
+      "translation": "A: Hôm nay gặp ở phòng họp số một à?\nB: Đổi sang số hai. Phòng hai yên tĩnh hơn phòng một.\nA: Tôi viết chậm, bài luyện hôm nay có lẽ không làm xong nổi.\nB: Không sao, chúng ta thảo luận vấn đề trước. Ba giờ chiều gặp.\nA: Được. Nếu tôi nghe không hiểu thì nhờ bạn giải thích lại một lượt.",
+      "audioPinyin": "A: Jīntiān zài yī hào huìyìshì jiàn ma?\nB: Gǎi dào èr hào. Èr hào bǐ yī hào ānjìng.\nA: Wǒ xiě de màn, jīntiān de liànxí kěnéng zuò bu wán.\nB: Méi guānxi, wǒmen xiān tǎolùn wèntí. Xiàwǔ sān diǎn jiàn.\nA: Hǎo. Rúguǒ wǒ tīng bu dǒng, jiù qǐng nǐ zài jiěshì yī biàn."
+    },
+    {
+      "id": "zh-found-30-q03",
+      "lessonId": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prompt": "Giờ hẹn là mấy giờ chiều? Gõ HH:MM.",
+      "hint": "Nghe B chốt giờ.",
+      "explanation": "下午三点 là 15:00.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 今天在一号会议室见吗？",
+      "meaning": "A: Hôm nay gặp ở phòng họp số một à?",
+      "acceptedAnswers": [
+        "15:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 今天在一号会议室见吗？\nB: 改到二号。二号比一号安静。\nA: 我写得慢，今天的练习可能做不完。\nB: 没关系，我们先讨论问题。下午三点见。\nA: 好。如果我听不懂，就请你再解释一遍。",
+      "translation": "A: Hôm nay gặp ở phòng họp số một à?\nB: Đổi sang số hai. Phòng hai yên tĩnh hơn phòng một.\nA: Tôi viết chậm, bài luyện hôm nay có lẽ không làm xong nổi.\nB: Không sao, chúng ta thảo luận vấn đề trước. Ba giờ chiều gặp.\nA: Được. Nếu tôi nghe không hiểu thì nhờ bạn giải thích lại một lượt.",
+      "audioPinyin": "A: Jīntiān zài yī hào huìyìshì jiàn ma?\nB: Gǎi dào èr hào. Èr hào bǐ yī hào ānjìng.\nA: Wǒ xiě de màn, jīntiān de liànxí kěnéng zuò bu wán.\nB: Méi guānxi, wǒmen xiān tǎolùn wèntí. Xiàwǔ sān diǎn jiàn.\nA: Hǎo. Rúguǒ wǒ tīng bu dǒng, jiù qǐng nǐ zài jiěshì yī biàn."
+    },
+    {
+      "id": "zh-found-30-q04",
+      "lessonId": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prompt": "A chắc chắn đã không làm bài nào chưa?",
+      "hint": "可能做不完 nói khả năng chưa hoàn tất.",
+      "explanation": "Viết chậm và có lẽ không xong không đồng nghĩa chưa làm câu nào.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 今天在一号会议室见吗？",
+      "meaning": "A: Hôm nay gặp ở phòng họp số một à?",
+      "options": [
+        "Chưa có căn cứ",
+        "Đã xác nhận chưa viết gì",
+        "Đã xác nhận nộp bài"
+      ],
+      "answer": 0,
+      "audio": "A: 今天在一号会议室见吗？\nB: 改到二号。二号比一号安静。\nA: 我写得慢，今天的练习可能做不完。\nB: 没关系，我们先讨论问题。下午三点见。\nA: 好。如果我听不懂，就请你再解释一遍。",
+      "translation": "A: Hôm nay gặp ở phòng họp số một à?\nB: Đổi sang số hai. Phòng hai yên tĩnh hơn phòng một.\nA: Tôi viết chậm, bài luyện hôm nay có lẽ không làm xong nổi.\nB: Không sao, chúng ta thảo luận vấn đề trước. Ba giờ chiều gặp.\nA: Được. Nếu tôi nghe không hiểu thì nhờ bạn giải thích lại một lượt.",
+      "audioPinyin": "A: Jīntiān zài yī hào huìyìshì jiàn ma?\nB: Gǎi dào èr hào. Èr hào bǐ yī hào ānjìng.\nA: Wǒ xiě de màn, jīntiān de liànxí kěnéng zuò bu wán.\nB: Méi guānxi, wǒmen xiān tǎolùn wèntí. Xiàwǔ sān diǎn jiàn.\nA: Hǎo. Rúguǒ wǒ tīng bu dǒng, jiù qǐng nǐ zài jiěshì yī biàn."
+    },
+    {
+      "id": "zh-found-30-q05",
+      "lessonId": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prompt": "Chủ nhật họ học ở phòng số mấy? Gõ số.",
+      "hint": "Bài đọc độc lập với hội thoại.",
+      "explanation": "三号房间, không phải số hai của bài nghe.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 今天在一号会议室见吗？",
+      "meaning": "A: Hôm nay gặp ở phòng họp số một à?",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "星期日我们在三号房间学习。三号和四号一样大，但是三号更便宜。小王因为要上班，所以下午四点才来。小林虽然写得慢，但是做完了练习。如果明天下雨，我们就在家学习；现在还不知道明天的天气。小陈看得懂课文，但是有两个问题要问老师。"
+    },
+    {
+      "id": "zh-found-30-q06",
+      "lessonId": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prompt": "Phòng ba và bốn giống nhau ở điểm nào?",
+      "hint": "一样大 nêu một thuộc tính.",
+      "explanation": "Cùng kích thước; phòng ba rẻ hơn.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 今天在一号会议室见吗？",
+      "meaning": "A: Hôm nay gặp ở phòng họp số một à?",
+      "options": [
+        "Giá",
+        "Số phòng",
+        "Kích thước"
+      ],
+      "answer": 2,
+      "passage": "星期日我们在三号房间学习。三号和四号一样大，但是三号更便宜。小王因为要上班，所以下午四点才来。小林虽然写得慢，但是做完了练习。如果明天下雨，我们就在家学习；现在还不知道明天的天气。小陈看得懂课文，但是有两个问题要问老师。"
+    },
+    {
+      "id": "zh-found-30-q07",
+      "lessonId": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prompt": "Tiểu Vương đến lúc mấy giờ chiều? Gõ HH:MM.",
+      "hint": "Không lấy giờ hẹn từ hội thoại.",
+      "explanation": "下午四点 là 16:00; vì đi làm nên mới tới lúc đó.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 今天在一号会议室见吗？",
+      "meaning": "A: Hôm nay gặp ở phòng họp số một à?",
+      "acceptedAnswers": [
+        "16:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "星期日我们在三号房间学习。三号和四号一样大，但是三号更便宜。小王因为要上班，所以下午四点才来。小林虽然写得慢，但是做完了练习。如果明天下雨，我们就在家学习；现在还不知道明天的天气。小陈看得懂课文，但是有两个问题要问老师。"
+    },
+    {
+      "id": "zh-found-30-q08",
+      "lessonId": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prompt": "Tiểu Lâm làm xong bài chưa?",
+      "hint": "Mệnh đề sau 但是 nêu kết quả.",
+      "explanation": "做完了练习 xác nhận hoàn tất dù viết chậm.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 今天在一号会议室见吗？",
+      "meaning": "A: Hôm nay gặp ở phòng họp số một à?",
+      "options": [
+        "Chưa bắt đầu",
+        "Đã làm xong",
+        "Không biết"
+      ],
+      "answer": 1,
+      "passage": "星期日我们在三号房间学习。三号和四号一样大，但是三号更便宜。小王因为要上班，所以下午四点才来。小林虽然写得慢，但是做完了练习。如果明天下雨，我们就在家学习；现在还不知道明天的天气。小陈看得懂课文，但是有两个问题要问老师。"
+    },
+    {
+      "id": "zh-found-30-q09",
+      "lessonId": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prompt": "Ngày mai chắc chắn học ở nhà không?",
+      "hint": "Kế hoạch ở nhà phụ thuộc điều kiện mưa.",
+      "explanation": "Bài nói hiện chưa biết thời tiết ngày mai.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 今天在一号会议室见吗？",
+      "meaning": "A: Hôm nay gặp ở phòng họp số một à?",
+      "options": [
+        "Chưa chắc",
+        "Chắc chắn có",
+        "Chắc chắn không"
+      ],
+      "answer": 0,
+      "passage": "星期日我们在三号房间学习。三号和四号一样大，但是三号更便宜。小王因为要上班，所以下午四点才来。小林虽然写得慢，但是做完了练习。如果明天下雨，我们就在家学习；现在还不知道明天的天气。小陈看得懂课文，但是有两个问题要问老师。"
+    },
+    {
+      "id": "zh-found-30-q10",
+      "lessonId": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prompt": "Tiểu Trần có mấy câu muốn hỏi? Gõ số.",
+      "hint": "Đọc cụm 两个问题.",
+      "explanation": "Hai câu hỏi; đọc hiểu không có nghĩa không còn thắc mắc.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 今天在一号会议室见吗？",
+      "meaning": "A: Hôm nay gặp ở phòng họp số một à?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "星期日我们在三号房间学习。三号和四号一样大，但是三号更便宜。小王因为要上班，所以下午四点才来。小林虽然写得慢，但是做完了练习。如果明天下雨，我们就在家学习；现在还不知道明天的天气。小陈看得懂课文，但是有两个问题要问老师。"
+    },
+    {
+      "id": "zh-found-30-q11",
+      "lessonId": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prompt": "Nếu nghe không hiểu, lời nào phù hợp?",
+      "hint": "Xin đúng hỗ trợ cần dùng.",
+      "explanation": "请再解释一遍 xin giải thích lại, phù hợp trở ngại hiểu nghĩa.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 今天在一号会议室见吗？",
+      "meaning": "A: Hôm nay gặp ở phòng họp số một à?",
+      "options": [
+        "我没写字。",
+        "这件太贵。",
+        "请再解释一遍。"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-30-q12",
+      "lessonId": "zh-found-30",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "prompt": "Điền chữ de cho nhận xét tốc độ: 小林写___慢。",
+      "hint": "Nhận xét đứng sau động từ 写.",
+      "explanation": "写得慢 mô tả cách thực hiện, không phủ định hành động.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 今天在一号会议室见吗？",
+      "meaning": "A: Hôm nay gặp ở phòng họp số một à?",
+      "acceptedAnswers": [
+        "得"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    }
+  ]
+}

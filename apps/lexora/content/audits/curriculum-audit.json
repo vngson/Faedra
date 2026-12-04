@@ -1,0 +1,2682 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-02T14:56:16.675Z",
+  "scope": "All currently imported lessons; automated checks are not independent linguistic or acoustic review",
+  "counts": {
+    "lessons": 125,
+    "modernLessons": 97,
+    "questions": 1160,
+    "modernQuestions": 928,
+    "gradingChecks": 7038
+  },
+  "versions": [
+    {
+      "id": "a2-batch-01",
+      "version": "1.0.0",
+      "checksum": "39d2c9d55ed7fe30f92b136b6eb931366605b92faf85fe89f3130602046f88ea"
+    },
+    {
+      "id": "a2-batch-02",
+      "version": "1.0.0",
+      "checksum": "971c7d6e1df4c007e8f81a5da0637d69ee218b4b643daa38d2a744a0ddc40293"
+    },
+    {
+      "id": "a2-batch-03",
+      "version": "1.0.0",
+      "checksum": "3d36726af639ff940805fc9d9f98249793180ff758fc5d3220707fe8814f48c2"
+    },
+    {
+      "id": "foundation-batch-01",
+      "version": "1.0.3",
+      "checksum": "12f2fc4abc9a781074064d22c055a2e87039d3e34127cd939c422704f43c58e8"
+    },
+    {
+      "id": "foundation-batch-02",
+      "version": "1.0.4",
+      "checksum": "50cfa592c20c9889f68965cb60f388cc0b669eec4d28c55055628cde5f4befd6"
+    },
+    {
+      "id": "foundation-batch-03",
+      "version": "1.0.4",
+      "checksum": "15f24be25da9d4a07d0acd6ec2e1a9cbdce1a8ad339657538b3dc811e08c4b26"
+    },
+    {
+      "id": "foundation-batch-04",
+      "version": "1.0.3",
+      "checksum": "f97ddee066fb124323d9903aacb2b8e130adbaa048a4b3a50b6be63b8da210be"
+    },
+    {
+      "id": "foundation-batch-05",
+      "version": "1.0.0",
+      "checksum": "4a45be5e42d71a31424cb9195e00738b49b681507dfe09553b49aa5ebd564631"
+    },
+    {
+      "id": "foundation-batch-06",
+      "version": "1.0.2",
+      "checksum": "bdbb85ac0a304087f42fbd9230812bc69ecc1a1c1d828512ec21fb9fd7b5f42c"
+    },
+    {
+      "id": "foundation-batch-07",
+      "version": "1.0.0",
+      "checksum": "82933d0460062e20207e7c6d899254fd1ea0e827d9b8030468887a4b2580faae"
+    },
+    {
+      "id": "foundation-batch-08",
+      "version": "1.0.0",
+      "checksum": "b5ed0fedfa6643c9d413666352e831c3213bfeb2398b9a1aca52e4ee2a5bfde6"
+    },
+    {
+      "id": "foundation-batch-09",
+      "version": "1.0.0",
+      "checksum": "fe358dd732b8e8660d39f3c08123de955cdbfa888a74f13d9419c867174ba52d"
+    },
+    {
+      "id": "foundation-batch-10",
+      "version": "1.0.0",
+      "checksum": "b5a83786c05a11ca1724585e11bd16a19782da1fca2b61284c5c04b368705a87"
+    },
+    {
+      "id": "lexora-legacy",
+      "version": "1.0.0",
+      "checksum": "46e35330f19ac840b7a58d1d6e8577d2323aa36094d79094b378544c761e2f6a"
+    },
+    {
+      "id": "pronunciation-supplement",
+      "version": "1.0.3",
+      "checksum": "40f5336aa22f3d393fd042ea8d62084fa746dd55d0bfdc5e324d37d978fb865b"
+    },
+    {
+      "id": "toeic-part5-batch-01",
+      "version": "1.0.0",
+      "checksum": "1c10651ff24e088ddcbf0e2a0a625fb65acd7c317bddf9089456a741911bd771"
+    },
+    {
+      "id": "toeic-part6-batch-01",
+      "version": "1.0.0",
+      "checksum": "8dba7edde6c6cb610f7346f0fb0e99948d36121893a7f97bdbbd28a371268747"
+    }
+  ],
+  "errors": [],
+  "lessons": [
+    {
+      "id": "en-found-01",
+      "title": "Bảng chữ cái và cách hỏi đánh vần",
+      "language": "en",
+      "level": "pre-a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-01",
+      "title": "Âm tiết Pinyin và năm cách đọc ma",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": true,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-02",
+      "title": "Nghe và đọc /ɪ/ – /iː/",
+      "language": "en",
+      "level": "pre-a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-02",
+      "title": "Bật hơi: b/p, d/t, g/k",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-phonetic-map",
+      "title": "Bản đồ âm tiếng Anh: nguyên âm và phụ âm",
+      "language": "en",
+      "level": "pre-a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-03",
+      "title": "Đại từ và động từ be",
+      "language": "en",
+      "level": "pre-a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-03",
+      "title": "z/c/s, zh/ch/sh, j/q/x và ü",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-04",
+      "title": "Số 0–10 và số điện thoại",
+      "language": "en",
+      "level": "pre-a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-04",
+      "title": "Biến điệu: thanh 3, 一 và 不",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": true,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-pinyin-map",
+      "title": "Bản đồ Pinyin: thanh mẫu, vận mẫu và chính tả",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-05",
+      "title": "Chào hỏi và giới thiệu bản thân",
+      "language": "en",
+      "level": "pre-a1",
+      "legacy": false,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-05",
+      "title": "我、你、他、她 và câu có 是",
+      "language": "zh",
+      "level": "pinyin-foundation",
+      "legacy": false,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-06",
+      "title": "Số 11–100, tuổi và giá tiền",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-06",
+      "title": "Câu hỏi 吗 và từ hỏi 谁/什么/哪",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-07",
+      "title": "A/an và danh từ số nhiều",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-07",
+      "title": "Số 0–100 và 二/两",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-08",
+      "title": "Sở hữu và gia đình",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-08",
+      "title": "Ngày, giờ và thời gian trước động từ",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-09",
+      "title": "This, that, these, those và đồ vật",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-09",
+      "title": "有, 没有 và 的 chỉ sở hữu",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-10",
+      "title": "There is/are và vị trí trong phòng",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-10",
+      "title": "Lượng từ trong số lượng và chỉ định",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-11",
+      "title": "Hiện tại đơn: thói quen và sự thật",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-11",
+      "title": "Ở đâu: 在 và phương hướng",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-12",
+      "title": "Do/does: phủ định và câu hỏi",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-12",
+      "title": "想/要 và 会/能/可以",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-13",
+      "title": "Giờ, ngày và tần suất",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-13",
+      "title": "Không làm và chưa/không đã làm: 不/没",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-14",
+      "title": "Can/cannot và lời đề nghị",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-14",
+      "title": "了: việc hoàn tất và thay đổi tình huống",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-15",
+      "title": "Đếm được, không đếm được và lượng",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-15",
+      "title": "Tính từ, 很 và so sánh với 比",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-16",
+      "title": "Hiện tại tiếp diễn",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-16",
+      "title": "Chữ, từ và bộ thủ",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-17",
+      "title": "Quá khứ đơn nhập môn",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-17",
+      "title": "Nét và thứ tự viết chữ cơ bản",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-18",
+      "title": "Kế hoạch với be going to",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-18",
+      "title": "Gọi món và mua sắm",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-19",
+      "title": "Đọc thông báo và email ngắn",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-19",
+      "title": "Đọc tin nhắn, lịch hẹn và biển báo",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-20",
+      "title": "Ôn tích lũy: một ngày học và lịch hẹn",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-20",
+      "title": "Ôn tích lũy: một cuộc hẹn học",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-21",
+      "title": "A/an, the và khi không dùng mạo từ",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-21",
+      "title": "Đã từng với 过: kinh nghiệm và lần cụ thể",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-22",
+      "title": "Me, mine: tân ngữ và sở hữu đứng riêng",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-22",
+      "title": "正在 và 着: đang làm hay trạng thái duy trì",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-23",
+      "title": "Hỏi đường, giới từ và lời chỉ dẫn",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-23",
+      "title": "Nghe hiểu, làm xong: bổ ngữ kết quả",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-24",
+      "title": "So sánh hơn và chọn phương án phù hợp",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-24",
+      "title": "Giờ nào, bao lâu, mấy lần: thời lượng và số lượt",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-25",
+      "title": "Sở thích, lời mời và buổi hẹn: ôn mở rộng",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-25",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-26",
+      "title": "So sánh nhất: chọn trong một nhóm",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-26",
+      "title": "So sánh rõ tiêu chí: 比, 没有 và 一样",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-27",
+      "title": "Hỏi đúng thông tin với who, where, when và how",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-27",
+      "title": "Nói rõ nguyên nhân, nhượng bộ và điều kiện",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-28",
+      "title": "Đọc đuôi -ed và kể việc đã làm",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-28",
+      "title": "Làm được đến đâu: 听得懂, 看不见 và 做不完",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-29",
+      "title": "Tháng, số thứ tự và ngày tháng không mơ hồ",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-29",
+      "title": "Mô tả cách làm với 得; phân biệt 的, 地, 得",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-found-30",
+      "title": "Mượn đồ, đổi lịch và đọc thông báo: ôn A1 mở rộng",
+      "language": "en",
+      "level": "a1",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-30",
+      "title": "Ôn tích lũy: đổi lịch, chọn phòng và nhờ hỗ trợ",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": true,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-01",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": true,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-31",
+      "title": "Từ đâu đến đâu: 从, 到 và khoảng cách với 离",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-found-31-q05: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-31-q06: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-02",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": true,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-32",
+      "title": "Đưa cho ai: 给, 送给 và người nhận",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-found-32-q05: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-32-q06: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-03",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": true,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-33",
+      "title": "Mang vào hay mang ra: 来/去 theo điểm nhìn",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-found-33-q05: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-33-q06: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-04",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": true,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-34",
+      "title": "Làm gì với vật đã biết: 把 và kết quả cụ thể",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 11,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-found-34-q05: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-34-q06: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-05",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": true,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-35",
+      "title": "Ôn nhiệm vụ: đến đúng nơi, giao đúng người và cất đúng vật",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-found-35-q01: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-35-q02: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-35-q03: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-35-q04: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-06",
+      "title": "Nói về tương lai: quyết định, dự định và lịch hẹn",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-a2-06-q07: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-06-q08: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-36",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-found-36-q05: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-36-q06: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-36-q07: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-07",
+      "title": "Điều kiện thực: nếu xảy ra thì sẽ làm gì",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-a2-07-q07: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-07-q08: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-37",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-found-37-q05: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-37-q06: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-08",
+      "title": "Bao nhiêu là đủ: a few, a little, too và enough",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-a2-08-q07: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-08-q08: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-38",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 10,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-found-38-q05: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-38-q06: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-09",
+      "title": "Nối ý đúng: because, so, but và although",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-a2-09-q07: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-09-q08: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-39",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 11,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-found-39-q05: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-39-q06: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-39-q07: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-10",
+      "title": "Ôn tích lũy: tổ chức buổi đọc sách gia đình",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-a2-10-q01: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-10-q02: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-10-q03: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-10-q04: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-found-40",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-found-40-q01: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-40-q02: chưa có audio câu hỏi local hợp lệ",
+        "zh-found-40-q03: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-11",
+      "title": "Động từ nối động từ: muốn làm, thích làm và dự định",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-a2-11-q07: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-11-q08: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-12",
+      "title": "Nói rõ người nào, vật nào với who, which và that",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-a2-12-q07: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-12-q08: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-13",
+      "title": "Bị động nhập môn: việc gì được làm và lúc nào",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-a2-13-q07: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-13-q08: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-14",
+      "title": "Kể lại lời nói: ai nói, nói lúc nào và ý còn đúng không",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-a2-14-q07: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-14-q08: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-a2-15",
+      "title": "Ôn tích lũy: nhận đồ, phân việc và kiểm tin nhắn",
+      "language": "en",
+      "level": "a2",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-a2-15-q01: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-15-q02: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-15-q03: chưa có audio câu hỏi local hợp lệ",
+        "en-a2-15-q04: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ",
+        "Bài đọc chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-toeic5-01",
+      "title": "Part 5 · Nhìn cấu trúc trước khi chọn từ loại",
+      "language": "en",
+      "level": "toeic-part-5",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-toeic5-02",
+      "title": "Part 5 · Chủ ngữ, thì và câu bị động",
+      "language": "en",
+      "level": "toeic-part-5",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-toeic5-03",
+      "title": "Part 5 · Giới từ, liên từ và ranh giới mệnh đề",
+      "language": "en",
+      "level": "toeic-part-5",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-toeic5-04",
+      "title": "Part 5 · Đại từ, lượng từ và mệnh đề quan hệ",
+      "language": "en",
+      "level": "toeic-part-5",
+      "legacy": false,
+      "questions": 8,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-toeic5-05",
+      "title": "Part 5 · Bài ôn 30 câu trong tình huống mới",
+      "language": "en",
+      "level": "toeic-part-5",
+      "legacy": false,
+      "questions": 30,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [],
+      "localListening": true,
+      "localReading": true,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-toeic6-01",
+      "title": "Part 6 · Từ cấu trúc câu đến mạch văn",
+      "language": "en",
+      "level": "toeic-part-6",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-toeic6-01-q09: chưa có audio câu hỏi local hợp lệ",
+        "en-toeic6-01-q10: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": true
+    },
+    {
+      "id": "en-toeic6-02",
+      "title": "Part 6 · Chọn từ theo quan hệ ý và cụm từ",
+      "language": "en",
+      "level": "toeic-part-6",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-toeic6-02-q09: chưa có audio câu hỏi local hợp lệ",
+        "en-toeic6-02-q10: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": true
+    },
+    {
+      "id": "en-toeic6-03",
+      "title": "Part 6 · Điền cả câu bằng liên kết trước–sau",
+      "language": "en",
+      "level": "toeic-part-6",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-toeic6-03-q09: chưa có audio câu hỏi local hợp lệ",
+        "en-toeic6-03-q10: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": true
+    },
+    {
+      "id": "en-toeic6-04",
+      "title": "Part 6 · Mốc ngày, thay đổi lịch và đối tượng của đại từ",
+      "language": "en",
+      "level": "toeic-part-6",
+      "legacy": false,
+      "questions": 12,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-toeic6-04-q09: chưa có audio câu hỏi local hợp lệ",
+        "en-toeic6-04-q10: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": true
+    },
+    {
+      "id": "en-toeic6-05",
+      "title": "Part 6 · Ôn bốn văn bản, mười sáu chỗ trống",
+      "language": "en",
+      "level": "toeic-part-6",
+      "legacy": false,
+      "questions": 20,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-toeic6-05-q17: chưa có audio câu hỏi local hợp lệ",
+        "en-toeic6-05-q18: chưa có audio câu hỏi local hợp lệ",
+        "Bài nghe chưa có audio local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": true
+    },
+    {
+      "id": "en-f-food",
+      "title": "Ăn uống và gọi món",
+      "language": "en",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-f-food-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-f-introductions",
+      "title": "Giới thiệu bản thân",
+      "language": "en",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-f-introductions-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-f-office",
+      "title": "Bắt đầu ở văn phòng",
+      "language": "en",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-f-office-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-f-routine",
+      "title": "Một ngày thường lệ",
+      "language": "en",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-f-routine-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-f-shopping",
+      "title": "Mua sắm và lựa chọn",
+      "language": "en",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-f-shopping-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-f-travel",
+      "title": "Đi lại trong thành phố",
+      "language": "en",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-f-travel-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-legacy-foundation-loose",
+      "title": "Bài luyện ban đầu",
+      "language": "en",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 4,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-f1: chưa có audio câu hỏi local hợp lệ",
+        "en-f4: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-legacy-intermediate-loose",
+      "title": "Bài luyện ban đầu",
+      "language": "en",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 4,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-m1: chưa có audio câu hỏi local hợp lệ",
+        "en-m4: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-m-business-travel",
+      "title": "Công tác và đặt phòng",
+      "language": "en",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-m-business-travel-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-m-delivery",
+      "title": "Đơn hàng và vận chuyển",
+      "language": "en",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-m-delivery-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-m-finance",
+      "title": "Chi phí và thanh toán",
+      "language": "en",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-m-finance-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-m-meetings",
+      "title": "Họp và phối hợp công việc",
+      "language": "en",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-m-meetings-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-m-recruitment",
+      "title": "Tuyển dụng và nghề nghiệp",
+      "language": "en",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-m-recruitment-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "en-m-service",
+      "title": "Chăm sóc khách hàng",
+      "language": "en",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "en-m-service-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-f-directions",
+      "title": "Địa điểm và hỏi đường",
+      "language": "zh",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-f-directions-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-f-family",
+      "title": "Gia đình và bạn bè",
+      "language": "zh",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-f-family-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-f-food",
+      "title": "Ăn uống và gọi món",
+      "language": "zh",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-f-food-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-f-greetings",
+      "title": "Chào hỏi và làm quen",
+      "language": "zh",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-f-greetings-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-f-shopping",
+      "title": "Mua sắm cơ bản",
+      "language": "zh",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-f-shopping-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-f-time",
+      "title": "Thời gian và sinh hoạt",
+      "language": "zh",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-f-time-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-legacy-foundation-loose",
+      "title": "Bài luyện ban đầu",
+      "language": "zh",
+      "level": "legacy-foundation",
+      "legacy": true,
+      "questions": 4,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-f1: chưa có audio câu hỏi local hợp lệ",
+        "zh-f4: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-legacy-intermediate-loose",
+      "title": "Bài luyện ban đầu",
+      "language": "zh",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 4,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-m1: chưa có audio câu hỏi local hợp lệ",
+        "zh-m4: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-m-health",
+      "title": "Sức khỏe và thói quen",
+      "language": "zh",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-m-health-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-m-plans",
+      "title": "Kế hoạch và lựa chọn",
+      "language": "zh",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-m-plans-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-m-service",
+      "title": "Mua hàng và giải quyết vấn đề",
+      "language": "zh",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-m-service-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-m-study",
+      "title": "Học tập và phương pháp",
+      "language": "zh",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-m-study-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-m-travel",
+      "title": "Du lịch và đặt chỗ",
+      "language": "zh",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-m-travel-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    },
+    {
+      "id": "zh-m-work",
+      "title": "Công việc và phối hợp",
+      "language": "zh",
+      "level": "legacy-intermediate",
+      "legacy": true,
+      "questions": 9,
+      "checks": [
+        "rendered-content-fields",
+        "all-answer-options-and-normalization",
+        "all-question-feedback",
+        "full-lesson-progress",
+        "prerequisite-session-access"
+      ],
+      "warnings": [
+        "zh-m-work-listen: chưa có audio câu hỏi local hợp lệ"
+      ],
+      "localListening": false,
+      "localReading": false,
+      "readingAudioNotApplicable": false
+    }
+  ]
+}

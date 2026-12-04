@@ -1,0 +1,46 @@
+[
+  {
+    "id": "bc-verb-patterns-2026-12",
+    "author": "British Council LearnEnglish",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/verbs-followed-ing-or-infinitive",
+    "version": "Official reference read 2026-12-02",
+    "license": "Copyright owner; no open redistribution permission assumed",
+    "decision": "Reference grammar facts only; Vietnamese instruction, examples, scenarios and questions authored independently. No source exercises or passages copied. Source level labels do not certify Lexora levels.",
+    "checkedAt": "2026-12-02",
+    "sha256": null,
+    "status": "reference-only-not-imported"
+  },
+  {
+    "id": "bc-relative-defining-2026-12",
+    "author": "British Council LearnEnglish",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses?page=1",
+    "version": "Official reference read 2026-12-02",
+    "license": "Copyright owner; no open redistribution permission assumed",
+    "decision": "Reference grammar facts only; Vietnamese instruction, examples, scenarios and questions authored independently. No source exercises or passages copied. Source level labels do not certify Lexora levels.",
+    "checkedAt": "2026-12-02",
+    "sha256": null,
+    "status": "reference-only-not-imported"
+  },
+  {
+    "id": "bc-passive-2026-12",
+    "author": "British Council LearnEnglish",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+    "version": "Official reference read 2026-12-02",
+    "license": "Copyright owner; no open redistribution permission assumed",
+    "decision": "Reference grammar facts only; Vietnamese instruction, examples, scenarios and questions authored independently. No source exercises or passages copied. Source level labels do not certify Lexora levels.",
+    "checkedAt": "2026-12-02",
+    "sha256": null,
+    "status": "reference-only-not-imported"
+  },
+  {
+    "id": "bc-reported-statements-2026-12",
+    "author": "British Council LearnEnglish",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-statements",
+    "version": "Official reference read 2026-12-02",
+    "license": "Copyright owner; no open redistribution permission assumed",
+    "decision": "Reference grammar facts only; Vietnamese instruction, examples, scenarios and questions authored independently. No source exercises or passages copied. Source level labels do not certify Lexora levels.",
+    "checkedAt": "2026-12-02",
+    "sha256": null,
+    "status": "reference-only-not-imported"
+  }
+]

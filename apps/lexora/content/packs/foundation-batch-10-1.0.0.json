@@ -1,0 +1,3171 @@
+{
+  "schemaVersion": 2,
+  "id": "foundation-batch-10",
+  "version": "1.0.0",
+  "provenance": {
+    "author": "Lexora · AI biên soạn và tự đối chiếu, chưa có người duyệt độc lập",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "oxford-grammar-advanced",
+      "mit-learning-chinese-2011"
+    ],
+    "createdAt": "2026-12-02",
+    "note": "Bài giảng, ví dụ và câu hỏi mới; tự đối chiếu MIT/Oxford, không sao chép bài tập. Mức nội bộ chưa ánh xạ HSK."
+  },
+  "objectives": [
+    {
+      "id": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "prerequisites": [
+        "zh-found-35"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Đổi góc nhìn cùng một sự việc; phân biệt tác nhân với vật chịu tác động và không tự thêm người làm khi chưa biết.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "prerequisites": [
+        "zh-found-36"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Mô tả thay đổi theo thời gian và quan hệ giữa hai mức độ; không biến quan sát thành quy luật tuyệt đối.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "prerequisites": [
+        "zh-found-37"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt lặp lại được kể đã xảy ra với lần làm thêm còn dự định; nhận biết giới hạn của quy tắc nhập môn.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prerequisites": [
+        "zh-found-38"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Đọc thái độ với thời điểm, phân biệt giờ thực tế và giờ hẹn; không suy sớm/muộn chỉ từ số trên đồng hồ.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prerequisites": [
+        "zh-found-39"
+      ],
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Kết hợp 被/把, xu hướng, lặp lại và kỳ vọng thời gian; trả lời theo dữ kiện cuối cùng thay vì phỏng đoán.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "zh-found-36-w01",
+      "language": "zh",
+      "headword": "被",
+      "pronunciation": "bèi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "dấu bị động; nêu tác nhân tác động",
+      "meaningVi": "dấu bị động; nêu tác nhân tác động",
+      "exampleIds": [
+        "zh-found-36-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-bei-passive-construction",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-36-w02",
+      "language": "zh",
+      "headword": "拿走",
+      "pronunciation": "názǒu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mang/lấy đi",
+      "meaningVi": "mang/lấy đi",
+      "exampleIds": [
+        "zh-found-36-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-拿走-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-36-w03",
+      "language": "zh",
+      "headword": "打破",
+      "pronunciation": "dǎpò",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "làm vỡ",
+      "meaningVi": "làm vỡ",
+      "exampleIds": [
+        "zh-found-36-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-打破-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-36-w04",
+      "language": "zh",
+      "headword": "弄湿",
+      "pronunciation": "nòngshī",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "làm ướt",
+      "meaningVi": "làm ướt",
+      "exampleIds": [
+        "zh-found-36-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-弄湿-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-36-w05",
+      "language": "zh",
+      "headword": "表扬",
+      "pronunciation": "biǎoyáng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "khen ngợi",
+      "meaningVi": "khen ngợi",
+      "exampleIds": [
+        "zh-found-36-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-表扬-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-36-w06",
+      "language": "zh",
+      "headword": "修好",
+      "pronunciation": "xiūhǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "sửa xong; sửa cho dùng được",
+      "meaningVi": "sửa xong; sửa cho dùng được",
+      "exampleIds": [
+        "zh-found-36-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-修好-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-36-w07",
+      "language": "zh",
+      "headword": "修理",
+      "pronunciation": "xiūlǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "sửa chữa",
+      "meaningVi": "sửa chữa",
+      "exampleIds": [
+        "zh-found-36-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-修理-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-36-w08",
+      "language": "zh",
+      "headword": "弄丢",
+      "pronunciation": "nòngdiū",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "làm mất",
+      "meaningVi": "làm mất",
+      "exampleIds": [
+        "zh-found-36-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-弄丢-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-36-w09",
+      "language": "zh",
+      "headword": "通知",
+      "pronunciation": "tōngzhī",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "thông báo cho",
+      "meaningVi": "thông báo cho",
+      "exampleIds": [
+        "zh-found-36-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-通知-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-36-w10",
+      "language": "zh",
+      "headword": "师傅",
+      "pronunciation": "shīfu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "người thợ; cách gọi người có nghề",
+      "meaningVi": "người thợ; cách gọi người có nghề",
+      "exampleIds": [
+        "zh-found-36-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-师傅-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-37-w01",
+      "language": "zh",
+      "headword": "越来越",
+      "pronunciation": "yuèláiyuè",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "ngày càng; mức độ thay đổi theo thời gian",
+      "meaningVi": "ngày càng; mức độ thay đổi theo thời gian",
+      "exampleIds": [
+        "zh-found-37-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-越来越-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-37-w02",
+      "language": "zh",
+      "headword": "越",
+      "pronunciation": "yuè",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "càng; trong cặp mức độ",
+      "meaningVi": "càng; trong cặp mức độ",
+      "exampleIds": [
+        "zh-found-37-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-越-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-37-w03",
+      "language": "zh",
+      "headword": "温度",
+      "pronunciation": "wēndù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nhiệt độ",
+      "meaningVi": "nhiệt độ",
+      "exampleIds": [
+        "zh-found-37-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-温度-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-37-w04",
+      "language": "zh",
+      "headword": "速度",
+      "pronunciation": "sùdù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tốc độ",
+      "meaningVi": "tốc độ",
+      "exampleIds": [
+        "zh-found-37-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-速度-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-37-w05",
+      "language": "zh",
+      "headword": "提高",
+      "pronunciation": "tígāo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nâng cao; tăng lên",
+      "meaningVi": "nâng cao; tăng lên",
+      "exampleIds": [
+        "zh-found-37-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-提高-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-37-w06",
+      "language": "zh",
+      "headword": "下降",
+      "pronunciation": "xiàjiàng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "giảm; xuống",
+      "meaningVi": "giảm; xuống",
+      "exampleIds": [
+        "zh-found-37-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-下降-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-37-w07",
+      "language": "zh",
+      "headword": "暖和",
+      "pronunciation": "nuǎnhuo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "ấm áp",
+      "meaningVi": "ấm áp",
+      "exampleIds": [
+        "zh-found-37-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-暖和-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-37-w08",
+      "language": "zh",
+      "headword": "方便",
+      "pronunciation": "fāngbiàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "thuận tiện",
+      "meaningVi": "thuận tiện",
+      "exampleIds": [
+        "zh-found-37-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-方便-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-37-w09",
+      "language": "zh",
+      "headword": "熟练",
+      "pronunciation": "shúliàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "thành thạo; thuần thục",
+      "meaningVi": "thành thạo; thuần thục",
+      "exampleIds": [
+        "zh-found-37-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-熟练-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-37-w10",
+      "language": "zh",
+      "headword": "容易",
+      "pronunciation": "róngyì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "dễ",
+      "meaningVi": "dễ",
+      "exampleIds": [
+        "zh-found-37-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-容易-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-38-w01",
+      "language": "zh",
+      "headword": "又",
+      "pronunciation": "yòu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "lại; lặp lại được trình bày là đã/đang xảy ra",
+      "meaningVi": "lại; lặp lại được trình bày là đã/đang xảy ra",
+      "exampleIds": [
+        "zh-found-38-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-又-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-38-w02",
+      "language": "zh",
+      "headword": "再",
+      "pronunciation": "zài",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "lại/thêm; trong lời nhờ hoặc dự định",
+      "meaningVi": "lại/thêm; trong lời nhờ hoặc dự định",
+      "exampleIds": [
+        "zh-found-38-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-再-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-38-w03",
+      "language": "zh",
+      "headword": "重复",
+      "pronunciation": "chóngfù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "lặp lại",
+      "meaningVi": "lặp lại",
+      "exampleIds": [
+        "zh-found-38-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-重复-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-38-w04",
+      "language": "zh",
+      "headword": "重新",
+      "pronunciation": "chóngxīn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "làm lại; một lần nữa từ đầu",
+      "meaningVi": "làm lại; một lần nữa từ đầu",
+      "exampleIds": [
+        "zh-found-38-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-重新-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-38-w05",
+      "language": "zh",
+      "headword": "再见",
+      "pronunciation": "zàijiàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tạm biệt; hẹn gặp lại",
+      "meaningVi": "tạm biệt; hẹn gặp lại",
+      "exampleIds": [
+        "zh-found-38-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-再见-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-38-w06",
+      "language": "zh",
+      "headword": "检查",
+      "pronunciation": "jiǎnchá",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "kiểm tra",
+      "meaningVi": "kiểm tra",
+      "exampleIds": [
+        "zh-found-38-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-检查-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-38-w07",
+      "language": "zh",
+      "headword": "迟到",
+      "pronunciation": "chídào",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đến muộn",
+      "meaningVi": "đến muộn",
+      "exampleIds": [
+        "zh-found-38-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-迟到-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-38-w08",
+      "language": "zh",
+      "headword": "忘记",
+      "pronunciation": "wàngjì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "quên",
+      "meaningVi": "quên",
+      "exampleIds": [
+        "zh-found-38-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-忘记-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-38-w09",
+      "language": "zh",
+      "headword": "机会",
+      "pronunciation": "jīhuì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "cơ hội",
+      "meaningVi": "cơ hội",
+      "exampleIds": [
+        "zh-found-38-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-机会-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-38-w10",
+      "language": "zh",
+      "headword": "错误",
+      "pronunciation": "cuòwù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "lỗi sai",
+      "meaningVi": "lỗi sai",
+      "exampleIds": [
+        "zh-found-38-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-错误-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-39-w01",
+      "language": "zh",
+      "headword": "就",
+      "pronunciation": "jiù",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đã/chỉ…đã; nhấn sớm trong mẫu thời gian",
+      "meaningVi": "đã/chỉ…đã; nhấn sớm trong mẫu thời gian",
+      "exampleIds": [
+        "zh-found-39-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-jiu-early-time-evaluation",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-39-w02",
+      "language": "zh",
+      "headword": "才",
+      "pronunciation": "cái",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mãi…mới; nhấn muộn trong mẫu thời gian",
+      "meaningVi": "mãi…mới; nhấn muộn trong mẫu thời gian",
+      "exampleIds": [
+        "zh-found-39-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-cai-late-time-evaluation",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-39-w03",
+      "language": "zh",
+      "headword": "提前",
+      "pronunciation": "tíqián",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "sớm hơn giờ đã định",
+      "meaningVi": "sớm hơn giờ đã định",
+      "exampleIds": [
+        "zh-found-39-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-提前-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-39-w04",
+      "language": "zh",
+      "headword": "准时",
+      "pronunciation": "zhǔnshí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đúng giờ",
+      "meaningVi": "đúng giờ",
+      "exampleIds": [
+        "zh-found-39-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-准时-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-39-w05",
+      "language": "zh",
+      "headword": "推迟",
+      "pronunciation": "tuīchí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "dời muộn; hoãn",
+      "meaningVi": "dời muộn; hoãn",
+      "exampleIds": [
+        "zh-found-39-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-推迟-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-39-w06",
+      "language": "zh",
+      "headword": "约好",
+      "pronunciation": "yuēhǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đã hẹn/thỏa thuận rõ",
+      "meaningVi": "đã hẹn/thỏa thuận rõ",
+      "exampleIds": [
+        "zh-found-39-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-约好-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-39-w07",
+      "language": "zh",
+      "headword": "着急",
+      "pronunciation": "zháojí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "sốt ruột; lo lắng",
+      "meaningVi": "sốt ruột; lo lắng",
+      "exampleIds": [
+        "zh-found-39-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-着急-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-39-w08",
+      "language": "zh",
+      "headword": "终于",
+      "pronunciation": "zhōngyú",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "cuối cùng; sau khi chờ/khó khăn",
+      "meaningVi": "cuối cùng; sau khi chờ/khó khăn",
+      "exampleIds": [
+        "zh-found-39-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-终于-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-39-w09",
+      "language": "zh",
+      "headword": "赶上",
+      "pronunciation": "gǎnshàng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "kịp; bắt kịp",
+      "meaningVi": "kịp; bắt kịp",
+      "exampleIds": [
+        "zh-found-39-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-赶上-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-39-w10",
+      "language": "zh",
+      "headword": "等到",
+      "pronunciation": "děngdào",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đợi đến; chờ tới",
+      "meaningVi": "đợi đến; chờ tới",
+      "exampleIds": [
+        "zh-found-39-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-等到-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-40-w01",
+      "language": "zh",
+      "headword": "聚会",
+      "pronunciation": "jùhuì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "buổi gặp mặt; tụ họp",
+      "meaningVi": "buổi gặp mặt; tụ họp",
+      "exampleIds": [
+        "zh-found-40-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-聚会-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-40-w02",
+      "language": "zh",
+      "headword": "雨伞",
+      "pronunciation": "yǔsǎn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "ô; dù che mưa",
+      "meaningVi": "ô; dù che mưa",
+      "exampleIds": [
+        "zh-found-40-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-雨伞-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-40-w03",
+      "language": "zh",
+      "headword": "灯",
+      "pronunciation": "dēng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đèn",
+      "meaningVi": "đèn",
+      "exampleIds": [
+        "zh-found-40-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-灯-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-40-w04",
+      "language": "zh",
+      "headword": "停电",
+      "pronunciation": "tíng diàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mất điện; cúp điện",
+      "meaningVi": "mất điện; cúp điện",
+      "exampleIds": [
+        "zh-found-40-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-停电-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-40-w05",
+      "language": "zh",
+      "headword": "打扫",
+      "pronunciation": "dǎsǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "quét dọn; làm vệ sinh",
+      "meaningVi": "quét dọn; làm vệ sinh",
+      "exampleIds": [
+        "zh-found-40-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-打扫-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-40-w06",
+      "language": "zh",
+      "headword": "检查",
+      "pronunciation": "jiǎnchá",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "kiểm tra",
+      "meaningVi": "kiểm tra",
+      "exampleIds": [
+        "zh-found-40-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-检查-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-40-w07",
+      "language": "zh",
+      "headword": "安排",
+      "pronunciation": "ānpái",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "sắp xếp; bố trí",
+      "meaningVi": "sắp xếp; bố trí",
+      "exampleIds": [
+        "zh-found-40-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-安排-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-40-w08",
+      "language": "zh",
+      "headword": "修好",
+      "pronunciation": "xiūhǎo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "sửa xong; sửa cho dùng được",
+      "meaningVi": "sửa xong; sửa cho dùng được",
+      "exampleIds": [
+        "zh-found-40-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-修好-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-40-w09",
+      "language": "zh",
+      "headword": "刚才",
+      "pronunciation": "gāngcái",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "vừa nãy; thời điểm vừa qua",
+      "meaningVi": "vừa nãy; thời điểm vừa qua",
+      "exampleIds": [
+        "zh-found-40-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-刚才-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-40-w10",
+      "language": "zh",
+      "headword": "重新",
+      "pronunciation": "chóngxīn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "làm lại; một lần nữa từ đầu",
+      "meaningVi": "làm lại; một lần nữa từ đầu",
+      "exampleIds": [
+        "zh-found-40-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-重新-lexical",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "zh-found-36-w01-ex",
+      "text": "这本书被小王拿走了。",
+      "translationVi": "Cuốn sách này bị Tiểu Vương mang đi rồi.",
+      "pinyin": "Zhè běn shū bèi Xiǎowáng názǒu le."
+    },
+    {
+      "id": "zh-found-36-w02-ex",
+      "text": "他把书拿走了。",
+      "translationVi": "Anh ấy đã mang sách đi.",
+      "pinyin": "Tā bǎ shū názǒu le."
+    },
+    {
+      "id": "zh-found-36-w03-ex",
+      "text": "杯子被打破了。",
+      "translationVi": "Cốc bị làm vỡ rồi.",
+      "pinyin": "Bēizi bèi dǎpò le."
+    },
+    {
+      "id": "zh-found-36-w04-ex",
+      "text": "他把衣服弄湿了。",
+      "translationVi": "Anh ấy làm ướt quần áo rồi.",
+      "pinyin": "Tā bǎ yīfu nòngshī le."
+    },
+    {
+      "id": "zh-found-36-w05-ex",
+      "text": "学生被老师表扬了。",
+      "translationVi": "Học sinh được thầy cô khen.",
+      "pinyin": "Xuésheng bèi lǎoshī biǎoyáng le."
+    },
+    {
+      "id": "zh-found-36-w06-ex",
+      "text": "自行车修好了。",
+      "translationVi": "Xe đạp sửa xong rồi.",
+      "pinyin": "Zìxíngchē xiūhǎo le."
+    },
+    {
+      "id": "zh-found-36-w07-ex",
+      "text": "师傅正在修理自行车。",
+      "translationVi": "Người thợ đang sửa xe đạp.",
+      "pinyin": "Shīfu zhèngzài xiūlǐ zìxíngchē."
+    },
+    {
+      "id": "zh-found-36-w08-ex",
+      "text": "我没有把钥匙弄丢。",
+      "translationVi": "Tôi không làm mất chìa khóa.",
+      "pinyin": "Wǒ méiyǒu bǎ yàoshi nòngdiū."
+    },
+    {
+      "id": "zh-found-36-w09-ex",
+      "text": "师傅通知我去拿车。",
+      "translationVi": "Người thợ báo tôi đến lấy xe.",
+      "pinyin": "Shīfu tōngzhī wǒ qù ná chē."
+    },
+    {
+      "id": "zh-found-36-w10-ex",
+      "text": "王师傅会修自行车。",
+      "translationVi": "Bác thợ Vương biết sửa xe đạp.",
+      "pinyin": "Wáng shīfu huì xiū zìxíngchē."
+    },
+    {
+      "id": "zh-found-37-w01-ex",
+      "text": "天气越来越暖和。",
+      "translationVi": "Thời tiết ngày càng ấm.",
+      "pinyin": "Tiānqì yuèláiyuè nuǎnhuo."
+    },
+    {
+      "id": "zh-found-37-w02-ex",
+      "text": "老师说得越慢，我听得越清楚。",
+      "translationVi": "Thầy cô nói càng chậm, tôi nghe càng rõ.",
+      "pinyin": "Lǎoshī shuō de yuè màn, wǒ tīng de yuè qīngchu."
+    },
+    {
+      "id": "zh-found-37-w03-ex",
+      "text": "今天的温度是二十度。",
+      "translationVi": "Nhiệt độ hôm nay là hai mươi độ.",
+      "pinyin": "Jīntiān de wēndù shì èrshí dù."
+    },
+    {
+      "id": "zh-found-37-w04-ex",
+      "text": "他的速度提高了。",
+      "translationVi": "Tốc độ của anh ấy đã tăng.",
+      "pinyin": "Tā de sùdù tígāo le."
+    },
+    {
+      "id": "zh-found-37-w05-ex",
+      "text": "她的阅读速度提高了。",
+      "translationVi": "Tốc độ đọc của cô ấy đã tăng.",
+      "pinyin": "Tā de yuèdú sùdù tígāo le."
+    },
+    {
+      "id": "zh-found-37-w06-ex",
+      "text": "晚上的温度下降了。",
+      "translationVi": "Nhiệt độ buổi tối đã giảm.",
+      "pinyin": "Wǎnshang de wēndù xiàjiàng le."
+    },
+    {
+      "id": "zh-found-37-w07-ex",
+      "text": "这里很暖和。",
+      "translationVi": "Ở đây ấm áp.",
+      "pinyin": "Zhèlǐ hěn nuǎnhuo."
+    },
+    {
+      "id": "zh-found-37-w08-ex",
+      "text": "坐地铁越来越方便。",
+      "translationVi": "Đi tàu điện ngầm ngày càng thuận tiện.",
+      "pinyin": "Zuò dìtiě yuèláiyuè fāngbiàn."
+    },
+    {
+      "id": "zh-found-37-w09-ex",
+      "text": "她写字越来越熟练。",
+      "translationVi": "Cô ấy viết chữ ngày càng thành thạo.",
+      "pinyin": "Tā xiě zì yuèláiyuè shúliàn."
+    },
+    {
+      "id": "zh-found-37-w10-ex",
+      "text": "这个练习比较容易。",
+      "translationVi": "Bài luyện này tương đối dễ.",
+      "pinyin": "Zhè ge liànxí bǐjiào róngyì."
+    },
+    {
+      "id": "zh-found-38-w01-ex",
+      "text": "今天又下雨了。",
+      "translationVi": "Hôm nay lại mưa rồi.",
+      "pinyin": "Jīntiān yòu xià yǔ le."
+    },
+    {
+      "id": "zh-found-38-w02-ex",
+      "text": "请再读一遍。",
+      "translationVi": "Xin đọc lại một lượt.",
+      "pinyin": "Qǐng zài dú yī biàn."
+    },
+    {
+      "id": "zh-found-38-w03-ex",
+      "text": "请不要重复这个错误。",
+      "translationVi": "Xin đừng lặp lại lỗi này.",
+      "pinyin": "Qǐng bù yào chóngfù zhè ge cuòwù."
+    },
+    {
+      "id": "zh-found-38-w04-ex",
+      "text": "我准备重新写。",
+      "translationVi": "Tôi định viết lại.",
+      "pinyin": "Wǒ zhǔnbèi chóngxīn xiě."
+    },
+    {
+      "id": "zh-found-38-w05-ex",
+      "text": "明天再见！",
+      "translationVi": "Ngày mai gặp lại!",
+      "pinyin": "Míngtiān zàijiàn!"
+    },
+    {
+      "id": "zh-found-38-w06-ex",
+      "text": "请再检查一遍。",
+      "translationVi": "Xin kiểm tra lại một lượt.",
+      "pinyin": "Qǐng zài jiǎnchá yī biàn."
+    },
+    {
+      "id": "zh-found-38-w07-ex",
+      "text": "他今天又迟到了。",
+      "translationVi": "Hôm nay anh ấy lại đến muộn.",
+      "pinyin": "Tā jīntiān yòu chídào le."
+    },
+    {
+      "id": "zh-found-38-w08-ex",
+      "text": "我昨天忘记带书。",
+      "translationVi": "Hôm qua tôi quên mang sách.",
+      "pinyin": "Wǒ zuótiān wàngjì dài shū."
+    },
+    {
+      "id": "zh-found-38-w09-ex",
+      "text": "我想再试一次，请给我一个机会。",
+      "translationVi": "Tôi muốn thử thêm một lần, xin cho tôi một cơ hội.",
+      "pinyin": "Wǒ xiǎng zài shì yī cì, qǐng gěi wǒ yī ge jīhuì."
+    },
+    {
+      "id": "zh-found-38-w10-ex",
+      "text": "我发现了一个错误。",
+      "translationVi": "Tôi phát hiện một lỗi.",
+      "pinyin": "Wǒ fāxiàn le yī ge cuòwù."
+    },
+    {
+      "id": "zh-found-39-w01-ex",
+      "text": "他八点就到了。",
+      "translationVi": "Anh ấy tám giờ đã đến rồi.",
+      "pinyin": "Tā bā diǎn jiù dào le."
+    },
+    {
+      "id": "zh-found-39-w02-ex",
+      "text": "他九点半才到。",
+      "translationVi": "Mãi chín giờ rưỡi anh ấy mới đến.",
+      "pinyin": "Tā jiǔ diǎn bàn cái dào."
+    },
+    {
+      "id": "zh-found-39-w03-ex",
+      "text": "她提前十分钟到了。",
+      "translationVi": "Cô ấy đến sớm mười phút.",
+      "pinyin": "Tā tíqián shí fēnzhōng dào le."
+    },
+    {
+      "id": "zh-found-39-w04-ex",
+      "text": "请准时到。",
+      "translationVi": "Xin đến đúng giờ.",
+      "pinyin": "Qǐng zhǔnshí dào."
+    },
+    {
+      "id": "zh-found-39-w05-ex",
+      "text": "活动推迟到三点。",
+      "translationVi": "Hoạt động dời sang ba giờ.",
+      "pinyin": "Huódòng tuīchí dào sān diǎn."
+    },
+    {
+      "id": "zh-found-39-w06-ex",
+      "text": "我们约好九点见。",
+      "translationVi": "Chúng tôi hẹn chín giờ gặp.",
+      "pinyin": "Wǒmen yuēhǎo jiǔ diǎn jiàn."
+    },
+    {
+      "id": "zh-found-39-w07-ex",
+      "text": "别着急，我马上来。",
+      "translationVi": "Đừng sốt ruột, tôi đến ngay.",
+      "pinyin": "Bié zháojí, wǒ mǎshàng lái."
+    },
+    {
+      "id": "zh-found-39-w08-ex",
+      "text": "我终于找到了钥匙。",
+      "translationVi": "Cuối cùng tôi tìm được chìa khóa.",
+      "pinyin": "Wǒ zhōngyú zhǎodào le yàoshi."
+    },
+    {
+      "id": "zh-found-39-w09-ex",
+      "text": "他赶上了公共汽车。",
+      "translationVi": "Anh ấy đã kịp chuyến xe buýt.",
+      "pinyin": "Tā gǎnshàng le gōnggòng qìchē."
+    },
+    {
+      "id": "zh-found-39-w10-ex",
+      "text": "我们等到九点。",
+      "translationVi": "Chúng tôi đợi đến chín giờ.",
+      "pinyin": "Wǒmen děng dào jiǔ diǎn."
+    },
+    {
+      "id": "zh-found-40-w01-ex",
+      "text": "我们周六有聚会。",
+      "translationVi": "Thứ Bảy chúng tôi có buổi gặp mặt.",
+      "pinyin": "Wǒmen Zhōuliù yǒu jùhuì."
+    },
+    {
+      "id": "zh-found-40-w02-ex",
+      "text": "雨伞在门口。",
+      "translationVi": "Ô ở cửa.",
+      "pinyin": "Yǔsǎn zài ménkǒu."
+    },
+    {
+      "id": "zh-found-40-w03-ex",
+      "text": "这盏灯修好了。",
+      "translationVi": "Cái đèn này sửa xong rồi.",
+      "pinyin": "Zhè zhǎn dēng xiūhǎo le."
+    },
+    {
+      "id": "zh-found-40-w04-ex",
+      "text": "昨天晚上停电了。",
+      "translationVi": "Tối hôm qua mất điện.",
+      "pinyin": "Zuótiān wǎnshang tíng diàn le."
+    },
+    {
+      "id": "zh-found-40-w05-ex",
+      "text": "我们先打扫房间。",
+      "translationVi": "Chúng tôi dọn phòng trước.",
+      "pinyin": "Wǒmen xiān dǎsǎo fángjiān."
+    },
+    {
+      "id": "zh-found-40-w06-ex",
+      "text": "我又检查了一遍。",
+      "translationVi": "Tôi lại kiểm tra thêm một lượt.",
+      "pinyin": "Wǒ yòu jiǎnchá le yī biàn."
+    },
+    {
+      "id": "zh-found-40-w07-ex",
+      "text": "请先确认安排。",
+      "translationVi": "Xin xác nhận việc sắp xếp trước.",
+      "pinyin": "Qǐng xiān quèrèn ānpái."
+    },
+    {
+      "id": "zh-found-40-w08-ex",
+      "text": "灯被爸爸修好了。",
+      "translationVi": "Đèn đã được bố sửa xong.",
+      "pinyin": "Dēng bèi bàba xiūhǎo le."
+    },
+    {
+      "id": "zh-found-40-w09-ex",
+      "text": "我刚才把包放在这里。",
+      "translationVi": "Vừa nãy tôi đặt túi ở đây.",
+      "pinyin": "Wǒ gāngcái bǎ bāo fàng zài zhèlǐ."
+    },
+    {
+      "id": "zh-found-40-w10-ex",
+      "text": "我们准备重新安排。",
+      "translationVi": "Chúng tôi định sắp xếp lại.",
+      "pinyin": "Wǒmen zhǔnbèi chóngxīn ānpái."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh-found-36-grammar",
+      "title": "Góc nhìn chủ động và bị động",
+      "form": "Agent把Object＋V…；Object被(Agent)＋V…；Object没/没有被…",
+      "usage": "Giữ nguyên vai người làm/vật chịu tác động khi đổi trọng tâm; tác nhân có thể lược nếu không nêu.",
+      "exceptions": "被 không chỉ dùng cho sự việc xấu. Không suy người làm từ một câu bị động lược tác nhân.",
+      "commonErrorsVi": "Không đổi tác nhân thành vật; không dịch mọi “được” hoặc “bị” tiếng Việt thành 被.",
+      "examples": [
+        {
+          "text": "A: 这辆自行车被谁修好了？\nB: 被王师傅修好了。\nA: 那你去拿车了吗？\nB: 还没有。王师傅上午十点修好的，但是我还没去拿车。",
+          "translationVi": "A: Chiếc xe đạp này được ai sửa xong?\nB: Bác thợ Vương sửa xong rồi.\nA: Vậy bạn đã đến lấy xe chưa?\nB: Chưa. Bác thợ Vương sửa xong lúc mười giờ sáng, nhưng tôi chưa đến lấy xe."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-37-grammar",
+      "title": "Thay đổi và hai mức độ",
+      "form": "越来越＋Adj/心理动词；A越…，B越…；越早越好",
+      "usage": "越来越 nhìn sự thay đổi qua thời gian; 越…越… nối hai mức độ tương ứng.",
+      "exceptions": "Không tự suy nhiệt độ/số lỗi cụ thể từ một xu hướng; nhanh hơn không luôn tốt hơn và nhận xét không phải quy luật cho mọi người.",
+      "commonErrorsVi": "Không nói 越来越很快; không bỏ chủ ngữ khi hai vế có hai người khác nhau gây lẫn vai.",
+      "examples": [
+        {
+          "text": "A: 最近你读课文越来越快了。\nB: 对，但是我读得越快，错误也越多。\nA: 那先慢一点儿。读得清楚更重要。\nB: 好，我先检查，再提高速度。",
+          "translationVi": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.\nB: Đúng, nhưng tôi đọc càng nhanh thì lỗi cũng càng nhiều.\nA: Vậy trước hết chậm lại một chút. Đọc rõ quan trọng hơn.\nB: Được, tôi kiểm tra trước rồi tăng tốc độ."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-38-grammar",
+      "title": "Lần lặp đã được kể và lần còn dự định",
+      "form": "又＋V(了)；再＋V；先V1，再V2",
+      "usage": "Dùng 又 cho sự tái diễn được kể như đã/đang thực, 再 cho yêu cầu/lần thêm dự định hoặc trình tự.",
+      "exceptions": "又要… có thể là lặp lại tương lai đã định; 没再… có thể nói quá khứ. Không chỉ nhìn từ chỉ thời gian để chọn máy móc.",
+      "commonErrorsVi": "Không tính kế hoạch ngày mai thành lượt đã xảy ra; không xem 再检查 là đã sửa mọi lỗi.",
+      "examples": [
+        {
+          "text": "A: 你今天又来图书馆了？\nB: 对。我昨天忘记带书，今天来还书。\nA: 明天还来吗？\nB: 如果有时间，我再来。",
+          "translationVi": "A: Hôm nay bạn lại đến thư viện à?\nB: Đúng. Hôm qua tôi quên mang sách, hôm nay đến trả sách.\nA: Ngày mai còn đến không?\nB: Nếu có thời gian, tôi sẽ đến nữa."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-39-grammar",
+      "title": "Giờ thực tế và kỳ vọng",
+      "form": "时间＋就/才＋V；时长＋就/才＋V完；提前/准时/推迟",
+      "usage": "Giữ nguyên mốc số và đọc đánh giá sớm/muộn dựa giờ hẹn hoặc kỳ vọng trong văn bản.",
+      "exceptions": "才 không tuyệt đối cấm 了. 就/才 có nhiều nghĩa khác; thiếu kỳ vọng không tự biết một mốc giờ là sớm hay muộn.",
+      "commonErrorsVi": "Không trả lời giờ hẹn khi đề hỏi giờ đến thực; không cho tám giờ luôn là sớm.",
+      "examples": [
+        {
+          "text": "A: 我们约好上午九点见，你怎么八点就到了？\nB: 我想提前看一会儿书。你呢？\nA: 我九点半才到，因为车晚了。\nB: 没关系，下次先确认一下时间。",
+          "translationVi": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?\nB: Tôi muốn đọc sách trước một lúc. Còn bạn?\nA: Mãi chín giờ rưỡi tôi mới đến vì xe đến muộn.\nB: Không sao, lần sau xác nhận giờ trước nhé."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-40-grammar",
+      "title": "Bốn nhóm ý trong một sự việc",
+      "form": "把/被；越来越/越…越…；又/再；时间＋就/才＋V",
+      "usage": "Tách vai người/vật, dữ kiện về thay đổi, lần lặp đã xảy ra và giờ thực tế so với kỳ vọng.",
+      "exceptions": "Không lấy phỏng đoán làm tác nhân thật; không xem kế hoạch lần sau là việc đã hoàn tất.",
+      "commonErrorsVi": "Không coi 被 luôn tiêu cực; không coi nhanh hơn là ít lỗi hơn; không đổi giờ thực tế sang giờ hẹn.",
+      "examples": [
+        {
+          "text": "A: 我的雨伞被谁拿走了？\nB: 没有人拿走。你刚才自己放在门口了。\nA: 我又找了一遍，还是没看见。\nB: 我陪你再去看看。\nA: 找到了！在门口的椅子后面。",
+          "translationVi": "A: Ô của tôi bị ai mang đi rồi?\nB: Không ai mang đi. Vừa nãy chính bạn đặt ở cửa.\nA: Tôi đã tìm lại một lượt nữa rồi mà vẫn không thấy.\nB: Tôi đi cùng bạn xem thêm lần nữa.\nA: Tìm thấy rồi! Ở sau ghế tại cửa."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "zh-found-36-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 这辆自行车被谁修好了？\nB: 被王师傅修好了。\nA: 那你去拿车了吗？\nB: 还没有。王师傅上午十点修好的，但是我还没去拿车。",
+      "translationVi": "A: Chiếc xe đạp này được ai sửa xong?\nB: Bác thợ Vương sửa xong rồi.\nA: Vậy bạn đã đến lấy xe chưa?\nB: Chưa. Bác thợ Vương sửa xong lúc mười giờ sáng, nhưng tôi chưa đến lấy xe.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Zhè liàng zìxíngchē bèi shéi xiūhǎo le?\nB: Bèi Wáng shīfu xiūhǎo le.\nA: Nà nǐ qù ná chē le ma?\nB: Hái méiyǒu. Wáng shīfu shàngwǔ shí diǎn xiūhǎo de, dànshì wǒ hái méi qù ná chē.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-36-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "小林找不到手机，以为手机被人拿走了。后来她在书包里找到了手机。她说：“原来是我自己放进去的。”下午，她因为作业写得清楚，被老师表扬了。老师说她进步很大。没有人说她的手机被老师拿走了。",
+      "translationVi": "Tiểu Lâm không tìm thấy điện thoại, tưởng có người mang đi. Sau đó cô ấy tìm thấy điện thoại trong cặp. Cô ấy nói: “Hóa ra là tôi tự bỏ vào.” Buổi chiều, cô ấy được thầy cô khen vì viết bài rõ. Thầy cô nói cô ấy tiến bộ nhiều. Không ai nói thầy cô đã mang điện thoại của cô ấy đi.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Xiǎolín zhǎo bu dào shǒujī, yǐwéi shǒujī bèi rén názǒu le. Hòulái tā zài shūbāo lǐ zhǎodào le shǒujī. Tā shuō: “Yuánlái shì wǒ zìjǐ fàng jìnqù de.” Xiàwǔ, tā yīnwèi zuòyè xiě de qīngchu, bèi lǎoshī biǎoyáng le. Lǎoshī shuō tā jìnbù hěn dà. Méiyǒu rén shuō tā de shǒujī bèi lǎoshī názǒu le.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-37-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 最近你读课文越来越快了。\nB: 对，但是我读得越快，错误也越多。\nA: 那先慢一点儿。读得清楚更重要。\nB: 好，我先检查，再提高速度。",
+      "translationVi": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.\nB: Đúng, nhưng tôi đọc càng nhanh thì lỗi cũng càng nhiều.\nA: Vậy trước hết chậm lại một chút. Đọc rõ quan trọng hơn.\nB: Được, tôi kiểm tra trước rồi tăng tốc độ.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Zuìjìn nǐ dú kèwén yuèláiyuè kuài le.\nB: Duì, dànshì wǒ dú de yuè kuài, cuòwù yě yuè duō.\nA: Nà xiān màn yīdiǎnr. Dú de qīngchu gèng zhòngyào.\nB: Hǎo, wǒ xiān jiǎnchá, zài tígāo sùdù.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-37-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "小周以前一分钟能读二十个字，现在能读三十个字。她觉得读书越来越容易了。但是今天她读得太快，读错了五个字。她决定明天慢慢读，先读清楚。老师说：“速度提高是进步，但是也要看错误有没有减少。”",
+      "translationVi": "Trước đây Tiểu Châu đọc được hai mươi chữ một phút, nay được ba mươi chữ. Cô ấy thấy đọc ngày càng dễ. Nhưng hôm nay cô ấy đọc quá nhanh và đọc sai năm chữ. Cô ấy quyết định ngày mai đọc chậm rãi, đọc rõ trước. Thầy cô nói: “Tăng tốc độ là tiến bộ, nhưng cũng phải xem lỗi có giảm không.”",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Xiǎozhōu yǐqián yī fēnzhōng néng dú èrshí ge zì, xiànzài néng dú sānshí ge zì. Tā juéde dú shū yuèláiyuè róngyì le. Dànshì jīntiān tā dú de tài kuài, dú cuò le wǔ ge zì. Tā juédìng míngtiān mànmàn dú, xiān dú qīngchu. Lǎoshī shuō: “Sùdù tígāo shì jìnbù, dànshì yě yào kàn cuòwù yǒu méiyǒu jiǎnshǎo.”",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-38-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你今天又来图书馆了？\nB: 对。我昨天忘记带书，今天来还书。\nA: 明天还来吗？\nB: 如果有时间，我再来。",
+      "translationVi": "A: Hôm nay bạn lại đến thư viện à?\nB: Đúng. Hôm qua tôi quên mang sách, hôm nay đến trả sách.\nA: Ngày mai còn đến không?\nB: Nếu có thời gian, tôi sẽ đến nữa.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Nǐ jīntiān yòu lái túshūguǎn le?\nB: Duì. Wǒ zuótiān wàngjì dài shū, jīntiān lái huán shū.\nA: Míngtiān hái lái ma?\nB: Rúguǒ yǒu shíjiān, wǒ zài lái.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-38-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "小陈昨天给老师发了一封邮件，今天又发了一封。后来他检查今天的邮件，发现电话号码写错了。他已经改好了号码，准备明天再发一封。现在老师还没有收到这封准备明天发送的邮件。",
+      "translationVi": "Hôm qua Tiểu Trần gửi một email cho thầy cô, hôm nay lại gửi một email nữa. Sau đó anh ấy kiểm tra email hôm nay và thấy số điện thoại viết sai. Anh ấy đã sửa số và định ngày mai gửi thêm một email. Hiện thầy cô chưa nhận được email dự định gửi ngày mai ấy.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Xiǎochén zuótiān gěi lǎoshī fā le yī fēng yóujiàn, jīntiān yòu fā le yī fēng. Hòulái tā jiǎnchá jīntiān de yóujiàn, fāxiàn diànhuà hàomǎ xiě cuò le. Tā yǐjīng gǎihǎo le hàomǎ, zhǔnbèi míngtiān zài fā yī fēng. Xiànzài lǎoshī hái méiyǒu shōudào zhè fēng zhǔnbèi míngtiān fāsòng de yóujiàn.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-39-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 我们约好上午九点见，你怎么八点就到了？\nB: 我想提前看一会儿书。你呢？\nA: 我九点半才到，因为车晚了。\nB: 没关系，下次先确认一下时间。",
+      "translationVi": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?\nB: Tôi muốn đọc sách trước một lúc. Còn bạn?\nA: Mãi chín giờ rưỡi tôi mới đến vì xe đến muộn.\nB: Không sao, lần sau xác nhận giờ trước nhé.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Wǒmen yuēhǎo shàngwǔ jiǔ diǎn jiàn, nǐ zěnme bā diǎn jiù dào le?\nB: Wǒ xiǎng tíqián kàn yīhuìr shū. Nǐ ne?\nA: Wǒ jiǔ diǎn bàn cái dào, yīnwèi chē wǎn le.\nB: Méi guānxi, xià cì xiān quèrèn yīxià shíjiān.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-39-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "课上午十点开始。小林想先复习，九点四十分就到了。小陈坐的车晚了，十点十分才到。他没有赶上前十分钟的练习。下课后，他请老师再解释一遍。老师请他下次提前出发，不要只看路上的时间。",
+      "translationVi": "Lớp bắt đầu lúc mười giờ sáng. Tiểu Lâm muốn ôn trước nên chín giờ bốn mươi đã đến. Xe Tiểu Trần đi bị muộn, mãi mười giờ mười anh ấy mới đến. Anh ấy không kịp bài luyện mười phút đầu. Sau giờ học, anh ấy nhờ thầy cô giải thích lại một lượt. Thầy cô nhờ lần sau xuất phát sớm, đừng chỉ tính thời gian đi trên đường.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Kè shàngwǔ shí diǎn kāishǐ. Xiǎolín xiǎng xiān fùxí, jiǔ diǎn sìshí fēn jiù dào le. Xiǎochén zuò de chē wǎn le, shí diǎn shí fēn cái dào. Tā méiyǒu gǎnshàng qián shí fēnzhōng de liànxí. Xià kè hòu, tā qǐng lǎoshī zài jiěshì yī biàn. Lǎoshī qǐng tā xià cì tíqián chūfā, bù yào zhǐ kàn lù shàng de shíjiān.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-40-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 我的雨伞被谁拿走了？\nB: 没有人拿走。你刚才自己放在门口了。\nA: 我又找了一遍，还是没看见。\nB: 我陪你再去看看。\nA: 找到了！在门口的椅子后面。",
+      "translationVi": "A: Ô của tôi bị ai mang đi rồi?\nB: Không ai mang đi. Vừa nãy chính bạn đặt ở cửa.\nA: Tôi đã tìm lại một lượt nữa rồi mà vẫn không thấy.\nB: Tôi đi cùng bạn xem thêm lần nữa.\nA: Tìm thấy rồi! Ở sau ghế tại cửa.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "A: Wǒ de yǔsǎn bèi shéi názǒu le?\nB: Méiyǒu rén názǒu. Nǐ gāngcái zìjǐ fàng zài ménkǒu le.\nA: Wǒ yòu zhǎo le yī biàn, háishi méi kànjiàn.\nB: Wǒ péi nǐ zài qù kànkan.\nA: Zhǎodào le! Zài ménkǒu de yǐzi hòumian.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-40-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "星期六的聚会约好下午三点开始。小林想帮忙，两点半就到了。弟弟坐的车晚了，三点二十分才到。一个杯子被弟弟打破了，他马上把桌子收拾好了。爸爸把坏了的灯修好了。屋里越来越暖和，大家都很高兴。小林说下次要先检查杯子，再安排座位。现在还没有开始准备下次的聚会。",
+      "translationVi": "Buổi gặp thứ Bảy hẹn bắt đầu lúc ba giờ chiều. Tiểu Lâm muốn giúp nên hai giờ rưỡi đã đến. Xe em trai đi bị muộn, mãi ba giờ hai mươi cậu ấy mới đến. Một cái cốc bị em trai làm vỡ; cậu ấy lập tức dọn bàn gọn lại. Bố sửa xong cái đèn hỏng. Trong nhà ngày càng ấm, mọi người vui. Tiểu Lâm nói lần sau sẽ kiểm tra cốc trước rồi xếp chỗ ngồi. Hiện chưa bắt đầu chuẩn bị buổi gặp lần sau.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null,
+      "pinyin": "Xīngqīliù de jùhuì yuēhǎo xiàwǔ sān diǎn kāishǐ. Xiǎolín xiǎng bāngmáng, liǎng diǎn bàn jiù dào le. Dìdi zuò de chē wǎn le, sān diǎn èrshí fēn cái dào. Yī ge bēizi bèi dìdi dǎpò le, tā mǎshàng bǎ zhuōzi shōushi hǎo le. Bàba bǎ huài le de dēng xiūhǎo le. Wū lǐ yuèláiyuè nuǎnhuo, dàjiā dōu hěn gāoxìng. Xiǎolín shuō xià cì yào xiān jiǎnchá bēizi, zài ānpái zuòwèi. Xiànzài hái méiyǒu kāishǐ zhǔnbèi xià cì de jùhuì.",
+      "pinyinConvention": "Thanh từ điển; de/bu trong bổ ngữ khả năng và các trợ từ nhẹ ghi theo ngữ cảnh. Áp biến điệu khi nói."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 36,
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "summary": "Đổi góc nhìn cùng một sự việc; phân biệt tác nhân với vật chịu tác động và không tự thêm người làm khi chưa biết.",
+      "objectives": [
+        "zh-found-36"
+      ],
+      "prerequisites": [
+        "zh-found-35"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Đổi trọng tâm mà giữ người làm",
+          "text": "小王把我的书拿走了 đặt Tiểu Vương ở vị trí chủ ngữ và nói cách xử lý sách. 我的书被小王拿走了 đặt cuốn sách chịu tác động lên trước; Tiểu Vương vẫn là người mang đi. Bị động không đổi ai làm thành ai nhận. Khi so hai câu, viết sơ đồ người làm→hành động→vật trước, rồi mới nhìn vị trí trong câu. 被 bèi giới thiệu tác nhân trong mẫu này, không phải dấu cho mọi câu tiếng Việt có từ “bị”."
+        },
+        {
+          "title": "Bị động không chỉ có chuyện xấu",
+          "text": "杯子被打破了 là cốc bị làm vỡ; 自行车被修好了 là xe đạp đã được sửa xong. 被 thường gặp khi nêu điều bất lợi nhưng cũng dùng cho sự việc trung tính hoặc tích cực, chẳng hạn 学生被老师表扬了 là học sinh được thầy cô khen. Không dịch từ “được” thành 被 một cách tự động: được phép 可以 hoặc có khả năng 能 là cấu trúc khác, không phải người/vật chịu hành động."
+        },
+        {
+          "title": "Không biết người làm thì không bịa",
+          "text": "门被打开了 nêu cửa đã được mở, không nói ai mở. Có thể lược tác nhân sau 被 khi không biết hoặc không cần nêu; câu vẫn có phần hành động/kết quả. 我的手机没有被拿走 nghĩa điện thoại của tôi không bị mang đi trong bối cảnh đang kể; 没/没有 đứng trước 被. Không tự thêm 小王 chỉ vì người đó xuất hiện ở câu khác. Bài này chưa dạy toàn bộ bị động với 让/叫/给 hoặc các cách nói không dùng 被."
+        },
+        {
+          "title": "Giữ kết quả và thời điểm trong câu",
+          "text": "Trong các mẫu được luyện, dùng hành động đủ ý như 拿走了, 打破了, 修好了 để cho biết vật ra sao. Không chỉ thay 把 bằng 被 mà giữ nguyên mọi vị trí. 坏 huài là hỏng, 修理 xiūlǐ là sửa chữa, 修好 xiūhǎo là sửa xong/ổn. Xe đang được sửa và xe đã sửa xong là hai trạng thái khác nhau. Đừng đánh dấu đã nhận lại xe nếu văn bản mới xác nhận thợ sửa xong mà chưa nói đã giao xe."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-36-w01",
+        "zh-found-36-w02",
+        "zh-found-36-w03",
+        "zh-found-36-w04",
+        "zh-found-36-w05",
+        "zh-found-36-w06",
+        "zh-found-36-w07",
+        "zh-found-36-w08",
+        "zh-found-36-w09",
+        "zh-found-36-w10"
+      ],
+      "grammarIds": [
+        "zh-found-36-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-36-listening"
+      ],
+      "readingIds": [
+        "zh-found-36-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-36-q01",
+        "zh-found-36-q02",
+        "zh-found-36-q03",
+        "zh-found-36-q04",
+        "zh-found-36-q05",
+        "zh-found-36-q06",
+        "zh-found-36-q07",
+        "zh-found-36-q08",
+        "zh-found-36-q09",
+        "zh-found-36-q10"
+      ]
+    },
+    {
+      "id": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 37,
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "summary": "Mô tả thay đổi theo thời gian và quan hệ giữa hai mức độ; không biến quan sát thành quy luật tuyệt đối.",
+      "objectives": [
+        "zh-found-37"
+      ],
+      "prerequisites": [
+        "zh-found-36"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Một đặc điểm thay đổi theo thời gian",
+          "text": "天气越来越暖和: thời tiết ngày càng ấm. 越来越 đặt trước tính từ hoặc một số động từ tâm lý, như 越来越喜欢. Mẫu này cần đặc điểm có thể thay đổi về mức độ; không nói 越来越很暖和 theo mẫu cơ bản vì 很 không cần chen vào. Câu chỉ nêu xu hướng qua nhiều thời điểm, chưa tự cung cấp nhiệt độ hôm nay hoặc số độ tăng mỗi ngày."
+        },
+        {
+          "title": "Hai mức độ đi cùng nhau",
+          "text": "你读得越多，懂得越多 là đọc càng nhiều, hiểu càng nhiều trong nhận xét đang nói. Hai 越 đứng trước hai phần mức độ tương ứng. 汉字越写越熟练 nêu luyện viết nhiều hơn thì thành thạo hơn. Không tự thêm 越来越 vào cả hai vế để thay mẫu. Nếu hai chủ ngữ khác nhau, giữ rõ mỗi bên: 老师说得越慢，我听得越清楚。 Thầy cô nói càng chậm thì tôi nghe càng rõ."
+        },
+        {
+          "title": "Tăng không luôn là tốt hơn",
+          "text": "温度越来越高 chỉ nhiệt độ tăng; trong trời nóng, điều này có thể khó chịu. 速度越来越快 chỉ nhanh hơn, chưa chứng minh đúng hơn. 下降 xiàjiàng là giảm/xuống, 提高 tígāo là nâng cao; cần biết chỉ số đang xét. Khi so kết quả học, phân biệt số chữ mỗi phút với số lỗi, không lấy riêng tốc độ để khẳng định mọi mặt đã giỏi hơn. Quan sát một người không chứng minh một quan hệ nhân quả cho mọi người."
+        },
+        {
+          "title": "Lời khuyên có thể dùng mẫu rút gọn",
+          "text": "越早越好 nghĩa càng sớm càng tốt khi bối cảnh có hạn chót hoặc nhu cầu rõ. Không phải lời khuyên phù hợp mọi việc; đến quá sớm khi địa điểm chưa mở cửa có thể không hữu ích. Khi gặp 越…越…, xác định điều kiện/mức độ ở vế đầu và kết quả/đánh giá ở vế sau. Nếu yêu cầu số liệu cụ thể, phải đọc bảng hoặc đoạn có số, không đoán một con số chỉ từ “ngày càng”."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-37-w01",
+        "zh-found-37-w02",
+        "zh-found-37-w03",
+        "zh-found-37-w04",
+        "zh-found-37-w05",
+        "zh-found-37-w06",
+        "zh-found-37-w07",
+        "zh-found-37-w08",
+        "zh-found-37-w09",
+        "zh-found-37-w10"
+      ],
+      "grammarIds": [
+        "zh-found-37-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-37-listening"
+      ],
+      "readingIds": [
+        "zh-found-37-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-37-q01",
+        "zh-found-37-q02",
+        "zh-found-37-q03",
+        "zh-found-37-q04",
+        "zh-found-37-q05",
+        "zh-found-37-q06",
+        "zh-found-37-q07",
+        "zh-found-37-q08",
+        "zh-found-37-q09",
+        "zh-found-37-q10"
+      ]
+    },
+    {
+      "id": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 38,
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "summary": "Phân biệt lặp lại được kể đã xảy ra với lần làm thêm còn dự định; nhận biết giới hạn của quy tắc nhập môn.",
+      "objectives": [
+        "zh-found-38"
+      ],
+      "prerequisites": [
+        "zh-found-37"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Kể một lần lặp lại đã xảy ra",
+          "text": "昨天来过，今天又来了: hôm qua từng đến, hôm nay lại đến rồi. 又 đứng trước động từ và cho thấy sự lặp lại được trình bày như đã thành sự thật hoặc đang tái diễn. 今天又下雨了 có thể nói mưa đang xảy ra bây giờ, không nhất thiết chỉ quá khứ xa. Đừng dịch 又 thành đã rồi bỏ thông tin lặp lại; một lần đến trước đó và lần đến đang nói là hai sự kiện khác nhau."
+        },
+        {
+          "title": "Nhờ hoặc dự định làm thêm",
+          "text": "请再读一遍 là xin đọc thêm/lại một lượt; 明天我再来 là ngày mai tôi sẽ đến nữa. 再 đặt trước hành động được đề nghị hoặc dự tính. 再 có thể nối bước tiếp theo trong 先检查，再发送: kiểm tra trước rồi gửi. Khi người nói đặt điều kiện 如果有时间，我再来, chưa khẳng định lần đến ngày mai chắc chắn xảy ra. Không dùng lịch dự định để tính như một lần đã hoàn tất."
+        },
+        {
+          "title": "Đây là xu hướng, không phải luật cấm mọi tương lai",
+          "text": "又 có thể đi với sự lặp lại sắp tới được nhìn như đã định, như 明天又要开会了 là mai lại phải họp nữa rồi. 再 cũng xuất hiện trong phủ định quá khứ như 后来没再来: về sau không đến nữa. Vì vậy không chấm mọi câu tương lai có 又 hoặc mọi câu quá khứ có 再 là sai. Bài tập phân biệt theo ngữ cảnh cụ thể và ý lặp lại đang được người nói trình bày."
+        },
+        {
+          "title": "Làm lại, kiểm tra lại và lỗi sai",
+          "text": "重新 chóngxīn nhấn làm lại từ đầu hoặc tổ chức lại: 重新写 một lần viết lại; 重复 chóngfù nhấn lặp. 再检查一遍 là kiểm tra thêm một lượt, không tự chứng minh đã sửa hết lỗi. 错误 cuòwù là lỗi, 忘记 wàngjì là quên, 迟到 chídào là đến muộn. Nếu văn bản nói hôm nay phát hiện lỗi trong tin đã gửi, không suy tin sửa ngày mai đã đến người nhận."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-38-w01",
+        "zh-found-38-w02",
+        "zh-found-38-w03",
+        "zh-found-38-w04",
+        "zh-found-38-w05",
+        "zh-found-38-w06",
+        "zh-found-38-w07",
+        "zh-found-38-w08",
+        "zh-found-38-w09",
+        "zh-found-38-w10"
+      ],
+      "grammarIds": [
+        "zh-found-38-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-38-listening"
+      ],
+      "readingIds": [
+        "zh-found-38-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-38-q01",
+        "zh-found-38-q02",
+        "zh-found-38-q03",
+        "zh-found-38-q04",
+        "zh-found-38-q05",
+        "zh-found-38-q06",
+        "zh-found-38-q07",
+        "zh-found-38-q08",
+        "zh-found-38-q09",
+        "zh-found-38-q10"
+      ]
+    },
+    {
+      "id": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 39,
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "summary": "Đọc thái độ với thời điểm, phân biệt giờ thực tế và giờ hẹn; không suy sớm/muộn chỉ từ số trên đồng hồ.",
+      "objectives": [
+        "zh-found-39"
+      ],
+      "prerequisites": [
+        "zh-found-38"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Một giờ có thể sớm với người này, muộn với người khác",
+          "text": "八点就到了 thường nhấn đến sớm so với điều người nói mong/ước tính; 八点才到 thường nhấn mãi đến tám giờ mới đến. Nhưng tám giờ tự nó không luôn là sớm hoặc muộn: phải biết giờ hẹn, giờ mở cửa hay kỳ vọng. 就/才 đứng trước động từ trong các mẫu thời gian đang học, sau cụm thời điểm: 他八点就到。 Những trật tự có trọng tâm khác phải xét riêng, không xem là hoán vị tự do."
+        },
+        {
+          "title": "Sự thật và đánh giá là hai lớp",
+          "text": "Nếu cửa mở chín giờ mà người đó tám giờ đến, 八点就到了 vừa cho mốc thực vừa đánh giá là sớm trong bối cảnh. Nếu lớp bắt đầu mười giờ mà mười giờ mười mới đến, 十点十分才到 cho thấy đến muộn hơn mong đợi. Có thể đổi 就 thành 才 để đổi thái độ nhưng số giờ không tự thay đổi. Đừng sửa giờ thực tế theo giờ hẹn khi trả lời câu nghe."
+        },
+        {
+          "title": "Thời lượng cũng có thể được đánh giá",
+          "text": "十分钟就做完了 có thể nêu chỉ mười phút đã xong, nhanh hơn dự kiến; 两个小时才做完 có thể nêu mãi hai giờ mới xong. Muốn nói chính xác nhanh hay chậm, đọc rõ điều người nói so sánh. 就/才 còn dùng với số lượng và cấu trúc khác; ở đây không áp quy tắc thời gian cho mọi câu như 就三个 hoặc 才三个. 提前 là trước thời gian đã định, 推迟 là dời muộn; 准时 là đúng giờ."
+        },
+        {
+          "title": "Không đặt luật tuyệt đối về 了",
+          "text": "Trong cặp ví dụ cơ bản thường gặp 就…了 và 才… không có 了 cuối câu, nhưng không được suy “hễ có 才 thì cấm mọi 了”. 他昨天才买了一本书 vẫn là câu hợp lệ: 了 sau 买 đánh dấu sự việc đã xảy ra. Cách dùng còn phụ thuộc trợ từ ở đâu và ý của câu. Bài chỉ chấm theo ngữ cảnh được cung cấp, không dùng một mẹo từ khóa để bác mọi câu ngoài bài."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-39-w01",
+        "zh-found-39-w02",
+        "zh-found-39-w03",
+        "zh-found-39-w04",
+        "zh-found-39-w05",
+        "zh-found-39-w06",
+        "zh-found-39-w07",
+        "zh-found-39-w08",
+        "zh-found-39-w09",
+        "zh-found-39-w10"
+      ],
+      "grammarIds": [
+        "zh-found-39-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-39-listening"
+      ],
+      "readingIds": [
+        "zh-found-39-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-39-q01",
+        "zh-found-39-q02",
+        "zh-found-39-q03",
+        "zh-found-39-q04",
+        "zh-found-39-q05",
+        "zh-found-39-q06",
+        "zh-found-39-q07",
+        "zh-found-39-q08",
+        "zh-found-39-q09",
+        "zh-found-39-q10",
+        "zh-found-39-q11"
+      ]
+    },
+    {
+      "id": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "order": 40,
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "summary": "Kết hợp 被/把, xu hướng, lặp lại và kỳ vọng thời gian; trả lời theo dữ kiện cuối cùng thay vì phỏng đoán.",
+      "objectives": [
+        "zh-found-40"
+      ],
+      "prerequisites": [
+        "zh-found-39"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "oxford-grammar-advanced",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Ghi dòng thời gian trước khi chọn ngữ pháp",
+          "text": "Trong một buổi gặp có thể có giờ hẹn, giờ một người đến sớm, giờ người khác đến muộn và kế hoạch lần sau. Ghi từng mốc với đúng người. 就/才 có thể thêm đánh giá nhưng không đổi con số. 又 nêu lần lặp đang được kể như thành sự thật; 再 trong lời hẹn lần sau chưa tự xác nhận đã làm. Đừng cộng một kế hoạch tương lai vào số lần việc đã xảy ra."
+        },
+        {
+          "title": "Theo dõi vật qua các hành động",
+          "text": "Ai làm vỡ cốc, ai sửa đèn và chìa khóa đang ở đâu là ba dữ kiện khác nhau. 把 thường đặt người làm lên trước, 被 thường đặt vật chịu tác động lên trước. Một người được nhắc gần đồ bị mất không tự là người lấy. Khi có thông tin sửa suy đoán như “không ai lấy, chính tôi cất”, dùng dữ kiện đã xác nhận cuối cùng để trả lời thay vì giữ phỏng đoán ban đầu."
+        },
+        {
+          "title": "Đọc thay đổi theo đúng tiêu chí",
+          "text": "越来越暖和 nói ấm dần; 越快，错误越多 nói quan hệ tốc độ và lỗi trong nhận xét được nêu. Không chuyển thành “mọi mặt đều tốt hơn”. Nếu bài không cho nhiệt độ hay số lỗi trước đó, không tính mức tăng/giảm cụ thể. Câu sửa được một lỗi cũng chưa chứng minh hết mọi lỗi; cần đọc đúng phạm vi người nói đã kiểm tra."
+        },
+        {
+          "title": "Một cách ôn độc lập",
+          "text": "Đọc giảng trước, rồi làm thử không mở lời thoại; khi sai, tìm lại bằng chứng, tự diễn đạt lý do bằng tiếng Việt và làm lại. Lỗi nghe có thể do nhầm người, mốc giờ hoặc nghĩa từ nối, không chỉ do phát âm. Bài này không chấm nói/viết tự do và không chứng nhận HSK; nó kiểm tra các đáp án đóng trong mạch nền tảng nội bộ, cần tiếp tục ôn trong tình huống mới."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "zh-found-40-w01",
+        "zh-found-40-w02",
+        "zh-found-40-w03",
+        "zh-found-40-w04",
+        "zh-found-40-w05",
+        "zh-found-40-w06",
+        "zh-found-40-w07",
+        "zh-found-40-w08",
+        "zh-found-40-w09",
+        "zh-found-40-w10"
+      ],
+      "grammarIds": [
+        "zh-found-40-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-40-listening"
+      ],
+      "readingIds": [
+        "zh-found-40-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-40-q01",
+        "zh-found-40-q02",
+        "zh-found-40-q03",
+        "zh-found-40-q04",
+        "zh-found-40-q05",
+        "zh-found-40-q06",
+        "zh-found-40-q07",
+        "zh-found-40-q08",
+        "zh-found-40-q09",
+        "zh-found-40-q10",
+        "zh-found-40-q11",
+        "zh-found-40-q12"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zh-found-36-q01",
+      "lessonId": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "prompt": "我的书被小王拿走了。 Ai đã mang sách đi?",
+      "hint": "Tác nhân đứng sau 被 trong câu này.",
+      "explanation": "Tiểu Vương mang sách; sách là vật chịu tác động.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这辆自行车被谁修好了？",
+      "meaning": "A: Chiếc xe đạp này được ai sửa xong?",
+      "options": [
+        "Cuốn sách",
+        "Tiểu Vương",
+        "Người nói chắc chắn mang đi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-36-q02",
+      "lessonId": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "prompt": "Sắp xếp “Cốc đã bị làm vỡ”.",
+      "hint": "Không cần nêu tác nhân nếu câu không cho biết.",
+      "explanation": "杯子被打破了 xác nhận cốc vỡ nhưng chưa nói ai làm.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这辆自行车被谁修好了？",
+      "meaning": "A: Chiếc xe đạp này được ai sửa xong?",
+      "acceptedAnswers": [
+        "杯子被打破了",
+        "杯子 被 打破 了"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "了",
+        "打破",
+        "被",
+        "杯子"
+      ]
+    },
+    {
+      "id": "zh-found-36-q03",
+      "lessonId": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "prompt": "门被打开了 cho biết ai mở cửa?",
+      "hint": "Câu đã lược tác nhân.",
+      "explanation": "Không có tác nhân được nêu nên không tự thêm người làm.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这辆自行车被谁修好了？",
+      "meaning": "A: Chiếc xe đạp này được ai sửa xong?",
+      "options": [
+        "Chắc chắn Tiểu Vương",
+        "Chắc chắn người nói",
+        "Chưa cho biết"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-36-q04",
+      "lessonId": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "prompt": "Điền 没 hoặc 得: 手机___被拿走。 (Điện thoại không bị mang đi.)",
+      "hint": "Phủ định việc xảy ra đứng trước 被.",
+      "explanation": "手机没被拿走 là mẫu phủ định đang học.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 这辆自行车被谁修好了？",
+      "meaning": "A: Chiếc xe đạp này được ai sửa xong?",
+      "acceptedAnswers": [
+        "没"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-36-q05",
+      "lessonId": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "prompt": "Ai sửa xe? Chép ba chữ gồm họ và cách gọi người thợ.",
+      "hint": "Không lấy người đi lấy xe làm người sửa.",
+      "explanation": "B nói 被王师傅修好了.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 这辆自行车被谁修好了？",
+      "meaning": "A: Chiếc xe đạp này được ai sửa xong?",
+      "acceptedAnswers": [
+        "王师傅"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 这辆自行车被谁修好了？\nB: 被王师傅修好了。\nA: 那你去拿车了吗？\nB: 还没有。王师傅上午十点修好的，但是我还没去拿车。",
+      "translation": "A: Chiếc xe đạp này được ai sửa xong?\nB: Bác thợ Vương sửa xong rồi.\nA: Vậy bạn đã đến lấy xe chưa?\nB: Chưa. Bác thợ Vương sửa xong lúc mười giờ sáng, nhưng tôi chưa đến lấy xe.",
+      "audioPinyin": "A: Zhè liàng zìxíngchē bèi shéi xiūhǎo le?\nB: Bèi Wáng shīfu xiūhǎo le.\nA: Nà nǐ qù ná chē le ma?\nB: Hái méiyǒu. Wáng shīfu shàngwǔ shí diǎn xiūhǎo de, dànshì wǒ hái méi qù ná chē."
+    },
+    {
+      "id": "zh-found-36-q06",
+      "lessonId": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "prompt": "Xe sửa xong lúc mấy giờ sáng? Gõ HH:MM.",
+      "hint": "听 上午十点, không tự suy đã nhận xe.",
+      "explanation": "上午十点 là 10:00.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 这辆自行车被谁修好了？",
+      "meaning": "A: Chiếc xe đạp này được ai sửa xong?",
+      "acceptedAnswers": [
+        "10:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 这辆自行车被谁修好了？\nB: 被王师傅修好了。\nA: 那你去拿车了吗？\nB: 还没有。王师傅上午十点修好的，但是我还没去拿车。",
+      "translation": "A: Chiếc xe đạp này được ai sửa xong?\nB: Bác thợ Vương sửa xong rồi.\nA: Vậy bạn đã đến lấy xe chưa?\nB: Chưa. Bác thợ Vương sửa xong lúc mười giờ sáng, nhưng tôi chưa đến lấy xe.",
+      "audioPinyin": "A: Zhè liàng zìxíngchē bèi shéi xiūhǎo le?\nB: Bèi Wáng shīfu xiūhǎo le.\nA: Nà nǐ qù ná chē le ma?\nB: Hái méiyǒu. Wáng shīfu shàngwǔ shí diǎn xiūhǎo de, dànshì wǒ hái méi qù ná chē."
+    },
+    {
+      "id": "zh-found-36-q07",
+      "lessonId": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "prompt": "B đã đến lấy xe chưa?",
+      "hint": "Câu cuối dùng 还没.",
+      "explanation": "B nói chưa đến lấy dù xe sửa xong.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 这辆自行车被谁修好了？",
+      "meaning": "A: Chiếc xe đạp này được ai sửa xong?",
+      "options": [
+        "Chưa",
+        "Đã lấy rồi",
+        "Chắc chắn xe chưa sửa"
+      ],
+      "answer": 0,
+      "audio": "A: 这辆自行车被谁修好了？\nB: 被王师傅修好了。\nA: 那你去拿车了吗？\nB: 还没有。王师傅上午十点修好的，但是我还没去拿车。",
+      "translation": "A: Chiếc xe đạp này được ai sửa xong?\nB: Bác thợ Vương sửa xong rồi.\nA: Vậy bạn đã đến lấy xe chưa?\nB: Chưa. Bác thợ Vương sửa xong lúc mười giờ sáng, nhưng tôi chưa đến lấy xe.",
+      "audioPinyin": "A: Zhè liàng zìxíngchē bèi shéi xiūhǎo le?\nB: Bèi Wáng shīfu xiūhǎo le.\nA: Nà nǐ qù ná chē le ma?\nB: Hái méiyǒu. Wáng shīfu shàngwǔ shí diǎn xiūhǎo de, dànshì wǒ hái méi qù ná chē."
+    },
+    {
+      "id": "zh-found-36-q08",
+      "lessonId": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "prompt": "Điện thoại cuối cùng được tìm thấy ở đâu? Chép ba chữ chỉ vị trí.",
+      "hint": "Đọc kết quả thật, không lấy điều cô ấy tưởng.",
+      "explanation": "Cô ấy tìm thấy trong cặp.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 这辆自行车被谁修好了？",
+      "meaning": "A: Chiếc xe đạp này được ai sửa xong?",
+      "acceptedAnswers": [
+        "书包里"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小林找不到手机，以为手机被人拿走了。后来她在书包里找到了手机。她说：“原来是我自己放进去的。”下午，她因为作业写得清楚，被老师表扬了。老师说她进步很大。没有人说她的手机被老师拿走了。"
+    },
+    {
+      "id": "zh-found-36-q09",
+      "lessonId": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "prompt": "Có căn cứ nói thầy cô lấy điện thoại không?",
+      "hint": "Bài phân biệt suy đoán ban đầu và dữ kiện sau.",
+      "explanation": "Không ai nói thầy cô mang điện thoại đi; cô ấy tự bỏ vào cặp.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 这辆自行车被谁修好了？",
+      "meaning": "A: Chiếc xe đạp này được ai sửa xong?",
+      "options": [
+        "Có",
+        "Không",
+        "Thầy cô tự nhận đã lấy"
+      ],
+      "answer": 1,
+      "passage": "小林找不到手机，以为手机被人拿走了。后来她在书包里找到了手机。她说：“原来是我自己放进去的。”下午，她因为作业写得清楚，被老师表扬了。老师说她进步很大。没有人说她的手机被老师拿走了。"
+    },
+    {
+      "id": "zh-found-36-q10",
+      "lessonId": "zh-found-36",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Ai làm, vật nào chịu tác động: 被 và 把",
+      "prompt": "学生被老师表扬了 thuộc kiểu sự việc nào?",
+      "hint": "表扬 là khen ngợi.",
+      "explanation": "被 cũng dùng cho sự việc tích cực.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 这辆自行车被谁修好了？",
+      "meaning": "A: Chiếc xe đạp này được ai sửa xong?",
+      "options": [
+        "Luôn là hình phạt",
+        "Luôn là làm mất đồ",
+        "Được thầy cô khen"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-37-q01",
+      "lessonId": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "prompt": "Điền cụm ba chữ “ngày càng”: 天气___暖和。",
+      "hint": "Đặc điểm thay đổi theo thời gian.",
+      "explanation": "越来越暖和: ngày càng ấm.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 最近你读课文越来越快了。",
+      "meaning": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.",
+      "acceptedAnswers": [
+        "越来越"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-37-q02",
+      "lessonId": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "prompt": "Sắp xếp mẫu rút gọn “càng sớm càng tốt”.",
+      "hint": "Hai 越 tương ứng hai mức độ.",
+      "explanation": "越早越好 là lời đánh giá trong bối cảnh phù hợp.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 最近你读课文越来越快了。",
+      "meaning": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.",
+      "acceptedAnswers": [
+        "越早越好",
+        "越 早 越 好"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "好",
+        "越",
+        "早",
+        "越"
+      ]
+    },
+    {
+      "id": "zh-found-37-q03",
+      "lessonId": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "prompt": "Chọn câu đúng theo mẫu cơ bản.",
+      "hint": "Không chèn 很 vào giữa 越来越 và tính từ.",
+      "explanation": "越来越方便 là mẫu được học.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 最近你读课文越来越快了。",
+      "meaning": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.",
+      "options": [
+        "越来越很方便。",
+        "越来越方便。",
+        "越很来方便。"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-37-q04",
+      "lessonId": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "prompt": "速度提高了 tự nó chứng minh điều gì?",
+      "hint": "Chỉ xét chỉ số tốc độ.",
+      "explanation": "Chỉ biết tốc độ tăng; chưa biết độ chính xác.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 最近你读课文越来越快了。",
+      "meaning": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.",
+      "options": [
+        "Tốc độ tăng",
+        "Không còn lỗi nào",
+        "Mọi người đều đọc giỏi"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-37-q05",
+      "lessonId": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "prompt": "Khi B đọc nhanh hơn, B nhận xét lỗi thế nào?",
+      "hint": "B tự nói 越快…错误越多.",
+      "explanation": "Lỗi nhiều hơn khi đọc nhanh trong nhận xét này.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 最近你读课文越来越快了。",
+      "meaning": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.",
+      "options": [
+        "Ít hơn chắc chắn",
+        "Luôn bằng không",
+        "Nhiều hơn"
+      ],
+      "answer": 2,
+      "audio": "A: 最近你读课文越来越快了。\nB: 对，但是我读得越快，错误也越多。\nA: 那先慢一点儿。读得清楚更重要。\nB: 好，我先检查，再提高速度。",
+      "translation": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.\nB: Đúng, nhưng tôi đọc càng nhanh thì lỗi cũng càng nhiều.\nA: Vậy trước hết chậm lại một chút. Đọc rõ quan trọng hơn.\nB: Được, tôi kiểm tra trước rồi tăng tốc độ.",
+      "audioPinyin": "A: Zuìjìn nǐ dú kèwén yuèláiyuè kuài le.\nB: Duì, dànshì wǒ dú de yuè kuài, cuòwù yě yuè duō.\nA: Nà xiān màn yīdiǎnr. Dú de qīngchu gèng zhòngyào.\nB: Hǎo, wǒ xiān jiǎnchá, zài tígāo sùdù."
+    },
+    {
+      "id": "zh-found-37-q06",
+      "lessonId": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "prompt": "B quyết định làm gì trước khi tăng tốc độ?",
+      "hint": "B nói thứ tự 先…再….",
+      "explanation": "先检查: kiểm tra trước.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 最近你读课文越来越快了。",
+      "meaning": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.",
+      "options": [
+        "Mua sách mới",
+        "Kiểm tra trước",
+        "Bỏ qua lỗi"
+      ],
+      "answer": 1,
+      "audio": "A: 最近你读课文越来越快了。\nB: 对，但是我读得越快，错误也越多。\nA: 那先慢一点儿。读得清楚更重要。\nB: 好，我先检查，再提高速度。",
+      "translation": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.\nB: Đúng, nhưng tôi đọc càng nhanh thì lỗi cũng càng nhiều.\nA: Vậy trước hết chậm lại một chút. Đọc rõ quan trọng hơn.\nB: Được, tôi kiểm tra trước rồi tăng tốc độ.",
+      "audioPinyin": "A: Zuìjìn nǐ dú kèwén yuèláiyuè kuài le.\nB: Duì, dànshì wǒ dú de yuè kuài, cuòwù yě yuè duō.\nA: Nà xiān màn yīdiǎnr. Dú de qīngchu gèng zhòngyào.\nB: Hǎo, wǒ xiān jiǎnchá, zài tígāo sùdù."
+    },
+    {
+      "id": "zh-found-37-q07",
+      "lessonId": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "prompt": "Hiện Tiểu Châu đọc được mấy chữ mỗi phút? Gõ số.",
+      "hint": "Phân biệt 以前 và 现在.",
+      "explanation": "现在能读三十个字: ba mươi chữ mỗi phút.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 最近你读课文越来越快了。",
+      "meaning": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小周以前一分钟能读二十个字，现在能读三十个字。她觉得读书越来越容易了。但是今天她读得太快，读错了五个字。她决定明天慢慢读，先读清楚。老师说：“速度提高是进步，但是也要看错误有没有减少。”"
+    },
+    {
+      "id": "zh-found-37-q08",
+      "lessonId": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "prompt": "Hôm nay cô ấy đọc sai mấy chữ? Gõ số.",
+      "hint": "Tìm 读错了.",
+      "explanation": "Sai 五个字, năm chữ.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 最近你读课文越来越快了。",
+      "meaning": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小周以前一分钟能读二十个字，现在能读三十个字。她觉得读书越来越容易了。但是今天她读得太快，读错了五个字。她决定明天慢慢读，先读清楚。老师说：“速度提高是进步，但是也要看错误有没有减少。”"
+    },
+    {
+      "id": "zh-found-37-q09",
+      "lessonId": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "prompt": "Cô ấy dự định ngày mai đọc thế nào?",
+      "hint": "Tìm quyết định cho 明天.",
+      "explanation": "慢慢读，先读清楚: đọc chậm, ưu tiên rõ.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 最近你读课文越来越快了。",
+      "meaning": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.",
+      "options": [
+        "Đọc chậm rãi, rõ trước",
+        "Chắc chắn nhanh gấp đôi",
+        "Không đọc nữa"
+      ],
+      "answer": 0,
+      "passage": "小周以前一分钟能读二十个字，现在能读三十个字。她觉得读书越来越容易了。但是今天她读得太快，读错了五个字。她决定明天慢慢读，先读清楚。老师说：“速度提高是进步，但是也要看错误有没有减少。”"
+    },
+    {
+      "id": "zh-found-37-q10",
+      "lessonId": "zh-found-37",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ngày càng và càng…càng…: 越来越, 越…越…",
+      "prompt": "Đã biết số lỗi hôm nay ít hơn trước đây chưa?",
+      "hint": "Bài chỉ cho số lỗi hôm nay, không cho số cũ.",
+      "explanation": "Thiếu số lỗi trước đây để so.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 最近你读课文越来越快了。",
+      "meaning": "A: Gần đây bạn đọc bài khóa ngày càng nhanh.",
+      "options": [
+        "Đã biết ít hơn",
+        "Đã biết bằng nhau",
+        "Chưa đủ số liệu"
+      ],
+      "answer": 2,
+      "passage": "小周以前一分钟能读二十个字，现在能读三十个字。她觉得读书越来越容易了。但是今天她读得太快，读错了五个字。她决定明天慢慢读，先读清楚。老师说：“速度提高是进步，但是也要看错误有没有减少。”"
+    },
+    {
+      "id": "zh-found-38-q01",
+      "lessonId": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "prompt": "Trong lời nhờ làm thêm một lượt, điền 又 hoặc 再: 请___读一遍。",
+      "hint": "Đây là lời nhờ thực hiện thêm, chưa kể một lần vừa xảy ra.",
+      "explanation": "请再读一遍 là mẫu lời yêu cầu được học.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你今天又来图书馆了？",
+      "meaning": "A: Hôm nay bạn lại đến thư viện à?",
+      "acceptedAnswers": [
+        "再"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-38-q02",
+      "lessonId": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "prompt": "明天又要开会了 có thể là câu hợp lệ không?",
+      "hint": "又 có thể nêu một lần lặp sắp tới được nhìn là đã định.",
+      "explanation": "Không có luật cấm mọi 又 đi với tương lai.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你今天又来图书馆了？",
+      "meaning": "A: Hôm nay bạn lại đến thư viện à?",
+      "options": [
+        "Không bao giờ",
+        "Có, nêu mai lại phải họp nữa",
+        "Chỉ đúng nếu cuộc họp đã kết thúc"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-38-q03",
+      "lessonId": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "prompt": "Sắp xếp lời nhờ “Xin kiểm tra lại một lượt”.",
+      "hint": "再 trước hành động; 一遍 sau hành động.",
+      "explanation": "请再检查一遍 là yêu cầu kiểm thêm một lượt.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你今天又来图书馆了？",
+      "meaning": "A: Hôm nay bạn lại đến thư viện à?",
+      "acceptedAnswers": [
+        "请再检查一遍",
+        "请 再 检查 一 遍"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "遍",
+        "检查",
+        "再",
+        "一",
+        "请"
+      ]
+    },
+    {
+      "id": "zh-found-38-q04",
+      "lessonId": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "prompt": "重新写 nhấn điều gì?",
+      "hint": "重新 khác với chỉ nhìn bản cũ.",
+      "explanation": "Nhấn viết lại/làm lại, thường bắt đầu lại bản viết.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 你今天又来图书馆了？",
+      "meaning": "A: Hôm nay bạn lại đến thư viện à?",
+      "options": [
+        "Viết lại",
+        "Chỉ đọc qua một lần",
+        "Chắc chắn gửi xong rồi"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-38-q05",
+      "lessonId": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "prompt": "Vì sao B đến hôm nay?",
+      "hint": "Lời B giải thích 昨天忘记带书 và 今天来还书.",
+      "explanation": "B đến trả sách sau khi hôm qua quên mang.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你今天又来图书馆了？",
+      "meaning": "A: Hôm nay bạn lại đến thư viện à?",
+      "options": [
+        "Vì đã tặng sách hôm qua",
+        "Vì ngày mai chắc chắn rảnh",
+        "Để trả sách"
+      ],
+      "answer": 2,
+      "audio": "A: 你今天又来图书馆了？\nB: 对。我昨天忘记带书，今天来还书。\nA: 明天还来吗？\nB: 如果有时间，我再来。",
+      "translation": "A: Hôm nay bạn lại đến thư viện à?\nB: Đúng. Hôm qua tôi quên mang sách, hôm nay đến trả sách.\nA: Ngày mai còn đến không?\nB: Nếu có thời gian, tôi sẽ đến nữa.",
+      "audioPinyin": "A: Nǐ jīntiān yòu lái túshūguǎn le?\nB: Duì. Wǒ zuótiān wàngjì dài shū, jīntiān lái huán shū.\nA: Míngtiān hái lái ma?\nB: Rúguǒ yǒu shíjiān, wǒ zài lái."
+    },
+    {
+      "id": "zh-found-38-q06",
+      "lessonId": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "prompt": "B đã cam kết chắc chắn đến ngày mai chưa?",
+      "hint": "Nếu có thời gian mới là điều kiện.",
+      "explanation": "如果有时间 cho thấy còn điều kiện.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你今天又来图书馆了？",
+      "meaning": "A: Hôm nay bạn lại đến thư viện à?",
+      "options": [
+        "Đã cam kết chắc chắn",
+        "Chưa, còn tùy có thời gian",
+        "Đã đến ngày mai rồi"
+      ],
+      "answer": 1,
+      "audio": "A: 你今天又来图书馆了？\nB: 对。我昨天忘记带书，今天来还书。\nA: 明天还来吗？\nB: 如果有时间，我再来。",
+      "translation": "A: Hôm nay bạn lại đến thư viện à?\nB: Đúng. Hôm qua tôi quên mang sách, hôm nay đến trả sách.\nA: Ngày mai còn đến không?\nB: Nếu có thời gian, tôi sẽ đến nữa.",
+      "audioPinyin": "A: Nǐ jīntiān yòu lái túshūguǎn le?\nB: Duì. Wǒ zuótiān wàngjì dài shū, jīntiān lái huán shū.\nA: Míngtiān hái lái ma?\nB: Rúguǒ yǒu shíjiān, wǒ zài lái."
+    },
+    {
+      "id": "zh-found-38-q07",
+      "lessonId": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "prompt": "Tổng số email đã gửi trong hôm qua và hôm nay là mấy? Gõ số.",
+      "hint": "Không tính email dự định gửi ngày mai.",
+      "explanation": "Mỗi ngày đã gửi một email, tổng hai.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你今天又来图书馆了？",
+      "meaning": "A: Hôm nay bạn lại đến thư viện à?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "小陈昨天给老师发了一封邮件，今天又发了一封。后来他检查今天的邮件，发现电话号码写错了。他已经改好了号码，准备明天再发一封。现在老师还没有收到这封准备明天发送的邮件。"
+    },
+    {
+      "id": "zh-found-38-q08",
+      "lessonId": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "prompt": "Lỗi được tìm thấy ở đâu?",
+      "hint": "Kiểm tra email hôm nay, không phải việc số lượng sách.",
+      "explanation": "电话号码写错了: số điện thoại bị viết sai.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你今天又来图书馆了？",
+      "meaning": "A: Hôm nay bạn lại đến thư viện à?",
+      "options": [
+        "Số điện thoại",
+        "Tên người gửi",
+        "Ngày sinh của thầy cô"
+      ],
+      "answer": 0,
+      "passage": "小陈昨天给老师发了一封邮件，今天又发了一封。后来他检查今天的邮件，发现电话号码写错了。他已经改好了号码，准备明天再发一封。现在老师还没有收到这封准备明天发送的邮件。"
+    },
+    {
+      "id": "zh-found-38-q09",
+      "lessonId": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "prompt": "Email với số đã sửa dự định gửi khi nào?",
+      "hint": "Tìm 准备明天再发.",
+      "explanation": "Ngày mai mới dự định gửi.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你今天又来图书馆了？",
+      "meaning": "A: Hôm nay bạn lại đến thư viện à?",
+      "options": [
+        "Hôm qua",
+        "Sáng nay",
+        "Ngày mai"
+      ],
+      "answer": 2,
+      "passage": "小陈昨天给老师发了一封邮件，今天又发了一封。后来他检查今天的邮件，发现电话号码写错了。他已经改好了号码，准备明天再发一封。现在老师还没有收到这封准备明天发送的邮件。"
+    },
+    {
+      "id": "zh-found-38-q10",
+      "lessonId": "zh-found-38",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Lại làm lần nữa: 又 và 再 theo ngữ cảnh",
+      "prompt": "Thầy cô đã nhận email dự định gửi ngày mai chưa?",
+      "hint": "Đoạn cuối phủ định rõ.",
+      "explanation": "Hiện chưa nhận được email chưa gửi đó.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你今天又来图书馆了？",
+      "meaning": "A: Hôm nay bạn lại đến thư viện à?",
+      "options": [
+        "Đã nhận",
+        "Chưa",
+        "Đã trả lời"
+      ],
+      "answer": 1,
+      "passage": "小陈昨天给老师发了一封邮件，今天又发了一封。后来他检查今天的邮件，发现电话号码写错了。他已经改好了号码，准备明天再发一封。现在老师还没有收到这封准备明天发送的邮件。"
+    },
+    {
+      "id": "zh-found-39-q01",
+      "lessonId": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prompt": "Hẹn chín giờ, B tám giờ đã đến. Trong mẫu này, từ nào phù hợp nhấn đến sớm?",
+      "hint": "So tám giờ với giờ hẹn chín giờ.",
+      "explanation": "八点就到了 nhấn sớm hơn kỳ vọng được nêu.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我们约好上午九点见，你怎么八点就到了？",
+      "meaning": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?",
+      "options": [
+        "就",
+        "才",
+        "被"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-39-q02",
+      "lessonId": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prompt": "Có thể nói cứ tám giờ là sớm, chín giờ là muộn không?",
+      "hint": "Giờ hẹn/kỳ vọng quyết định đánh giá.",
+      "explanation": "Mốc đồng hồ tự nó chưa cho biết sớm hay muộn.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我们约好上午九点见，你怎么八点就到了？",
+      "meaning": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?",
+      "options": [
+        "Có, luôn như vậy",
+        "Có, nếu dùng tiếng Trung",
+        "Không, cần ngữ cảnh"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-39-q03",
+      "lessonId": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prompt": "Sắp xếp “Mãi chín giờ rưỡi anh ấy mới đến”.",
+      "hint": "Giữ mốc trước 才 và động từ sau 才.",
+      "explanation": "他九点半才到 nêu giờ thực tế cùng đánh giá muộn.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我们约好上午九点见，你怎么八点就到了？",
+      "meaning": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?",
+      "acceptedAnswers": [
+        "他九点半才到",
+        "他 九点半 才 到",
+        "九点半他才到",
+        "九点半 他 才 到"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "才",
+        "他",
+        "到",
+        "九点半"
+      ]
+    },
+    {
+      "id": "zh-found-39-q04",
+      "lessonId": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prompt": "准时 nghĩa là gì?",
+      "hint": "Phân biệt đúng giờ với đến trước hoặc dời muộn.",
+      "explanation": "准时: đúng thời gian đã định.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 我们约好上午九点见，你怎么八点就到了？",
+      "meaning": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?",
+      "options": [
+        "Hoãn sang giờ khác",
+        "Đúng giờ",
+        "Luôn sớm một giờ"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-39-q05",
+      "lessonId": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prompt": "Giờ hẹn ban đầu là mấy giờ sáng? Gõ HH:MM.",
+      "hint": "Đề hỏi giờ hẹn, không phải giờ đến của A/B.",
+      "explanation": "约好九点见: hẹn 09:00.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我们约好上午九点见，你怎么八点就到了？",
+      "meaning": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?",
+      "acceptedAnswers": [
+        "09:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 我们约好上午九点见，你怎么八点就到了？\nB: 我想提前看一会儿书。你呢？\nA: 我九点半才到，因为车晚了。\nB: 没关系，下次先确认一下时间。",
+      "translation": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?\nB: Tôi muốn đọc sách trước một lúc. Còn bạn?\nA: Mãi chín giờ rưỡi tôi mới đến vì xe đến muộn.\nB: Không sao, lần sau xác nhận giờ trước nhé.",
+      "audioPinyin": "A: Wǒmen yuēhǎo shàngwǔ jiǔ diǎn jiàn, nǐ zěnme bā diǎn jiù dào le?\nB: Wǒ xiǎng tíqián kàn yīhuìr shū. Nǐ ne?\nA: Wǒ jiǔ diǎn bàn cái dào, yīnwèi chē wǎn le.\nB: Méi guānxi, xià cì xiān quèrèn yīxià shíjiān."
+    },
+    {
+      "id": "zh-found-39-q06",
+      "lessonId": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prompt": "A đến thực tế lúc mấy giờ sáng? Gõ HH:MM.",
+      "hint": "A tự nói 我九点半才到.",
+      "explanation": "Mãi chín giờ rưỡi A mới đến.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我们约好上午九点见，你怎么八点就到了？",
+      "meaning": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?",
+      "acceptedAnswers": [
+        "09:30"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 我们约好上午九点见，你怎么八点就到了？\nB: 我想提前看一会儿书。你呢？\nA: 我九点半才到，因为车晚了。\nB: 没关系，下次先确认一下时间。",
+      "translation": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?\nB: Tôi muốn đọc sách trước một lúc. Còn bạn?\nA: Mãi chín giờ rưỡi tôi mới đến vì xe đến muộn.\nB: Không sao, lần sau xác nhận giờ trước nhé.",
+      "audioPinyin": "A: Wǒmen yuēhǎo shàngwǔ jiǔ diǎn jiàn, nǐ zěnme bā diǎn jiù dào le?\nB: Wǒ xiǎng tíqián kàn yīhuìr shū. Nǐ ne?\nA: Wǒ jiǔ diǎn bàn cái dào, yīnwèi chē wǎn le.\nB: Méi guānxi, xià cì xiān quèrèn yīxià shíjiān."
+    },
+    {
+      "id": "zh-found-39-q07",
+      "lessonId": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prompt": "Vì sao B đến sớm?",
+      "hint": "Tìm câu của B nói mục đích.",
+      "explanation": "B muốn đọc sách trước một lúc.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我们约好上午九点见，你怎么八点就到了？",
+      "meaning": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?",
+      "options": [
+        "Vì tưởng hẹn tám giờ",
+        "Vì thầy cô yêu cầu",
+        "Vì muốn đọc sách trước"
+      ],
+      "answer": 2,
+      "audio": "A: 我们约好上午九点见，你怎么八点就到了？\nB: 我想提前看一会儿书。你呢？\nA: 我九点半才到，因为车晚了。\nB: 没关系，下次先确认一下时间。",
+      "translation": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?\nB: Tôi muốn đọc sách trước một lúc. Còn bạn?\nA: Mãi chín giờ rưỡi tôi mới đến vì xe đến muộn.\nB: Không sao, lần sau xác nhận giờ trước nhé.",
+      "audioPinyin": "A: Wǒmen yuēhǎo shàngwǔ jiǔ diǎn jiàn, nǐ zěnme bā diǎn jiù dào le?\nB: Wǒ xiǎng tíqián kàn yīhuìr shū. Nǐ ne?\nA: Wǒ jiǔ diǎn bàn cái dào, yīnwèi chē wǎn le.\nB: Méi guānxi, xià cì xiān quèrèn yīxià shíjiān."
+    },
+    {
+      "id": "zh-found-39-q08",
+      "lessonId": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prompt": "Tiểu Lâm đến lúc mấy giờ sáng? Gõ HH:MM.",
+      "hint": "Đọc giờ thực tế của 小林.",
+      "explanation": "九点四十分 là 09:40.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我们约好上午九点见，你怎么八点就到了？",
+      "meaning": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?",
+      "acceptedAnswers": [
+        "09:40"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "课上午十点开始。小林想先复习，九点四十分就到了。小陈坐的车晚了，十点十分才到。他没有赶上前十分钟的练习。下课后，他请老师再解释一遍。老师请他下次提前出发，不要只看路上的时间。"
+    },
+    {
+      "id": "zh-found-39-q09",
+      "lessonId": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prompt": "Tiểu Trần đến muộn bao nhiêu phút so với giờ bắt đầu? Gõ số.",
+      "hint": "Bắt đầu10:00, đến10:10.",
+      "explanation": "Muộn mười phút.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我们约好上午九点见，你怎么八点就到了？",
+      "meaning": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "课上午十点开始。小林想先复习，九点四十分就到了。小陈坐的车晚了，十点十分才到。他没有赶上前十分钟的练习。下课后，他请老师再解释一遍。老师请他下次提前出发，不要只看路上的时间。"
+    },
+    {
+      "id": "zh-found-39-q10",
+      "lessonId": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prompt": "Sau giờ học, Tiểu Trần nhờ gì?",
+      "hint": "Không nhầm lời nhờ với việc đã xảy ra trong mười phút đầu.",
+      "explanation": "Anh ấy nhờ giải thích lại một lượt.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我们约好上午九点见，你怎么八点就到了？",
+      "meaning": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?",
+      "options": [
+        "Giải thích lại một lượt",
+        "Đổi phòng họp",
+        "Tặng xe mới"
+      ],
+      "answer": 0,
+      "passage": "课上午十点开始。小林想先复习，九点四十分就到了。小陈坐的车晚了，十点十分才到。他没有赶上前十分钟的练习。下课后，他请老师再解释一遍。老师请他下次提前出发，不要只看路上的时间。"
+    },
+    {
+      "id": "zh-found-39-q11",
+      "lessonId": "zh-found-39",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Sớm hay mãi mới: 就 và 才 so với kỳ vọng",
+      "prompt": "他昨天才买了一本书。 Có nhất thiết sai vì cùng có 才 và 了 không?",
+      "hint": "Phân biệt mẹo mẫu cơ bản và luật tuyệt đối.",
+      "explanation": "Không: 了 sau 买 đánh dấu việc mua đã xảy ra; 才 không cấm mọi 了.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我们约好上午九点见，你怎么八点就到了？",
+      "meaning": "A: Chúng ta hẹn chín giờ sáng gặp, sao tám giờ bạn đã đến rồi?",
+      "options": [
+        "Có, mọi 才 đều cấm 了",
+        "Không nhất thiết sai",
+        "Chỉ đúng nếu mua ngày mai"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-40-q01",
+      "lessonId": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prompt": "Theo dữ kiện cuối, ô có bị người khác mang đi không?",
+      "hint": "Đừng giữ phỏng đoán của câu hỏi đầu.",
+      "explanation": "B nói không ai lấy; A tự đặt ở cửa và đã tìm thấy.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我的雨伞被谁拿走了？",
+      "meaning": "A: Ô của tôi bị ai mang đi rồi?",
+      "options": [
+        "Có, B lấy",
+        "Không",
+        "Chưa từng có ô"
+      ],
+      "answer": 1,
+      "audio": "A: 我的雨伞被谁拿走了？\nB: 没有人拿走。你刚才自己放在门口了。\nA: 我又找了一遍，还是没看见。\nB: 我陪你再去看看。\nA: 找到了！在门口的椅子后面。",
+      "translation": "A: Ô của tôi bị ai mang đi rồi?\nB: Không ai mang đi. Vừa nãy chính bạn đặt ở cửa.\nA: Tôi đã tìm lại một lượt nữa rồi mà vẫn không thấy.\nB: Tôi đi cùng bạn xem thêm lần nữa.\nA: Tìm thấy rồi! Ở sau ghế tại cửa.",
+      "audioPinyin": "A: Wǒ de yǔsǎn bèi shéi názǒu le?\nB: Méiyǒu rén názǒu. Nǐ gāngcái zìjǐ fàng zài ménkǒu le.\nA: Wǒ yòu zhǎo le yī biàn, háishi méi kànjiàn.\nB: Wǒ péi nǐ zài qù kànkan.\nA: Zhǎodào le! Zài ménkǒu de yǐzi hòumian."
+    },
+    {
+      "id": "zh-found-40-q02",
+      "lessonId": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prompt": "Ô được tìm thấy sau vật gì? Chép hai chữ.",
+      "hint": "Vị trí cụ thể ở câu cuối.",
+      "explanation": "Ô ở sau ghế tại cửa.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我的雨伞被谁拿走了？",
+      "meaning": "A: Ô của tôi bị ai mang đi rồi?",
+      "acceptedAnswers": [
+        "椅子"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 我的雨伞被谁拿走了？\nB: 没有人拿走。你刚才自己放在门口了。\nA: 我又找了一遍，还是没看见。\nB: 我陪你再去看看。\nA: 找到了！在门口的椅子后面。",
+      "translation": "A: Ô của tôi bị ai mang đi rồi?\nB: Không ai mang đi. Vừa nãy chính bạn đặt ở cửa.\nA: Tôi đã tìm lại một lượt nữa rồi mà vẫn không thấy.\nB: Tôi đi cùng bạn xem thêm lần nữa.\nA: Tìm thấy rồi! Ở sau ghế tại cửa.",
+      "audioPinyin": "A: Wǒ de yǔsǎn bèi shéi názǒu le?\nB: Méiyǒu rén názǒu. Nǐ gāngcái zìjǐ fàng zài ménkǒu le.\nA: Wǒ yòu zhǎo le yī biàn, háishi méi kànjiàn.\nB: Wǒ péi nǐ zài qù kànkan.\nA: Zhǎodào le! Zài ménkǒu de yǐzi hòumian."
+    },
+    {
+      "id": "zh-found-40-q03",
+      "lessonId": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prompt": "B dùng 再去看看 với ý gì?",
+      "hint": "Lời B đề nghị một lần xem thêm.",
+      "explanation": "B đề nghị đi xem thêm, chưa kể là đã xem xong trong chính câu đó.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 我的雨伞被谁拿走了？",
+      "meaning": "A: Ô của tôi bị ai mang đi rồi?",
+      "options": [
+        "Đề nghị đi xem thêm",
+        "Xác nhận đã mang ô đi",
+        "Xác nhận chưa từng tìm ô"
+      ],
+      "answer": 0,
+      "audio": "A: 我的雨伞被谁拿走了？\nB: 没有人拿走。你刚才自己放在门口了。\nA: 我又找了一遍，还是没看见。\nB: 我陪你再去看看。\nA: 找到了！在门口的椅子后面。",
+      "translation": "A: Ô của tôi bị ai mang đi rồi?\nB: Không ai mang đi. Vừa nãy chính bạn đặt ở cửa.\nA: Tôi đã tìm lại một lượt nữa rồi mà vẫn không thấy.\nB: Tôi đi cùng bạn xem thêm lần nữa.\nA: Tìm thấy rồi! Ở sau ghế tại cửa.",
+      "audioPinyin": "A: Wǒ de yǔsǎn bèi shéi názǒu le?\nB: Méiyǒu rén názǒu. Nǐ gāngcái zìjǐ fàng zài ménkǒu le.\nA: Wǒ yòu zhǎo le yī biàn, háishi méi kànjiàn.\nB: Wǒ péi nǐ zài qù kànkan.\nA: Zhǎodào le! Zài ménkǒu de yǐzi hòumian."
+    },
+    {
+      "id": "zh-found-40-q04",
+      "lessonId": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prompt": "Giờ hẹn bắt đầu là mấy giờ chiều? Gõ HH:MM.",
+      "hint": "Lấy giờ hẹn, không lấy giờ đến của hai người.",
+      "explanation": "下午三点 là 15:00.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我的雨伞被谁拿走了？",
+      "meaning": "A: Ô của tôi bị ai mang đi rồi?",
+      "acceptedAnswers": [
+        "15:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "星期六的聚会约好下午三点开始。小林想帮忙，两点半就到了。弟弟坐的车晚了，三点二十分才到。一个杯子被弟弟打破了，他马上把桌子收拾好了。爸爸把坏了的灯修好了。屋里越来越暖和，大家都很高兴。小林说下次要先检查杯子，再安排座位。现在还没有开始准备下次的聚会。"
+    },
+    {
+      "id": "zh-found-40-q05",
+      "lessonId": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prompt": "Tiểu Lâm đến lúc mấy giờ chiều? Gõ HH:MM.",
+      "hint": "两点半就到了 nhấn sớm hơn giờ hẹn.",
+      "explanation": "Cô ấy đến14:30.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我的雨伞被谁拿走了？",
+      "meaning": "A: Ô của tôi bị ai mang đi rồi?",
+      "acceptedAnswers": [
+        "14:30"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "星期六的聚会约好下午三点开始。小林想帮忙，两点半就到了。弟弟坐的车晚了，三点二十分才到。一个杯子被弟弟打破了，他马上把桌子收拾好了。爸爸把坏了的灯修好了。屋里越来越暖和，大家都很高兴。小林说下次要先检查杯子，再安排座位。现在还没有开始准备下次的聚会。"
+    },
+    {
+      "id": "zh-found-40-q06",
+      "lessonId": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prompt": "Em trai đến muộn bao nhiêu phút? Gõ số.",
+      "hint": "Giờ hẹn15:00, đến15:20.",
+      "explanation": "Muộn hai mươi phút.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我的雨伞被谁拿走了？",
+      "meaning": "A: Ô của tôi bị ai mang đi rồi?",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "星期六的聚会约好下午三点开始。小林想帮忙，两点半就到了。弟弟坐的车晚了，三点二十分才到。一个杯子被弟弟打破了，他马上把桌子收拾好了。爸爸把坏了的灯修好了。屋里越来越暖和，大家都很高兴。小林说下次要先检查杯子，再安排座位。现在还没有开始准备下次的聚会。"
+    },
+    {
+      "id": "zh-found-40-q07",
+      "lessonId": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prompt": "Ai làm vỡ cốc? Chép hai chữ.",
+      "hint": "Người sau 被 là tác nhân trong câu này.",
+      "explanation": "杯子被弟弟打破了: em trai làm vỡ cốc.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我的雨伞被谁拿走了？",
+      "meaning": "A: Ô của tôi bị ai mang đi rồi?",
+      "acceptedAnswers": [
+        "弟弟"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "星期六的聚会约好下午三点开始。小林想帮忙，两点半就到了。弟弟坐的车晚了，三点二十分才到。一个杯子被弟弟打破了，他马上把桌子收拾好了。爸爸把坏了的灯修好了。屋里越来越暖和，大家都很高兴。小林说下次要先检查杯子，再安排座位。现在还没有开始准备下次的聚会。"
+    },
+    {
+      "id": "zh-found-40-q08",
+      "lessonId": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prompt": "Ai sửa đèn? Chép hai chữ.",
+      "hint": "Đừng lấy người dọn bàn làm người sửa đèn.",
+      "explanation": "爸爸把坏了的灯修好了: bố sửa đèn.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我的雨伞被谁拿走了？",
+      "meaning": "A: Ô của tôi bị ai mang đi rồi?",
+      "acceptedAnswers": [
+        "爸爸"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "星期六的聚会约好下午三点开始。小林想帮忙，两点半就到了。弟弟坐的车晚了，三点二十分才到。一个杯子被弟弟打破了，他马上把桌子收拾好了。爸爸把坏了的灯修好了。屋里越来越暖和，大家都很高兴。小林说下次要先检查杯子，再安排座位。现在还没有开始准备下次的聚会。"
+    },
+    {
+      "id": "zh-found-40-q09",
+      "lessonId": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prompt": "越来越暖和 mô tả điều gì?",
+      "hint": "Đặc điểm thay đổi là độ ấm, không phải số khách.",
+      "explanation": "Trong nhà ấm dần; không cho nhiệt độ cụ thể.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我的雨伞被谁拿走了？",
+      "meaning": "A: Ô của tôi bị ai mang đi rồi?",
+      "options": [
+        "Khách ngày càng đông",
+        "Cốc ngày càng đắt",
+        "Trong nhà ngày càng ấm"
+      ],
+      "answer": 2,
+      "passage": "星期六的聚会约好下午三点开始。小林想帮忙，两点半就到了。弟弟坐的车晚了，三点二十分才到。一个杯子被弟弟打破了，他马上把桌子收拾好了。爸爸把坏了的灯修好了。屋里越来越暖和，大家都很高兴。小林说下次要先检查杯子，再安排座位。现在还没有开始准备下次的聚会。"
+    },
+    {
+      "id": "zh-found-40-q10",
+      "lessonId": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prompt": "Việc xếp chỗ ngồi cho lần sau đã bắt đầu chưa?",
+      "hint": "Câu cuối nói chưa bắt đầu chuẩn bị lần sau.",
+      "explanation": "Đây mới là kế hoạch, chưa thực hiện.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 我的雨伞被谁拿走了？",
+      "meaning": "A: Ô của tôi bị ai mang đi rồi?",
+      "options": [
+        "Chưa",
+        "Đã xếp xong",
+        "Đã làm hai lần"
+      ],
+      "answer": 0,
+      "passage": "星期六的聚会约好下午三点开始。小林想帮忙，两点半就到了。弟弟坐的车晚了，三点二十分才到。一个杯子被弟弟打破了，他马上把桌子收拾好了。爸爸把坏了的灯修好了。屋里越来越暖和，大家都很高兴。小林说下次要先检查杯子，再安排座位。现在还没有开始准备下次的聚会。"
+    },
+    {
+      "id": "zh-found-40-q11",
+      "lessonId": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prompt": "Sắp xếp “Đèn đã được bố sửa xong”.",
+      "hint": "Đèn chịu tác động, bố thực hiện việc sửa.",
+      "explanation": "灯被爸爸修好了 giữ đúng vai vật và người.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我的雨伞被谁拿走了？",
+      "meaning": "A: Ô của tôi bị ai mang đi rồi?",
+      "acceptedAnswers": [
+        "灯被爸爸修好了",
+        "灯 被 爸爸 修好 了"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "爸爸",
+        "灯",
+        "了",
+        "被",
+        "修好"
+      ]
+    },
+    {
+      "id": "zh-found-40-q12",
+      "lessonId": "zh-found-40",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Ôn tích lũy: một buổi gặp, đồ thất lạc và kế hoạch làm lại",
+      "prompt": "Chỉ biết một người nói 八点才到, chưa biết kỳ vọng. Kết luận an toàn là gì?",
+      "hint": "Giữ số giờ thực tế; đừng bịa giờ hẹn.",
+      "explanation": "Đến lúc tám giờ, người nói trình bày là mãi khi đó mới đến; chưa biết giờ hẹn cụ thể.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 我的雨伞被谁拿走了？",
+      "meaning": "A: Ô của tôi bị ai mang đi rồi?",
+      "options": [
+        "Chắc chắn hẹn bảy giờ",
+        "Đến tám giờ, có đánh giá muộn hơn kỳ vọng",
+        "Chắc chắn đến trước giờ mở cửa"
+      ],
+      "answer": 1
+    }
+  ]
+}

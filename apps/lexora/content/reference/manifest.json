@@ -1,0 +1,39 @@
+[
+  {
+    "id": "cmudict-license",
+    "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/LICENSE",
+    "version": "74790861f652b15e4ac49015a90074ad62a27690",
+    "path": "licenses/cmudict-LICENSE.txt",
+    "sha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a",
+    "bytes": 1754,
+    "license": "BSD-2-Clause",
+    "attribution": "Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.",
+    "acquiredAt": "2026-11-28",
+    "status": "downloaded"
+  },
+  {
+    "id": "cmudict",
+    "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+    "version": "74790861f652b15e4ac49015a90074ad62a27690",
+    "path": "content/reference/cmudict.dict",
+    "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+    "bytes": 3618488,
+    "license": "BSD-2-Clause",
+    "attribution": "Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.",
+    "acquiredAt": "2026-11-28",
+    "status": "downloaded"
+  },
+  {
+    "id": "cc-cedict",
+    "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+    "version": "#! date=2026-11-27T09:10:36Z",
+    "path": "content/reference/cedict.txt",
+    "sha256": "501f7858296b3d4f8a58aeeacf1dfdff05bb80713b3a2cc6d575b7029cad138c",
+    "downloadSha256": "fec041f1eba7ab1b9dbb40b2116c4fe0b6364310a5c3eee78857f817a2bcf03c",
+    "bytes": 9881999,
+    "license": "CC-BY-SA-4.0",
+    "attribution": "CC-CEDICT editors and contributors; MDBG. Original CEDICT by Paul Andrew Denisowski.",
+    "acquiredAt": "2026-11-28",
+    "status": "downloaded"
+  }
+]

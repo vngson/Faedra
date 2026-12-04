@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-02",
+  "proposedSources": [],
+  "reusedSourceIds": ["oxford-grammar-advanced", "mit-learning-chinese-2011"],
+  "checks": [
+    {
+      "id": "oxford-grammar-advanced",
+      "url": "https://www.ctcfl.ox.ac.uk/materials_lang-work_grammar-database_grammar-database1/",
+      "scopeRead": ["Passive with 被", "越…越…", "就/才 time expressions"],
+      "licenseDecision": "Reference-only, no open redistribution license assumed; original Lexora teaching/exercises",
+      "assetsImported": false,
+      "sha256": null
+    },
+    {
+      "id": "mit-learning-chinese-2011",
+      "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/3fb7ed18b72df30602aba28f4e94abe6_MITRES_21G_003S11_unit08.pdf",
+      "scopeRead": ["Unit8.1 temporal/logical sequence: 再 projected/anticipated, 又 happened/destined"],
+      "additionalReferenceUrl": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/d8ba98f52de3d20fe7096e9f1fb74839_MITRES_21G_003S11_unit10.pdf",
+      "licenseDecision": "Existing original OCW course retains CC-BY-NC-SA-4.0 attribution; no new source assets or translated chapter imported in batch10",
+      "assetsImported": false,
+      "sha256": null
+    }
+  ]
+}

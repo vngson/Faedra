@@ -1,0 +1,3117 @@
+{
+  "schemaVersion": 2,
+  "id": "a2-batch-01",
+  "version": "1.0.0",
+  "provenance": {
+    "author": "Lexora · AI biên soạn và tự đối chiếu, chưa có người duyệt độc lập",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "bc-past-continuous-2026",
+      "bc-perfect-2026",
+      "cambridge-obligation-2026"
+    ],
+    "createdAt": "2026-12-02",
+    "note": "Tình huống, bài giảng và câu hỏi viết mới; nguồn chỉ đối chiếu kiến thức, không sao chép bài tập."
+  },
+  "objectives": [
+    {
+      "id": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "prerequisites": [
+        "en-found-30"
+      ],
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "assessment": "Kể bối cảnh bằng was/were + V-ing; phân biệt sự việc xen vào với hai hành động nối tiếp.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "prerequisites": [
+        "en-a2-01"
+      ],
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "assessment": "Đọc đúng bắt buộc, cấm và không bắt buộc; hỏi về quy định bằng do/does với have to.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "prerequisites": [
+        "en-a2-02"
+      ],
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "assessment": "Hỏi từng làm gì, phủ định với never và chuyển sang quá khứ đơn khi nêu thời điểm đã kết thúc.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "prerequisites": [
+        "en-a2-03"
+      ],
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "assessment": "Theo dõi kết quả hiện tại bằng hiện tại hoàn thành; dùng for/since với trạng thái kéo dài.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prerequisites": [
+        "en-a2-04"
+      ],
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "assessment": "Dùng thì theo dòng thời gian, đọc nội quy và theo dõi việc đã làm; không suy quá dữ kiện.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "en-a2-01-w01",
+      "language": "en",
+      "headword": "ring",
+      "pronunciation": "/rɪŋ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "reo; chuông kêu",
+      "meaningVi": "reo; chuông kêu",
+      "exampleIds": [
+        "en-a2-01-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-ring-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-01-w02",
+      "language": "en",
+      "headword": "wait",
+      "pronunciation": "/weɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đợi",
+      "meaningVi": "đợi",
+      "exampleIds": [
+        "en-a2-01-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-wait-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-01-w03",
+      "language": "en",
+      "headword": "while",
+      "pronunciation": "/waɪl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trong khi",
+      "meaningVi": "trong khi",
+      "exampleIds": [
+        "en-a2-01-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-while-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-01-w04",
+      "language": "en",
+      "headword": "arrive",
+      "pronunciation": "/əˈraɪv/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đến nơi",
+      "meaningVi": "đến nơi",
+      "exampleIds": [
+        "en-a2-01-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-arrive-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-01-w05",
+      "language": "en",
+      "headword": "outside",
+      "pronunciation": "/ˌaʊtˈsaɪd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ở bên ngoài",
+      "meaningVi": "ở bên ngoài",
+      "exampleIds": [
+        "en-a2-01-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-outside-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-01-w06",
+      "language": "en",
+      "headword": "suddenly",
+      "pronunciation": "/ˈsʌdənli/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đột nhiên",
+      "meaningVi": "đột nhiên",
+      "exampleIds": [
+        "en-a2-01-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-suddenly-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-01-w07",
+      "language": "en",
+      "headword": "carry",
+      "pronunciation": "/ˈkæri/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "mang; xách",
+      "meaningVi": "mang; xách",
+      "exampleIds": [
+        "en-a2-01-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-carry-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-01-w08",
+      "language": "en",
+      "headword": "rain",
+      "pronunciation": "/reɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "mưa",
+      "meaningVi": "mưa",
+      "exampleIds": [
+        "en-a2-01-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-rain-verb",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-01-w09",
+      "language": "en",
+      "headword": "answer",
+      "pronunciation": "/ˈɑːnsə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trả lời; nhận cuộc gọi",
+      "meaningVi": "trả lời; nhận cuộc gọi",
+      "exampleIds": [
+        "en-a2-01-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-answer-verb",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-01-w10",
+      "language": "en",
+      "headword": "during",
+      "pronunciation": "/ˈdjʊərɪŋ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trong suốt/trong thời gian một sự kiện",
+      "meaningVi": "trong suốt/trong thời gian một sự kiện",
+      "exampleIds": [
+        "en-a2-01-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-during-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-02-w01",
+      "language": "en",
+      "headword": "rule",
+      "pronunciation": "/ruːl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "quy tắc; nội quy",
+      "meaningVi": "quy tắc; nội quy",
+      "exampleIds": [
+        "en-a2-02-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-rule-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-02-w02",
+      "language": "en",
+      "headword": "ID",
+      "pronunciation": "/ˌaɪˈdiː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "giấy tờ nhận dạng trong ngữ cảnh",
+      "meaningVi": "giấy tờ nhận dạng trong ngữ cảnh",
+      "exampleIds": [
+        "en-a2-02-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-ID-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-02-w03",
+      "language": "en",
+      "headword": "book",
+      "pronunciation": "/bʊk/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đặt chỗ trước",
+      "meaningVi": "đặt chỗ trước",
+      "exampleIds": [
+        "en-a2-02-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-book-reservation-verb",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-02-w04",
+      "language": "en",
+      "headword": "optional",
+      "pronunciation": "/ˈɒpʃənəl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "không bắt buộc",
+      "meaningVi": "không bắt buộc",
+      "exampleIds": [
+        "en-a2-02-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-optional-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-02-w05",
+      "language": "en",
+      "headword": "allowed",
+      "pronunciation": "/əˈlaʊd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "được cho phép",
+      "meaningVi": "được cho phép",
+      "exampleIds": [
+        "en-a2-02-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-allowed-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-02-w06",
+      "language": "en",
+      "headword": "entrance",
+      "pronunciation": "/ˈentrəns/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "lối vào",
+      "meaningVi": "lối vào",
+      "exampleIds": [
+        "en-a2-02-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-entrance-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-02-w07",
+      "language": "en",
+      "headword": "uniform",
+      "pronunciation": "/ˈjuːnɪfɔːm/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đồng phục",
+      "meaningVi": "đồng phục",
+      "exampleIds": [
+        "en-a2-02-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-uniform-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-02-w08",
+      "language": "en",
+      "headword": "visitor",
+      "pronunciation": "/ˈvɪzɪtə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "khách đến thăm",
+      "meaningVi": "khách đến thăm",
+      "exampleIds": [
+        "en-a2-02-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-visitor-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-02-w09",
+      "language": "en",
+      "headword": "sign in",
+      "pronunciation": "/saɪn ɪn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đăng ký vào; ghi tên khi đến",
+      "meaningVi": "đăng ký vào; ghi tên khi đến",
+      "exampleIds": [
+        "en-a2-02-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-sign in-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-02-w10",
+      "language": "en",
+      "headword": "quietly",
+      "pronunciation": "/ˈkwaɪətli/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "một cách yên lặng",
+      "meaningVi": "một cách yên lặng",
+      "exampleIds": [
+        "en-a2-02-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-quietly-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-03-w01",
+      "language": "en",
+      "headword": "experience",
+      "pronunciation": "/ɪkˈspɪəriəns/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trải nghiệm",
+      "meaningVi": "trải nghiệm",
+      "exampleIds": [
+        "en-a2-03-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-experience-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-03-w02",
+      "language": "en",
+      "headword": "ever",
+      "pronunciation": "/ˈevə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đã từng; trong câu hỏi kinh nghiệm",
+      "meaningVi": "đã từng; trong câu hỏi kinh nghiệm",
+      "exampleIds": [
+        "en-a2-03-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-ever-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-03-w03",
+      "language": "en",
+      "headword": "never",
+      "pronunciation": "/ˈnevə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chưa bao giờ",
+      "meaningVi": "chưa bao giờ",
+      "exampleIds": [
+        "en-a2-03-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-never-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-03-w04",
+      "language": "en",
+      "headword": "horse",
+      "pronunciation": "/hɔːs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "con ngựa",
+      "meaningVi": "con ngựa",
+      "exampleIds": [
+        "en-a2-03-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-horse-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-03-w05",
+      "language": "en",
+      "headword": "abroad",
+      "pronunciation": "/əˈbrɔːd/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "ở/ra nước ngoài",
+      "meaningVi": "ở/ra nước ngoài",
+      "exampleIds": [
+        "en-a2-03-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-abroad-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-03-w06",
+      "language": "en",
+      "headword": "return",
+      "pronunciation": "/rɪˈtɜːn/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trở về",
+      "meaningVi": "trở về",
+      "exampleIds": [
+        "en-a2-03-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-return-go-back-verb",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-03-w07",
+      "language": "en",
+      "headword": "trip",
+      "pronunciation": "/trɪp/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chuyến đi",
+      "meaningVi": "chuyến đi",
+      "exampleIds": [
+        "en-a2-03-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-trip-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-03-w08",
+      "language": "en",
+      "headword": "once",
+      "pronunciation": "/wʌns/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "một lần",
+      "meaningVi": "một lần",
+      "exampleIds": [
+        "en-a2-03-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-once-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-03-w09",
+      "language": "en",
+      "headword": "twice",
+      "pronunciation": "/twaɪs/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hai lần",
+      "meaningVi": "hai lần",
+      "exampleIds": [
+        "en-a2-03-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-twice-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-03-w10",
+      "language": "en",
+      "headword": "before",
+      "pronunciation": "/bɪˈfɔː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trước đây",
+      "meaningVi": "trước đây",
+      "exampleIds": [
+        "en-a2-03-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-before-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-04-w01",
+      "language": "en",
+      "headword": "just",
+      "pronunciation": "/dʒʌst/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "vừa mới; với hoàn thành",
+      "meaningVi": "vừa mới; với hoàn thành",
+      "exampleIds": [
+        "en-a2-04-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-just-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-04-w02",
+      "language": "en",
+      "headword": "already",
+      "pronunciation": "/ɔːlˈredi/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "đã; trong thông báo việc hoàn tất",
+      "meaningVi": "đã; trong thông báo việc hoàn tất",
+      "exampleIds": [
+        "en-a2-04-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-already-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-04-w03",
+      "language": "en",
+      "headword": "yet",
+      "pronunciation": "/jet/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chưa; đến lúc này trong câu hỏi/phủ định",
+      "meaningVi": "chưa; đến lúc này trong câu hỏi/phủ định",
+      "exampleIds": [
+        "en-a2-04-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-yet-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-04-w04",
+      "language": "en",
+      "headword": "since",
+      "pronunciation": "/sɪns/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "từ; nêu mốc bắt đầu",
+      "meaningVi": "từ; nêu mốc bắt đầu",
+      "exampleIds": [
+        "en-a2-04-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-since-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-04-w05",
+      "language": "en",
+      "headword": "for",
+      "pronunciation": "/fɔː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trong; nêu khoảng thời gian",
+      "meaningVi": "trong; nêu khoảng thời gian",
+      "exampleIds": [
+        "en-a2-04-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-for-duration",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-04-w06",
+      "language": "en",
+      "headword": "key",
+      "pronunciation": "/kiː/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chìa khóa",
+      "meaningVi": "chìa khóa",
+      "exampleIds": [
+        "en-a2-04-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-key-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-04-w07",
+      "language": "en",
+      "headword": "pay",
+      "pronunciation": "/peɪ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "trả tiền",
+      "meaningVi": "trả tiền",
+      "exampleIds": [
+        "en-a2-04-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-pay-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-04-w08",
+      "language": "en",
+      "headword": "finish",
+      "pronunciation": "/ˈfɪnɪʃ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hoàn tất",
+      "meaningVi": "hoàn tất",
+      "exampleIds": [
+        "en-a2-04-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-finish-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-04-w09",
+      "language": "en",
+      "headword": "prepare",
+      "pronunciation": "/prɪˈpeə/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "chuẩn bị",
+      "meaningVi": "chuẩn bị",
+      "exampleIds": [
+        "en-a2-04-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-prepare-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-04-w10",
+      "language": "en",
+      "headword": "receipt",
+      "pronunciation": "/rɪˈsiːt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "biên lai",
+      "meaningVi": "biên lai",
+      "exampleIds": [
+        "en-a2-04-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-receipt-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-05-w01",
+      "language": "en",
+      "headword": "invitation",
+      "pronunciation": "/ˌɪnvɪˈteɪʃən/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "thiệp/lời mời",
+      "meaningVi": "thiệp/lời mời",
+      "exampleIds": [
+        "en-a2-05-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-invitation-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-05-w02",
+      "language": "en",
+      "headword": "hall",
+      "pronunciation": "/hɔːl/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "hội trường; phòng sinh hoạt lớn",
+      "meaningVi": "hội trường; phòng sinh hoạt lớn",
+      "exampleIds": [
+        "en-a2-05-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-hall-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-05-w03",
+      "language": "en",
+      "headword": "plate",
+      "pronunciation": "/pleɪt/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cái đĩa",
+      "meaningVi": "cái đĩa",
+      "exampleIds": [
+        "en-a2-05-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-plate-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-05-w04",
+      "language": "en",
+      "headword": "guest",
+      "pronunciation": "/ɡest/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "khách được mời",
+      "meaningVi": "khách được mời",
+      "exampleIds": [
+        "en-a2-05-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-guest-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-05-w05",
+      "language": "en",
+      "headword": "box",
+      "pronunciation": "/bɒks/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "cái thùng; hộp",
+      "meaningVi": "cái thùng; hộp",
+      "exampleIds": [
+        "en-a2-05-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-box-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-05-w06",
+      "language": "en",
+      "headword": "message",
+      "pronunciation": "/ˈmesɪdʒ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "tin nhắn",
+      "meaningVi": "tin nhắn",
+      "exampleIds": [
+        "en-a2-05-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-message-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-05-w07",
+      "language": "en",
+      "headword": "check",
+      "pronunciation": "/tʃek/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "kiểm tra",
+      "meaningVi": "kiểm tra",
+      "exampleIds": [
+        "en-a2-05-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-check-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-05-w08",
+      "language": "en",
+      "headword": "list",
+      "pronunciation": "/lɪst/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "danh sách",
+      "meaningVi": "danh sách",
+      "exampleIds": [
+        "en-a2-05-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-list-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-05-w09",
+      "language": "en",
+      "headword": "bring",
+      "pronunciation": "/brɪŋ/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "mang đến",
+      "meaningVi": "mang đến",
+      "exampleIds": [
+        "en-a2-05-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-bring-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "en-a2-05-w10",
+      "language": "en",
+      "headword": "leave",
+      "pronunciation": "/liːv/",
+      "pronunciationSystem": "IPA-broad-en-GB",
+      "sense": "rời đi; khởi hành",
+      "meaningVi": "rời đi; khởi hành",
+      "exampleIds": [
+        "en-a2-05-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "en-leave-lexical",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "en-a2-01-w01-ex",
+      "text": "The phone rang at eight.",
+      "translationVi": "Điện thoại reo lúc tám giờ."
+    },
+    {
+      "id": "en-a2-01-w02-ex",
+      "text": "We were waiting outside.",
+      "translationVi": "Chúng tôi đang đợi bên ngoài."
+    },
+    {
+      "id": "en-a2-01-w03-ex",
+      "text": "While I was reading, Mai was cooking.",
+      "translationVi": "Trong khi tôi đọc, Mai nấu ăn."
+    },
+    {
+      "id": "en-a2-01-w04-ex",
+      "text": "Minh arrived at seven.",
+      "translationVi": "Minh đến lúc bảy giờ."
+    },
+    {
+      "id": "en-a2-01-w05-ex",
+      "text": "She was waiting outside.",
+      "translationVi": "Cô ấy đang đợi bên ngoài."
+    },
+    {
+      "id": "en-a2-01-w06-ex",
+      "text": "Suddenly, the phone rang.",
+      "translationVi": "Đột nhiên điện thoại reo."
+    },
+    {
+      "id": "en-a2-01-w07-ex",
+      "text": "He was carrying two bags.",
+      "translationVi": "Anh ấy đang xách hai túi."
+    },
+    {
+      "id": "en-a2-01-w08-ex",
+      "text": "It was raining at six.",
+      "translationVi": "Lúc sáu giờ trời đang mưa."
+    },
+    {
+      "id": "en-a2-01-w09-ex",
+      "text": "I answered the phone.",
+      "translationVi": "Tôi đã nghe điện thoại."
+    },
+    {
+      "id": "en-a2-01-w10-ex",
+      "text": "It rained during the meeting.",
+      "translationVi": "Trời mưa trong lúc cuộc họp diễn ra."
+    },
+    {
+      "id": "en-a2-02-w01-ex",
+      "text": "Please read the rules.",
+      "translationVi": "Xin đọc nội quy."
+    },
+    {
+      "id": "en-a2-02-w02-ex",
+      "text": "You have to bring your ID.",
+      "translationVi": "Bạn phải mang giấy tờ nhận dạng."
+    },
+    {
+      "id": "en-a2-02-w03-ex",
+      "text": "We have to book a room.",
+      "translationVi": "Chúng tôi phải đặt phòng."
+    },
+    {
+      "id": "en-a2-02-w04-ex",
+      "text": "Lunch is optional.",
+      "translationVi": "Bữa trưa không bắt buộc."
+    },
+    {
+      "id": "en-a2-02-w05-ex",
+      "text": "Photos are not allowed.",
+      "translationVi": "Không được chụp ảnh."
+    },
+    {
+      "id": "en-a2-02-w06-ex",
+      "text": "Wait at the entrance.",
+      "translationVi": "Đợi ở lối vào."
+    },
+    {
+      "id": "en-a2-02-w07-ex",
+      "text": "She has to wear a uniform.",
+      "translationVi": "Cô ấy phải mặc đồng phục."
+    },
+    {
+      "id": "en-a2-02-w08-ex",
+      "text": "Visitors must sign in.",
+      "translationVi": "Khách phải đăng ký khi vào."
+    },
+    {
+      "id": "en-a2-02-w09-ex",
+      "text": "Please sign in here.",
+      "translationVi": "Xin ghi tên khi vào ở đây."
+    },
+    {
+      "id": "en-a2-02-w10-ex",
+      "text": "Please speak quietly.",
+      "translationVi": "Xin nói nhỏ."
+    },
+    {
+      "id": "en-a2-03-w01-ex",
+      "text": "It was a new experience.",
+      "translationVi": "Đó là một trải nghiệm mới."
+    },
+    {
+      "id": "en-a2-03-w02-ex",
+      "text": "Have you ever visited Hue?",
+      "translationVi": "Bạn đã từng đến Huế chưa?"
+    },
+    {
+      "id": "en-a2-03-w03-ex",
+      "text": "I have never ridden a horse.",
+      "translationVi": "Tôi chưa bao giờ cưỡi ngựa."
+    },
+    {
+      "id": "en-a2-03-w04-ex",
+      "text": "She saw a horse.",
+      "translationVi": "Cô ấy đã thấy một con ngựa."
+    },
+    {
+      "id": "en-a2-03-w05-ex",
+      "text": "He has worked abroad.",
+      "translationVi": "Anh ấy đã từng làm việc ở nước ngoài."
+    },
+    {
+      "id": "en-a2-03-w06-ex",
+      "text": "She returned yesterday.",
+      "translationVi": "Cô ấy trở về hôm qua."
+    },
+    {
+      "id": "en-a2-03-w07-ex",
+      "text": "The trip was short.",
+      "translationVi": "Chuyến đi ngắn."
+    },
+    {
+      "id": "en-a2-03-w08-ex",
+      "text": "I have visited Hue once.",
+      "translationVi": "Tôi đã đến Huế một lần."
+    },
+    {
+      "id": "en-a2-03-w09-ex",
+      "text": "She has visited Hue twice.",
+      "translationVi": "Cô ấy đã đến Huế hai lần."
+    },
+    {
+      "id": "en-a2-03-w10-ex",
+      "text": "I have seen it before.",
+      "translationVi": "Tôi đã thấy nó trước đây."
+    },
+    {
+      "id": "en-a2-04-w01-ex",
+      "text": "I have just arrived.",
+      "translationVi": "Tôi vừa đến."
+    },
+    {
+      "id": "en-a2-04-w02-ex",
+      "text": "I have already paid.",
+      "translationVi": "Tôi đã trả tiền rồi."
+    },
+    {
+      "id": "en-a2-04-w03-ex",
+      "text": "I have not finished yet.",
+      "translationVi": "Tôi chưa xong."
+    },
+    {
+      "id": "en-a2-04-w04-ex",
+      "text": "I have lived here since 2024.",
+      "translationVi": "Tôi sống ở đây từ năm 2024 đến nay."
+    },
+    {
+      "id": "en-a2-04-w05-ex",
+      "text": "I have worked here for two years.",
+      "translationVi": "Tôi làm ở đây được hai năm."
+    },
+    {
+      "id": "en-a2-04-w06-ex",
+      "text": "I have lost my key.",
+      "translationVi": "Tôi làm mất chìa khóa rồi."
+    },
+    {
+      "id": "en-a2-04-w07-ex",
+      "text": "We have paid for the room.",
+      "translationVi": "Chúng tôi đã trả tiền phòng."
+    },
+    {
+      "id": "en-a2-04-w08-ex",
+      "text": "She has finished her work.",
+      "translationVi": "Cô ấy đã hoàn tất công việc."
+    },
+    {
+      "id": "en-a2-04-w09-ex",
+      "text": "We have prepared the food.",
+      "translationVi": "Chúng tôi đã chuẩn bị đồ ăn."
+    },
+    {
+      "id": "en-a2-04-w10-ex",
+      "text": "Keep the receipt.",
+      "translationVi": "Giữ biên lai."
+    },
+    {
+      "id": "en-a2-05-w01-ex",
+      "text": "I have sent the invitations.",
+      "translationVi": "Tôi đã gửi lời mời."
+    },
+    {
+      "id": "en-a2-05-w02-ex",
+      "text": "We booked the hall.",
+      "translationVi": "Chúng tôi đã đặt hội trường."
+    },
+    {
+      "id": "en-a2-05-w03-ex",
+      "text": "Please bring six plates.",
+      "translationVi": "Xin mang sáu cái đĩa."
+    },
+    {
+      "id": "en-a2-05-w04-ex",
+      "text": "Ten guests are coming.",
+      "translationVi": "Mười khách sẽ đến."
+    },
+    {
+      "id": "en-a2-05-w05-ex",
+      "text": "He was carrying a box.",
+      "translationVi": "Anh ấy đang mang một thùng."
+    },
+    {
+      "id": "en-a2-05-w06-ex",
+      "text": "I have read your message.",
+      "translationVi": "Tôi đã đọc tin nhắn của bạn."
+    },
+    {
+      "id": "en-a2-05-w07-ex",
+      "text": "Please check the time.",
+      "translationVi": "Xin kiểm tra giờ."
+    },
+    {
+      "id": "en-a2-05-w08-ex",
+      "text": "The list is on the table.",
+      "translationVi": "Danh sách ở trên bàn."
+    },
+    {
+      "id": "en-a2-05-w09-ex",
+      "text": "You must bring your ID.",
+      "translationVi": "Bạn phải mang giấy tờ."
+    },
+    {
+      "id": "en-a2-05-w10-ex",
+      "text": "We left at five.",
+      "translationVi": "Chúng tôi rời đi lúc năm giờ."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "en-a2-01-grammar",
+      "title": "Bối cảnh quá khứ",
+      "form": "S + was/were + V-ing; was/were + S + V-ing?; while + clause",
+      "usage": "Dùng tiếp diễn cho bối cảnh đang diễn ra, quá khứ đơn cho sự việc xảy ra trong bối cảnh hoặc chuỗi hoàn tất.",
+      "exceptions": "When/while không luôn buộc một thì; know ở nghĩa biết cơ bản thường không tiếp diễn.",
+      "commonErrorsVi": "Không viết Did you were cooking?; dùng Were you cooking? Không suy hành động đã dừng chỉ từ when.",
+      "examples": [
+        {
+          "text": "A: What were you doing when I called at seven?\nB: I was cooking. My sister was reading.\nA: Did you stop cooking?\nB: No. She answered the phone.",
+          "translationVi": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?\nB: Tôi đang nấu ăn. Chị tôi đang đọc.\nA: Bạn có dừng nấu không?\nB: Không. Chị tôi đã nghe điện thoại."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-02-grammar",
+      "title": "Nghĩa vụ, cấm và tùy chọn",
+      "form": "must + V; have/has to + V; must not + V; do/does not have to + V",
+      "usage": "Đọc nội quy theo ý nghĩa, chia have to theo chủ ngữ, dùng had to cho nghĩa vụ quá khứ.",
+      "exceptions": "Must/have to không có ranh giới nghĩa tuyệt đối. Didn’t have to không cho biết có thực hiện hay không.",
+      "commonErrorsVi": "Mustn’t không phải không cần; sau does dùng have, sau must không có to.",
+      "examples": [
+        {
+          "text": "A: Do we have to book the workshop?\nB: Yes, and we have to bring our ID.\nA: Do we have to buy lunch there?\nB: No. We can bring our own food, but we mustn’t eat in the classroom.",
+          "translationVi": "A: Chúng ta có phải đặt chỗ buổi thực hành không?\nB: Có, và phải mang giấy tờ nhận dạng.\nA: Có phải mua bữa trưa ở đó không?\nB: Không. Có thể mang đồ ăn riêng, nhưng không được ăn trong phòng học."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-03-grammar",
+      "title": "Kinh nghiệm đến hiện tại",
+      "form": "have/has + past participle; Have/Has + S + ever + V3?; S + have/has never + V3",
+      "usage": "Hỏi kinh nghiệm không nêu mốc chuyến cụ thể; khi nêu năm/ngày quá khứ đã kết thúc, chuyển sang quá khứ đơn.",
+      "exceptions": "Been to thường là đã từng đến/đã trở về; gone to thường là đã đi và chưa về. Cách chọn thì theo ngữ cảnh, không chỉ từ khóa.",
+      "commonErrorsVi": "Không dùng have went hoặc haven’t never trong mẫu chuẩn; không coi she’s luôn là she is.",
+      "examples": [
+        {
+          "text": "A: Have you ever been to Hue?\nB: Yes, I have. I went there in 2022.\nA: Did you travel by train?\nB: No, I went by bus. I have never travelled by train.",
+          "translationVi": "A: Bạn từng đến Huế chưa?\nB: Rồi. Tôi đến đó năm 2022.\nA: Bạn đi tàu à?\nB: Không, tôi đi xe buýt. Tôi chưa bao giờ đi tàu."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-04-grammar",
+      "title": "Việc đã xong và trạng thái còn tiếp tục",
+      "form": "have/has just/already + V3; have/has not + V3 + yet; for + khoảng; since + mốc",
+      "usage": "Đọc trạng thái công việc đến hiện tại; phân biệt thời lượng với mốc bắt đầu.",
+      "exceptions": "Có biến thể Anh-Mỹ về thì với just/yet. For đi được với nhiều thì; since không tự cho số năm khi thiếu ngày hiện tại.",
+      "commonErrorsVi": "Không nhầm have booked với have paid; không dùng since two years trong mẫu khoảng thời gian.",
+      "examples": [
+        {
+          "text": "A: Have you booked the room yet?\nB: Yes, I have already booked it, but I haven’t paid yet.\nA: I have just made the cake. Can you bring some plates?\nB: Yes. I have already put them in my bag.",
+          "translationVi": "A: Bạn đã đặt phòng chưa?\nB: Rồi, tôi đã đặt rồi nhưng chưa trả tiền.\nA: Tôi vừa làm xong bánh. Bạn mang vài cái đĩa được không?\nB: Được. Tôi đã bỏ chúng vào túi rồi."
+        }
+      ]
+    },
+    {
+      "id": "en-a2-05-grammar",
+      "title": "Chọn theo nghĩa của từng câu",
+      "form": "was/were + V-ing; V2; have/has + V3; must not; don’t have to",
+      "usage": "Tách bối cảnh, sự việc đã qua, kết quả hiện tại và nội quy trong cùng một tình huống.",
+      "exceptions": "Bài ôn không hiệu chỉnh điểm CEFR; yêu cầu chưa phải hành động đã thực hiện.",
+      "commonErrorsVi": "Không dùng một từ khóa cho cả đoạn; không suy không bắt buộc thành bị cấm.",
+      "examples": [
+        {
+          "text": "A: Have you finished the food yet?\nB: Yes. I finished it at nine this morning. I was cooking when you called at eight.\nA: Do guests have to bring plates?\nB: No. I have already put twelve plates in the hall.\nA: Great. Have you ever cooked for twelve people before?\nB: No, I haven’t.",
+          "translationVi": "A: Bạn làm xong đồ ăn chưa?\nB: Rồi. Tôi xong lúc chín giờ. Tôi đang nấu khi bạn gọi lúc tám giờ.\nA: Khách có phải mang đĩa không?\nB: Không. Tôi đã đặt mười hai cái đĩa ở hội trường rồi.\nA: Tốt. Bạn từng nấu cho mười hai người bao giờ chưa?\nB: Chưa."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "en-a2-01-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: What were you doing when I called at seven?\nB: I was cooking. My sister was reading.\nA: Did you stop cooking?\nB: No. She answered the phone.",
+      "translationVi": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?\nB: Tôi đang nấu ăn. Chị tôi đang đọc.\nA: Bạn có dừng nấu không?\nB: Không. Chị tôi đã nghe điện thoại.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-01-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "At six yesterday evening, Lan was waiting outside the station. It was raining. Minh arrived at ten past six. He was carrying two bags. Lan helped him, and they walked home together. They did not take a bus.",
+      "translationVi": "Lúc sáu giờ tối hôm qua, Lan đang đợi ngoài ga. Trời đang mưa. Minh đến lúc sáu giờ mười. Anh ấy đang xách hai túi. Lan giúp anh ấy rồi họ cùng đi bộ về nhà. Họ không đi xe buýt.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-02-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Do we have to book the workshop?\nB: Yes, and we have to bring our ID.\nA: Do we have to buy lunch there?\nB: No. We can bring our own food, but we mustn’t eat in the classroom.",
+      "translationVi": "A: Chúng ta có phải đặt chỗ buổi thực hành không?\nB: Có, và phải mang giấy tờ nhận dạng.\nA: Có phải mua bữa trưa ở đó không?\nB: Không. Có thể mang đồ ăn riêng, nhưng không được ăn trong phòng học.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-02-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Family workshop: Visitors have to sign in at the entrance. Adults must bring ID. Children do not have to bring ID. You must not take photos during the workshop. Lunch costs five pounds and is optional. You can bring your own lunch and eat in the garden.",
+      "translationVi": "Buổi thực hành gia đình: khách phải ghi tên ở lối vào. Người lớn phải mang giấy tờ nhận dạng. Trẻ em không bắt buộc mang giấy tờ. Không được chụp ảnh trong buổi thực hành. Bữa trưa giá năm bảng và không bắt buộc mua. Bạn có thể mang đồ ăn riêng và ăn ở vườn.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-03-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Have you ever been to Hue?\nB: Yes, I have. I went there in 2022.\nA: Did you travel by train?\nB: No, I went by bus. I have never travelled by train.",
+      "translationVi": "A: Bạn từng đến Huế chưa?\nB: Rồi. Tôi đến đó năm 2022.\nA: Bạn đi tàu à?\nB: Không, tôi đi xe buýt. Tôi chưa bao giờ đi tàu.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-03-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "Mai has visited Da Nang twice. Her first trip was in 2021. She went by train with her sister. She returned home after three days. Her brother Nam has never been to Da Nang. This week, he is planning his first trip. He has not left yet.",
+      "translationVi": "Mai đã đến Đà Nẵng hai lần. Chuyến đầu năm 2021. Cô ấy đi tàu với chị gái. Cô ấy về nhà sau ba ngày. Em trai Nam chưa từng đến Đà Nẵng. Tuần này cậu ấy đang lên kế hoạch chuyến đầu tiên. Cậu ấy chưa khởi hành.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-04-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Have you booked the room yet?\nB: Yes, I have already booked it, but I haven’t paid yet.\nA: I have just made the cake. Can you bring some plates?\nB: Yes. I have already put them in my bag.",
+      "translationVi": "A: Bạn đã đặt phòng chưa?\nB: Rồi, tôi đã đặt rồi nhưng chưa trả tiền.\nA: Tôi vừa làm xong bánh. Bạn mang vài cái đĩa được không?\nB: Được. Tôi đã bỏ chúng vào túi rồi.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-04-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "At ten this morning, An writes: I have finished the invitations. Mai has already bought the drinks. We have not paid for the room yet. Nam has lived near the hall since 2020, so he knows the area well. He will help us carry the boxes this afternoon.",
+      "translationVi": "Lúc mười giờ sáng nay, An viết: Tôi đã hoàn tất thiệp mời. Mai đã mua đồ uống rồi. Chúng tôi chưa trả tiền phòng. Nam sống gần hội trường từ năm 2020 đến nay nên biết khu vực đó rõ. Chiều nay anh ấy sẽ giúp chúng tôi mang các thùng.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-05-listening",
+      "kind": "listening",
+      "language": "en",
+      "text": "A: Have you finished the food yet?\nB: Yes. I finished it at nine this morning. I was cooking when you called at eight.\nA: Do guests have to bring plates?\nB: No. I have already put twelve plates in the hall.\nA: Great. Have you ever cooked for twelve people before?\nB: No, I haven’t.",
+      "translationVi": "A: Bạn làm xong đồ ăn chưa?\nB: Rồi. Tôi xong lúc chín giờ. Tôi đang nấu khi bạn gọi lúc tám giờ.\nA: Khách có phải mang đĩa không?\nB: Không. Tôi đã đặt mười hai cái đĩa ở hội trường rồi.\nA: Tốt. Bạn từng nấu cho mười hai người bao giờ chưa?\nB: Chưa.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "en-a2-05-reading",
+      "kind": "reading",
+      "language": "en",
+      "text": "At eleven on Saturday, Mai sends this message: Yesterday, I was carrying the boxes when Nam arrived. He helped me. We have already booked the hall, but we have not paid yet. Visitors have to sign in. They must not park at the entrance. Lunch is optional. Lan has never been to this hall, so she is checking the address. We will meet at two this afternoon.",
+      "translationVi": "Lúc mười một giờ thứ Bảy, Mai nhắn: Hôm qua tôi đang mang thùng khi Nam đến. Anh ấy đã giúp tôi. Chúng tôi đã đặt hội trường nhưng chưa trả tiền. Khách phải ghi tên khi vào. Họ không được đỗ xe ở lối vào. Bữa trưa không bắt buộc. Lan chưa từng đến hội trường này nên đang kiểm tra địa chỉ. Chúng ta sẽ gặp lúc hai giờ chiều nay.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    }
+  ],
+  "lessons": [
+    {
+      "id": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "track": "foundation",
+      "order": 31,
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "summary": "Kể bối cảnh bằng was/were + V-ing; phân biệt sự việc xen vào với hai hành động nối tiếp.",
+      "objectives": [
+        "en-a2-01"
+      ],
+      "prerequisites": [
+        "en-found-30"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "sections": [
+        {
+          "title": "Đặt người nghe vào một thời điểm",
+          "text": "At seven yesterday evening, I was cooking nói việc nấu đang diễn ra quanh bảy giờ tối hôm qua. Công thức chủ ngữ + was/were + V-ing giống hiện tại tiếp diễn đã học nhưng đổi be sang quá khứ. I/he/she/it dùng was; you/we/they dùng were. Thì này không tự nói nấu bắt đầu đúng bảy giờ hoặc đã nấu xong lúc bảy giờ. Muốn kể việc trọn vẹn, dùng quá khứ đơn và mốc thời gian thích hợp."
+        },
+        {
+          "title": "Bối cảnh và sự việc xen vào",
+          "text": "I was cooking when the phone rang: nấu là bối cảnh đang diễn ra, chuông reo là sự việc xảy ra giữa lúc đó. Không nhất thiết tiếng chuông làm ngừng nấu hoàn toàn; văn bản phải nói thêm nếu muốn khẳng định đã dừng. While I was cooking, my sister was reading mô tả hai hoạt động cùng diễn ra. When và while giúp nối ý nhưng không phải mã bắt buộc một thì trong mọi câu."
+        },
+        {
+          "title": "Đổi thì làm đổi trình tự",
+          "text": "When Minh arrived, I was making tea nghĩa lúc Minh đến, việc pha trà đang diễn ra. When Minh arrived, I made tea thường kể Minh đến rồi tôi pha trà. Người Việt dễ chỉ thêm đang/đã mà bỏ trợ động từ; trong tiếng Anh cần đủ was making, không viết I making hoặc I was make. Động từ trạng thái như know thường không dùng tiếp diễn trong nghĩa biết cơ bản: I knew the answer."
+        },
+        {
+          "title": "Hỏi và phủ định đúng trợ động từ",
+          "text": "Were you waiting outside? đảo were trước chủ ngữ; What was she doing? đặt từ hỏi trước was. Phủ định was not/wasn’t, were not/weren’t. Không thêm did trước was trong mẫu này. Khi trả lời bằng thời gian, phân biệt at eight tại một mốc với for two hours trong một khoảng; nghe thấy thời lượng không tự xác định giờ bắt đầu nếu thiếu dữ kiện."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "en-a2-01-w01",
+        "en-a2-01-w02",
+        "en-a2-01-w03",
+        "en-a2-01-w04",
+        "en-a2-01-w05",
+        "en-a2-01-w06",
+        "en-a2-01-w07",
+        "en-a2-01-w08",
+        "en-a2-01-w09",
+        "en-a2-01-w10"
+      ],
+      "grammarIds": [
+        "en-a2-01-grammar"
+      ],
+      "listeningIds": [
+        "en-a2-01-listening"
+      ],
+      "readingIds": [
+        "en-a2-01-reading"
+      ],
+      "exerciseIds": [
+        "en-a2-01-q01",
+        "en-a2-01-q02",
+        "en-a2-01-q03",
+        "en-a2-01-q04",
+        "en-a2-01-q05",
+        "en-a2-01-q06",
+        "en-a2-01-q07",
+        "en-a2-01-q08",
+        "en-a2-01-q09",
+        "en-a2-01-q10"
+      ]
+    },
+    {
+      "id": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "track": "foundation",
+      "order": 32,
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "summary": "Đọc đúng bắt buộc, cấm và không bắt buộc; hỏi về quy định bằng do/does với have to.",
+      "objectives": [
+        "en-a2-02"
+      ],
+      "prerequisites": [
+        "en-a2-01"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "sections": [
+        {
+          "title": "Ba mức nghĩa cần tách",
+          "text": "You have to bring your ID: phải mang giấy tờ. You mustn’t take photos: không được chụp ảnh. You don’t have to buy lunch: không bắt buộc mua bữa trưa, vẫn có thể mua. Đừng dịch mọi not thành không được; mustn’t và don’t have to dẫn đến hành động khác nhau. Trong một bảng nội quy, tách ba cột bắt buộc, cấm, tùy chọn để tránh nhầm khi nghe nhanh."
+        },
+        {
+          "title": "Must không chia theo chủ ngữ",
+          "text": "I/you/she must leave dùng cùng must, không thêm s hay to sau must. Phủ định must not hoặc mustn’t. Have to thì chia: she has to leave; we have to leave. Với have to, dùng do/does: Does she have to leave? She doesn’t have to leave. Sau does/doesn’t trở về have, không viết does she has to. Đây là have mang nghĩa nghĩa vụ, khác have sở hữu và have trợ động từ của thì hoàn thành."
+        },
+        {
+          "title": "Nghĩa vụ ở hiện tại và quá khứ",
+          "text": "Must và have to có phần nghĩa chồng nhau; phân biệt ý người nói và quy định bên ngoài chỉ là xu hướng, không phải luật để chọn đúng trong mọi câu thiếu ngữ cảnh. Khi kể nghĩa vụ quá khứ, dùng had to: Yesterday I had to work. Didn’t have to nghĩa không cần phải, không bảo đảm người đó đã không làm. Bài này không dùng must để suy đoán chắc chắn; đó là nghĩa khác sẽ học sau."
+        },
+        {
+          "title": "Xin xác nhận trước khi quyết định",
+          "text": "Do we have to book? hỏi có bắt buộc đặt trước không. Can we leave early? hỏi được phép về sớm không. Câu trả lời No cho câu đầu thường là không cần đặt, không phải cấm đặt. Khi nghe một việc tùy chọn, không suy mọi dịch vụ đều miễn phí; đoạn văn phải nêu giá. Nội dung ngôn ngữ trong bài là tình huống hư cấu, không dùng thay quy định pháp lý thật của một địa điểm."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "en-a2-02-w01",
+        "en-a2-02-w02",
+        "en-a2-02-w03",
+        "en-a2-02-w04",
+        "en-a2-02-w05",
+        "en-a2-02-w06",
+        "en-a2-02-w07",
+        "en-a2-02-w08",
+        "en-a2-02-w09",
+        "en-a2-02-w10"
+      ],
+      "grammarIds": [
+        "en-a2-02-grammar"
+      ],
+      "listeningIds": [
+        "en-a2-02-listening"
+      ],
+      "readingIds": [
+        "en-a2-02-reading"
+      ],
+      "exerciseIds": [
+        "en-a2-02-q01",
+        "en-a2-02-q02",
+        "en-a2-02-q03",
+        "en-a2-02-q04",
+        "en-a2-02-q05",
+        "en-a2-02-q06",
+        "en-a2-02-q07",
+        "en-a2-02-q08",
+        "en-a2-02-q09",
+        "en-a2-02-q10"
+      ]
+    },
+    {
+      "id": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "track": "foundation",
+      "order": 33,
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "summary": "Hỏi từng làm gì, phủ định với never và chuyển sang quá khứ đơn khi nêu thời điểm đã kết thúc.",
+      "objectives": [
+        "en-a2-03"
+      ],
+      "prerequisites": [
+        "en-a2-02"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "sections": [
+        {
+          "title": "Một trải nghiệm tính đến hiện tại",
+          "text": "I have visited Hue nói trong quãng đời tính đến hiện tại tôi có trải nghiệm đến Huế, không chỉ rõ chuyến nào. Công thức I/you/we/they have + phân từ quá khứ; he/she/it has + phân từ quá khứ. Với động từ đều, phân từ thường giống dạng ed; với bất quy tắc phải học cặp: go–went–gone, be–was/were–been, see–saw–seen, eat–ate–eaten, ride–rode–ridden. Không dùng went sau have."
+        },
+        {
+          "title": "Hỏi đã từng và chưa từng",
+          "text": "Have you ever ridden a horse? hỏi từng cưỡi ngựa chưa. Yes, I have; No, I haven’t là câu trả lời ngắn. I have never ridden a horse dùng never đã có ý phủ định, không thêm haven’t trong mẫu chuẩn. Ever đứng giữa chủ ngữ và phân từ trong câu hỏi trên; không tự dịch từng từ rồi đặt ever cuối mọi câu. Bài này chỉ chấm tập đáp án đóng, không chấm phát âm hoặc câu kể tự do."
+        },
+        {
+          "title": "Khi kể chuyến đi cụ thể",
+          "text": "Have you ever visited Hue? Yes, I have. I went there in 2022. Câu đầu hỏi kinh nghiệm; câu sau dùng quá khứ đơn vì in 2022 là mốc quá khứ đã kết thúc. Không viết I have gone there yesterday trong nghĩa kể chuyến hôm qua. Hôm nay/tuần này có thể là khoảng chưa kết thúc nhưng cách chọn thì còn phụ thuộc cách người nói nhìn tình huống; không dùng một từ khóa để chấm mọi câu."
+        },
+        {
+          "title": "Been và gone không cùng kết luận",
+          "text": "She has been to Da Nang thường nói đã đến rồi trở về hoặc có trải nghiệm đến đó. She has gone to Da Nang thường nói đã đi và hiện chưa quay lại. Khi hỏi kinh nghiệm dùng Have you been to…? Không suy người đang nói ở Đà Nẵng chỉ vì đã từng đến. Với I’ve hoặc she’s, phải đọc tiếp: she’s been = she has been, nhưng she’s tired = she is tired; dạng rút gọn không có một nghĩa cố định."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "en-a2-03-w01",
+        "en-a2-03-w02",
+        "en-a2-03-w03",
+        "en-a2-03-w04",
+        "en-a2-03-w05",
+        "en-a2-03-w06",
+        "en-a2-03-w07",
+        "en-a2-03-w08",
+        "en-a2-03-w09",
+        "en-a2-03-w10"
+      ],
+      "grammarIds": [
+        "en-a2-03-grammar"
+      ],
+      "listeningIds": [
+        "en-a2-03-listening"
+      ],
+      "readingIds": [
+        "en-a2-03-reading"
+      ],
+      "exerciseIds": [
+        "en-a2-03-q01",
+        "en-a2-03-q02",
+        "en-a2-03-q03",
+        "en-a2-03-q04",
+        "en-a2-03-q05",
+        "en-a2-03-q06",
+        "en-a2-03-q07",
+        "en-a2-03-q08",
+        "en-a2-03-q09",
+        "en-a2-03-q10"
+      ]
+    },
+    {
+      "id": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "track": "foundation",
+      "order": 34,
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "summary": "Theo dõi kết quả hiện tại bằng hiện tại hoàn thành; dùng for/since với trạng thái kéo dài.",
+      "objectives": [
+        "en-a2-04"
+      ],
+      "prerequisites": [
+        "en-a2-03"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "sections": [
+        {
+          "title": "Kết quả hiện tại là trọng tâm",
+          "text": "I have lost my key có thể giải thích vì sao hiện không mở được cửa; I lost it yesterday kể mốc mất cụ thể. Hiện tại hoàn thành không chỉ là thêm đã cho mọi quá khứ tiếng Việt. Chọn have/has + V3 và nói rõ điều hiện còn liên quan. Với lose–lost–lost, make–made–made, finish–finished–finished, đừng dùng dạng gốc chỉ vì đã có have."
+        },
+        {
+          "title": "Vị trí của just, already và yet",
+          "text": "I have just finished là vừa hoàn tất; I have already finished là đã hoàn tất, thường trước thời điểm được hỏi hoặc sớm hơn dự kiến; I haven’t finished yet là chưa xong tính đến hiện tại. Just/already thường đặt giữa have và V3; yet thường cuối câu hỏi/phủ định: Have you finished yet? Đây là mẫu nhập môn, không phải vị trí duy nhất trong mọi văn phong. Tiếng Anh Mỹ còn thường dùng quá khứ đơn với just/already/yet; bài luyện nêu rõ mẫu Anh-Anh đang học để không phủ nhận biến thể hợp lệ."
+        },
+        {
+          "title": "For là khoảng, since là mốc",
+          "text": "I have lived here for two years nói khoảng hai năm và còn sống ở đây theo ngữ cảnh. I have lived here since 2024 lấy 2024 làm mốc bắt đầu. For không tự bắt hiện tại hoàn thành: I lived there for two years có thể nói quãng đã kết thúc. Không suy chính xác số năm từ since nếu không biết ngày đang nói; bài tập sẽ cho đủ mốc khi cần tính."
+        },
+        {
+          "title": "Đọc danh sách công việc",
+          "text": "Trong một tin nhắn, finished, booked, paid là các hành động khác nhau. Đã đặt phòng không bảo đảm đã trả tiền; đã làm bánh không bảo đảm đã mang đến. Tạo bảng việc đã xong, chưa xong, vừa xong rồi đọc người chịu trách nhiệm. Chú ý trợ động từ trong câu ngắn Yes, I have; No, I haven’t. Một kết quả hiện tại có thể thay đổi sau đó, nên câu trả lời dựa đúng thời điểm của văn bản."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "en-a2-04-w01",
+        "en-a2-04-w02",
+        "en-a2-04-w03",
+        "en-a2-04-w04",
+        "en-a2-04-w05",
+        "en-a2-04-w06",
+        "en-a2-04-w07",
+        "en-a2-04-w08",
+        "en-a2-04-w09",
+        "en-a2-04-w10"
+      ],
+      "grammarIds": [
+        "en-a2-04-grammar"
+      ],
+      "listeningIds": [
+        "en-a2-04-listening"
+      ],
+      "readingIds": [
+        "en-a2-04-reading"
+      ],
+      "exerciseIds": [
+        "en-a2-04-q01",
+        "en-a2-04-q02",
+        "en-a2-04-q03",
+        "en-a2-04-q04",
+        "en-a2-04-q05",
+        "en-a2-04-q06",
+        "en-a2-04-q07",
+        "en-a2-04-q08",
+        "en-a2-04-q09",
+        "en-a2-04-q10"
+      ]
+    },
+    {
+      "id": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "track": "foundation",
+      "order": 35,
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "summary": "Dùng thì theo dòng thời gian, đọc nội quy và theo dõi việc đã làm; không suy quá dữ kiện.",
+      "objectives": [
+        "en-a2-05"
+      ],
+      "prerequisites": [
+        "en-a2-04"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.0",
+      "sources": [
+        "bc-past-continuous-2026",
+        "bc-perfect-2026",
+        "cambridge-obligation-2026"
+      ],
+      "sections": [
+        {
+          "title": "Một dòng thời gian, nhiều góc nhìn",
+          "text": "Yesterday at six I was preparing food đặt bối cảnh; the phone rang nêu sự việc trong bối cảnh; I have finished the food thông báo kết quả hiện tại. Ba mẫu có thể cùng xuất hiện trong một tin nhắn mà không mâu thuẫn. Đừng tìm một thì cho cả đoạn chỉ vì có từ yesterday ở câu đầu. Khoanh mốc của từng mệnh đề và xem người nói đang kể chuyến cũ hay báo tình hình hiện tại."
+        },
+        {
+          "title": "Quy định không phải danh sách việc đã làm",
+          "text": "You must bring ID là yêu cầu, chưa chứng minh ai đã mang. You don’t have to buy lunch là lựa chọn, chưa cho biết ai sẽ mua. Mai has bought lunch mới xác nhận hành động hoàn tất tính đến thời điểm nói. Khi làm câu đọc, phân loại câu theo chức năng: yêu cầu, kinh nghiệm, hành động trọn vẹn, bối cảnh hoặc trạng thái công việc. Việc phân loại giúp tránh lấy lời khuyên làm sự thật."
+        },
+        {
+          "title": "Trả lời đúng phạm vi câu hỏi",
+          "text": "Have you ever cooked for ten people? hỏi kinh nghiệm. When did you cook for them? hỏi mốc cụ thể nên dùng did. What were you doing when I called? hỏi bối cảnh. Have you finished yet? hỏi kết quả hiện tại. Với câu trả lời ngắn, chọn đúng have/did/was tương ứng, không dùng Yes, I do cho mọi câu. Người học có thể tự luyện đổi một câu hỏi trong mỗi nhóm nhưng chưa coi đó là đánh giá viết tự do."
+        },
+        {
+          "title": "Tự ôn và bước tiếp theo",
+          "text": "Làm bài ôn không mở lời thoại trước, rồi quay lại lỗi và giải thích bằng tiếng Việt vì sao dùng thì đó. Nếu nhầm nghĩa vụ và lệnh cấm, ôn bài hai; nếu nhầm V2 và V3, ôn bài ba; nếu nhầm đang làm với đã xong, so bài một và bốn. Đây mới là batch mở đầu A2 nội bộ. Những chủ đề khác như lượng từ sâu hơn, tương lai, điều kiện, bị động và tương tác dài vẫn cần bài tiếp theo; không dùng một bài ôn để chứng nhận toàn A2."
+        }
+      ],
+      "reviewNotes": "AI đối chiếu nội dung/đáp án và nguồn ngày 2026-12-02. Chưa có giáo viên duyệt; không chứng nhận CEFR/HSK.",
+      "lexemeIds": [
+        "en-a2-05-w01",
+        "en-a2-05-w02",
+        "en-a2-05-w03",
+        "en-a2-05-w04",
+        "en-a2-05-w05",
+        "en-a2-05-w06",
+        "en-a2-05-w07",
+        "en-a2-05-w08",
+        "en-a2-05-w09",
+        "en-a2-05-w10"
+      ],
+      "grammarIds": [
+        "en-a2-05-grammar"
+      ],
+      "listeningIds": [
+        "en-a2-05-listening"
+      ],
+      "readingIds": [
+        "en-a2-05-reading"
+      ],
+      "exerciseIds": [
+        "en-a2-05-q01",
+        "en-a2-05-q02",
+        "en-a2-05-q03",
+        "en-a2-05-q04",
+        "en-a2-05-q05",
+        "en-a2-05-q06",
+        "en-a2-05-q07",
+        "en-a2-05-q08",
+        "en-a2-05-q09",
+        "en-a2-05-q10",
+        "en-a2-05-q11",
+        "en-a2-05-q12"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-a2-01-q01",
+      "lessonId": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "prompt": "Điền was hoặc were: They ___ waiting at six.",
+      "hint": "They đi với dạng be số nhiều.",
+      "explanation": "They were waiting, không phải they was waiting.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What were you doing when I called at seven?",
+      "meaning": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?",
+      "acceptedAnswers": [
+        "were"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-01-q02",
+      "lessonId": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "prompt": "When An arrived, I was making tea. Điều nào được nêu?",
+      "hint": "Was making là bối cảnh tại lúc đến.",
+      "explanation": "Việc pha trà đang diễn ra lúc An đến; chưa biết giờ bắt đầu chính xác.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What were you doing when I called at seven?",
+      "meaning": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?",
+      "options": [
+        "Tôi đang pha trà lúc An đến",
+        "Tôi chỉ bắt đầu pha sau khi An đến",
+        "Trà chắc chắn đã pha xong"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-a2-01-q03",
+      "lessonId": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "prompt": "Sắp xếp câu hỏi “Bạn đang đợi à?” ở quá khứ.",
+      "hint": "Đảo were trước you.",
+      "explanation": "Were you waiting? không dùng did cùng were.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What were you doing when I called at seven?",
+      "meaning": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?",
+      "acceptedAnswers": [
+        "Were you waiting"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "waiting",
+        "you",
+        "Were"
+      ]
+    },
+    {
+      "id": "en-a2-01-q04",
+      "lessonId": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "prompt": "Chọn câu hỏi đúng.",
+      "hint": "Dùng trợ động từ của quá khứ tiếp diễn.",
+      "explanation": "What was she doing? đảo was; doing giữ đuôi ing.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What were you doing when I called at seven?",
+      "meaning": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?",
+      "options": [
+        "What did she was doing?",
+        "What she was doing?",
+        "What was she doing?"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-a2-01-q05",
+      "lessonId": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "prompt": "Ai đang nấu? Gõ A hoặc B.",
+      "hint": "Chú ý lời trả lời của B.",
+      "explanation": "B nói I was cooking; chị của B đang đọc.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: What were you doing when I called at seven?",
+      "meaning": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: What were you doing when I called at seven?\nB: I was cooking. My sister was reading.\nA: Did you stop cooking?\nB: No. She answered the phone.",
+      "translation": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?\nB: Tôi đang nấu ăn. Chị tôi đang đọc.\nA: Bạn có dừng nấu không?\nB: Không. Chị tôi đã nghe điện thoại."
+    },
+    {
+      "id": "en-a2-01-q06",
+      "lessonId": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "prompt": "B có dừng nấu để nghe điện thoại không?",
+      "hint": "Nghe No và người trả lời.",
+      "explanation": "B không dừng; chị của B nghe điện thoại.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: What were you doing when I called at seven?",
+      "meaning": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?",
+      "options": [
+        "Có",
+        "Không",
+        "Không có thông tin"
+      ],
+      "answer": 1,
+      "audio": "A: What were you doing when I called at seven?\nB: I was cooking. My sister was reading.\nA: Did you stop cooking?\nB: No. She answered the phone.",
+      "translation": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?\nB: Tôi đang nấu ăn. Chị tôi đang đọc.\nA: Bạn có dừng nấu không?\nB: Không. Chị tôi đã nghe điện thoại."
+    },
+    {
+      "id": "en-a2-01-q07",
+      "lessonId": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "prompt": "Minh đến lúc mấy giờ tối? Gõ HH:MM theo 24 giờ.",
+      "hint": "Ten past six là sáu giờ mười.",
+      "explanation": "Bối cảnh evening nên 18:10.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: What were you doing when I called at seven?",
+      "meaning": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?",
+      "acceptedAnswers": [
+        "18:10"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "At six yesterday evening, Lan was waiting outside the station. It was raining. Minh arrived at ten past six. He was carrying two bags. Lan helped him, and they walked home together. They did not take a bus."
+    },
+    {
+      "id": "en-a2-01-q08",
+      "lessonId": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "prompt": "Minh đang xách mấy túi? Gõ số.",
+      "hint": "Tìm carrying.",
+      "explanation": "Two bags là hai túi.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: What were you doing when I called at seven?",
+      "meaning": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "At six yesterday evening, Lan was waiting outside the station. It was raining. Minh arrived at ten past six. He was carrying two bags. Lan helped him, and they walked home together. They did not take a bus."
+    },
+    {
+      "id": "en-a2-01-q09",
+      "lessonId": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "prompt": "Họ về nhà bằng cách nào?",
+      "hint": "Câu cuối loại xe buýt.",
+      "explanation": "They walked home together: cùng đi bộ về nhà.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: What were you doing when I called at seven?",
+      "meaning": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?",
+      "options": [
+        "Đi xe buýt",
+        "Đi tàu",
+        "Đi bộ"
+      ],
+      "answer": 2,
+      "passage": "At six yesterday evening, Lan was waiting outside the station. It was raining. Minh arrived at ten past six. He was carrying two bags. Lan helped him, and they walked home together. They did not take a bus."
+    },
+    {
+      "id": "en-a2-01-q10",
+      "lessonId": "en-a2-01",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Một việc đang diễn ra trong quá khứ",
+      "prompt": "Điền knew hoặc was knowing: I ___ the answer yesterday.",
+      "hint": "Know ở nghĩa biết không thường dùng tiếp diễn.",
+      "explanation": "I knew the answer là quá khứ của know trong nghĩa cơ bản.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: What were you doing when I called at seven?",
+      "meaning": "A: Bạn đang làm gì khi tôi gọi lúc bảy giờ?",
+      "acceptedAnswers": [
+        "knew"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-02-q01",
+      "lessonId": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "prompt": "You don’t have to buy lunch nghĩa là gì?",
+      "hint": "Không bắt buộc khác với cấm.",
+      "explanation": "Người học được chọn mua hay không; không phải lệnh cấm mua.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Do we have to book the workshop?",
+      "meaning": "A: Chúng ta có phải đặt chỗ buổi thực hành không?",
+      "options": [
+        "Bạn bị cấm mua bữa trưa",
+        "Bạn phải mua bữa trưa",
+        "Bạn không bắt buộc mua bữa trưa"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-a2-02-q02",
+      "lessonId": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "prompt": "Điền have hoặc has: She ___ to sign in.",
+      "hint": "Khẳng định với she.",
+      "explanation": "She has to sign in.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Do we have to book the workshop?",
+      "meaning": "A: Chúng ta có phải đặt chỗ buổi thực hành không?",
+      "acceptedAnswers": [
+        "has"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-02-q03",
+      "lessonId": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "prompt": "Điền have hoặc has: Does she ___ to sign in?",
+      "hint": "Sau does, dùng dạng gốc.",
+      "explanation": "Does she have to sign in?",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Do we have to book the workshop?",
+      "meaning": "A: Chúng ta có phải đặt chỗ buổi thực hành không?",
+      "acceptedAnswers": [
+        "have"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-02-q04",
+      "lessonId": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "prompt": "Sắp xếp câu cấm chụp ảnh.",
+      "hint": "Must not đứng trước V gốc.",
+      "explanation": "You must not take photos.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Do we have to book the workshop?",
+      "meaning": "A: Chúng ta có phải đặt chỗ buổi thực hành không?",
+      "acceptedAnswers": [
+        "You must not take photos"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "photos",
+        "not",
+        "must",
+        "You",
+        "take"
+      ]
+    },
+    {
+      "id": "en-a2-02-q05",
+      "lessonId": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "prompt": "Có bắt buộc đặt chỗ workshop không?",
+      "hint": "B trả lời Yes cho câu hỏi đầu.",
+      "explanation": "Có, và phải mang ID.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Do we have to book the workshop?",
+      "meaning": "A: Chúng ta có phải đặt chỗ buổi thực hành không?",
+      "options": [
+        "Có",
+        "Không",
+        "Bị cấm đặt"
+      ],
+      "answer": 0,
+      "audio": "A: Do we have to book the workshop?\nB: Yes, and we have to bring our ID.\nA: Do we have to buy lunch there?\nB: No. We can bring our own food, but we mustn’t eat in the classroom.",
+      "translation": "A: Chúng ta có phải đặt chỗ buổi thực hành không?\nB: Có, và phải mang giấy tờ nhận dạng.\nA: Có phải mua bữa trưa ở đó không?\nB: Không. Có thể mang đồ ăn riêng, nhưng không được ăn trong phòng học."
+    },
+    {
+      "id": "en-a2-02-q06",
+      "lessonId": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "prompt": "Không được ăn ở đâu? Gõ hai từ tiếng Anh sau in.",
+      "hint": "Tách quyền mang đồ ăn và nơi được ăn.",
+      "explanation": "Mustn’t eat in the classroom.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Do we have to book the workshop?",
+      "meaning": "A: Chúng ta có phải đặt chỗ buổi thực hành không?",
+      "acceptedAnswers": [
+        "the classroom"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Do we have to book the workshop?\nB: Yes, and we have to bring our ID.\nA: Do we have to buy lunch there?\nB: No. We can bring our own food, but we mustn’t eat in the classroom.",
+      "translation": "A: Chúng ta có phải đặt chỗ buổi thực hành không?\nB: Có, và phải mang giấy tờ nhận dạng.\nA: Có phải mua bữa trưa ở đó không?\nB: Không. Có thể mang đồ ăn riêng, nhưng không được ăn trong phòng học."
+    },
+    {
+      "id": "en-a2-02-q07",
+      "lessonId": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "prompt": "Bữa trưa giá mấy bảng? Gõ số.",
+      "hint": "Optional không có nghĩa miễn phí.",
+      "explanation": "Lunch costs five pounds.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Do we have to book the workshop?",
+      "meaning": "A: Chúng ta có phải đặt chỗ buổi thực hành không?",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Family workshop: Visitors have to sign in at the entrance. Adults must bring ID. Children do not have to bring ID. You must not take photos during the workshop. Lunch costs five pounds and is optional. You can bring your own lunch and eat in the garden."
+    },
+    {
+      "id": "en-a2-02-q08",
+      "lessonId": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "prompt": "Trẻ em có bắt buộc mang ID không?",
+      "hint": "Do not have to diễn đạt không cần.",
+      "explanation": "Trẻ em không bắt buộc; văn bản không cấm mang.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Do we have to book the workshop?",
+      "meaning": "A: Chúng ta có phải đặt chỗ buổi thực hành không?",
+      "options": [
+        "Có",
+        "Không",
+        "Bị cấm mang"
+      ],
+      "answer": 1,
+      "passage": "Family workshop: Visitors have to sign in at the entrance. Adults must bring ID. Children do not have to bring ID. You must not take photos during the workshop. Lunch costs five pounds and is optional. You can bring your own lunch and eat in the garden."
+    },
+    {
+      "id": "en-a2-02-q09",
+      "lessonId": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "prompt": "Được ăn đồ mang theo ở đâu? Gõ danh từ tiếng Anh.",
+      "hint": "Tìm eat in.",
+      "explanation": "Trong vườn, không phải phòng học.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Do we have to book the workshop?",
+      "meaning": "A: Chúng ta có phải đặt chỗ buổi thực hành không?",
+      "acceptedAnswers": [
+        "garden"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Family workshop: Visitors have to sign in at the entrance. Adults must bring ID. Children do not have to bring ID. You must not take photos during the workshop. Lunch costs five pounds and is optional. You can bring your own lunch and eat in the garden."
+    },
+    {
+      "id": "en-a2-02-q10",
+      "lessonId": "en-a2-02",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Quy định và lựa chọn: must, have to, don’t have to",
+      "prompt": "Điền had hoặc must: Yesterday I ___ to work.",
+      "hint": "Nghĩa vụ quá khứ dùng had to.",
+      "explanation": "Had to work, không phải must to work.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Do we have to book the workshop?",
+      "meaning": "A: Chúng ta có phải đặt chỗ buổi thực hành không?",
+      "acceptedAnswers": [
+        "had"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-03-q01",
+      "lessonId": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "prompt": "Điền has hoặc have: She ___ visited Hue twice.",
+      "hint": "She dùng has.",
+      "explanation": "Has visited là hiện tại hoàn thành.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you ever been to Hue?",
+      "meaning": "A: Bạn từng đến Huế chưa?",
+      "acceptedAnswers": [
+        "has"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-03-q02",
+      "lessonId": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "prompt": "Điền V3 của see: I have ___ that film.",
+      "hint": "See–saw–seen.",
+      "explanation": "Seen là phân từ quá khứ; saw là quá khứ đơn.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you ever been to Hue?",
+      "meaning": "A: Bạn từng đến Huế chưa?",
+      "acceptedAnswers": [
+        "seen"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-03-q03",
+      "lessonId": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "prompt": "Sắp xếp câu hỏi kinh nghiệm đến Huế.",
+      "hint": "Have đảo trước you; been to chỉ trải nghiệm.",
+      "explanation": "Have you ever been to Hue?",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you ever been to Hue?",
+      "meaning": "A: Bạn từng đến Huế chưa?",
+      "acceptedAnswers": [
+        "Have you ever been to Hue"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "ever",
+        "Hue",
+        "Have",
+        "to",
+        "been",
+        "you"
+      ]
+    },
+    {
+      "id": "en-a2-03-q04",
+      "lessonId": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "prompt": "Chọn câu kể chuyến hôm qua đúng theo mẫu đã học.",
+      "hint": "Yesterday là mốc đã kết thúc.",
+      "explanation": "I went there yesterday dùng quá khứ đơn.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you ever been to Hue?",
+      "meaning": "A: Bạn từng đến Huế chưa?",
+      "options": [
+        "I have went there yesterday.",
+        "I went there yesterday.",
+        "I have go there yesterday."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-a2-03-q05",
+      "lessonId": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "prompt": "B đến Huế vào năm nào? Gõ số.",
+      "hint": "Câu thứ hai nêu mốc cụ thể.",
+      "explanation": "I went there in 2022.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Have you ever been to Hue?",
+      "meaning": "A: Bạn từng đến Huế chưa?",
+      "acceptedAnswers": [
+        "2022"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Have you ever been to Hue?\nB: Yes, I have. I went there in 2022.\nA: Did you travel by train?\nB: No, I went by bus. I have never travelled by train.",
+      "translation": "A: Bạn từng đến Huế chưa?\nB: Rồi. Tôi đến đó năm 2022.\nA: Bạn đi tàu à?\nB: Không, tôi đi xe buýt. Tôi chưa bao giờ đi tàu."
+    },
+    {
+      "id": "en-a2-03-q06",
+      "lessonId": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "prompt": "B từng đi tàu chưa?",
+      "hint": "Nghe câu cuối, không chỉ câu hỏi của A.",
+      "explanation": "I have never travelled by train.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Have you ever been to Hue?",
+      "meaning": "A: Bạn từng đến Huế chưa?",
+      "options": [
+        "Rồi, năm 2022",
+        "Rồi, hai lần",
+        "Chưa từng"
+      ],
+      "answer": 2,
+      "audio": "A: Have you ever been to Hue?\nB: Yes, I have. I went there in 2022.\nA: Did you travel by train?\nB: No, I went by bus. I have never travelled by train.",
+      "translation": "A: Bạn từng đến Huế chưa?\nB: Rồi. Tôi đến đó năm 2022.\nA: Bạn đi tàu à?\nB: Không, tôi đi xe buýt. Tôi chưa bao giờ đi tàu."
+    },
+    {
+      "id": "en-a2-03-q07",
+      "lessonId": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "prompt": "Mai đã đến Đà Nẵng mấy lần? Gõ số.",
+      "hint": "Twice là hai lần.",
+      "explanation": "Không nhầm với ba ngày của chuyến đầu.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Have you ever been to Hue?",
+      "meaning": "A: Bạn từng đến Huế chưa?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Mai has visited Da Nang twice. Her first trip was in 2021. She went by train with her sister. She returned home after three days. Her brother Nam has never been to Da Nang. This week, he is planning his first trip. He has not left yet."
+    },
+    {
+      "id": "en-a2-03-q08",
+      "lessonId": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "prompt": "Nam hiện đã khởi hành chưa?",
+      "hint": "He has not left yet.",
+      "explanation": "Cậu ấy đang lên kế hoạch và chưa đi.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Have you ever been to Hue?",
+      "meaning": "A: Bạn từng đến Huế chưa?",
+      "options": [
+        "Chưa",
+        "Đã trở về",
+        "Đã đến Đà Nẵng hai lần"
+      ],
+      "answer": 0,
+      "passage": "Mai has visited Da Nang twice. Her first trip was in 2021. She went by train with her sister. She returned home after three days. Her brother Nam has never been to Da Nang. This week, he is planning his first trip. He has not left yet."
+    },
+    {
+      "id": "en-a2-03-q09",
+      "lessonId": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "prompt": "Chuyến đầu của Mai kéo dài mấy ngày? Gõ số.",
+      "hint": "After three days là sau ba ngày.",
+      "explanation": "Bài nêu thời gian quay về sau ba ngày.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Have you ever been to Hue?",
+      "meaning": "A: Bạn từng đến Huế chưa?",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "Mai has visited Da Nang twice. Her first trip was in 2021. She went by train with her sister. She returned home after three days. Her brother Nam has never been to Da Nang. This week, he is planning his first trip. He has not left yet."
+    },
+    {
+      "id": "en-a2-03-q10",
+      "lessonId": "en-a2-03",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Đã từng: have/has + V3 và câu hỏi kinh nghiệm",
+      "prompt": "She has gone to Hue thường gợi ý gì?",
+      "hint": "Phân biệt gone và been trong bối cảnh thường gặp.",
+      "explanation": "Thường là đã đi và chưa trở về; không phải quy tắc suy ra mọi vị trí chính xác.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you ever been to Hue?",
+      "meaning": "A: Bạn từng đến Huế chưa?",
+      "options": [
+        "Chưa bao giờ đi",
+        "Đã đi và chưa trở về",
+        "Chắc chắn đã về nhà"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "en-a2-04-q01",
+      "lessonId": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "prompt": "Điền for hoặc since: She has lived here ___ 2020.",
+      "hint": "2020 là mốc bắt đầu.",
+      "explanation": "Since + mốc, for + khoảng thời gian.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you booked the room yet?",
+      "meaning": "A: Bạn đã đặt phòng chưa?",
+      "acceptedAnswers": [
+        "since"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-04-q02",
+      "lessonId": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "prompt": "Điền for hoặc since: I have worked here ___ three months.",
+      "hint": "Three months là khoảng.",
+      "explanation": "For three months; không dùng since three months.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you booked the room yet?",
+      "meaning": "A: Bạn đã đặt phòng chưa?",
+      "acceptedAnswers": [
+        "for"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-04-q03",
+      "lessonId": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "prompt": "Sắp xếp câu “Tôi chưa xong”.",
+      "hint": "Giữ have + not + V3; yet có thể ở cuối hoặc trước V3.",
+      "explanation": "Cả hai trật tự được liệt kê đều hợp lệ.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you booked the room yet?",
+      "meaning": "A: Bạn đã đặt phòng chưa?",
+      "acceptedAnswers": [
+        "I have not finished yet",
+        "I have not yet finished"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "yet",
+        "finished",
+        "have",
+        "I",
+        "not"
+      ]
+    },
+    {
+      "id": "en-a2-04-q04",
+      "lessonId": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "prompt": "Trong mẫu Anh-Anh đã học, câu nào đúng?",
+      "hint": "Just thường nằm giữa have và V3.",
+      "explanation": "I have just arrived dùng V3 arrived.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you booked the room yet?",
+      "meaning": "A: Bạn đã đặt phòng chưa?",
+      "options": [
+        "I have just arrive.",
+        "I has just arrived.",
+        "I have just arrived."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "en-a2-04-q05",
+      "lessonId": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "prompt": "B đã đặt và trả tiền phòng chưa?",
+      "hint": "Tách hai hành động book và pay.",
+      "explanation": "Đã đặt nhưng chưa trả tiền.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Have you booked the room yet?",
+      "meaning": "A: Bạn đã đặt phòng chưa?",
+      "options": [
+        "Đã đặt, chưa trả tiền",
+        "Chưa đặt, đã trả tiền",
+        "Đã làm cả hai"
+      ],
+      "answer": 0,
+      "audio": "A: Have you booked the room yet?\nB: Yes, I have already booked it, but I haven’t paid yet.\nA: I have just made the cake. Can you bring some plates?\nB: Yes. I have already put them in my bag.",
+      "translation": "A: Bạn đã đặt phòng chưa?\nB: Rồi, tôi đã đặt rồi nhưng chưa trả tiền.\nA: Tôi vừa làm xong bánh. Bạn mang vài cái đĩa được không?\nB: Được. Tôi đã bỏ chúng vào túi rồi."
+    },
+    {
+      "id": "en-a2-04-q06",
+      "lessonId": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "prompt": "Đĩa đã được bỏ vào đâu? Gõ danh từ tiếng Anh.",
+      "hint": "B nói them chỉ plates.",
+      "explanation": "B đã bỏ đĩa vào túi.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Have you booked the room yet?",
+      "meaning": "A: Bạn đã đặt phòng chưa?",
+      "acceptedAnswers": [
+        "bag"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Have you booked the room yet?\nB: Yes, I have already booked it, but I haven’t paid yet.\nA: I have just made the cake. Can you bring some plates?\nB: Yes. I have already put them in my bag.",
+      "translation": "A: Bạn đã đặt phòng chưa?\nB: Rồi, tôi đã đặt rồi nhưng chưa trả tiền.\nA: Tôi vừa làm xong bánh. Bạn mang vài cái đĩa được không?\nB: Được. Tôi đã bỏ chúng vào túi rồi."
+    },
+    {
+      "id": "en-a2-04-q07",
+      "lessonId": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "prompt": "Ai mua đồ uống? Gõ tên.",
+      "hint": "Tìm bought the drinks.",
+      "explanation": "Mai đã mua đồ uống.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Have you booked the room yet?",
+      "meaning": "A: Bạn đã đặt phòng chưa?",
+      "acceptedAnswers": [
+        "Mai"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "At ten this morning, An writes: I have finished the invitations. Mai has already bought the drinks. We have not paid for the room yet. Nam has lived near the hall since 2020, so he knows the area well. He will help us carry the boxes this afternoon."
+    },
+    {
+      "id": "en-a2-04-q08",
+      "lessonId": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "prompt": "Nam sẽ mang thùng vào lúc nào?",
+      "hint": "Tách kế hoạch và việc đã xong.",
+      "explanation": "This afternoon là chiều nay; chưa khẳng định đã mang.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Have you booked the room yet?",
+      "meaning": "A: Bạn đã đặt phòng chưa?",
+      "options": [
+        "Sáng hôm qua",
+        "Chiều nay",
+        "Năm 2020"
+      ],
+      "answer": 1,
+      "passage": "At ten this morning, An writes: I have finished the invitations. Mai has already bought the drinks. We have not paid for the room yet. Nam has lived near the hall since 2020, so he knows the area well. He will help us carry the boxes this afternoon."
+    },
+    {
+      "id": "en-a2-04-q09",
+      "lessonId": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "prompt": "Nam sống gần hội trường từ năm nào? Gõ số.",
+      "hint": "Since chỉ mốc.",
+      "explanation": "Bài nói since 2020, không yêu cầu tự tính số năm.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Have you booked the room yet?",
+      "meaning": "A: Bạn đã đặt phòng chưa?",
+      "acceptedAnswers": [
+        "2020"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "At ten this morning, An writes: I have finished the invitations. Mai has already bought the drinks. We have not paid for the room yet. Nam has lived near the hall since 2020, so he knows the area well. He will help us carry the boxes this afternoon."
+    },
+    {
+      "id": "en-a2-04-q10",
+      "lessonId": "en-a2-04",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Việc đã xong và việc còn chờ: just, already, yet",
+      "prompt": "Việc nào còn chưa xong lúc An viết?",
+      "hint": "Has not/have not với yet.",
+      "explanation": "Chưa trả tiền phòng; thiệp và đồ uống đã xong.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Have you booked the room yet?",
+      "meaning": "A: Bạn đã đặt phòng chưa?",
+      "options": [
+        "Thiệp mời",
+        "Mua đồ uống",
+        "Trả tiền phòng"
+      ],
+      "answer": 2,
+      "passage": "At ten this morning, An writes: I have finished the invitations. Mai has already bought the drinks. We have not paid for the room yet. Nam has lived near the hall since 2020, so he knows the area well. He will help us carry the boxes this afternoon."
+    },
+    {
+      "id": "en-a2-05-q01",
+      "lessonId": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prompt": "B làm xong đồ ăn lúc mấy giờ sáng? Gõ HH:MM.",
+      "hint": "Phân biệt giờ gọi và giờ hoàn tất.",
+      "explanation": "Finished at nine; lúc tám giờ vẫn đang nấu.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Have you finished the food yet?",
+      "meaning": "A: Bạn làm xong đồ ăn chưa?",
+      "acceptedAnswers": [
+        "09:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Have you finished the food yet?\nB: Yes. I finished it at nine this morning. I was cooking when you called at eight.\nA: Do guests have to bring plates?\nB: No. I have already put twelve plates in the hall.\nA: Great. Have you ever cooked for twelve people before?\nB: No, I haven’t.",
+      "translation": "A: Bạn làm xong đồ ăn chưa?\nB: Rồi. Tôi xong lúc chín giờ. Tôi đang nấu khi bạn gọi lúc tám giờ.\nA: Khách có phải mang đĩa không?\nB: Không. Tôi đã đặt mười hai cái đĩa ở hội trường rồi.\nA: Tốt. Bạn từng nấu cho mười hai người bao giờ chưa?\nB: Chưa."
+    },
+    {
+      "id": "en-a2-05-q02",
+      "lessonId": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "typed",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prompt": "Đã chuẩn bị mấy cái đĩa? Gõ số.",
+      "hint": "Twelve plates, không phải số giờ.",
+      "explanation": "B đã đặt mười hai đĩa ở hội trường.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Have you finished the food yet?",
+      "meaning": "A: Bạn làm xong đồ ăn chưa?",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: Have you finished the food yet?\nB: Yes. I finished it at nine this morning. I was cooking when you called at eight.\nA: Do guests have to bring plates?\nB: No. I have already put twelve plates in the hall.\nA: Great. Have you ever cooked for twelve people before?\nB: No, I haven’t.",
+      "translation": "A: Bạn làm xong đồ ăn chưa?\nB: Rồi. Tôi xong lúc chín giờ. Tôi đang nấu khi bạn gọi lúc tám giờ.\nA: Khách có phải mang đĩa không?\nB: Không. Tôi đã đặt mười hai cái đĩa ở hội trường rồi.\nA: Tốt. Bạn từng nấu cho mười hai người bao giờ chưa?\nB: Chưa."
+    },
+    {
+      "id": "en-a2-05-q03",
+      "lessonId": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prompt": "Khách có phải mang đĩa không?",
+      "hint": "No trả lời do guests have to.",
+      "explanation": "Không bắt buộc mang; B đã chuẩn bị.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Have you finished the food yet?",
+      "meaning": "A: Bạn làm xong đồ ăn chưa?",
+      "options": [
+        "Có",
+        "Không",
+        "Bị cấm mang đĩa"
+      ],
+      "answer": 1,
+      "audio": "A: Have you finished the food yet?\nB: Yes. I finished it at nine this morning. I was cooking when you called at eight.\nA: Do guests have to bring plates?\nB: No. I have already put twelve plates in the hall.\nA: Great. Have you ever cooked for twelve people before?\nB: No, I haven’t.",
+      "translation": "A: Bạn làm xong đồ ăn chưa?\nB: Rồi. Tôi xong lúc chín giờ. Tôi đang nấu khi bạn gọi lúc tám giờ.\nA: Khách có phải mang đĩa không?\nB: Không. Tôi đã đặt mười hai cái đĩa ở hội trường rồi.\nA: Tốt. Bạn từng nấu cho mười hai người bao giờ chưa?\nB: Chưa."
+    },
+    {
+      "id": "en-a2-05-q04",
+      "lessonId": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prompt": "B từng nấu cho mười hai người trước đây chưa?",
+      "hint": "Câu cuối trả lời câu hỏi kinh nghiệm.",
+      "explanation": "No, I haven’t: chưa từng.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: Have you finished the food yet?",
+      "meaning": "A: Bạn làm xong đồ ăn chưa?",
+      "options": [
+        "Đã nhiều lần",
+        "Đúng một lần",
+        "Chưa từng"
+      ],
+      "answer": 2,
+      "audio": "A: Have you finished the food yet?\nB: Yes. I finished it at nine this morning. I was cooking when you called at eight.\nA: Do guests have to bring plates?\nB: No. I have already put twelve plates in the hall.\nA: Great. Have you ever cooked for twelve people before?\nB: No, I haven’t.",
+      "translation": "A: Bạn làm xong đồ ăn chưa?\nB: Rồi. Tôi xong lúc chín giờ. Tôi đang nấu khi bạn gọi lúc tám giờ.\nA: Khách có phải mang đĩa không?\nB: Không. Tôi đã đặt mười hai cái đĩa ở hội trường rồi.\nA: Tốt. Bạn từng nấu cho mười hai người bao giờ chưa?\nB: Chưa."
+    },
+    {
+      "id": "en-a2-05-q05",
+      "lessonId": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "typed",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prompt": "Họ sẽ gặp lúc mấy giờ chiều? Gõ HH:MM.",
+      "hint": "Two this afternoon là 14 giờ.",
+      "explanation": "Không lấy eleven là giờ gửi tin nhắn.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Have you finished the food yet?",
+      "meaning": "A: Bạn làm xong đồ ăn chưa?",
+      "acceptedAnswers": [
+        "14:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "At eleven on Saturday, Mai sends this message: Yesterday, I was carrying the boxes when Nam arrived. He helped me. We have already booked the hall, but we have not paid yet. Visitors have to sign in. They must not park at the entrance. Lunch is optional. Lan has never been to this hall, so she is checking the address. We will meet at two this afternoon."
+    },
+    {
+      "id": "en-a2-05-q06",
+      "lessonId": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prompt": "Việc nào đã xong lúc gửi tin?",
+      "hint": "Phân biệt booked và paid.",
+      "explanation": "Đã đặt hội trường nhưng chưa trả tiền.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Have you finished the food yet?",
+      "meaning": "A: Bạn làm xong đồ ăn chưa?",
+      "options": [
+        "Đặt hội trường",
+        "Trả tiền hội trường",
+        "Lan đã đến hội trường"
+      ],
+      "answer": 0,
+      "passage": "At eleven on Saturday, Mai sends this message: Yesterday, I was carrying the boxes when Nam arrived. He helped me. We have already booked the hall, but we have not paid yet. Visitors have to sign in. They must not park at the entrance. Lunch is optional. Lan has never been to this hall, so she is checking the address. We will meet at two this afternoon."
+    },
+    {
+      "id": "en-a2-05-q07",
+      "lessonId": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prompt": "Khách không được làm gì?",
+      "hint": "Must not nêu lệnh cấm.",
+      "explanation": "Không đỗ xe ở lối vào; sign in lại là bắt buộc.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Have you finished the food yet?",
+      "meaning": "A: Bạn làm xong đồ ăn chưa?",
+      "options": [
+        "Ghi tên khi vào",
+        "Đỗ xe ở lối vào",
+        "Mua bữa trưa"
+      ],
+      "answer": 1,
+      "passage": "At eleven on Saturday, Mai sends this message: Yesterday, I was carrying the boxes when Nam arrived. He helped me. We have already booked the hall, but we have not paid yet. Visitors have to sign in. They must not park at the entrance. Lunch is optional. Lan has never been to this hall, so she is checking the address. We will meet at two this afternoon."
+    },
+    {
+      "id": "en-a2-05-q08",
+      "lessonId": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prompt": "Vì sao Lan kiểm tra địa chỉ?",
+      "hint": "Has never been nêu chưa từng đến.",
+      "explanation": "Cô ấy chưa từng đến hội trường này.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: Have you finished the food yet?",
+      "meaning": "A: Bạn làm xong đồ ăn chưa?",
+      "options": [
+        "Vì đã tới nhiều lần",
+        "Vì chắc chắn hội trường đóng cửa",
+        "Vì chưa từng đến"
+      ],
+      "answer": 2,
+      "passage": "At eleven on Saturday, Mai sends this message: Yesterday, I was carrying the boxes when Nam arrived. He helped me. We have already booked the hall, but we have not paid yet. Visitors have to sign in. They must not park at the entrance. Lunch is optional. Lan has never been to this hall, so she is checking the address. We will meet at two this afternoon."
+    },
+    {
+      "id": "en-a2-05-q09",
+      "lessonId": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prompt": "Điền was hoặc have: I ___ carrying boxes when Nam arrived.",
+      "hint": "Bối cảnh quá khứ với V-ing.",
+      "explanation": "I was carrying; have cần V3 chứ không chỉ carrying trong mẫu này.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you finished the food yet?",
+      "meaning": "A: Bạn làm xong đồ ăn chưa?",
+      "acceptedAnswers": [
+        "was"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-05-q10",
+      "lessonId": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prompt": "Điền V3 của pay: We have not ___ yet.",
+      "hint": "Pay–paid–paid.",
+      "explanation": "Paid là phân từ cho hiện tại hoàn thành.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you finished the food yet?",
+      "meaning": "A: Bạn làm xong đồ ăn chưa?",
+      "acceptedAnswers": [
+        "paid"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "en-a2-05-q11",
+      "lessonId": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prompt": "Lunch is optional cho phép kết luận gì?",
+      "hint": "Không bắt buộc không có nghĩa miễn phí.",
+      "explanation": "Có thể chọn mua hay không; không có giá trong bài này.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you finished the food yet?",
+      "meaning": "A: Bạn làm xong đồ ăn chưa?",
+      "options": [
+        "Không bắt buộc mua",
+        "Chắc chắn miễn phí",
+        "Bị cấm mua"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "en-a2-05-q12",
+      "lessonId": "en-a2-05",
+      "language": "en",
+      "level": "a2",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Ôn tích lũy: chuẩn bị một buổi gặp gia đình",
+      "prompt": "Sắp xếp câu hỏi kinh nghiệm đến hội trường.",
+      "hint": "Have + chủ ngữ + ever + been.",
+      "explanation": "Have you ever been here? hỏi đã từng đến đây.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: Have you finished the food yet?",
+      "meaning": "A: Bạn làm xong đồ ăn chưa?",
+      "acceptedAnswers": [
+        "Have you ever been here"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "here",
+        "ever",
+        "you",
+        "Have",
+        "been"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2911 @@
+{
+  "schemaVersion": 2,
+  "id": "foundation-batch-06",
+  "version": "1.0.2",
+  "provenance": {
+    "author": "Lexora · AI biên soạn/tự đối chiếu, chưa có người dạy duyệt",
+    "license": "LicenseRef-Lexora-Personal",
+    "sources": [
+      "mit-foundation-grammar",
+      "mit-learning-chinese-2011"
+    ],
+    "createdAt": "2026-11-28",
+    "note": "Giảng giải và tình huống mới cho người Việt, không sao chép bài tập hoặc dịch nguyên chương MIT; chưa ánh xạ HSK. Bổ sung Pinyin 295 ví dụ cũ qua hai lượt rà AI, không đổi nguyên văn/đáp án/ID.",
+    "updatedAt": "2026-12-02"
+  },
+  "objectives": [
+    {
+      "id": "zh-found-21",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Đã từng với 过: kinh nghiệm và lần cụ thể",
+      "prerequisites": [
+        "zh-found-20"
+      ],
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Hỏi và phủ định kinh nghiệm bằng V过; không đồng nhất 过 với mọi câu quá khứ.",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-22",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "正在 và 着: đang làm hay trạng thái duy trì",
+      "prerequisites": [
+        "zh-found-21"
+      ],
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt 正在V với V着; nhận biết 在 chỉ nơi, trợ từ nhẹ và phủ định. ",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-23",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Nghe hiểu, làm xong: bổ ngữ kết quả",
+      "prerequisites": [
+        "zh-found-22"
+      ],
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt hành động với kết quả; dùng 听懂/看完/找到 và phủ định 没. ",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-24",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Giờ nào, bao lâu, mấy lần: thời lượng và số lượt",
+      "prerequisites": [
+        "zh-found-23"
+      ],
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Phân biệt thời điểm với khoảng thời gian và tần suất, dùng đơn vị đúng trong câu. ",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    },
+    {
+      "id": "zh-found-25",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "prerequisites": [
+        "zh-found-24"
+      ],
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "assessment": "Hiểu chỉ dẫn có mốc rẽ, nguyên nhân và trình tự; phối hợp kinh nghiệm, trạng thái và kết quả. ",
+      "status": "authored-review-pending",
+      "mappingStatus": "internal-original-not-certified"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "zh-found-21-w01",
+      "language": "zh",
+      "headword": "过",
+      "pronunciation": "guo",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "trợ từ kinh nghiệm, thường đọc nhẹ",
+      "meaningVi": "trợ từ kinh nghiệm, thường đọc nhẹ",
+      "exampleIds": [
+        "zh-found-21-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-过-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-21-w02",
+      "language": "zh",
+      "headword": "以前",
+      "pronunciation": "yǐqián",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "trước đây",
+      "meaningVi": "trước đây",
+      "exampleIds": [
+        "zh-found-21-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-以前-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-21-w03",
+      "language": "zh",
+      "headword": "次",
+      "pronunciation": "cì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "lần (lượng từ số lượt)",
+      "meaningVi": "lần (lượng từ số lượt)",
+      "exampleIds": [
+        "zh-found-21-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-次-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-21-w04",
+      "language": "zh",
+      "headword": "从来",
+      "pronunciation": "cónglái",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "từ trước đến nay; trong cụm phủ định",
+      "meaningVi": "từ trước đến nay; trong cụm phủ định",
+      "exampleIds": [
+        "zh-found-21-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-从来-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-21-w05",
+      "language": "zh",
+      "headword": "北京",
+      "pronunciation": "Běijīng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "Bắc Kinh",
+      "meaningVi": "Bắc Kinh",
+      "exampleIds": [
+        "zh-found-21-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-北京-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-21-w06",
+      "language": "zh",
+      "headword": "上海",
+      "pronunciation": "Shànghǎi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "Thượng Hải",
+      "meaningVi": "Thượng Hải",
+      "exampleIds": [
+        "zh-found-21-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-上海-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-21-w07",
+      "language": "zh",
+      "headword": "饺子",
+      "pronunciation": "jiǎozi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "sủi cảo",
+      "meaningVi": "sủi cảo",
+      "exampleIds": [
+        "zh-found-21-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-饺子-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-21-w08",
+      "language": "zh",
+      "headword": "旅行",
+      "pronunciation": "lǚxíng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "du lịch; đi xa",
+      "meaningVi": "du lịch; đi xa",
+      "exampleIds": [
+        "zh-found-21-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-旅行-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-21-w09",
+      "language": "zh",
+      "headword": "一次",
+      "pronunciation": "yī cì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "một lần",
+      "meaningVi": "một lần",
+      "exampleIds": [
+        "zh-found-21-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-一次-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-21-w10",
+      "language": "zh",
+      "headword": "从来没",
+      "pronunciation": "cónglái méi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "chưa bao giờ (trước một hành động)",
+      "meaningVi": "chưa bao giờ (trước một hành động)",
+      "exampleIds": [
+        "zh-found-21-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-从来没-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-22-w01",
+      "language": "zh",
+      "headword": "正在",
+      "pronunciation": "zhèngzài",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đang (trước hoạt động)",
+      "meaningVi": "đang (trước hoạt động)",
+      "exampleIds": [
+        "zh-found-22-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-正在-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-22-w02",
+      "language": "zh",
+      "headword": "着",
+      "pronunciation": "zhe",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "trợ từ trạng thái duy trì",
+      "meaningVi": "trợ từ trạng thái duy trì",
+      "exampleIds": [
+        "zh-found-22-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-着-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-22-w03",
+      "language": "zh",
+      "headword": "站",
+      "pronunciation": "zhàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đứng",
+      "meaningVi": "đứng",
+      "exampleIds": [
+        "zh-found-22-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-站-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-22-w04",
+      "language": "zh",
+      "headword": "坐",
+      "pronunciation": "zuò",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "ngồi",
+      "meaningVi": "ngồi",
+      "exampleIds": [
+        "zh-found-22-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-坐-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-22-w05",
+      "language": "zh",
+      "headword": "开门",
+      "pronunciation": "kāi mén",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mở cửa",
+      "meaningVi": "mở cửa",
+      "exampleIds": [
+        "zh-found-22-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-开门-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-22-w06",
+      "language": "zh",
+      "headword": "关门",
+      "pronunciation": "guān mén",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đóng cửa",
+      "meaningVi": "đóng cửa",
+      "exampleIds": [
+        "zh-found-22-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-关门-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-22-w07",
+      "language": "zh",
+      "headword": "穿",
+      "pronunciation": "chuān",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mặc (hành động hoặc trạng thái theo thể)",
+      "meaningVi": "mặc (hành động hoặc trạng thái theo thể)",
+      "exampleIds": [
+        "zh-found-22-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-穿-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-22-w08",
+      "language": "zh",
+      "headword": "等",
+      "pronunciation": "děng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đợi",
+      "meaningVi": "đợi",
+      "exampleIds": [
+        "zh-found-22-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-等-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-22-w09",
+      "language": "zh",
+      "headword": "现在",
+      "pronunciation": "xiànzài",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "bây giờ",
+      "meaningVi": "bây giờ",
+      "exampleIds": [
+        "zh-found-22-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-现在-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-22-w10",
+      "language": "zh",
+      "headword": "做",
+      "pronunciation": "zuò",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "làm",
+      "meaningVi": "làm",
+      "exampleIds": [
+        "zh-found-22-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-做-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-23-w01",
+      "language": "zh",
+      "headword": "听懂",
+      "pronunciation": "tīngdǒng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nghe và hiểu",
+      "meaningVi": "nghe và hiểu",
+      "exampleIds": [
+        "zh-found-23-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-听懂-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-23-w02",
+      "language": "zh",
+      "headword": "看完",
+      "pronunciation": "kànwán",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đọc/xem xong",
+      "meaningVi": "đọc/xem xong",
+      "exampleIds": [
+        "zh-found-23-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-看完-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-23-w03",
+      "language": "zh",
+      "headword": "写完",
+      "pronunciation": "xiěwán",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "viết xong",
+      "meaningVi": "viết xong",
+      "exampleIds": [
+        "zh-found-23-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-写完-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-23-w04",
+      "language": "zh",
+      "headword": "做完",
+      "pronunciation": "zuòwán",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "làm xong",
+      "meaningVi": "làm xong",
+      "exampleIds": [
+        "zh-found-23-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-做完-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-23-w05",
+      "language": "zh",
+      "headword": "找到",
+      "pronunciation": "zhǎodào",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tìm thấy",
+      "meaningVi": "tìm thấy",
+      "exampleIds": [
+        "zh-found-23-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-找到-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-23-w06",
+      "language": "zh",
+      "headword": "看见",
+      "pronunciation": "kànjiàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nhìn thấy",
+      "meaningVi": "nhìn thấy",
+      "exampleIds": [
+        "zh-found-23-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-看见-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-23-w07",
+      "language": "zh",
+      "headword": "吃完",
+      "pronunciation": "chīwán",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "ăn xong/hết",
+      "meaningVi": "ăn xong/hết",
+      "exampleIds": [
+        "zh-found-23-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-吃完-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-23-w08",
+      "language": "zh",
+      "headword": "钥匙",
+      "pronunciation": "yàoshi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "chìa khóa",
+      "meaningVi": "chìa khóa",
+      "exampleIds": [
+        "zh-found-23-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-钥匙-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-23-w09",
+      "language": "zh",
+      "headword": "作业",
+      "pronunciation": "zuòyè",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "bài tập được giao",
+      "meaningVi": "bài tập được giao",
+      "exampleIds": [
+        "zh-found-23-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-作业-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-23-w10",
+      "language": "zh",
+      "headword": "再",
+      "pronunciation": "zài",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "lại; thêm lần nữa chưa thực hiện",
+      "meaningVi": "lại; thêm lần nữa chưa thực hiện",
+      "exampleIds": [
+        "zh-found-23-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-再-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-24-w01",
+      "language": "zh",
+      "headword": "小时",
+      "pronunciation": "xiǎoshí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "giờ như khoảng thời gian",
+      "meaningVi": "giờ như khoảng thời gian",
+      "exampleIds": [
+        "zh-found-24-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-小时-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-24-w02",
+      "language": "zh",
+      "headword": "分钟",
+      "pronunciation": "fēnzhōng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "phút như khoảng thời gian",
+      "meaningVi": "phút như khoảng thời gian",
+      "exampleIds": [
+        "zh-found-24-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-分钟-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-24-w03",
+      "language": "zh",
+      "headword": "半",
+      "pronunciation": "bàn",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "nửa",
+      "meaningVi": "nửa",
+      "exampleIds": [
+        "zh-found-24-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-半-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-24-w04",
+      "language": "zh",
+      "headword": "多久",
+      "pronunciation": "duōjiǔ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "bao lâu",
+      "meaningVi": "bao lâu",
+      "exampleIds": [
+        "zh-found-24-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-多久-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-24-w05",
+      "language": "zh",
+      "headword": "多长时间",
+      "pronunciation": "duō cháng shíjiān",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "khoảng bao lâu",
+      "meaningVi": "khoảng bao lâu",
+      "exampleIds": [
+        "zh-found-24-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-多长时间-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-24-w06",
+      "language": "zh",
+      "headword": "每天",
+      "pronunciation": "měitiān",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mỗi ngày",
+      "meaningVi": "mỗi ngày",
+      "exampleIds": [
+        "zh-found-24-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-每天-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-24-w07",
+      "language": "zh",
+      "headword": "每次",
+      "pronunciation": "měi cì",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mỗi lần",
+      "meaningVi": "mỗi lần",
+      "exampleIds": [
+        "zh-found-24-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-每次-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-24-w08",
+      "language": "zh",
+      "headword": "每周",
+      "pronunciation": "měi zhōu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mỗi tuần",
+      "meaningVi": "mỗi tuần",
+      "exampleIds": [
+        "zh-found-24-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-每周-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-24-w09",
+      "language": "zh",
+      "headword": "个月",
+      "pronunciation": "ge yuè",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "tháng như khoảng thời gian có 个",
+      "meaningVi": "tháng như khoảng thời gian có 个",
+      "exampleIds": [
+        "zh-found-24-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-个月-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-24-w10",
+      "language": "zh",
+      "headword": "年",
+      "pronunciation": "nián",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "năm như đơn vị thời gian",
+      "meaningVi": "năm như đơn vị thời gian",
+      "exampleIds": [
+        "zh-found-24-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-年-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-25-w01",
+      "language": "zh",
+      "headword": "往",
+      "pronunciation": "wǎng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "về phía; hướng về",
+      "meaningVi": "về phía; hướng về",
+      "exampleIds": [
+        "zh-found-25-w01-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-往-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-25-w02",
+      "language": "zh",
+      "headword": "一直",
+      "pronunciation": "yīzhí",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "cứ; liên tục/thẳng trong chỉ đường",
+      "meaningVi": "cứ; liên tục/thẳng trong chỉ đường",
+      "exampleIds": [
+        "zh-found-25-w02-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-一直-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-25-w03",
+      "language": "zh",
+      "headword": "左边",
+      "pronunciation": "zuǒbian",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "phía trái",
+      "meaningVi": "phía trái",
+      "exampleIds": [
+        "zh-found-25-w03-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-左边-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-25-w04",
+      "language": "zh",
+      "headword": "右边",
+      "pronunciation": "yòubian",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "phía phải",
+      "meaningVi": "phía phải",
+      "exampleIds": [
+        "zh-found-25-w04-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-右边-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-25-w05",
+      "language": "zh",
+      "headword": "路口",
+      "pronunciation": "lùkǒu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "giao lộ; ngã đường",
+      "meaningVi": "giao lộ; ngã đường",
+      "exampleIds": [
+        "zh-found-25-w05-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-路口-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-25-w06",
+      "language": "zh",
+      "headword": "红绿灯",
+      "pronunciation": "hónglǜdēng",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "đèn giao thông",
+      "meaningVi": "đèn giao thông",
+      "exampleIds": [
+        "zh-found-25-w06-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-红绿灯-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-25-w07",
+      "language": "zh",
+      "headword": "拐",
+      "pronunciation": "guǎi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "rẽ",
+      "meaningVi": "rẽ",
+      "exampleIds": [
+        "zh-found-25-w07-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-拐-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-25-w08",
+      "language": "zh",
+      "headword": "然后",
+      "pronunciation": "ránhòu",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "sau đó",
+      "meaningVi": "sau đó",
+      "exampleIds": [
+        "zh-found-25-w08-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-然后-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-25-w09",
+      "language": "zh",
+      "headword": "因为",
+      "pronunciation": "yīnwèi",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "bởi vì",
+      "meaningVi": "bởi vì",
+      "exampleIds": [
+        "zh-found-25-w09-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-因为-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-25-w10",
+      "language": "zh",
+      "headword": "所以",
+      "pronunciation": "suǒyǐ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "vì thế; nên",
+      "meaningVi": "vì thế; nên",
+      "exampleIds": [
+        "zh-found-25-w10-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-所以-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-25-w11",
+      "language": "zh",
+      "headword": "公共汽车",
+      "pronunciation": "gōnggòng qìchē",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "xe buýt",
+      "meaningVi": "xe buýt",
+      "exampleIds": [
+        "zh-found-25-w11-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-公共汽车-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    },
+    {
+      "id": "zh-found-25-w12",
+      "language": "zh",
+      "headword": "下雨",
+      "pronunciation": "xià yǔ",
+      "pronunciationSystem": "Hanyu-Pinyin",
+      "sense": "mưa; trời mưa",
+      "meaningVi": "mưa; trời mưa",
+      "exampleIds": [
+        "zh-found-25-w12-ex"
+      ],
+      "kind": "lexical",
+      "canonicalSenseId": "zh-下雨-lexical",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "reviewStatus": "ai-authored-checked"
+    }
+  ],
+  "examples": [
+    {
+      "id": "zh-found-21-w01-ex",
+      "text": "我去过北京。",
+      "translationVi": "Tôi từng đến Bắc Kinh.",
+      "pinyin": "Wǒ qùguo Běijīng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-21-w02-ex",
+      "text": "我以前住在这里。",
+      "translationVi": "Trước đây tôi sống ở đây.",
+      "pinyin": "Wǒ yǐqián zhù zài zhèlǐ.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-21-w03-ex",
+      "text": "我去过两次。",
+      "translationVi": "Tôi từng đi hai lần.",
+      "pinyin": "Wǒ qùguo liǎng cì.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-21-w04-ex",
+      "text": "我从来没去过。",
+      "translationVi": "Tôi chưa bao giờ đến đó.",
+      "pinyin": "Wǒ cónglái méi qùguo.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-21-w05-ex",
+      "text": "我想去北京。",
+      "translationVi": "Tôi muốn đi Bắc Kinh.",
+      "pinyin": "Wǒ xiǎng qù Běijīng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-21-w06-ex",
+      "text": "她去过上海。",
+      "translationVi": "Cô ấy từng đến Thượng Hải.",
+      "pinyin": "Tā qùguo Shànghǎi.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-21-w07-ex",
+      "text": "我吃过饺子。",
+      "translationVi": "Tôi từng ăn sủi cảo.",
+      "pinyin": "Wǒ chīguo jiǎozi.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-21-w08-ex",
+      "text": "我喜欢旅行。",
+      "translationVi": "Tôi thích đi du lịch.",
+      "pinyin": "Wǒ xǐhuan lǚxíng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-21-w09-ex",
+      "text": "他来过一次。",
+      "translationVi": "Anh ấy từng đến một lần.",
+      "pinyin": "Tā láiguo yī cì.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-21-w10-ex",
+      "text": "我从来没吃过。",
+      "translationVi": "Tôi chưa bao giờ ăn món đó.",
+      "pinyin": "Wǒ cónglái méi chīguo.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-22-w01-ex",
+      "text": "她正在写字。",
+      "translationVi": "Cô ấy đang viết chữ.",
+      "pinyin": "Tā zhèngzài xiě zì.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-22-w02-ex",
+      "text": "门开着。",
+      "translationVi": "Cửa đang mở.",
+      "pinyin": "Mén kāizhe.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-22-w03-ex",
+      "text": "老师站着。",
+      "translationVi": "Giáo viên đang đứng.",
+      "pinyin": "Lǎoshī zhànzhe.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-22-w04-ex",
+      "text": "学生坐着。",
+      "translationVi": "Học sinh đang ngồi.",
+      "pinyin": "Xuésheng zuòzhe.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-22-w05-ex",
+      "text": "我正在开门。",
+      "translationVi": "Tôi đang mở cửa.",
+      "pinyin": "Wǒ zhèngzài kāi mén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-22-w06-ex",
+      "text": "请关门。",
+      "translationVi": "Xin đóng cửa.",
+      "pinyin": "Qǐng guān mén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-22-w07-ex",
+      "text": "她穿着红衣服。",
+      "translationVi": "Cô ấy mặc áo quần màu đỏ.",
+      "pinyin": "Tā chuānzhe hóng yīfu.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-22-w08-ex",
+      "text": "我正在等朋友。",
+      "translationVi": "Tôi đang đợi bạn.",
+      "pinyin": "Wǒ zhèngzài děng péngyou.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-22-w09-ex",
+      "text": "你现在在哪里？",
+      "translationVi": "Bây giờ bạn ở đâu?",
+      "pinyin": "Nǐ xiànzài zài nǎlǐ?",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-22-w10-ex",
+      "text": "你在做什么？",
+      "translationVi": "Bạn đang làm gì?",
+      "pinyin": "Nǐ zài zuò shénme?",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-23-w01-ex",
+      "text": "我听懂了。",
+      "translationVi": "Tôi nghe hiểu rồi.",
+      "pinyin": "Wǒ tīngdǒng le.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-23-w02-ex",
+      "text": "我看完这本书了。",
+      "translationVi": "Tôi đọc xong quyển sách này rồi.",
+      "pinyin": "Wǒ kànwán zhè běn shū le.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-23-w03-ex",
+      "text": "她写完了。",
+      "translationVi": "Cô ấy viết xong rồi.",
+      "pinyin": "Tā xiěwán le.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-23-w04-ex",
+      "text": "我做完作业了。",
+      "translationVi": "Tôi làm xong bài tập rồi.",
+      "pinyin": "Wǒ zuòwán zuòyè le.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-23-w05-ex",
+      "text": "他找到钥匙了。",
+      "translationVi": "Anh ấy tìm thấy chìa khóa rồi.",
+      "pinyin": "Tā zhǎodào yàoshi le.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-23-w06-ex",
+      "text": "我看见老师了。",
+      "translationVi": "Tôi nhìn thấy giáo viên rồi.",
+      "pinyin": "Wǒ kànjiàn lǎoshī le.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-23-w07-ex",
+      "text": "我吃完饭了。",
+      "translationVi": "Tôi ăn cơm xong rồi.",
+      "pinyin": "Wǒ chīwán fàn le.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-23-w08-ex",
+      "text": "钥匙在桌子上。",
+      "translationVi": "Chìa khóa ở trên bàn.",
+      "pinyin": "Yàoshi zài zhuōzi shàng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-23-w09-ex",
+      "text": "我在做作业。",
+      "translationVi": "Tôi đang làm bài tập.",
+      "pinyin": "Wǒ zài zuò zuòyè.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-23-w10-ex",
+      "text": "请再说一次。",
+      "translationVi": "Xin nói lại một lần nữa.",
+      "pinyin": "Qǐng zài shuō yī cì.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-24-w01-ex",
+      "text": "我等了一个小时。",
+      "translationVi": "Tôi đã đợi một tiếng.",
+      "pinyin": "Wǒ děng le yī ge xiǎoshí.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-24-w02-ex",
+      "text": "休息十分钟。",
+      "translationVi": "Nghỉ mười phút.",
+      "pinyin": "Xiūxi shí fēnzhōng.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-24-w03-ex",
+      "text": "我学习半个小时。",
+      "translationVi": "Tôi học nửa tiếng.",
+      "pinyin": "Wǒ xuéxí bàn ge xiǎoshí.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-24-w04-ex",
+      "text": "你等了多久？",
+      "translationVi": "Bạn đã đợi bao lâu?",
+      "pinyin": "Nǐ děng le duō jiǔ?",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-24-w05-ex",
+      "text": "你每天学多长时间？",
+      "translationVi": "Mỗi ngày bạn học bao lâu?",
+      "pinyin": "Nǐ měi tiān xué duō cháng shíjiān?",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-24-w06-ex",
+      "text": "我每天学中文。",
+      "translationVi": "Tôi học tiếng Trung mỗi ngày.",
+      "pinyin": "Wǒ měi tiān xué Zhōngwén.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-24-w07-ex",
+      "text": "我每次看书一个小时。",
+      "translationVi": "Mỗi lần tôi đọc sách một tiếng.",
+      "pinyin": "Wǒ měi cì kàn shū yī ge xiǎoshí.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-24-w08-ex",
+      "text": "我每周去两次。",
+      "translationVi": "Mỗi tuần tôi đi hai lần.",
+      "pinyin": "Wǒ měi zhōu qù liǎng cì.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-24-w09-ex",
+      "text": "我学了三个月。",
+      "translationVi": "Tôi đã học ba tháng.",
+      "pinyin": "Wǒ xué le sān ge yuè.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-24-w10-ex",
+      "text": "她住了两年。",
+      "translationVi": "Cô ấy đã sống ở đó hai năm.",
+      "pinyin": "Tā zhù le liǎng nián.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-25-w01-ex",
+      "text": "往左走。",
+      "translationVi": "Đi sang trái.",
+      "pinyin": "Wǎng zuǒ zǒu.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-25-w02-ex",
+      "text": "一直走到路口。",
+      "translationVi": "Cứ đi thẳng đến giao lộ.",
+      "pinyin": "Yīzhí zǒu dào lùkǒu.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-25-w03-ex",
+      "text": "图书馆在左边。",
+      "translationVi": "Thư viện ở phía trái.",
+      "pinyin": "Túshūguǎn zài zuǒbian.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-25-w04-ex",
+      "text": "银行在右边。",
+      "translationVi": "Ngân hàng ở phía phải.",
+      "pinyin": "Yínháng zài yòubian.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-25-w05-ex",
+      "text": "在路口往左拐。",
+      "translationVi": "Rẽ trái ở giao lộ.",
+      "pinyin": "Zài lùkǒu wǎng zuǒ guǎi.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-25-w06-ex",
+      "text": "红绿灯在前面。",
+      "translationVi": "Đèn giao thông ở phía trước.",
+      "pinyin": "Hónglǜdēng zài qiánmian.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-25-w07-ex",
+      "text": "往右拐。",
+      "translationVi": "Rẽ phải.",
+      "pinyin": "Wǎng yòu guǎi.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-25-w08-ex",
+      "text": "先看书，然后写字。",
+      "translationVi": "Đầu tiên đọc sách, sau đó viết chữ.",
+      "pinyin": "Xiān kàn shū, ránhòu xiě zì.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-25-w09-ex",
+      "text": "因为下雨，我们坐车。",
+      "translationVi": "Vì trời mưa, chúng tôi đi xe.",
+      "pinyin": "Yīnwèi xià yǔ, wǒmen zuò chē.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-25-w10-ex",
+      "text": "下雨了，所以我在家。",
+      "translationVi": "Trời mưa rồi nên tôi ở nhà.",
+      "pinyin": "Xià yǔ le, suǒyǐ wǒ zài jiā.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-25-w11-ex",
+      "text": "我坐公共汽车去学校。",
+      "translationVi": "Tôi đi xe buýt đến trường.",
+      "pinyin": "Wǒ zuò gōnggòng qìchē qù xuéxiào.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    },
+    {
+      "id": "zh-found-25-w12-ex",
+      "text": "今天下雨。",
+      "translationVi": "Hôm nay trời mưa.",
+      "pinyin": "Jīntiān xià yǔ.",
+      "pinyinConvention": "Thanh từ điển cho 一/不; trợ từ và âm nhẹ theo từ/ngữ cảnh. Áp biến điệu khi nói."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh-found-21-grammar",
+      "title": "Kinh nghiệm V过",
+      "form": "S + V + 过 + O; S + 没(有) + V + 过 + O; V过 + số + 次",
+      "usage": "Nêu đã từng có kinh nghiệm; 过 sau động từ trong mẫu này thường đọc nhẹ. Câu không tự xác nhận người còn ở nơi đã đến.",
+      "exceptions": "过 làm động từ như 过马路 đọc guò; kinh nghiệm có thể đi với nhiều cách đặt thời gian ngoài phạm vi bài, không đồng nhất với một thì tiếng Anh.",
+      "commonErrorsVi": "Sai trong mẫu kinh nghiệm: 我不去过北京. Đúng: 我没去过北京. Phủ định kinh nghiệm giữ 过.",
+      "examples": [
+        {
+          "text": "A: 你去过北京吗？\nB: 去过两次。\nA: 你去过上海吗？\nB: 没去过。我想明年去。",
+          "translationVi": "A: Bạn từng đến Bắc Kinh chưa?\nB: Từng đi hai lần.\nA: Bạn từng đến Thượng Hải chưa?\nB: Chưa từng. Tôi muốn đi vào năm sau."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-22-grammar",
+      "title": "Diễn tiến và trạng thái",
+      "form": "正在/在 + V (+呢); V + 着; 在 + nơi",
+      "usage": "正在看书 nhấn hành động đọc đang diễn ra; 门开着 nhấn trạng thái cửa mở. Trong mẫu này 着 đọc zhe nhẹ.",
+      "exceptions": "Không đặt 正在 máy móc trước biết/thích. 在 có nhiều chức năng; âm 着 thay đổi theo từ như 着急.",
+      "commonErrorsVi": "Sai: 我着看书 trong nghĩa đang đọc; 门正在开着 không phải cách ghép máy móc cần học. Dùng 我正在看书; 门开着 cho hai ý đã nêu.",
+      "examples": [
+        {
+          "text": "A: 安在做什么？\nB: 她正在写字。\nA: 老师呢？\nB: 老师站着，在等学生。",
+          "translationVi": "A: An đang làm gì?\nB: Cô ấy đang viết chữ.\nA: Còn giáo viên?\nB: Giáo viên đang đứng, đợi học sinh."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-23-grammar",
+      "title": "Kết quả sau động từ",
+      "form": "V + kết quả + O (+了); 没(有) + V + kết quả + O",
+      "usage": "Nghe/đọc/tìm không tự đồng nghĩa hiểu/xong/thấy. 没找到 không loại khả năng đã đi tìm; nó phủ định kết quả tìm thấy.",
+      "exceptions": "听不懂 diễn đạt không hiểu được, khác sắc thái 没听懂 trong một lần; không phải mọi động từ kết hợp tự do với 完/懂/到.",
+      "commonErrorsVi": "Sai trong nghĩa đọc xong: 我看这本书完. Đúng: 我看完这本书了. Không dùng 我没听懂了 trong mẫu phủ định kết quả cơ bản.",
+      "examples": [
+        {
+          "text": "A: 你听懂了吗？\nB: 还没听懂，请再说一次。\nA: 明天上午九点，在图书馆见。\nB: 现在听懂了。明天九点见。",
+          "translationVi": "A: Bạn nghe hiểu chưa?\nB: Tôi vẫn chưa hiểu, xin nói lại một lần nữa.\nA: Chín giờ sáng mai, gặp ở thư viện.\nB: Bây giờ tôi hiểu rồi. Mai gặp lúc chín giờ."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-24-grammar",
+      "title": "Mốc, khoảng và số lượt",
+      "form": "几点 / 多长时间 / 几次; 三点 / 三个小时 / 三次",
+      "usage": "Thời điểm thường trước hoạt động; thời lượng thường sau hoạt động. 天/年 đếm trực tiếp; 月 cần 个 khi chỉ khoảng thời gian.",
+      "exceptions": "Tân ngữ và 了 làm thay đổi mẫu/sắc thái; có thể lặp động từ trước thời lượng. Không suy tiếp tục hay đã dừng chỉ từ một con số.",
+      "commonErrorsVi": "Sai trong mẫu thời lượng: 三个年; 三月 để nói ba tháng. Dùng 三年; 三个月. 半个小时 là 30 phút, không phải một giờ rưỡi.",
+      "examples": [
+        {
+          "text": "A: 你每天学中文多长时间？\nB: 半个小时。你呢？\nA: 我学一个小时。\nB: 你每周去几次图书馆？\nA: 两次。",
+          "translationVi": "A: Mỗi ngày bạn học tiếng Trung bao lâu?\nB: Nửa tiếng. Còn bạn?\nA: Tôi học một tiếng.\nB: Mỗi tuần bạn đến thư viện mấy lần?\nA: Hai lần."
+        }
+      ]
+    },
+    {
+      "id": "zh-found-25-grammar",
+      "title": "Chỉ dẫn, trình tự và lý do",
+      "form": "从 + điểm xuất phát; 往左/右拐; 一直走; 因为 A，所以 B; A，然后 B",
+      "usage": "Theo thứ tự mốc đường và người đang di chuyển; phân biệt nguyên nhân–kết quả với trình tự thời gian.",
+      "exceptions": "因为 và 所以 có thể cùng dùng trong một câu tiếng Trung; không bắt mọi câu có đủ cả cặp khi ý đã rõ. 过马路 đọc guò, khác trợ từ kinh nghiệm guo.",
+      "commonErrorsVi": "Sai khi muốn nói vì mưa: dùng 然后 thay cho 所以 một cách máy móc. Không suy phía bắc từ 左边 nếu chưa biết hướng nhìn.",
+      "examples": [
+        {
+          "text": "A: 你去过这个图书馆吗？\nB: 没去过。怎么走？\nA: 从学校一直走，在第二个路口往右拐。\nB: 第一个路口往右拐吗？\nA: 不是，是第二个。走十分钟就到。",
+          "translationVi": "A: Bạn từng đến thư viện này chưa?\nB: Chưa từng. Đi đường nào?\nA: Từ trường cứ đi thẳng, rẽ phải ở giao lộ thứ hai.\nB: Rẽ phải ở giao lộ thứ nhất phải không?\nA: Không, thứ hai. Đi bộ mười phút là đến."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "zh-found-21-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你去过北京吗？\nB: 去过两次。\nA: 你去过上海吗？\nB: 没去过。我想明年去。",
+      "translationVi": "A: Bạn từng đến Bắc Kinh chưa?\nB: Từng đi hai lần.\nA: Bạn từng đến Thượng Hải chưa?\nB: Chưa từng. Tôi muốn đi vào năm sau.",
+      "pinyin": "A: Nǐ qùguo Běijīng ma?\nB: Qùguo liǎng cì.\nA: Nǐ qùguo Shànghǎi ma?\nB: Méi qùguo. Wǒ xiǎng míngnián qù.",
+      "pinyinConvention": "Thanh từ điển để tra cứu; áp biến điệu khi nói. Trợ từ 过/着/了 và âm nhẹ theo từ trong ngữ cảnh.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-found-21-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "安喜欢旅行。她去过北京一次，也去过上海两次。她吃过饺子，但是没吃过北京烤鸭。她明年想和朋友一起去北京。明年是下一年，不是下个月。",
+      "translationVi": "An thích du lịch. Cô ấy từng đến Bắc Kinh một lần và Thượng Hải hai lần. Cô ấy từng ăn sủi cảo nhưng chưa ăn vịt quay Bắc Kinh. Năm sau cô ấy muốn đi Bắc Kinh với bạn. 明年 là năm tiếp theo, không phải tháng sau.",
+      "pinyin": "Ān xǐhuan lǚxíng. Tā qùguo Běijīng yī cì, yě qùguo Shànghǎi liǎng cì. Tā chīguo jiǎozi, dànshì méi chīguo Běijīng kǎoyā. Tā míngnián xiǎng hé péngyou yīqǐ qù Běijīng. Míngnián shì xià yī nián, bù shì xià ge yuè.",
+      "pinyinConvention": "Thanh từ điển để tra cứu; áp biến điệu khi nói. Trợ từ 过/着/了 và âm nhẹ theo từ trong ngữ cảnh.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-found-22-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 安在做什么？\nB: 她正在写字。\nA: 老师呢？\nB: 老师站着，在等学生。",
+      "translationVi": "A: An đang làm gì?\nB: Cô ấy đang viết chữ.\nA: Còn giáo viên?\nB: Giáo viên đang đứng, đợi học sinh.",
+      "pinyin": "A: Ān zài zuò shénme?\nB: Tā zhèngzài xiě zì.\nA: Lǎoshī ne?\nB: Lǎoshī zhànzhe, zài děng xuésheng.",
+      "pinyinConvention": "Thanh từ điển để tra cứu; áp biến điệu khi nói. Trợ từ 过/着/了 và âm nhẹ theo từ trong ngữ cảnh.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-found-22-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "现在是上午九点。门开着，窗户关着。安坐在桌子旁边，正在看书。小明正在写字。老师站在门口，正在等一个学生。门口是门旁边的地方。",
+      "translationVi": "Bây giờ là chín giờ sáng. Cửa ra vào đang mở, cửa sổ đóng. An ngồi cạnh bàn và đang đọc sách. Tiểu Minh đang viết chữ. Giáo viên đứng ở cửa, đang đợi một học sinh. 门口 là chỗ ở cạnh/ngay cửa.",
+      "pinyin": "Xiànzài shì shàngwǔ jiǔ diǎn. Mén kāizhe, chuānghu guānzhe. Ān zuò zài zhuōzi pángbiān, zhèngzài kàn shū. Xiǎomíng zhèngzài xiě zì. Lǎoshī zhàn zài ménkǒu, zhèngzài děng yī ge xuésheng. Ménkǒu shì mén pángbiān de dìfang.",
+      "pinyinConvention": "Thanh từ điển để tra cứu; áp biến điệu khi nói. Trợ từ 过/着/了 và âm nhẹ theo từ trong ngữ cảnh.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-found-23-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你听懂了吗？\nB: 还没听懂，请再说一次。\nA: 明天上午九点，在图书馆见。\nB: 现在听懂了。明天九点见。",
+      "translationVi": "A: Bạn nghe hiểu chưa?\nB: Tôi vẫn chưa hiểu, xin nói lại một lần nữa.\nA: Chín giờ sáng mai, gặp ở thư viện.\nB: Bây giờ tôi hiểu rồi. Mai gặp lúc chín giờ.",
+      "pinyin": "A: Nǐ tīngdǒng le ma?\nB: Hái méi tīngdǒng, qǐng zài shuō yī cì.\nA: Míngtiān shàngwǔ jiǔ diǎn, zài túshūguǎn jiàn.\nB: Xiànzài tīngdǒng le. Míngtiān jiǔ diǎn jiàn.",
+      "pinyinConvention": "Thanh từ điển để tra cứu; áp biến điệu khi nói. Trợ từ 过/着/了 và âm nhẹ theo từ trong ngữ cảnh.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-found-23-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "安在家做作业。她写完了两页，但是没做完全部作业。她想出门，可是没找到钥匙。后来，她在书包里找到钥匙了。两页是两个页面，不是两本书。",
+      "translationVi": "An làm bài tập ở nhà. Cô ấy viết xong hai trang nhưng chưa làm hết bài tập. Cô ấy muốn ra ngoài nhưng chưa tìm thấy chìa khóa. Sau đó cô ấy tìm thấy chìa khóa trong cặp. 两页 là hai trang, không phải hai quyển sách.",
+      "pinyin": "Ān zài jiā zuò zuòyè. Tā xiěwán le liǎng yè, dànshì méi zuòwán quánbù zuòyè. Tā xiǎng chūmén, kěshì méi zhǎodào yàoshi. Hòulái, tā zài shūbāo lǐ zhǎodào yàoshi le. Liǎng yè shì liǎng ge yèmiàn, bù shì liǎng běn shū.",
+      "pinyinConvention": "Thanh từ điển để tra cứu; áp biến điệu khi nói. Trợ từ 过/着/了 và âm nhẹ theo từ trong ngữ cảnh.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-found-24-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你每天学中文多长时间？\nB: 半个小时。你呢？\nA: 我学一个小时。\nB: 你每周去几次图书馆？\nA: 两次。",
+      "translationVi": "A: Mỗi ngày bạn học tiếng Trung bao lâu?\nB: Nửa tiếng. Còn bạn?\nA: Tôi học một tiếng.\nB: Mỗi tuần bạn đến thư viện mấy lần?\nA: Hai lần.",
+      "pinyin": "A: Nǐ měitiān xué Zhōngwén duō cháng shíjiān?\nB: Bàn ge xiǎoshí. Nǐ ne?\nA: Wǒ xué yī ge xiǎoshí.\nB: Nǐ měi zhōu qù jǐ cì túshūguǎn?\nA: Liǎng cì.",
+      "pinyinConvention": "Thanh từ điển để tra cứu; áp biến điệu khi nói. Trợ từ 过/着/了 và âm nhẹ theo từ trong ngữ cảnh.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-found-24-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "安每天晚上七点学中文，每次学半个小时。她每周去两次图书馆，每次在图书馆看书一个小时。她还想在下个月开始学英语。下个月是下一个月，不是三月。",
+      "translationVi": "Mỗi tối An học tiếng Trung lúc bảy giờ, mỗi lần học nửa tiếng. Mỗi tuần cô ấy đến thư viện hai lần, mỗi lần đọc sách ở đó một tiếng. Cô ấy còn muốn bắt đầu học tiếng Anh vào tháng sau. 下个月 là tháng tiếp theo, không phải tháng Ba.",
+      "pinyin": "Ān měitiān wǎnshang qī diǎn xué Zhōngwén, měi cì xué bàn ge xiǎoshí. Tā měi zhōu qù liǎng cì túshūguǎn, měi cì zài túshūguǎn kàn shū yī ge xiǎoshí. Tā hái xiǎng zài xià ge yuè kāishǐ xué Yīngyǔ. Xià ge yuè shì xià yī ge yuè, bù shì sānyuè.",
+      "pinyinConvention": "Thanh từ điển để tra cứu; áp biến điệu khi nói. Trợ từ 过/着/了 và âm nhẹ theo từ trong ngữ cảnh.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-found-25-listening",
+      "kind": "listening",
+      "language": "zh",
+      "text": "A: 你去过这个图书馆吗？\nB: 没去过。怎么走？\nA: 从学校一直走，在第二个路口往右拐。\nB: 第一个路口往右拐吗？\nA: 不是，是第二个。走十分钟就到。",
+      "translationVi": "A: Bạn từng đến thư viện này chưa?\nB: Chưa từng. Đi đường nào?\nA: Từ trường cứ đi thẳng, rẽ phải ở giao lộ thứ hai.\nB: Rẽ phải ở giao lộ thứ nhất phải không?\nA: Không, thứ hai. Đi bộ mười phút là đến.",
+      "pinyin": "A: Nǐ qùguo zhè ge túshūguǎn ma?\nB: Méi qùguo. Zěnme zǒu?\nA: Cóng xuéxiào yīzhí zǒu, zài dì èr ge lùkǒu wǎng yòu guǎi.\nB: Dì yī ge lùkǒu wǎng yòu guǎi ma?\nA: Bù shì, shì dì èr ge. Zǒu shí fēnzhōng jiù dào.",
+      "pinyinConvention": "Thanh từ điển để tra cứu; áp biến điệu khi nói. Trợ từ 过/着/了 và âm nhẹ theo từ trong ngữ cảnh.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    },
+    {
+      "id": "zh-found-25-reading",
+      "kind": "reading",
+      "language": "zh",
+      "text": "安和小明约好下午三点在图书馆见。安以前没去过，但是她找到了地址。从她家一直走，在第一个路口往左拐，走十五分钟就到。今天下雨，所以她坐公共汽车去。她到的时候，门开着，小明正在看书。地址是一个地方的位置资料。",
+      "translationVi": "An và Tiểu Minh hẹn ba giờ chiều ở thư viện. An chưa từng đến trước đây nhưng cô ấy đã tìm được địa chỉ. Từ nhà cô ấy cứ đi thẳng, rẽ trái ở giao lộ đầu tiên, đi bộ mười lăm phút là đến. Hôm nay trời mưa nên cô ấy đi xe buýt. Khi cô ấy đến, cửa đang mở, Tiểu Minh đang đọc sách. 地址 là thông tin vị trí của một địa điểm.",
+      "pinyin": "Ān hé Xiǎomíng yuēhǎo xiàwǔ sān diǎn zài túshūguǎn jiàn. Ān yǐqián méi qùguo, dànshì tā zhǎodào le dìzhǐ. Cóng tā jiā yīzhí zǒu, zài dì yī ge lùkǒu wǎng zuǒ guǎi, zǒu shíwǔ fēnzhōng jiù dào. Jīntiān xià yǔ, suǒyǐ tā zuò gōnggòng qìchē qù. Tā dào de shíhou, mén kāizhe, Xiǎomíng zhèngzài kàn shū. Dìzhǐ shì yī ge dìfang de wèizhi zīliào.",
+      "pinyinConvention": "Thanh từ điển để tra cứu; áp biến điệu khi nói. Trợ từ 过/着/了 và âm nhẹ theo từ trong ngữ cảnh.",
+      "audioStatus": "browser-fallback-unverified",
+      "audioId": null
+    }
+  ],
+  "lessons": [
+    {
+      "id": "zh-found-21",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Đã từng với 过: kinh nghiệm và lần cụ thể",
+      "summary": "Hỏi và phủ định kinh nghiệm bằng V过; không đồng nhất 过 với mọi câu quá khứ.",
+      "objectives": [
+        "zh-found-21"
+      ],
+      "prerequisites": [
+        "zh-found-20"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.2",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Kinh nghiệm còn liên quan đến câu hỏi hiện tại",
+          "text": "我去过北京 Wǒ qùguo Běijīng nói tôi đã từng đến Bắc Kinh. Trợ từ 过 đứng sau động từ và thường đọc nhẹ guo, không tự nói đi khi nào, bao nhiêu ngày hay hiện còn ở đó không. 我昨天去了北京 dùng 了 để kể chuyến đi cụ thể hôm qua; 过 thiên về việc đã có trải nghiệm trong quá khứ. Hai câu không thể đổi cho nhau một cách máy móc bằng từ “đã” của tiếng Việt."
+        },
+        {
+          "title": "Hỏi có từng làm và trả lời gọn",
+          "text": "你吃过饺子吗？ hỏi bạn từng ăn sủi cảo chưa. Có thể trả lời 吃过 hoặc 我吃过; chưa từng thì 没吃过/没有吃过. Trong phủ định kinh nghiệm vẫn giữ 过, khác việc thường bỏ 了 khi phủ định hành động đã hoàn tất. Chưa từng không phải là không thích hoặc không muốn: 没吃过 không tự cho biết người nói sẽ nhận lời mời ăn hay không."
+        },
+        {
+          "title": "Tần suất kinh nghiệm và thời gian",
+          "text": "一次 yī cì là một lần; 两次 liǎng cì là hai lần. 我去过两次 nói từng đi hai lần; không tự đổi thành hai ngày. 以前 yǐqián nói trước đây, 从来没 có thể nhấn mạnh chưa bao giờ. Bài này tập hỏi kinh nghiệm chung và vài số lần; chưa dạy mọi cách phối hợp 过 với mốc thời gian, thể và diễn ngôn. Không dùng công thức “có yesterday thì cấm 过” để chấm mọi câu ngoài bài."
+        },
+        {
+          "title": "Đọc trợ từ trong ngữ cảnh",
+          "text": "过 có cách đọc guò trong động từ như 过马路 guò mǎlù băng qua đường; trợ từ kinh nghiệm thường là guo nhẹ. Cùng chữ không bảo đảm cùng chức năng/âm trong câu. Khi ghi Pinyin cho mục từ trợ từ, bài dùng guo để nhắc âm nhẹ; khi tra cả chữ trong từ điển bạn vẫn thấy guò. Cần phân biệt cách đọc từ điển với cách dùng cụ thể, không xóa dấu thanh tùy ý cho mọi từ."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-21-w01",
+        "zh-found-21-w02",
+        "zh-found-21-w03",
+        "zh-found-21-w04",
+        "zh-found-21-w05",
+        "zh-found-21-w06",
+        "zh-found-21-w07",
+        "zh-found-21-w08",
+        "zh-found-21-w09",
+        "zh-found-21-w10"
+      ],
+      "grammarIds": [
+        "zh-found-21-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-21-listening"
+      ],
+      "readingIds": [
+        "zh-found-21-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-21-q01",
+        "zh-found-21-q02",
+        "zh-found-21-q03",
+        "zh-found-21-q04",
+        "zh-found-21-q05",
+        "zh-found-21-q06",
+        "zh-found-21-q07",
+        "zh-found-21-q08"
+      ],
+      "reviewNotes": "Tự đối chiếu cấu trúc/ngữ cảnh/đáp án; chưa được giáo viên/người bản ngữ duyệt. Mức nội bộ, không xác nhận HSK. Rà 2026-12-02: bổ sung Pinyin câu ví dụ, hai lượt rà AI; chưa có người duyệt/kiểm âm học."
+    },
+    {
+      "id": "zh-found-22",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "正在 và 着: đang làm hay trạng thái duy trì",
+      "summary": "Phân biệt 正在V với V着; nhận biết 在 chỉ nơi, trợ từ nhẹ và phủ định. ",
+      "objectives": [
+        "zh-found-22"
+      ],
+      "prerequisites": [
+        "zh-found-21"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.2",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Đang xảy ra ở thời điểm được nói đến",
+          "text": "我正在看书 Wǒ zhèngzài kàn shū là tôi đang đọc sách. 在/正在 đứng trước động từ chỉ hoạt động; 呢 cuối câu có thể nhấn tình trạng đang diễn ra: 我在看书呢. Không dùng 正在 trước mọi động từ chỉ trạng thái: 喜欢/知道 thường không cần 正在 chỉ vì nói tình trạng hiện tại. Ngữ cảnh có thể nói một thời điểm trong quá khứ; mẫu này biểu thị góc nhìn diễn tiến, không tự bằng một thì hiện tại tiếng Anh."
+        },
+        {
+          "title": "Một trạng thái còn duy trì",
+          "text": "门开着 Mén kāizhe là cửa đang mở, nhấn trạng thái mở còn giữ. 老师站着 Lǎoshī zhànzhe là giáo viên đang đứng. 着 ở đây đọc nhẹ zhe, sau động từ; không ghép thành 正在着 rồi mới đặt động từ. 我正在开门 thiên hành động mở cửa đang diễn ra; 门开着 thiên trạng thái cửa mở. Một câu không tự cho biết ai mở hoặc mở lúc mấy giờ nếu không có dữ kiện."
+        },
+        {
+          "title": "Một chữ 在, các chức năng khác nhau",
+          "text": "我在家看书: 在家 chỉ nơi ở nhà; 我在看书: 在 trước 看书 nhấn đang đọc. Có thể kết hợp 正在 và nơi: 我正在家里看书 trong một số ngữ cảnh, nhưng để người mới nhận rõ, bài dùng 我现在在家看书 hoặc 我在家里，正在看书. Không chọn chỉ vì thấy chữ 在: phải xem sau nó là danh từ nơi chốn hay động từ hoạt động."
+        },
+        {
+          "title": "Phủ định và câu hỏi",
+          "text": "他现在没在看书 mô tả lúc này anh ấy không đang đọc; 不看书 có thể nói không đọc như thói quen/ý định tùy ngữ cảnh. 门没开 nói cửa không/chưa được mở; 门没开着 có thể xuất hiện để phủ định trạng thái trong ngữ cảnh nhưng bài không bắt áp máy móc. Với câu kiểm đơn giản, hỏi 他正在做什么？ rồi tìm động từ. 着 có cách đọc khác trong 着急 zháojí; bài chỉ dạy trợ từ zhe, không phải mọi âm của chữ."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-22-w01",
+        "zh-found-22-w02",
+        "zh-found-22-w03",
+        "zh-found-22-w04",
+        "zh-found-22-w05",
+        "zh-found-22-w06",
+        "zh-found-22-w07",
+        "zh-found-22-w08",
+        "zh-found-22-w09",
+        "zh-found-22-w10"
+      ],
+      "grammarIds": [
+        "zh-found-22-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-22-listening"
+      ],
+      "readingIds": [
+        "zh-found-22-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-22-q01",
+        "zh-found-22-q02",
+        "zh-found-22-q03",
+        "zh-found-22-q04",
+        "zh-found-22-q05",
+        "zh-found-22-q06",
+        "zh-found-22-q07",
+        "zh-found-22-q08"
+      ],
+      "reviewNotes": "Tự đối chiếu cấu trúc/ngữ cảnh/đáp án; chưa được giáo viên/người bản ngữ duyệt. Mức nội bộ, không xác nhận HSK. Rà 2026-12-02: bổ sung Pinyin câu ví dụ, hai lượt rà AI; chưa có người duyệt/kiểm âm học."
+    },
+    {
+      "id": "zh-found-23",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Nghe hiểu, làm xong: bổ ngữ kết quả",
+      "summary": "Phân biệt hành động với kết quả; dùng 听懂/看完/找到 và phủ định 没. ",
+      "objectives": [
+        "zh-found-23"
+      ],
+      "prerequisites": [
+        "zh-found-22"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.2",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Hành động có xảy ra chưa đủ nói kết quả",
+          "text": "听 tīng là nghe; 听懂 tīngdǒng là nghe và hiểu. 看 kàn là nhìn/đọc theo ngữ cảnh; 看完 kànwán là xem/đọc xong. 我听了 không tự bảo đảm hiểu, 我看了这本书 không nhất thiết đã đọc hết. Bổ ngữ kết quả đứng ngay sau động từ, trước tân ngữ: 我看完这本书了. Không đặt 完 sau cả cụm danh từ theo thứ tự dịch từng từ tiếng Việt."
+        },
+        {
+          "title": "Một số cặp thông dụng",
+          "text": "做完 làm xong, 写完 viết xong, 吃完 ăn hết/xong, 找到 tìm thấy, 看见 nhìn thấy, 听懂 nghe hiểu. Chọn bổ ngữ theo nghĩa: 找 là đi tìm còn 到 trong 找到 đánh dấu đã tìm được. 完 nhấn hoàn tất, 懂 nhấn hiểu, 到 trong các tổ hợp kết quả nhấn đạt được. Không lắp mọi bổ ngữ vào mọi động từ; học theo cụm có ví dụ. 看完 một cuốn sách không chứng minh đã hiểu mọi ý trong sách."
+        },
+        {
+          "title": "Phủ định kết quả đã đạt",
+          "text": "我没听懂 là tôi không/chưa nghe hiểu trong lần đang nói; 我没找到钥匙 là chưa tìm thấy chìa khóa. Có thể đã nghe hoặc đã tìm, nhưng kết quả không đạt. Phủ định thường dùng 没(有), không giữ 了 hoàn thành trong mẫu cơ bản này. 我不找钥匙 thường là tôi không tìm/không định tìm chìa khóa, ý khác 没找到. Đừng chấm mọi câu có 不 là sai ngoài phạm vi vì ý định/thói quen cũng hợp lệ trong ngữ cảnh riêng."
+        },
+        {
+          "title": "Khả năng và một lần cụ thể",
+          "text": "听不懂 tīngbudǒng có thể nói không hiểu được ngôn ngữ/nội dung đang nói; 没听懂 méi tīngdǒng thiên kết quả chưa đạt ở lần vừa nghe. Tôi đã nghe lại mà vẫn chưa hiểu có thể nói 我又听了一次，还是没听懂. Bài này chưa dạy trọn hệ bổ ngữ khả năng với 得/不; câu luyện chỉ dùng sự việc và dữ kiện đã nêu. Xin nhắc lại bằng 请再说一次 để có cơ hội hiểu, không bịa kết quả từ việc bấm nút nghe."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-23-w01",
+        "zh-found-23-w02",
+        "zh-found-23-w03",
+        "zh-found-23-w04",
+        "zh-found-23-w05",
+        "zh-found-23-w06",
+        "zh-found-23-w07",
+        "zh-found-23-w08",
+        "zh-found-23-w09",
+        "zh-found-23-w10"
+      ],
+      "grammarIds": [
+        "zh-found-23-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-23-listening"
+      ],
+      "readingIds": [
+        "zh-found-23-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-23-q01",
+        "zh-found-23-q02",
+        "zh-found-23-q03",
+        "zh-found-23-q04",
+        "zh-found-23-q05",
+        "zh-found-23-q06",
+        "zh-found-23-q07",
+        "zh-found-23-q08"
+      ],
+      "reviewNotes": "Tự đối chiếu cấu trúc/ngữ cảnh/đáp án; chưa được giáo viên/người bản ngữ duyệt. Mức nội bộ, không xác nhận HSK. Rà 2026-12-02: bổ sung Pinyin câu ví dụ, hai lượt rà AI; chưa có người duyệt/kiểm âm học."
+    },
+    {
+      "id": "zh-found-24",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Giờ nào, bao lâu, mấy lần: thời lượng và số lượt",
+      "summary": "Phân biệt thời điểm với khoảng thời gian và tần suất, dùng đơn vị đúng trong câu. ",
+      "objectives": [
+        "zh-found-24"
+      ],
+      "prerequisites": [
+        "zh-found-23"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.2",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "三点 không phải 三个小时",
+          "text": "三点 sān diǎn là ba giờ như một mốc trên đồng hồ; 三个小时 sān ge xiǎoshí là khoảng ba tiếng. 几点 hỏi mấy giờ, 多长时间 hỏi bao lâu. 我三点学习 nghĩa học vào ba giờ; 我学三个小时 nghĩa học trong ba tiếng. Đừng tự thêm sáng/chiều khi câu chỉ cho 三点. Trong bài, phút là 分钟 fēnzhōng, khác 分 fēn trong cách nói giờ như 三点十分."
+        },
+        {
+          "title": "Đơn vị đo không cùng một khuôn",
+          "text": "一天 yī tiān một ngày, 两年 liǎng nián hai năm: 天 và 年 không cần 个 trong mẫu thời lượng thông thường. 一个月 yī ge yuè một tháng, 三个月 sān ge yuè ba tháng; 三月 sānyuè là tháng Ba. 一个小时 một giờ, 半个小时 nửa giờ, 十分钟 mười phút. Không dùng 三个年 để dịch ba năm trong mẫu bài; không bỏ 个 ở 三个月 rồi vẫn hiểu chắc chắn ba tháng."
+        },
+        {
+          "title": "Đặt thời lượng sau hoạt động",
+          "text": "我每天学中文半个小时 là mỗi ngày tôi học tiếng Trung nửa giờ; cũng có mẫu 我每天学半个小时中文. Khi cần giữ tân ngữ trước, có thể lặp động từ: 我学中文学了一个小时, tôi đã học tiếng Trung một tiếng. Hệ câu có thời lượng và 了 có nhiều sắc thái: 我学了三个月中文 thường kể khoảng học, 我学中文三个月了 nhấn tình trạng đã kéo dài đến nay. Bài này không dùng điểm số câu đóng để suy ra người học đã nắm mọi kết hợp 了."
+        },
+        {
+          "title": "Số lần khác khoảng kéo dài",
+          "text": "我每周去两次图书馆 nói hai lượt mỗi tuần; 我每次在图书馆看书一个小时 nói một tiếng mỗi lượt. 一次两小时 là mỗi lần hai giờ trong ngữ cảnh thích hợp, không phải hai lần một giờ. Có thể hỏi 几次 để đếm lượt, 多久 để hỏi khoảng lâu theo ngữ cảnh. Khi làm bài, viết rõ đơn vị nếu đề yêu cầu; một số trơ trọi không tự phân biệt phút, giờ hay lần."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-24-w01",
+        "zh-found-24-w02",
+        "zh-found-24-w03",
+        "zh-found-24-w04",
+        "zh-found-24-w05",
+        "zh-found-24-w06",
+        "zh-found-24-w07",
+        "zh-found-24-w08",
+        "zh-found-24-w09",
+        "zh-found-24-w10"
+      ],
+      "grammarIds": [
+        "zh-found-24-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-24-listening"
+      ],
+      "readingIds": [
+        "zh-found-24-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-24-q01",
+        "zh-found-24-q02",
+        "zh-found-24-q03",
+        "zh-found-24-q04",
+        "zh-found-24-q05",
+        "zh-found-24-q06",
+        "zh-found-24-q07",
+        "zh-found-24-q08"
+      ],
+      "reviewNotes": "Tự đối chiếu cấu trúc/ngữ cảnh/đáp án; chưa được giáo viên/người bản ngữ duyệt. Mức nội bộ, không xác nhận HSK. Rà 2026-12-02: bổ sung Pinyin câu ví dụ, hai lượt rà AI; chưa có người duyệt/kiểm âm học."
+    },
+    {
+      "id": "zh-found-25",
+      "language": "zh",
+      "level": "mandarin-foundation",
+      "track": "foundation",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "summary": "Hiểu chỉ dẫn có mốc rẽ, nguyên nhân và trình tự; phối hợp kinh nghiệm, trạng thái và kết quả. ",
+      "objectives": [
+        "zh-found-25"
+      ],
+      "prerequisites": [
+        "zh-found-24"
+      ],
+      "reviewStatus": "ai-authored-checked",
+      "contentVersion": "1.0.2",
+      "sources": [
+        "mit-foundation-grammar",
+        "mit-learning-chinese-2011"
+      ],
+      "sections": [
+        {
+          "title": "Hỏi vị trí hay hỏi cách đi",
+          "text": "图书馆在哪里？ hỏi thư viện ở đâu. 去图书馆怎么走？ hỏi đến thư viện đi đường nào. 从 có nghĩa từ điểm xuất phát trong 从学校出发; 往/向 chỉ hướng trong 往左走 đi sang trái. 在路口往右拐 là rẽ phải ở giao lộ. Không cần thêm 在 trước mọi cụm hướng; 左边 là phía trái theo vị trí người đang nhìn hoặc hướng đang đi, cần ngữ cảnh xác định."
+        },
+        {
+          "title": "Theo từng bước và theo mốc",
+          "text": "一直走 yīzhí zǒu là đi thẳng/tiếp tục đi trong chỉ dẫn; 然后 ránhòu là sau đó. 过马路 guò mǎlù ở đây là băng qua đường, khác trợ từ guo nhẹ trong 去过. 到第一个路口往左拐 là đến giao lộ đầu tiên thì rẽ trái; 第一 và 第二 phân biệt mốc thứ nhất/thứ hai, không chọn chỉ vì nghe chữ 路口. Giữ góc nhìn của người di chuyển; bài không cung cấp bản đồ thì không tự suy hướng bắc/nam."
+        },
+        {
+          "title": "Nêu lý do khi đổi điểm hẹn",
+          "text": "因为下雨，所以我们坐公共汽车 nói vì mưa nên chúng tôi đi xe buýt. Trong tiếng Trung có thể dùng cả 因为…所以…; không bỏ 所以 chỉ vì quen quy tắc từ một ngôn ngữ khác. Cũng có câu chỉ dùng 因为 hoặc chỉ 所以 khi ý còn lại đã rõ. 但是 nối ý tương phản, 然后 nối thứ tự; dùng nhầm “sau đó” thành “vì thế” có thể làm sai lý do lựa chọn dù các danh từ vẫn đúng."
+        },
+        {
+          "title": "Ôn dữ kiện, đừng đoán kết quả",
+          "text": "Trong câu chưa từng đến thư viện nhưng đã tìm thấy địa chỉ, 没去过 là kinh nghiệm, 找到 là kết quả. Nếu cửa đang mở, 门开着 tả trạng thái chứ không bảo ai mở. Đọc giờ hẹn, thời lượng đi bộ và mốc rẽ ở đúng đoạn; dữ kiện hội thoại không tự áp sang bài đọc. Bài ôn chỉ đánh giá kiến thức được lấy mẫu; chưa phải HSK hoặc kiểm tra khả năng tự dẫn đường bằng lời nói."
+        }
+      ],
+      "lexemeIds": [
+        "zh-found-25-w01",
+        "zh-found-25-w02",
+        "zh-found-25-w03",
+        "zh-found-25-w04",
+        "zh-found-25-w05",
+        "zh-found-25-w06",
+        "zh-found-25-w07",
+        "zh-found-25-w08",
+        "zh-found-25-w09",
+        "zh-found-25-w10",
+        "zh-found-25-w11",
+        "zh-found-25-w12"
+      ],
+      "grammarIds": [
+        "zh-found-25-grammar"
+      ],
+      "listeningIds": [
+        "zh-found-25-listening"
+      ],
+      "readingIds": [
+        "zh-found-25-reading"
+      ],
+      "exerciseIds": [
+        "zh-found-25-q01",
+        "zh-found-25-q02",
+        "zh-found-25-q03",
+        "zh-found-25-q04",
+        "zh-found-25-q05",
+        "zh-found-25-q06",
+        "zh-found-25-q07",
+        "zh-found-25-q08",
+        "zh-found-25-q09",
+        "zh-found-25-q10"
+      ],
+      "reviewNotes": "Tự đối chiếu cấu trúc/ngữ cảnh/đáp án; chưa được giáo viên/người bản ngữ duyệt. Mức nội bộ, không xác nhận HSK. Rà 2026-12-02: bổ sung Pinyin câu ví dụ, hai lượt rà AI; chưa có người duyệt/kiểm âm học."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zh-found-21-q01",
+      "lessonId": "zh-found-21",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Đã từng với 过: kinh nghiệm và lần cụ thể",
+      "prompt": "我没去___北京。 (chưa từng đến Bắc Kinh)",
+      "hint": "Phủ định kinh nghiệm giữ trợ từ",
+      "explanation": "没去过北京 là chưa từng đến Bắc Kinh.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你去过北京吗？",
+      "meaning": "A: Bạn từng đến Bắc Kinh chưa?",
+      "acceptedAnswers": [
+        "过"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-21-q02",
+      "lessonId": "zh-found-21",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Đã từng với 过: kinh nghiệm và lần cụ thể",
+      "prompt": "我去过北京 cho biết chắc điều nào?",
+      "hint": "Chỉ kết luận điều trợ từ kinh nghiệm thể hiện",
+      "explanation": "Đã từng đến, không biết hiện còn ở đó hay không.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你去过北京吗？",
+      "meaning": "A: Bạn từng đến Bắc Kinh chưa?",
+      "options": [
+        "Hiện đang ở Bắc Kinh",
+        "Từng đến Bắc Kinh",
+        "Ngày mai chắc chắn đi Bắc Kinh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-21-q03",
+      "lessonId": "zh-found-21",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Đã từng với 过: kinh nghiệm và lần cụ thể",
+      "prompt": "Sắp xếp “Bạn từng ăn sủi cảo chưa?”",
+      "hint": "过 đứng sau động từ 吃",
+      "explanation": "你吃过饺子吗 hỏi kinh nghiệm.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你去过北京吗？",
+      "meaning": "A: Bạn từng đến Bắc Kinh chưa?",
+      "acceptedAnswers": [
+        "你吃过饺子吗",
+        "你 吃 过 饺子 吗"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "吗",
+        "饺子",
+        "过",
+        "你",
+        "吃"
+      ]
+    },
+    {
+      "id": "zh-found-21-q04",
+      "lessonId": "zh-found-21",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Đã từng với 过: kinh nghiệm và lần cụ thể",
+      "prompt": "Trợ từ kinh nghiệm 过 trong bài thường đọc nhẹ thế nào? Gõ Pinyin không dấu.",
+      "hint": "Phân biệt trợ từ với động từ 过 guò",
+      "explanation": "Trợ từ thường đọc nhẹ guo; đề này cố ý hỏi âm nhẹ.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 你去过北京吗？",
+      "meaning": "A: Bạn từng đến Bắc Kinh chưa?",
+      "acceptedAnswers": [
+        "guo"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-21-q05",
+      "lessonId": "zh-found-21",
+      "type": "listen",
+      "format": "typed",
+      "title": "Đã từng với 过: kinh nghiệm và lần cụ thể",
+      "prompt": "B từng đến Bắc Kinh mấy lần? Gõ số.",
+      "hint": "Nghe 两次",
+      "explanation": "B nói đi Bắc Kinh hai lần, không phải Thượng Hải.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你去过北京吗？",
+      "meaning": "A: Bạn từng đến Bắc Kinh chưa?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 你去过北京吗？\nB: 去过两次。\nA: 你去过上海吗？\nB: 没去过。我想明年去。",
+      "translation": "A: Bạn từng đến Bắc Kinh chưa?\nB: Từng đi hai lần.\nA: Bạn từng đến Thượng Hải chưa?\nB: Chưa từng. Tôi muốn đi vào năm sau.",
+      "audioPinyin": "A: Nǐ qùguo Běijīng ma?\nB: Qùguo liǎng cì.\nA: Nǐ qùguo Shànghǎi ma?\nB: Méi qùguo. Wǒ xiǎng míngnián qù."
+    },
+    {
+      "id": "zh-found-21-q06",
+      "lessonId": "zh-found-21",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đã từng với 过: kinh nghiệm và lần cụ thể",
+      "prompt": "An từng đến Thượng Hải mấy lần? Gõ số.",
+      "hint": "Tìm 上海两次",
+      "explanation": "An từng đến Thượng Hải hai lần.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你去过北京吗？",
+      "meaning": "A: Bạn từng đến Bắc Kinh chưa?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安喜欢旅行。她去过北京一次，也去过上海两次。她吃过饺子，但是没吃过北京烤鸭。她明年想和朋友一起去北京。明年是下一年，不是下个月。"
+    },
+    {
+      "id": "zh-found-21-q07",
+      "lessonId": "zh-found-21",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Đã từng với 过: kinh nghiệm và lần cụ thể",
+      "prompt": "Món nào An chưa từng ăn theo bài đọc?",
+      "hint": "Đọc cụm 但是没吃过",
+      "explanation": "An chưa ăn 北京烤鸭.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你去过北京吗？",
+      "meaning": "A: Bạn từng đến Bắc Kinh chưa?",
+      "options": [
+        "Vịt quay Bắc Kinh",
+        "Sủi cảo",
+        "Cả hai đều đã ăn"
+      ],
+      "answer": 0,
+      "passage": "安喜欢旅行。她去过北京一次，也去过上海两次。她吃过饺子，但是没吃过北京烤鸭。她明年想和朋友一起去北京。明年是下一年，不是下个月。"
+    },
+    {
+      "id": "zh-found-21-q08",
+      "lessonId": "zh-found-21",
+      "type": "reading",
+      "format": "typed",
+      "title": "Đã từng với 过: kinh nghiệm và lần cụ thể",
+      "prompt": "An muốn đi Bắc Kinh vào năm nào tương đối với hiện tại? Chép hai chữ.",
+      "hint": "Phân biệt 明年 với 下个月",
+      "explanation": "Câu nêu dự định vào năm sau: 明年.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你去过北京吗？",
+      "meaning": "A: Bạn từng đến Bắc Kinh chưa?",
+      "acceptedAnswers": [
+        "明年"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安喜欢旅行。她去过北京一次，也去过上海两次。她吃过饺子，但是没吃过北京烤鸭。她明年想和朋友一起去北京。明年是下一年，不是下个月。"
+    },
+    {
+      "id": "zh-found-22-q01",
+      "lessonId": "zh-found-22",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "正在 và 着: đang làm hay trạng thái duy trì",
+      "prompt": "我___看书。 (dùng đúng hai chữ nghĩa đang)",
+      "hint": "Đề giới hạn hai chữ để phân biệt mẫu",
+      "explanation": "正在 đứng trước 看书: 我正在看书.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 安在做什么？",
+      "meaning": "A: An đang làm gì?",
+      "acceptedAnswers": [
+        "正在"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-22-q02",
+      "lessonId": "zh-found-22",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "正在 và 着: đang làm hay trạng thái duy trì",
+      "prompt": "门开___。 (trạng thái mở duy trì)",
+      "hint": "Trạng thái duy trì có trợ từ sau động từ",
+      "explanation": "门开着, 着 ở đây đọc zhe.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 安在做什么？",
+      "meaning": "A: An đang làm gì?",
+      "acceptedAnswers": [
+        "着"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-22-q03",
+      "lessonId": "zh-found-22",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "正在 và 着: đang làm hay trạng thái duy trì",
+      "prompt": "Câu nào nhấn hành động mở cửa đang diễn ra?",
+      "hint": "Phân biệt hành động và trạng thái kết quả",
+      "explanation": "我正在开门 nêu quá trình mở cửa.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 安在做什么？",
+      "meaning": "A: An đang làm gì?",
+      "options": [
+        "门开着。",
+        "门很大。",
+        "我正在开门。"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-22-q04",
+      "lessonId": "zh-found-22",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "正在 và 着: đang làm hay trạng thái duy trì",
+      "prompt": "Sắp xếp “Giáo viên đang đợi học sinh”.",
+      "hint": "正在 trước động từ 等",
+      "explanation": "老师正在等学生.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 安在做什么？",
+      "meaning": "A: An đang làm gì?",
+      "acceptedAnswers": [
+        "老师正在等学生",
+        "老师 正在 等 学生"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "学生",
+        "等",
+        "老师",
+        "正在"
+      ]
+    },
+    {
+      "id": "zh-found-22-q05",
+      "lessonId": "zh-found-22",
+      "type": "listen",
+      "format": "typed",
+      "title": "正在 và 着: đang làm hay trạng thái duy trì",
+      "prompt": "Trong hội thoại An đang làm gì? Chép cụm hai chữ sau 正在.",
+      "hint": "Không lấy hành động của giáo viên",
+      "explanation": "An 正在写字, đang viết chữ.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 安在做什么？",
+      "meaning": "A: An đang làm gì?",
+      "acceptedAnswers": [
+        "写字"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 安在做什么？\nB: 她正在写字。\nA: 老师呢？\nB: 老师站着，在等学生。",
+      "translation": "A: An đang làm gì?\nB: Cô ấy đang viết chữ.\nA: Còn giáo viên?\nB: Giáo viên đang đứng, đợi học sinh.",
+      "audioPinyin": "A: Ān zài zuò shénme?\nB: Tā zhèngzài xiě zì.\nA: Lǎoshī ne?\nB: Lǎoshī zhànzhe, zài děng xuésheng."
+    },
+    {
+      "id": "zh-found-22-q06",
+      "lessonId": "zh-found-22",
+      "type": "reading",
+      "format": "typed",
+      "title": "正在 và 着: đang làm hay trạng thái duy trì",
+      "prompt": "Tiểu Minh đang làm gì? Chép hai chữ.",
+      "hint": "Phân biệt An và Tiểu Minh trong bài đọc",
+      "explanation": "小明正在写字.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 安在做什么？",
+      "meaning": "A: An đang làm gì?",
+      "acceptedAnswers": [
+        "写字"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "现在是上午九点。门开着，窗户关着。安坐在桌子旁边，正在看书。小明正在写字。老师站在门口，正在等一个学生。门口是门旁边的地方。"
+    },
+    {
+      "id": "zh-found-22-q07",
+      "lessonId": "zh-found-22",
+      "type": "reading",
+      "format": "mcq",
+      "title": "正在 và 着: đang làm hay trạng thái duy trì",
+      "prompt": "Trạng thái cửa ra vào theo bài đọc là gì?",
+      "hint": "门 khác 窗户",
+      "explanation": "门开着 là cửa ra vào đang mở.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 安在做什么？",
+      "meaning": "A: An đang làm gì?",
+      "options": [
+        "Đóng",
+        "Mở",
+        "Đã bị tháo đi"
+      ],
+      "answer": 1,
+      "passage": "现在是上午九点。门开着，窗户关着。安坐在桌子旁边，正在看书。小明正在写字。老师站在门口，正在等一个学生。门口是门旁边的地方。"
+    },
+    {
+      "id": "zh-found-22-q08",
+      "lessonId": "zh-found-22",
+      "type": "vocab",
+      "format": "typed",
+      "title": "正在 và 着: đang làm hay trạng thái duy trì",
+      "prompt": "Gõ Pinyin của trợ từ 着 chỉ trạng thái, không dấu.",
+      "hint": "Đây không phải chữ 着 trong 着急",
+      "explanation": "Trợ từ của 门开着 đọc nhẹ zhe.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 安在做什么？",
+      "meaning": "A: An đang làm gì?",
+      "acceptedAnswers": [
+        "zhe"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-23-q01",
+      "lessonId": "zh-found-23",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Nghe hiểu, làm xong: bổ ngữ kết quả",
+      "prompt": "我没听___。 (nghe mà chưa hiểu; điền một chữ)",
+      "hint": "Tìm bổ ngữ chỉ hiểu",
+      "explanation": "听懂 là nghe hiểu, phủ định kết quả dùng 没听懂.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你听懂了吗？",
+      "meaning": "A: Bạn nghe hiểu chưa?",
+      "acceptedAnswers": [
+        "懂"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-23-q02",
+      "lessonId": "zh-found-23",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Nghe hiểu, làm xong: bổ ngữ kết quả",
+      "prompt": "我没找到钥匙 cho biết điều gì chắc chắn?",
+      "hint": "Phủ định kết quả không nhất thiết phủ định hành động tìm",
+      "explanation": "Chưa tìm thấy; có thể đã tìm.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你听懂了吗？",
+      "meaning": "A: Bạn nghe hiểu chưa?",
+      "options": [
+        "Chưa tìm thấy chìa khóa",
+        "Không hề đi tìm chìa khóa",
+        "Đã tìm thấy nhưng làm mất lại"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-23-q03",
+      "lessonId": "zh-found-23",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Nghe hiểu, làm xong: bổ ngữ kết quả",
+      "prompt": "Sắp xếp “Tôi đọc xong quyển sách này rồi”.",
+      "hint": "完 đứng ngay sau 看 trước tân ngữ",
+      "explanation": "我看完这本书了 là một mẫu đúng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你听懂了吗？",
+      "meaning": "A: Bạn nghe hiểu chưa?",
+      "acceptedAnswers": [
+        "我看完这本书了",
+        "我 看 完 这 本 书 了"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "书",
+        "我",
+        "了",
+        "看",
+        "本",
+        "完",
+        "这"
+      ]
+    },
+    {
+      "id": "zh-found-23-q04",
+      "lessonId": "zh-found-23",
+      "type": "vocab",
+      "format": "typed",
+      "title": "Nghe hiểu, làm xong: bổ ngữ kết quả",
+      "prompt": "Viết cụm hai chữ nghĩa “tìm thấy”.",
+      "hint": "Phân biệt tìm với kết quả tìm được",
+      "explanation": "找到 nghĩa tìm thấy.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 你听懂了吗？",
+      "meaning": "A: Bạn nghe hiểu chưa?",
+      "acceptedAnswers": [
+        "找到"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-23-q05",
+      "lessonId": "zh-found-23",
+      "type": "listen",
+      "format": "mcq",
+      "title": "Nghe hiểu, làm xong: bổ ngữ kết quả",
+      "prompt": "Cuối hội thoại B đã nghe hiểu chưa?",
+      "hint": "B xác nhận 现在听懂了",
+      "explanation": "B nói bây giờ nghe hiểu rồi.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你听懂了吗？",
+      "meaning": "A: Bạn nghe hiểu chưa?",
+      "options": [
+        "Đã nghe hiểu",
+        "Vẫn chưa hiểu",
+        "B không đưa ra xác nhận"
+      ],
+      "answer": 0,
+      "audio": "A: 你听懂了吗？\nB: 还没听懂，请再说一次。\nA: 明天上午九点，在图书馆见。\nB: 现在听懂了。明天九点见。",
+      "translation": "A: Bạn nghe hiểu chưa?\nB: Tôi vẫn chưa hiểu, xin nói lại một lần nữa.\nA: Chín giờ sáng mai, gặp ở thư viện.\nB: Bây giờ tôi hiểu rồi. Mai gặp lúc chín giờ.",
+      "audioPinyin": "A: Nǐ tīngdǒng le ma?\nB: Hái méi tīngdǒng, qǐng zài shuō yī cì.\nA: Míngtiān shàngwǔ jiǔ diǎn, zài túshūguǎn jiàn.\nB: Xiànzài tīngdǒng le. Míngtiān jiǔ diǎn jiàn."
+    },
+    {
+      "id": "zh-found-23-q06",
+      "lessonId": "zh-found-23",
+      "type": "listen",
+      "format": "typed",
+      "title": "Nghe hiểu, làm xong: bổ ngữ kết quả",
+      "prompt": "Giờ hẹn sáng mai là mấy giờ? Gõ HH:MM.",
+      "hint": "A nói 明天上午九点",
+      "explanation": "Chín giờ sáng là 09:00.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你听懂了吗？",
+      "meaning": "A: Bạn nghe hiểu chưa?",
+      "acceptedAnswers": [
+        "09:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 你听懂了吗？\nB: 还没听懂，请再说一次。\nA: 明天上午九点，在图书馆见。\nB: 现在听懂了。明天九点见。",
+      "translation": "A: Bạn nghe hiểu chưa?\nB: Tôi vẫn chưa hiểu, xin nói lại một lần nữa.\nA: Chín giờ sáng mai, gặp ở thư viện.\nB: Bây giờ tôi hiểu rồi. Mai gặp lúc chín giờ.",
+      "audioPinyin": "A: Nǐ tīngdǒng le ma?\nB: Hái méi tīngdǒng, qǐng zài shuō yī cì.\nA: Míngtiān shàngwǔ jiǔ diǎn, zài túshūguǎn jiàn.\nB: Xiànzài tīngdǒng le. Míngtiān jiǔ diǎn jiàn."
+    },
+    {
+      "id": "zh-found-23-q07",
+      "lessonId": "zh-found-23",
+      "type": "reading",
+      "format": "typed",
+      "title": "Nghe hiểu, làm xong: bổ ngữ kết quả",
+      "prompt": "An tìm thấy chìa khóa trong đâu? Chép hai chữ chỉ vật chứa.",
+      "hint": "Tìm câu có 后来",
+      "explanation": "An tìm thấy chìa khóa trong 书包, cặp sách.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你听懂了吗？",
+      "meaning": "A: Bạn nghe hiểu chưa?",
+      "acceptedAnswers": [
+        "书包"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安在家做作业。她写完了两页，但是没做完全部作业。她想出门，可是没找到钥匙。后来，她在书包里找到钥匙了。两页是两个页面，不是两本书。"
+    },
+    {
+      "id": "zh-found-23-q08",
+      "lessonId": "zh-found-23",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Nghe hiểu, làm xong: bổ ngữ kết quả",
+      "prompt": "An đã hoàn thành hết bài tập chưa?",
+      "hint": "Hai trang hoàn thành không đồng nghĩa toàn bộ",
+      "explanation": "Câu có 没做完全部作业.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你听懂了吗？",
+      "meaning": "A: Bạn nghe hiểu chưa?",
+      "options": [
+        "Đã hoàn thành hết",
+        "Không viết trang nào",
+        "Chưa hoàn thành hết"
+      ],
+      "answer": 2,
+      "passage": "安在家做作业。她写完了两页，但是没做完全部作业。她想出门，可是没找到钥匙。后来，她在书包里找到钥匙了。两页是两个页面，不是两本书。"
+    },
+    {
+      "id": "zh-found-24-q01",
+      "lessonId": "zh-found-24",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Giờ nào, bao lâu, mấy lần: thời lượng và số lượt",
+      "prompt": "Cụm nào chắc chắn chỉ thời lượng ba tháng trong mẫu bài?",
+      "hint": "Phân biệt tên tháng và khoảng thời gian",
+      "explanation": "三个月 có 个 là ba tháng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你每天学中文多长时间？",
+      "meaning": "A: Mỗi ngày bạn học tiếng Trung bao lâu?",
+      "options": [
+        "三月",
+        "三点",
+        "三个月"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "zh-found-24-q02",
+      "lessonId": "zh-found-24",
+      "type": "grammar",
+      "format": "typed",
+      "title": "Giờ nào, bao lâu, mấy lần: thời lượng và số lượt",
+      "prompt": "Nửa tiếng tương đương mấy phút? Gõ số.",
+      "hint": "半个小时 là nửa của 60 phút",
+      "explanation": "Nửa tiếng là 30 phút.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你每天学中文多长时间？",
+      "meaning": "A: Mỗi ngày bạn học tiếng Trung bao lâu?",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-24-q03",
+      "lessonId": "zh-found-24",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Giờ nào, bao lâu, mấy lần: thời lượng và số lượt",
+      "prompt": "Sắp xếp “hai năm”.",
+      "hint": "年 đếm trực tiếp",
+      "explanation": "两年 không cần 个.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你每天学中文多长时间？",
+      "meaning": "A: Mỗi ngày bạn học tiếng Trung bao lâu?",
+      "acceptedAnswers": [
+        "两年",
+        "两 年"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "年",
+        "两"
+      ]
+    },
+    {
+      "id": "zh-found-24-q04",
+      "lessonId": "zh-found-24",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Giờ nào, bao lâu, mấy lần: thời lượng và số lượt",
+      "prompt": "Muốn hỏi số lượt đi, chọn câu hỏi nào?",
+      "hint": "几点 là giờ nào, 多长时间 là bao lâu",
+      "explanation": "几次 hỏi mấy lần.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 你每天学中文多长时间？",
+      "meaning": "A: Mỗi ngày bạn học tiếng Trung bao lâu?",
+      "options": [
+        "你去过几次？",
+        "你几点去？",
+        "你学多长时间？"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "zh-found-24-q05",
+      "lessonId": "zh-found-24",
+      "type": "listen",
+      "format": "typed",
+      "title": "Giờ nào, bao lâu, mấy lần: thời lượng và số lượt",
+      "prompt": "Trong hội thoại, B học mỗi ngày bao nhiêu phút? Gõ số.",
+      "hint": "B trả lời 半个小时",
+      "explanation": "B học 30 phút; A mới là một tiếng.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你每天学中文多长时间？",
+      "meaning": "A: Mỗi ngày bạn học tiếng Trung bao lâu?",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 你每天学中文多长时间？\nB: 半个小时。你呢？\nA: 我学一个小时。\nB: 你每周去几次图书馆？\nA: 两次。",
+      "translation": "A: Mỗi ngày bạn học tiếng Trung bao lâu?\nB: Nửa tiếng. Còn bạn?\nA: Tôi học một tiếng.\nB: Mỗi tuần bạn đến thư viện mấy lần?\nA: Hai lần.",
+      "audioPinyin": "A: Nǐ měitiān xué Zhōngwén duō cháng shíjiān?\nB: Bàn ge xiǎoshí. Nǐ ne?\nA: Wǒ xué yī ge xiǎoshí.\nB: Nǐ měi zhōu qù jǐ cì túshūguǎn?\nA: Liǎng cì."
+    },
+    {
+      "id": "zh-found-24-q06",
+      "lessonId": "zh-found-24",
+      "type": "listen",
+      "format": "typed",
+      "title": "Giờ nào, bao lâu, mấy lần: thời lượng và số lượt",
+      "prompt": "A đến thư viện mấy lần mỗi tuần? Gõ số.",
+      "hint": "B hỏi 几次 và A trả lời 两次",
+      "explanation": "A đi hai lần mỗi tuần.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你每天学中文多长时间？",
+      "meaning": "A: Mỗi ngày bạn học tiếng Trung bao lâu?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 你每天学中文多长时间？\nB: 半个小时。你呢？\nA: 我学一个小时。\nB: 你每周去几次图书馆？\nA: 两次。",
+      "translation": "A: Mỗi ngày bạn học tiếng Trung bao lâu?\nB: Nửa tiếng. Còn bạn?\nA: Tôi học một tiếng.\nB: Mỗi tuần bạn đến thư viện mấy lần?\nA: Hai lần.",
+      "audioPinyin": "A: Nǐ měitiān xué Zhōngwén duō cháng shíjiān?\nB: Bàn ge xiǎoshí. Nǐ ne?\nA: Wǒ xué yī ge xiǎoshí.\nB: Nǐ měi zhōu qù jǐ cì túshūguǎn?\nA: Liǎng cì."
+    },
+    {
+      "id": "zh-found-24-q07",
+      "lessonId": "zh-found-24",
+      "type": "reading",
+      "format": "typed",
+      "title": "Giờ nào, bao lâu, mấy lần: thời lượng và số lượt",
+      "prompt": "An bắt đầu học tiếng Trung mỗi tối lúc mấy giờ? Gõ HH:MM theo 24 giờ.",
+      "hint": "晚上七点 là buổi tối",
+      "explanation": "Bảy giờ tối là 19:00.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你每天学中文多长时间？",
+      "meaning": "A: Mỗi ngày bạn học tiếng Trung bao lâu?",
+      "acceptedAnswers": [
+        "19:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安每天晚上七点学中文，每次学半个小时。她每周去两次图书馆，每次在图书馆看书一个小时。她还想在下个月开始学英语。下个月是下一个月，不是三月。"
+    },
+    {
+      "id": "zh-found-24-q08",
+      "lessonId": "zh-found-24",
+      "type": "reading",
+      "format": "typed",
+      "title": "Giờ nào, bao lâu, mấy lần: thời lượng và số lượt",
+      "prompt": "Mỗi lượt ở thư viện An đọc bao nhiêu phút? Gõ số.",
+      "hint": "Bài đọc nói 每次...一个小时",
+      "explanation": "Mỗi lượt một tiếng tức 60 phút.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你每天学中文多长时间？",
+      "meaning": "A: Mỗi ngày bạn học tiếng Trung bao lâu?",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安每天晚上七点学中文，每次学半个小时。她每周去两次图书馆，每次在图书馆看书一个小时。她还想在下个月开始学英语。下个月是下一个月，不是三月。"
+    },
+    {
+      "id": "zh-found-25-q01",
+      "lessonId": "zh-found-25",
+      "type": "grammar",
+      "format": "cloze",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "prompt": "因为下雨，___我坐公共汽车。",
+      "hint": "Chỗ trống nối kết quả với nguyên nhân",
+      "explanation": "因为…所以… dùng được cả cặp trong tiếng Trung.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你去过这个图书馆吗？",
+      "meaning": "A: Bạn từng đến thư viện này chưa?",
+      "acceptedAnswers": [
+        "所以"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      }
+    },
+    {
+      "id": "zh-found-25-q02",
+      "lessonId": "zh-found-25",
+      "type": "grammar",
+      "format": "ordering",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "prompt": "Sắp xếp “Rẽ phải ở giao lộ”.",
+      "hint": "Địa điểm rẽ đứng trước cụm hướng/động từ",
+      "explanation": "在路口往右拐 là một mẫu đúng.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你去过这个图书馆吗？",
+      "meaning": "A: Bạn từng đến thư viện này chưa?",
+      "acceptedAnswers": [
+        "在路口往右拐",
+        "在 路口 往 右 拐"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "tokens": [
+        "右",
+        "路口",
+        "拐",
+        "在",
+        "往"
+      ]
+    },
+    {
+      "id": "zh-found-25-q03",
+      "lessonId": "zh-found-25",
+      "type": "vocab",
+      "format": "mcq",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "prompt": "过 trong 过马路 có âm/chức năng nào?",
+      "hint": "Đây là động từ băng qua, không phải trợ từ kinh nghiệm",
+      "explanation": "过马路 đọc guò mǎlù.",
+      "goal": "communication",
+      "skill": "Từ vựng",
+      "phrase": "A: 你去过这个图书馆吗？",
+      "meaning": "A: Bạn từng đến thư viện này chưa?",
+      "options": [
+        "guo nhẹ, trợ từ kinh nghiệm",
+        "guò, động từ băng qua",
+        "guō, danh từ nồi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "zh-found-25-q04",
+      "lessonId": "zh-found-25",
+      "type": "listen",
+      "format": "typed",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "prompt": "A xác nhận rẽ ở giao lộ thứ mấy? Gõ số.",
+      "hint": "B hỏi lại thứ nhất nhưng A sửa",
+      "explanation": "A xác nhận 第二个, thứ hai.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你去过这个图书馆吗？",
+      "meaning": "A: Bạn từng đến thư viện này chưa?",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 你去过这个图书馆吗？\nB: 没去过。怎么走？\nA: 从学校一直走，在第二个路口往右拐。\nB: 第一个路口往右拐吗？\nA: 不是，是第二个。走十分钟就到。",
+      "translation": "A: Bạn từng đến thư viện này chưa?\nB: Chưa từng. Đi đường nào?\nA: Từ trường cứ đi thẳng, rẽ phải ở giao lộ thứ hai.\nB: Rẽ phải ở giao lộ thứ nhất phải không?\nA: Không, thứ hai. Đi bộ mười phút là đến.",
+      "audioPinyin": "A: Nǐ qùguo zhè ge túshūguǎn ma?\nB: Méi qùguo. Zěnme zǒu?\nA: Cóng xuéxiào yīzhí zǒu, zài dì èr ge lùkǒu wǎng yòu guǎi.\nB: Dì yī ge lùkǒu wǎng yòu guǎi ma?\nA: Bù shì, shì dì èr ge. Zǒu shí fēnzhōng jiù dào."
+    },
+    {
+      "id": "zh-found-25-q05",
+      "lessonId": "zh-found-25",
+      "type": "listen",
+      "format": "typed",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "prompt": "Theo hội thoại, đi bộ mất mấy phút? Gõ số.",
+      "hint": "Không lấy thời lượng từ bài đọc",
+      "explanation": "Hội thoại nói 走十分钟.",
+      "goal": "communication",
+      "skill": "Nghe hiểu",
+      "phrase": "A: 你去过这个图书馆吗？",
+      "meaning": "A: Bạn từng đến thư viện này chưa?",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "audio": "A: 你去过这个图书馆吗？\nB: 没去过。怎么走？\nA: 从学校一直走，在第二个路口往右拐。\nB: 第一个路口往右拐吗？\nA: 不是，是第二个。走十分钟就到。",
+      "translation": "A: Bạn từng đến thư viện này chưa?\nB: Chưa từng. Đi đường nào?\nA: Từ trường cứ đi thẳng, rẽ phải ở giao lộ thứ hai.\nB: Rẽ phải ở giao lộ thứ nhất phải không?\nA: Không, thứ hai. Đi bộ mười phút là đến.",
+      "audioPinyin": "A: Nǐ qùguo zhè ge túshūguǎn ma?\nB: Méi qùguo. Zěnme zǒu?\nA: Cóng xuéxiào yīzhí zǒu, zài dì èr ge lùkǒu wǎng yòu guǎi.\nB: Dì yī ge lùkǒu wǎng yòu guǎi ma?\nA: Bù shì, shì dì èr ge. Zǒu shí fēnzhōng jiù dào."
+    },
+    {
+      "id": "zh-found-25-q06",
+      "lessonId": "zh-found-25",
+      "type": "reading",
+      "format": "typed",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "prompt": "Giờ hẹn của An và Tiểu Minh là mấy giờ? Gõ HH:MM theo 24 giờ.",
+      "hint": "下午三点 là ba giờ chiều",
+      "explanation": "Đáp án 15:00, không phải 03:00.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你去过这个图书馆吗？",
+      "meaning": "A: Bạn từng đến thư viện này chưa?",
+      "acceptedAnswers": [
+        "15:00"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安和小明约好下午三点在图书馆见。安以前没去过，但是她找到了地址。从她家一直走，在第一个路口往左拐，走十五分钟就到。今天下雨，所以她坐公共汽车去。她到的时候，门开着，小明正在看书。地址是一个地方的位置资料。"
+    },
+    {
+      "id": "zh-found-25-q07",
+      "lessonId": "zh-found-25",
+      "type": "reading",
+      "format": "typed",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "prompt": "Theo bài đọc, nếu đi bộ mất mấy phút? Gõ số.",
+      "hint": "Đoạn đọc nói 十五分钟",
+      "explanation": "Không dùng mười phút của hội thoại.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你去过这个图书馆吗？",
+      "meaning": "A: Bạn từng đến thư viện này chưa?",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安和小明约好下午三点在图书馆见。安以前没去过，但是她找到了地址。从她家一直走，在第一个路口往左拐，走十五分钟就到。今天下雨，所以她坐公共汽车去。她到的时候，门开着，小明正在看书。地址是一个地方的位置资料。"
+    },
+    {
+      "id": "zh-found-25-q08",
+      "lessonId": "zh-found-25",
+      "type": "reading",
+      "format": "mcq",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "prompt": "Vì sao hôm nay An đi xe buýt?",
+      "hint": "Tìm 所以 và nguyên nhân trước đó",
+      "explanation": "今天下雨 nêu trời mưa.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你去过这个图书馆吗？",
+      "meaning": "A: Bạn từng đến thư viện này chưa?",
+      "options": [
+        "Vì thư viện đóng cửa",
+        "Vì cô ấy đã từng đến đó",
+        "Vì trời mưa"
+      ],
+      "answer": 2,
+      "passage": "安和小明约好下午三点在图书馆见。安以前没去过，但是她找到了地址。从她家一直走，在第一个路口往左拐，走十五分钟就到。今天下雨，所以她坐公共汽车去。她到的时候，门开着，小明正在看书。地址是一个地方的位置资料。"
+    },
+    {
+      "id": "zh-found-25-q09",
+      "lessonId": "zh-found-25",
+      "type": "reading",
+      "format": "typed",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "prompt": "Lúc An tới, Tiểu Minh đang làm gì? Chép hai chữ.",
+      "hint": "Nhìn chủ ngữ 小明 và 正在",
+      "explanation": "Tiểu Minh đang đọc sách.",
+      "goal": "communication",
+      "skill": "Đọc hiểu",
+      "phrase": "A: 你去过这个图书馆吗？",
+      "meaning": "A: Bạn từng đến thư viện này chưa?",
+      "acceptedAnswers": [
+        "看书"
+      ],
+      "normalization": {
+        "ignorePunctuation": true
+      },
+      "passage": "安和小明约好下午三点在图书馆见。安以前没去过，但是她找到了地址。从她家一直走，在第一个路口往左拐，走十五分钟就到。今天下雨，所以她坐公共汽车去。她到的时候，门开着，小明正在看书。地址是一个地方的位置资料。"
+    },
+    {
+      "id": "zh-found-25-q10",
+      "lessonId": "zh-found-25",
+      "type": "grammar",
+      "format": "mcq",
+      "title": "Hỏi đường và hẹn gặp: ôn tiếng Trung mở rộng",
+      "prompt": "Câu nào mô tả trạng thái cửa lúc An đến?",
+      "hint": "Trạng thái duy trì dùng V着",
+      "explanation": "门开着 là cửa mở; không nói ai mở.",
+      "goal": "communication",
+      "skill": "Cấu trúc câu",
+      "phrase": "A: 你去过这个图书馆吗？",
+      "meaning": "A: Bạn từng đến thư viện này chưa?",
+      "options": [
+        "门开着。",
+        "门很贵。",
+        "门没找到。"
+      ],
+      "answer": 0
+    }
+  ]
+}

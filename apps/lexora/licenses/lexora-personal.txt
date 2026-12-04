@@ -1,0 +1,3 @@
+LicenseRef-Lexora-Personal
+
+Bài giảng/câu hỏi Lexora tự biên soạn cho chủ dự án dùng cá nhân và gia đình. Không phải giáo trình/đề thi chính thức. Nội dung có hỗ trợ AI, chưa được kiểm định độc lập. Nhãn này chỉ ghi phạm vi sử dụng dự kiến của dự án; không thay thế các giấy phép bên thứ ba đi kèm, không hạn chế quyền CC BY-SA/BSD của dữ liệu nguồn và không xác lập quyền độc quyền đối với sự kiện/ngôn ngữ hoặc phần không được bảo hộ.

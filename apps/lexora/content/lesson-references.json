@@ -1,0 +1,17 @@
+{
+  "zh-found-01": [{"id":"mit-mitres_21g_003s11_pinyin","section":"Chương Sounds and symbols, mục 1–2: âm tiết và thanh điệu"},{"id":"mit-0-2-3","section":"Bản thu nguồn 0.2.3: thanh thấp; dùng cùng chương Pinyin"}],
+  "zh-found-02": [{"id":"mit-mitres_21g_003s11_pinyin","section":"Mục 3: hệ thanh mẫu"},{"id":"mit-0-3-1","section":"Bản thu nguồn 0.3.1: bảng phụ âm, khác hội thoại Lexora"}],
+  "zh-found-03": [{"id":"mit-mitres_21g_003s11_pinyin","section":"Mục 3–4: thanh mẫu và vận mẫu"}],
+  "zh-found-04": [{"id":"mit-mitres_21g_003s11_pinyin","section":"Mục 5: tonal shifts và apostrophe; cách ghi Pinyin của bản nguồn có quy ước riêng"}],
+  "zh-pinyin-map": [{"id":"mit-mitres_21g_003s11_pinyin","section":"Toàn chương để tra hệ âm; có phần tổng kết và bài tập"}],
+  "zh-found-16": [{"id":"mit-mitres_21g_003s11_char01","section":"Character Lesson 1: hình thức, chức năng và cách viết chữ"}],
+  "zh-found-17": [{"id":"mit-mitres_21g_003s11_stroke01","section":"Luyện thêm các chữ trong mẫu thứ tự nét gốc; tập chữ khác bộ câu tập Lexora"}],
+  "zh-found-21": [{"id":"mit-mitres_21g_003s11_unit06","section":"Mục 6.3: Verb-guo, câu hỏi và phủ định kinh nghiệm"},{"id":"mit-6-3-5","section":"Hội thoại nguồn 6.3.5 để luyện thêm, không phải lời thoại bài Lexora"}],
+  "zh-found-22": [{"id":"mit-mitres_21g_003s11_unit09","section":"Mục 9.4: Verb-zhe, trạng thái duy trì và bối cảnh"}],
+  "zh-found-23": [{"id":"mit-mitres_21g_003s11_unit07","section":"Mục 7.1: verb combinations; mở đầu phân biệt hành động và kết quả"}],
+  "zh-found-24": [{"id":"mit-mitres_21g_003s11_unit07","section":"Mục 7.8: Duration, đơn vị và vị trí thời lượng"}],
+  "zh-found-25": [{"id":"mit-mitres_21g_003s11_unit06","section":"Mục 6.7: Directions; luyện thêm chỉ đường theo ngữ cảnh nguồn"}],
+  "en-found-22": [{"id":"ung-brehe-grammar","section":"Chương 7: Personal Pronouns. Tra cứu thêm bằng tiếng Anh khi đã có nền."}],
+  "en-found-23": [{"id":"ung-brehe-grammar","section":"Chương 6: Prepositions. Sách phân tích ngữ pháp, không thay bài giao tiếp tiếng Việt."}],
+  "en-found-24": [{"id":"ung-brehe-grammar","section":"Chương 4: Adjectives; tra phần comparative khi đã hiểu ví dụ Lexora."}]
+}
