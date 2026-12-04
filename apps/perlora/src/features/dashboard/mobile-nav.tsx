@@ -1,0 +1,150 @@
+'use client';
+
+// MobileNav: bottom navigation cho mobile (< 768px). 4 nav chính +
+// 1 FAB trung tâm cho Quick Add (mở TransactionForm).
+// Giảm tải header trên mobile, tăng thumb reach.
+// Href buildLocalizedHref để URL khớp locale prefix.
+//
+// Dùng createPortal render trực tiếp vào document.body để hoàn toàn thoát khỏi
+// flex/grid layout — đảm bảo bottom bar luôn ở đáy viewport bất kể
+// loading skeleton ngắn hay page content height thay đổi.
+//
+// === Visual-viewport-correct positioning (CSS-only) ===
+// `position: fixed; bottom: 0` neo theo LAYOUT viewport (~844px iPhone 14),
+// không theo VISUAL viewport (mobile Safari address bar ẩn/hiện làm
+// visual viewport co/giãn ~750↔844). Hệ quả: khi address bar visible, bar
+// nằm ngoài visible area 30-90px → user thấy khoảng đen dưới skeleton.
+//
+// Fix: bọc bar trong wrapper `position: fixed; inset: 0; height: 100dvh`
+// (dynamic viewport = visual viewport hiện tại), `flex flex-col justify-end`,
+// `pointer-events-none` ngoài / `pointer-events-auto` trên nav. Khi address
+// bar collapse → wrapper grow → bar vẫn ở bottom của wrapper = visual
+// viewport bottom. Khi browser không support dvh → fallback 100vh (luôn = 844
+// = layout viewport) → bar ở đáy layout viewport (chấp nhận được trên
+// desktop và mobile browser hiện đại đều support dvh từ Safari 15.4).
+import { useState, useSyncExternalStore } from 'react';
+import { createPortal } from 'react-dom';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { LayoutDashboard, Receipt, Wallet, Target, Plus } from 'lucide-react';
+import { cn } from '@/lib/utils';
+import { buildLocalizedHref, getLocale } from '@/lib/i18n/locale-path';
+import * as m from '@/paraglide/messages';
+import { NavLinkIcon } from './nav-link-icon';
+
+interface NavLink {
+  href: string;
+  label: () => string;
+  icon: typeof LayoutDashboard;
+}
+
+const links: NavLink[] = [
+  { href: '/dashboard', label: () => m.nav_overview(), icon: LayoutDashboard },
+  { href: '/transactions', label: () => m.nav_transactions(), icon: Receipt },
+  { href: '/accounts', label: () => m.nav_accounts(), icon: Wallet },
+  { href: '/budgets', label: () => m.nav_budgets(), icon: Target },
+];
+
+// Subscribe noop để đánh dấu "đã mount trên client". Server snapshot = false
+// (chưa mount), client snapshot = true (đã mount). Dùng useSyncExternalStore
+// thay vì useEffect + setState tránh cascading render và đúng concurrent React.
+function subscribe() {
+  return () => {};
+}
+
+export function MobileNav() {
+  const pathname = usePathname();
+  // Chỉ render portal sau khi mount trên client để tránh hydration mismatch.
+  const mounted = useSyncExternalStore(subscribe, () => true, () => false);
+  if (!mounted) return null;
+
+  return createPortal(
+    // Wrapper full visual viewport (100dvh = dynamic = hiện tại). Khi mobile
+    // address bar ẩn/hiện, dvh resize → wrapper re-layout → bar (justify-end)
+    // luôn ở đáy wrapper = đáy visual viewport user nhìn thấy.
+    // pointer-events-none trên wrapper để không chặn click ngoài bar;
+    // pointer-events-auto trên nav để nav vẫn nhận tap.
+    <div
+      aria-hidden="false"
+      className="pointer-events-none fixed inset-0 z-40 flex flex-col justify-end lg:hidden"
+      style={{ height: '100dvh' }}
+    >
+      <nav
+        aria-label="Mobile navigation"
+        className="pointer-events-auto border-t border-border bg-card shadow-[0_-4px_20px_-12px_var(--foreground)]"
+      >
+        <div className="flex w-full items-end justify-between px-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2">
+          {links.map((link) => {
+            const Icon = link.icon;
+            const localizedHref = buildLocalizedHref(link.href, getLocale());
+            const active = pathname === localizedHref || pathname?.startsWith(localizedHref + '/');
+            const label = link.label();
+            return (
+              <Link
+                prefetch={false}
+                key={link.href}
+                href={localizedHref}
+                aria-current={active ? 'page' : undefined}
+                aria-label={label}
+                title={label}
+                className={cn(
+                  // 48pt touch target (Apple HIG). flex-1 để 4 nav chia đều.
+                  'flex min-h-12 min-w-0 flex-1 flex-col items-center justify-center gap-1 px-0.5 py-1.5',
+                )}
+              >
+                <span
+                  className={cn(
+                    'inline-flex h-8 w-12 items-center justify-center rounded-md border transition-all motion-safe:active:scale-95',
+                    active
+                      ? 'border-border bg-secondary text-secondary-foreground shadow-brutal-sm'
+                      : 'border-transparent text-muted-foreground',
+                  )}
+                >
+                  <NavLinkIcon
+                    icon={Icon}
+                    className={cn(
+                      'size-6 shrink-0',
+                      active ? 'text-secondary-foreground' : 'text-muted-foreground',
+                    )}
+                  />
+                </span>
+                <span className="w-full truncate text-center text-[10px] leading-tight font-medium">{label}</span>
+              </Link>
+            );
+          })}
+        </div>
+      </nav>
+    </div>,
+    document.body,
+  );
+}
+
+/**
+ * QuickAddFab — nút ghi nhanh ở góc dưới mobile; điều hướng nằm trên header.
+ * pointer-events-none trên wrapper / auto trên button.
+ */
+export function QuickAddFab() {
+  const [open, setOpen] = useState(false);
+  function openQuickAdd() {
+    window.dispatchEvent(new CustomEvent('pfm:open-quick-add'));
+    setOpen(false);
+  }
+  return (
+    // Theo visual viewport và chừa khoảng an toàn cho home indicator.
+    <div
+      className="pointer-events-none fixed inset-0 z-40 lg:hidden"
+      style={{ height: '100dvh' }}
+    >
+      <button
+        type="button"
+        aria-label={m.quick_add_aria()}
+        aria-expanded={open}
+        onClick={openQuickAdd}
+        className="pointer-events-auto absolute right-4 inline-flex size-14 items-center justify-center rounded-2xl border border-primary bg-primary text-primary-foreground shadow-brutal transition-colors hover:bg-primary/90"
+        style={{ bottom: 'calc(1.25rem + env(safe-area-inset-bottom))' }}
+      >
+        <Plus className="size-6" aria-hidden />
+      </button>
+    </div>
+  );
+}

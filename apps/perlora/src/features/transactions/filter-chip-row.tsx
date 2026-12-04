@@ -1,0 +1,82 @@
+'use client';
+
+// FilterChipRow: chip pill để filter theo type giao dịch.
+// URL-driven filters distinguish actual income/expenses from internal movements.
+import { useRouter } from 'next/navigation';
+import { useTransition } from 'react';
+import { ArrowDownLeft, ArrowUpRight, ArrowLeftRight, ListFilter } from 'lucide-react';
+
+import type { Transaction } from '@/types/database';
+import * as m from '@/paraglide/messages';
+
+const TYPE_VALUES = ['income', 'expense', 'transfer'] as const satisfies readonly Transaction['type'][];
+
+interface ChipDef {
+  value: Transaction['type'] | null;
+  label: () => string;
+  icon: React.ComponentType<{ className?: string }>;
+}
+
+const CHIPS: ChipDef[] = [
+  { value: null, label: () => m.transactions_filter_all_chip(), icon: ListFilter },
+  { value: 'income', label: () => m.transactions_filter_income_chip(), icon: ArrowDownLeft },
+  { value: 'expense', label: () => m.transactions_filter_expense_chip(), icon: ArrowUpRight },
+  { value: 'transfer', label: () => m.transactions_type_transfer(), icon: ArrowLeftRight },
+];
+
+interface FilterChipRowProps {
+  currentType: Transaction['type'] | null;
+}
+
+export function FilterChipRow({ currentType }: FilterChipRowProps) {
+  const router = useRouter();
+  const [pending, startTransition] = useTransition();
+
+  const setType = (value: Transaction['type'] | null) => {
+    const params = new URLSearchParams(window.location.search);
+    if (value === null) {
+      params.delete('type');
+    } else {
+      params.set('type', value);
+    }
+    // Đặt lại phân trang khi đổi loại giao dịch.
+    params.delete('before');
+    params.delete('page');
+    startTransition(() => {
+      router.push(`?${params.toString()}`, { scroll: false });
+    });
+  };
+
+  // Optional: kiểm tra value thuộc TYPE_VALUES để TS không complain
+  void TYPE_VALUES;
+
+  return (
+    <div
+      className="flex flex-wrap items-center gap-2"
+      role="group"
+      aria-label={m.transactions_filter_label()}
+    >
+      {CHIPS.map((chip) => {
+        const active = chip.value === currentType;
+        const Icon = chip.icon;
+        return (
+          <button
+            key={chip.value ?? 'all'}
+            type="button"
+            disabled={pending}
+            onClick={() => setType(chip.value)}
+            aria-pressed={active}
+            className={
+              active
+                ? 'inline-flex items-center gap-1.5 rounded-lg border border-border bg-secondary px-3 py-1.5 font-heading text-xs font-semibold text-secondary-foreground shadow-brutal-sm transition-all'
+                : 'inline-flex items-center gap-1.5 rounded-lg border border-border bg-background px-3 py-1.5 font-heading text-xs font-semibold text-foreground shadow-brutal-sm transition-all hover:shadow-brutal disabled:opacity-50'
+            }
+          >
+            <Icon className="size-3.5" />
+            {chip.label()}
+          </button>
+        );
+      })}
+    </div>
+  );
+}

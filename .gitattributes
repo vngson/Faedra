@@ -1,2 +1,4 @@
 # Preserve the captured function body bytes, including mixed CRLF/LF.
 infra/supabase/baseline/20261204000000_perlora_public.sql -text whitespace=cr-at-eol
+# Retain upstream font license text byte-for-byte, including trailing spaces.
+apps/perlora/public/fonts/OFL-*.txt whitespace=-blank-at-eol
