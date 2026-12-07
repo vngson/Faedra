@@ -8,6 +8,12 @@
     "node": ">=24.22.0"
   },
   "scripts": {
+    "family:configure": "node scripts/family.mjs configure",
+    "family:build": "node scripts/family.mjs build",
+    "family:start": "node scripts/family.mjs start",
+    "family:dev": "node scripts/family.mjs dev",
+    "family:status": "node scripts/family.mjs status",
+    "family:firewall": "powershell -NoProfile -File scripts/enable-family-lan.ps1",
     "dev": "pnpm --filter faedra-home dev",
     "dev:home": "pnpm --filter faedra-home dev",
     "dev:perlora": "pnpm --filter perlora dev",

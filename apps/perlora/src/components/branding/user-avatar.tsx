@@ -4,12 +4,7 @@
 // Nav phụ (Danh mục, Định kỳ, Cài đặt) đặt ở đây để header gọn 1 dòng.
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import {
-  LogOut,
-  Repeat,
-  Settings as SettingsIcon,
-  Tag,
-} from 'lucide-react';
+import { LogOut } from 'lucide-react';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -22,6 +17,7 @@ import {
 import { logoutAction } from '@/features/auth/actions';
 import { buildLocalizedHref, getLocale } from '@/lib/i18n/locale-path';
 import * as m from '@/paraglide/messages';
+import { secondaryLinks } from '@/features/dashboard/nav-links';
 
 interface UserAvatarProps {
   email: string;
@@ -32,12 +28,6 @@ function initials(email: string): string {
   const local = email.split('@')[0] ?? '';
   return (local[0] ?? '?').toUpperCase();
 }
-
-const secondaryLinks = [
-  { href: '/categories', label: () => m.nav_categories(), icon: Tag },
-  { href: '/recurring', label: () => m.nav_recurring(), icon: Repeat },
-  { href: '/settings', label: () => m.nav_settings(), icon: SettingsIcon },
-] as const;
 
 export function UserAvatar({ email }: UserAvatarProps) {
   const pathname = usePathname();

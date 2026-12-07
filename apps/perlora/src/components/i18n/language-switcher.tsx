@@ -31,6 +31,7 @@ import {
   type Locale,
 } from '@/lib/i18n/locale-path';
 import * as m from '@/paraglide/messages';
+import { integratedPath } from '@faedra/navigation/paths';
 
 const LABEL: Record<Locale, () => string> = {
   vi: () => m.settings_locale_vi(),
@@ -49,7 +50,7 @@ export function LanguageSwitcher() {
       const target = buildLocalizedHref(pathname ?? '/', locale);
       // Cookie hint cho lần truy cập sau. URL là source of truth cho lần này.
       setLocale(locale, { reload: false });
-      window.location.href = target;
+      window.location.href = integratedPath(target, '/perlora', process.env.NEXT_PUBLIC_FAEDRA_INTEGRATED === '1');
     });
   }
 

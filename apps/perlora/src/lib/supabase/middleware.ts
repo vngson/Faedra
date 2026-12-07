@@ -1,6 +1,8 @@
 // Helper để refresh session trong middleware.
 // Tách ra để middleware.ts ở root được gọn.
-import { createServerClient } from '@supabase/ssr';
+import { createServerClient as sdkClient } from '@supabase/ssr';
+import { createLocalServerClient } from '@faedra/auth/local';
+const createServerClient=process.env.FAEDRA_INTEGRATED==='1'?createLocalServerClient:sdkClient;
 import { AuthError } from '@supabase/supabase-js';
 import { NextResponse, type NextRequest } from 'next/server';
 
@@ -16,6 +18,7 @@ function clearAuthCookies(request: NextRequest, response: NextResponse) {
   for (const c of request.cookies.getAll()) {
     if (
       c.name.startsWith('sb-') ||
+      c.name.startsWith('faedra-local-auth') ||
       c.name.startsWith('supabase-auth') ||
       names.has(c.name)
     ) {

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { headers } from "next/headers";
+import { FaedraShell } from '@faedra/navigation';
+import '@faedra/navigation/styles.css';
 import "./fonts.css";
 import { Toaster } from "@/components/ui/sonner";
 import { ThemeProvider } from "@/components/theme/theme-provider";
@@ -48,7 +50,7 @@ export default async function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          {children}
+          {process.env.FAEDRA_INTEGRATED === '1' ? <FaedraShell app="perlora">{children}</FaedraShell> : children}
           <Toaster richColors position="bottom-right" />
         </ThemeProvider>
       </body>

@@ -10,7 +10,7 @@ const MAX_AGE_MS = 5000;
 /** Ignore UI cookies and ordering; include the current values of every Auth cookie chunk. */
 export function authCookieBinding(cookies: { name: string; value: string }[]): string {
   return JSON.stringify(cookies
-    .filter(c => c.value && (c.name.startsWith('sb-') || c.name.startsWith('supabase-auth')))
+    .filter(c => c.value && (c.name.startsWith('sb-') || c.name.startsWith('supabase-auth') || (process.env.FAEDRA_INTEGRATED==='1'&&c.name.startsWith('faedra-local-auth'))))
     .map(({ name, value }) => ({ name, value }))
     .sort((a, b) => a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
 }

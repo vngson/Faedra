@@ -2,6 +2,68 @@
 
 Không gian gia đình chạy local: quản lý việc cần làm, mở Perlora/Lexora và thêm các ứng dụng con. Giao diện lấy trực tiếp từ `feadra-v5.html`: giữ nguyên hai khối CSS gốc, font serif/Segoe UI, sidebar son, hình nhận diện rồng–tiên, họa tiết trống đồng và thứ tự các khối nội dung. Hình nhúng được tách thành WebP local, giữ nguyên byte. `apps/home/public/enhancements.css` chỉ bổ sung giao diện thao tác, không thay hệ thiết kế gốc. Tiêu đề dùng Times New Roman thay Georgia để có đủ glyph tiếng Việt trên Windows, tránh tách dấu do fallback.
 
+## Faedra tích hợp — một đăng nhập, một địa chỉ LAN
+
+Các lệnh `family:*` chạy Home, Perlora và Lexora trong cùng một origin: `/`, `/perlora` và `/lexora`. Hai app con mở cùng tab, có khung điều hướng Faedra bên ngoài và giữ giao diện nghiệp vụ hiện có; không dùng iframe. Các tiến trình app phía sau chỉ nghe loopback, gateway Faedra phục vụ tại **http://localhost:4173** và địa chỉ LAN được in khi khởi động.
+
+Chế độ này dùng **tài khoản Supabase/Perlora hiện tại** làm đăng nhập chung. Chỉ tài khoản chủ được người vận hành chọn rõ ràng có quyền vào; không tự nhận người đăng nhập đầu tiên làm chủ, không tự gộp tài khoản theo email/tên. Đây là bản dùng cá nhân trước, chưa có luồng mời thêm thành viên.
+
+### Cài đặt và chọn chủ sở hữu
+
+Cần Node >=24.22.0, pnpm 12.16.1 và cấu hình Supabase hiện có trong `apps/perlora/.env`. Không nhập mật khẩu vào command line hoặc Git:
+
+```sh
+pnpm install --frozen-lockfile
+pnpm family:configure --owner-email <email-Perlora-cua-ban>
+```
+
+`configure` chỉ đọc danh sách tài khoản hiện tại để chọn đúng UUID, không tạo user, đổi mật khẩu hoặc sửa dữ liệu Supabase. Nó lưu UUID chủ và khóa gateway trong `.test-artifacts/integration/config.json`, được ignore khỏi Git. Chạy lại cùng chủ giữ khóa; khác chủ sẽ bị từ chối để tránh chuyển quyền dữ liệu âm thầm.
+
+Với checkout mới, giữ nguyên SQLite đã có trong `apps/home/runtime/faedra.sqlite` và `apps/lexora/runtime/lexora.sqlite`. Lệnh family từ chối database bị thiếu/rỗng; phục hồi từ bản sao đã kiểm chứng trước khi dùng dữ liệu thật, không chạy seed/reset để thay cho khôi phục. Helper sao lưu dùng SQLite backup API, không chép riêng file đang WAL:
+
+```sh
+node scripts/integration-backup.mjs sqlite
+```
+
+Checkpoint nằm trong `.test-artifacts/integration/checkpoints/<thoi-diem>`, có SQLite, manifest số dòng/SHA256 từng bảng và bản cấu hình riêng tư. Không commit, chia sẻ công khai hoặc xóa `.test-artifacts` như cache.
+
+### Build và chạy
+
+Dừng bản đang chiếm cổng 4173 cùng các process nội bộ 14173/13456/15173 trước khi đổi chế độ; launcher từ chối cổng bận thay vì tự kill tiến trình khác.
+
+```sh
+pnpm family:build
+pnpm family:start
+```
+
+Build tích hợp dùng `.next-faedra`, tách khỏi `.next` của bản standalone. Khi phát triển có thể dùng `pnpm family:dev` thay `family:start`; không chạy hai lệnh cùng lúc. `pnpm family:status` kiểm tra các cổng. **Ctrl+C tại terminal khởi chạy** dừng gateway và đúng ba tiến trình app mà launcher đó tạo.
+
+Mở **http://localhost:4173/auth/login** trên máy chủ. Thiết bị khác cùng mạng mở **http://<IP-LAN-may-chu>:4173**; xem dòng `LAN:` trong terminal. IP có thể đổi theo mạng, không dùng `localhost` trên điện thoại để chỉ máy tính. Máy chủ cần bật và server cần đang chạy.
+
+Trên Windows, nếu firewall chưa cho thiết bị khác truy cập, chạy PowerShell Administrator tại root:
+
+```powershell
+pnpm family:firewall
+# Nếu dùng Ethernet hoặc binary Node khác:
+powershell -NoProfile -File scripts/enable-family-lan.ps1 -InterfaceAlias 'Ethernet' -NodePath 'C:\duong-dan\node.exe'
+```
+
+Rule chỉ cho Node/cổng Faedra trên interface đã chọn từ `LocalSubnet`, không tắt firewall hoặc mở cổng router ra Internet. HTTP LAN hiện chưa mã hóa đường truyền; chỉ dùng mạng gia đình tin cậy. Không cấu hình port forwarding/public tunnel cho bản này.
+
+### Liên kết Lexora một lần
+
+Sau khi đăng nhập Faedra, lần đầu vào `/lexora` sẽ yêu cầu **tên đăng nhập và mật khẩu Lexora cũ** tại `/auth/link-lexora`. Nhập thông tin trực tiếp trên trang; xác minh thành công sẽ ánh xạ UUID chủ sang đúng hồ sơ/tiến độ đã có. Không lưu mật khẩu rõ, không đổi salt/hash cũ hoặc tạo lại lịch sử học. Mapping riêng nằm trong `apps/lexora/runtime/faedra-links.sqlite`; helper checkpoint ở trên sao lưu thêm file này khi đã tồn tại và cấu hình tích hợp. Hồ sơ đã liên kết không tự đổi sang hồ sơ khác khi nhập một username mới.
+
+Những lần sau, session chung dùng cho cả ba app. Đăng xuất Faedra xóa phiên của trình duyệt hiện tại trên cả ba đường dẫn; đăng nhập trên từng thiết bị LAN tạo phiên riêng, không sao chép cookie qua thiết bị.
+
+### Dữ liệu, phụ thuộc mạng và quay lại bản cũ
+
+- Home và Lexora tiếp tục dùng SQLite hiện tại trong `apps/`; dữ liệu tài chính tiếp tục nằm trong Supabase hiện có. Chế độ này không chuyển dữ liệu thật sang PostgreSQL local, không phụ thuộc Docker/WSL và không dùng tài khoản fixture của bản thử 8080.
+- **Web chạy local không đồng nghĩa hoàn toàn offline:** đăng nhập chung và nghiệp vụ tài chính vẫn cần máy chủ kết nối tới Supabase qua Internet. Mất Auth không được tự hạ xuống quyền guest.
+- Link builtin Perlora/Lexora được phân giải thành đường dẫn nội bộ khi tích hợp; URL tùy chỉnh vẫn được giữ. Không đổi URL trong database chỉ để chuyển chế độ.
+- Để quay lại standalone: dừng `family:*` bằng Ctrl+C, sau đó chạy `pnpm dev:all`. Không restore snapshot cũ lên database đang có ghi mới. Các app dùng lại dữ liệu hiện tại; Lexora standalone vẫn đăng nhập bằng tài khoản cũ.
+- Bản thử PostgreSQL/SSO bằng fixture tại 8080 vẫn có runbook và lifecycle riêng ở phần bên dưới; không dùng các lệnh `auth:trial:*`, `local:up` hoặc reset trial để vận hành bản family này.
+
 ## Cấu trúc và chạy
 
 Faedra là pnpm workspace. Cả ba app dùng Next.js/React/TypeScript, giữ API và dữ liệu riêng:
@@ -14,7 +76,7 @@ scripts/        launcher chung
 docs/           kế hoạch và biên bản chuyển đổi
 ```
 
-Hướng tiếp theo: phát triển local trước, triển khai online nhiều thiết bị về sau. Xem [phương án tài khoản, đăng nhập và database chung — giai đoạn 5](docs/phase5-identity-and-data-plan.md). Bản chính ở các cổng cũ vẫn dùng tài khoản/backend hiện tại; bản local chung bên dưới đã có SSO và PostgreSQL.
+Phát triển local trước, triển khai online nhiều thiết bị về sau. Phần `family:*` ở trên là chế độ tích hợp dùng dữ liệu hiện tại. Các lệnh standalone bên dưới giữ backend/tài khoản riêng khi không bật chế độ tích hợp. Xem [phương án tài khoản/database và lịch sử bản thử giai đoạn 5](docs/phase5-identity-and-data-plan.md).
 
 Đã có [Supabase local riêng và baseline schema — đợt 5A](docs/phase5a-local-baseline.md): `pnpm db:local:up`, `pnpm db:local:check`, `pnpm db:local:restore-test`, `pnpm db:local:stop`. Chỉ dùng dữ liệu giả, chưa kết nối ba app hiện tại vào stack này.
 
@@ -53,7 +115,7 @@ pnpm dev:lexora    # Chỉ Lexora, giới hạn localhost
 | Perlora | http://localhost:3456 | apps/perlora |
 | Lexora | http://localhost:5173 | apps/lexora |
 
-Máy hiện tại chạy Faedra production tại 4173, Perlora dev tại 3456 và Lexora Next.js production tại 5173. PID/start token, cwd, log và quyền quản lý nằm trong `.test-artifacts/active-ecosystem.json`. Launcher hiện tại chỉ quản lý Faedra; Perlora/Lexora được chạy riêng và cần dừng riêng khi khởi động lại. Luôn xác minh PID/cwd/start token trước khi gửi signal. Không chạy từ source gốc. Xem [biên bản giai đoạn 4, backup và rollback](docs/phase4-next-ecosystem.md).
+Các cổng trong bảng dành cho chế độ standalone. Bản tích hợp dùng `pnpm family:start` và các cổng nội bộ như đầu trang; không dùng metadata tiến trình cũ để dừng bản family. Thông tin vận hành và backup của giai đoạn standalone được lưu tại [biên bản giai đoạn 4](docs/phase4-next-ecosystem.md).
 
 `pnpm dev:all` sinh Paraglide trước khi chạy `scripts/ecosystem.mjs`. Launcher dùng `ecosystem.json` với đường dẫn nội bộ workspace, không chạy từ hai source cũ. Nếu cổng đã được dùng, launcher giữ tiến trình hiện có và in thông báo để bạn kiểm tra đúng app. Ctrl+C dừng các tiến trình do launcher tạo. Một app thoát không kéo theo các app còn lại. Thêm `--home-production` khi chạy launcher trực tiếp để dùng bản build Home; các app khác vẫn theo `ecosystem.json`. Muốn chạy trực tiếp bằng `node scripts/ecosystem.mjs`, hãy chạy `pnpm --filter perlora paraglide:compile` trước khi dùng source mới.
 
@@ -69,7 +131,7 @@ Chỉ có một `pnpm-lock.yaml` ở root; không chạy `npm install` hoặc t�
 
 - **Tổng quan:** khối nhận diện và gia đình, hai ứng dụng, công việc và lịch theo đúng bố cục mẫu. Thanh tiến độ tính từ dữ liệu thật; không tự thêm công việc mẫu vào database.
 - **Việc cần làm:** thêm/sửa tiêu đề, hạn và ghi chú; hoàn thành, tìm kiếm, lọc; xóa có hoàn tác trong 15 giây. Việc quá hạn có nhãn rõ.
-- **Ứng dụng:** thêm/sửa/gỡ liên kết HTTP/HTTPS. App mở trong tab mới, giữ đăng nhập và dữ liệu riêng. Gỡ liên kết không gỡ phần mềm hoặc xóa dữ liệu app đó.
+- **Ứng dụng:** thêm/sửa/gỡ liên kết HTTP/HTTPS. Trong chế độ family, Perlora/Lexora builtin mở bên trong Faedra cùng tab và dùng session chung. Link tùy chỉnh vẫn giữ đích người dùng chọn; gỡ liên kết không gỡ phần mềm hoặc xóa dữ liệu app đó.
 - **Lịch gia đình:** hiển thị hạn làm của công việc, chọn ngày/tháng để xem việc sắp tới. Nút thêm lịch tạo một công việc có hạn; chưa có bộ lưu sự kiện lịch độc lập.
 - **Cài đặt:** xuất JSON, nhập có xác nhận thay thế; trước khi nhập trình duyệt tải bản sao dữ liệu hiện tại. Hãy giữ tệp tải xuống. Tệp nhập tối đa 2 MB, phiên bản 1; server kiểm tra toàn bộ trước khi thay thế bằng transaction.
 - **Tìm kiếm:** Ctrl+K tìm các mục điều hướng và ứng dụng. Thông báo hiển thị công việc đến hạn, không dùng thông báo giả trong mẫu.
@@ -89,11 +151,11 @@ Danh mục hiển thị lưu trong SQLite, còn `ecosystem.json` chỉ điều k
 
 `apps/home/runtime/faedra.sqlite` chứa việc và danh mục app; SQLite WAL có thể tạo thêm `.sqlite-wal`/`.sqlite-shm`. Lexora dùng `apps/lexora/runtime/lexora.sqlite`; Perlora tiếp tục dùng Supabase hiện tại. Không đưa runtime vào Git. Vào **Cài đặt → Tải bản sao lưu** khi server đang chạy; nếu chép database thủ công, dừng Faedra trước. Sao lưu Faedra không bao gồm dữ liệu Perlora/Lexora.
 
-Faedra lắng nghe `127.0.0.1`, chỉ nhận Host localhost/127.0.0.1 và chặn yêu cầu khác origin. Chưa có đăng nhập, phân quyền hoặc đồng bộ trực tiếp giữa các tab: tải lại hoặc quay về tab để cập nhật. Mọi trình duyệt truy cập server local dùng chung dữ liệu Faedra. Không mở cổng ra Internet/LAN khi chưa có xác thực.
+Ở chế độ standalone, Faedra lắng nghe `127.0.0.1`, chỉ nhận Host localhost/127.0.0.1 và chặn yêu cầu khác origin; không có đăng nhập chung. Chế độ family thêm xác thực chủ, session chung và gateway LAN như phần hướng dẫn đầu trang. Chưa có đồng bộ trực tiếp giữa các tab: tải lại hoặc quay về tab để cập nhật. Không mở bản standalone ra LAN/Internet khi chưa có xác thực.
 
 ## Sau bản local
 
-Giữ các app độc lập. Trước khi deploy: chọn môi trường hỗ trợ Node/SQLite bền vững hoặc thay adapter lưu trữ; thêm tài khoản, gia đình và phân quyền; cấu hình HTTPS và URL app thật. Khi cần tổng hợp tiến độ học/thu chi, thêm API riêng có quyền truy cập rõ ràng; không đọc trực tiếp database của các app con. Chưa triển khai SSO, nhúng iframe, dashboard tài chính hoặc đồng bộ học tập.
+Giữ các app độc lập trong workspace. Trước khi deploy: chọn môi trường hỗ trợ Node/SQLite bền vững hoặc thay adapter lưu trữ; mở rộng mô hình tài khoản, gia đình và phân quyền; cấu hình HTTPS và URL app thật. Khi cần tổng hợp tiến độ học/thu chi, thêm API riêng có quyền truy cập rõ ràng; không đọc trực tiếp database của các app con. Đăng nhập chung hiện giới hạn một chủ trong chế độ family; chưa có dashboard tài chính hoặc đồng bộ học tập.
 
 ## Kiểm tra
 
@@ -110,7 +172,7 @@ pnpm build         # Production build lần lượt Home, Perlora, Lexora
 
 Kiểm tra SQLite lưu qua lần mở lại, phục hồi nguyên tử, validation ngày/URL, CRUD HTTP, sao lưu, chặn origin/host, giới hạn request và không lộ tệp nội bộ.
 
-Hai test ở root kiểm tra launcher từ chối cổng không hợp lệ và giữ nguyên tiến trình đang dùng cổng. Alias assets tạm ở root đã được bỏ sau khi dừng Faedra cũ; app hiện tại đọc trực tiếp `apps/home/public`.
+Các test ở root kiểm tra lifecycle, gateway LAN, đăng nhập/refresh/đăng xuất chung, quyền hồ sơ và khôi phục dữ liệu. App Home đọc assets trực tiếp từ `apps/home/public`.
 
 ## Dữ liệu khi đổi checkout hoặc máy
 

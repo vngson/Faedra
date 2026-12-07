@@ -21,4 +21,13 @@ await compile({
   project: resolve(projectRoot, './project.inlang'),
   outdir: resolve(projectRoot, './src/paraglide'),
   strategy: ['url', 'globalVariable', 'cookie', 'baseLocale'],
+  ...(process.env.FAEDRA_INTEGRATED === '1' ? {
+    urlPatterns: [{
+      pattern: ':protocol://:domain(.*)::port?/perlora/:path(.*)?',
+      localized: [
+        ['en', ':protocol://:domain(.*)::port?/perlora/en/:path(.*)?'],
+        ['vi', ':protocol://:domain(.*)::port?/perlora/vi/:path(.*)?'],
+      ],
+    }],
+  } : {}),
 });

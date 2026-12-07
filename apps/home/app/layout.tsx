@@ -3,5 +3,5 @@ export const metadata: Metadata = { title:'Faedra — Hệ sinh thái gia đình
 export const viewport: Viewport = {themeColor:'#81231e',viewportFit:'cover'};
 export const dynamic = 'force-dynamic';
 export default function RootLayout({children}: {children:React.ReactNode}) {
-  return <html lang="vi"><head><link rel="stylesheet" href="/styles.css"/><link rel="stylesheet" href="/enhancements.css"/></head><body>{children}</body></html>;
+  return <html lang="vi"><head><link rel="stylesheet" href="/styles.css"/><link rel="stylesheet" href="/enhancements.css"/>{process.env.FAEDRA_INTEGRATED==='1'&&<link rel="stylesheet" href="/auth.css"/>}</head><body>{children}</body></html>;
 }

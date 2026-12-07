@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  ...(process.env.FAEDRA_INTEGRATED === '1' ? {
+    basePath: '/perlora',
+    distDir: '.next-faedra',
+  } : {}),
+  transpilePackages: ['@faedra/navigation'],
   // Tắt Next.js dev indicator (icon "N" góc dưới trái).
   // Lý do: chiếm chỗ trên mobile narrow viewport + đã có DevTools
   // Console để xem build/runtime errors trong dev.

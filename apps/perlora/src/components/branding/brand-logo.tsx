@@ -2,6 +2,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { buildLocalizedHref, getLocale } from '@/lib/i18n/locale-path';
 import { cn } from '@/lib/utils';
+import { integratedPath } from '@faedra/navigation/paths';
+
+const asset = (path: string) => integratedPath(path, '/perlora', process.env.NEXT_PUBLIC_FAEDRA_INTEGRATED === '1');
 
 interface BrandLogoProps {
   href?: string;
@@ -25,11 +28,11 @@ export function BrandLogo({ href, className, variant = 'header' }: BrandLogoProp
       aria-label="Perlora"
     >
       {variant === 'auth' ? (
-        <Image src="/perlora-lockup.webp" alt="" width={440} height={440} priority />
+        <Image src={asset('/perlora-lockup.webp')} alt="" width={440} height={440} priority />
       ) : (
         <>
-          <Image src="/perlora-emblem.webp" alt="" width={192} height={185} className="perlora-header-emblem" priority />
-          <Image src="/perlora-wordmark.webp" alt="" width={440} height={132} className="perlora-header-wordmark" priority />
+          <Image src={asset('/perlora-emblem.webp')} alt="" width={192} height={185} className="perlora-header-emblem" priority />
+          <Image src={asset('/perlora-wordmark.webp')} alt="" width={440} height={132} className="perlora-header-wordmark" priority />
         </>
       )}
     </Link>

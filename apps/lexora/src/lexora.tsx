@@ -1,9 +1,14 @@
 'use client';
 import { useState, useRef, useEffect, createContext, useContext, Fragment, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import { courses, localDate, calculateStats, newAttemptId, profileLabel, learningLevelLabel, availableLevels } from '../learning';
 import type { Profile, ContentEntity } from '../lib/types';
 import Select, { SelectProvider, initControls, syncControls } from './select';
 import icon from './icon';
+import {integratedPath,resourcePaths} from '@faedra/navigation/paths';
+const integrated=process.env.NEXT_PUBLIC_FAEDRA_INTEGRATED==='1';
+const appPath=(path:string)=>integratedPath(path,'/lexora',integrated);
+const loginPath=integrated?'/auth/login?returnTo=%2Flexora':'/login';
 const Dictionary = createContext<ReactNode>(null), AudioMessage = createContext('');
 function DictionaryResult() { return <div id="dictionary-result" aria-live="polite">{useContext(Dictionary)}</div>; }
 function AudioStatus() { const text = useContext(AudioMessage); return text ? <p className="audio-status" id="audio-status" role="status">{text}</p> : null; }
@@ -24,9 +29,18 @@ type DomControl = HTMLElement & {
 export default function Lexora() {
     const [view, setView] = useState<ReactNode>(null), [dictionary, setDictionary] = useState<ReactNode>(null), [audioStatus, setAudioStatus] = useState(''), [secured, setSecured] = useState(false);
     const [shell, setShell] = useState({ route: 'home', code: 'EN', name: 'Tiếng Anh', goal: 'Giao tiếp & TOEIC', profile: 'Không gian của bạn' });
+    const [navigationTarget, setNavigationTarget] = useState<HTMLElement | null>(null);
+    const [toolsTarget, setToolsTarget] = useState<HTMLElement | null>(null);
     const mainRef = useRef<HTMLElement>(null), dialogRef = useRef<HTMLDialogElement>(null);
-    const activeRoute = ({ lesson: 'home', path: 'home', review: 'practice', library: 'resources', 'open-courses': 'resources' }[shell.route] || shell.route);
+    const activeRoute = ({ lesson: integrated ? 'resources' : 'home', path: integrated ? 'resources' : 'home', review: 'practice', library: 'resources', 'open-courses': 'resources' }[shell.route] || shell.route);
     useEffect(() => {
+        navigationTarget?.querySelector<HTMLElement>('[aria-current="page"]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    }, [activeRoute, navigationTarget]);
+    useEffect(() => {
+        if (integrated) {
+            setNavigationTarget(document.getElementById('faedra-app-navigation'));
+            setToolsTarget(document.getElementById('faedra-app-tools'));
+        }
         const lifecycle = new AbortController();
         const listen = (target: EventTarget, event: string, handler: (event: any) => void) => target.addEventListener(event, handler, { signal: lifecycle.signal });
         const appendView = (extra: ReactNode) => setView(previous => <>{previous}{extra}</>);
@@ -63,10 +77,10 @@ export default function Lexora() {
         const scope = () => new URLSearchParams({ language: state.preferences.language, level: state.preferences.level });
         const count = t => catalog.counts.filter(c => c.language === state.preferences.language && c.level === state.preferences.level && (t === 'all' || c.type === t)).reduce((s, c) => s + c.count, 0);
         async function api(path: string, method = 'GET', data?: unknown) {
-            const res = await fetch('/api' + path, { method, signal: lifecycle.signal, headers: data === undefined ? {} : { 'Content-Type': 'application/json' }, body: data === undefined ? undefined : JSON.stringify(data) });
-            const value = await res.json();
+            const res = await fetch(appPath('/api' + path), { method, signal: lifecycle.signal, headers: data === undefined ? {} : { 'Content-Type': 'application/json' }, body: data === undefined ? undefined : JSON.stringify(data) });
+            const value = resourcePaths(await res.json(),'/lexora',integrated);
             if (res.status === 401) {
-                location.replace('/login');
+                location.replace(loginPath);
                 throw Error('Vui lòng đăng nhập');
             }
             if (!res.ok)
@@ -103,7 +117,7 @@ export default function Lexora() {
         function weekStrip() { const now = new Date(), offset = (now.getDay() + 6) % 7; return Array.from({ length: 7 }, (_, i) => { const day = new Date(now.getFullYear(), now.getMonth(), now.getDate() - offset + i), done = state.history.some(h => h.language === state.preferences.language && h.date === localDate(day)); return (<><div className={"week-day " + String(done ? "done" : "") + " " + String(i === offset ? "today" : "")}><span>{["T2", "T3", "T4", "T5", "T6", "T7", "CN"][i]}</span><span className="day-circle">{done ? icon("check") : day.getDate()}</span></div></>); }); }
         function home() {
             const stats = calculateStats(state.history, state.preferences.language), next = units.find(u => !state.completed.includes(u.id));
-            setView((<>{header("H\u1ECDc m\u1ED7i ng\u00E0y", `${course().name} · ${levelLabel()} · ${goalLabel()}`)}<div className="home-grid"><section className="daily-panel"><img className="hero-emblem" src="assets/emblem.webp" alt="" aria-hidden="true" width="178" height="178"/><div className="section-heading"><span className="subtle-label">Bài học tiếp theo</span><span className="duration">{icon("clock")} Học theo nhịp của bạn</span></div><h2>{next ? escape(next.title) : units.length ? "\u00D4n t\u1EADp ki\u1EBFn th\u1EE9c" : "Ch\u1ECDn m\u1EE9c \u0111\u1EC3 b\u1EAFt \u0111\u1EA7u"}</h2><p>{next ? "\u0110\u1ECDc b\u00E0i gi\u1EA3ng v\u00E0 l\u00E0m c\u00E2u luy\u1EC7n theo ch\u1EE7 \u0111\u1EC1." : units.length ? "B\u1EA1n \u0111\u00E3 l\u00E0m \u0111\u00FAng c\u00E1c c\u00E2u luy\u1EC7n hi\u1EC7n c\u00F3. H\u00E3y quay l\u1EA1i \u00F4n b\u00E0i." : "M\u1EE9c n\u00E0y ch\u01B0a c\u00F3 b\u00E0i m\u1EDBi \u0111\u1EC3 h\u1ECDc."}</p><div className="session-meta"><span>{icon("book")} Đọc bài giảng, rồi thực hành</span><span>{units.length} bài học</span></div>{next ? (<><a className="primary" href={"#resources/" + String(next.id)}>{icon("play")} Mở bài học</a></>) : units.length ? (<><a className="secondary" href="#resources">Xem bài học</a></>) : (<><button className="secondary" data-action="preferences">Chọn mức có bài học</button></>)}</section>
+            setView((<>{header("H\u1ECDc m\u1ED7i ng\u00E0y", `${course().name} · ${levelLabel()} · ${goalLabel()}`)}<div className="home-grid"><section className="daily-panel"><img className="hero-emblem" src={appPath('/assets/emblem.webp')} alt="" aria-hidden="true" width="178" height="178"/><div className="section-heading"><span className="subtle-label">Bài học tiếp theo</span><span className="duration">{icon("clock")} Học theo nhịp của bạn</span></div><h2>{next ? escape(next.title) : units.length ? "\u00D4n t\u1EADp ki\u1EBFn th\u1EE9c" : "Ch\u1ECDn m\u1EE9c \u0111\u1EC3 b\u1EAFt \u0111\u1EA7u"}</h2><p>{next ? "\u0110\u1ECDc b\u00E0i gi\u1EA3ng v\u00E0 l\u00E0m c\u00E2u luy\u1EC7n theo ch\u1EE7 \u0111\u1EC1." : units.length ? "B\u1EA1n \u0111\u00E3 l\u00E0m \u0111\u00FAng c\u00E1c c\u00E2u luy\u1EC7n hi\u1EC7n c\u00F3. H\u00E3y quay l\u1EA1i \u00F4n b\u00E0i." : "M\u1EE9c n\u00E0y ch\u01B0a c\u00F3 b\u00E0i m\u1EDBi \u0111\u1EC3 h\u1ECDc."}</p><div className="session-meta"><span>{icon("book")} Đọc bài giảng, rồi thực hành</span><span>{units.length} bài học</span></div>{next ? (<><a className="primary" href={"#resources/" + String(next.id)}>{icon("play")} Mở bài học</a></>) : units.length ? (<><a className="secondary" href="#resources">Xem bài học</a></>) : (<><button className="secondary" data-action="preferences">Chọn mức có bài học</button></>)}</section>
  <section className="rhythm-panel"><div className="section-heading"><h2>Tiến độ tuần này</h2>{icon("sprout")}</div><div className="rhythm-number">{stats.weekDays}<span> ngày học tuần này</span></div><p className="muted">Hoàn thành 4 câu để giữ nhịp học</p><div className="week-strip">{weekStrip()}</div><div className="today-count"><span>Hôm nay</span><strong>{stats.today} câu đã làm</strong></div><div className="progress-track" role="progressbar" aria-label="Mục tiêu bốn câu mỗi ngày" aria-valuenow={Math.min(stats.today, 4)} aria-valuemin={0} aria-valuemax={4}><span style={{ width: String(Math.min(stats.today / 4, 1) * 100) + "%" }}></span></div><small>{stats.today >= 4 ? "B\u1EA1n \u0111\u00E3 \u0111\u1EA1t m\u1EE5c ti\u00EAu nh\u1ECF h\u00F4m nay." : "M\u1EE5c ti\u00EAu nh\u1ECF: ho\u00E0n th\u00E0nh 4 c\u00E2u h\u00F4m nay."}</small></section>
  <section className="practice-section"><div className="section-heading"><h2>Luyện từng kỹ năng</h2><a href="#practice">Tất cả bài luyện</a></div><div className="practice-options">{practiceCards()}</div></section><section className="focus-panel"><div className="section-heading"><h2>Mục tiêu hiện tại</h2><button className="text-button" data-action="preferences">Điều chỉnh</button></div><span className="goal-name">{goalLabel()}</span><p>{escape(levelLabel())} · {course().name}</p><div className="focus-line">{icon("layers")} {units.filter(u => state.completed.includes(u.id)).length}/{units.length} bài đã làm đúng toàn bộ câu, không dùng gợi ý</div></section>
  <section className="phrase-panel"><div><span className="subtle-label">Ghi chú ngôn ngữ</span><h2 lang={course().locale}>{course().phrase}</h2><p>{course().translation}</p></div><button className="icon-button" data-action="speak-phrase" aria-label="Nghe câu hôm nay">{icon("volume")}</button></section><section className="tutor-note"><span className="tutor-star">{icon("book")}</span><div><h2>Giải thích ngay trong bài</h2><p>Gợi ý được biên soạn sẵn, giải thích sau mỗi câu trả lời.</p><small>Giải thích có sẵn trong giáo trình</small></div></section></div><div className="resource-entry"><div><strong>Giáo trình có thứ tự</strong><p>Phát âm, ví dụ, lỗi thường gặp, bài nghe và đọc.</p></div><a className="secondary" href="#resources">Mở bài học</a></div>{learningLinks()}{sampleNote()}</>));
@@ -304,7 +318,7 @@ export default function Lexora() {
         listen(document, 'click', event => run(async () => {
             if (event.target.closest('.skip-link')) {
                 event.preventDefault();
-                main.focus();
+                main.focus({ preventScroll: integrated });
                 return;
             }
             const button = event.target.closest('[data-action]');
@@ -313,7 +327,7 @@ export default function Lexora() {
             const { action, type, id } = button.dataset;
             if (action === 'logout') {
                 await api('/auth/logout', 'POST', {});
-                location.replace('/login');
+                location.replace(loginPath);
             }
             else if (action === 'preferences')
                 openPreferences();
@@ -487,7 +501,7 @@ export default function Lexora() {
                     }
                     await render();
                     window.scrollTo(0, 0);
-                    main.focus();
+                    main.focus({ preventScroll: integrated });
                 }
             }
         }));
@@ -540,7 +554,7 @@ export default function Lexora() {
             }
         });
         listen(document.querySelector<DomControl>('#preferences-form'), 'submit', event => { event.preventDefault(); run(async () => { const data = new FormData(event.target); await profileAPI('preferences', 'PUT', { language: data.get('language'), goal: data.get('goal'), level: data.get('level') }); profiles = await api('/profiles'); await activate(profileId); dialog.close(); notify('Đã lưu cài đặt học tập.'); }); });
-        listen(window, 'hashchange', () => { stopAudio(); page = 0; libraryQuery = ''; run(render); window.scrollTo(0, 0); main.focus(); });
+        listen(window, 'hashchange', () => { stopAudio(); page = 0; libraryQuery = ''; run(render); window.scrollTo(0, 0); main.focus({ preventScroll: integrated }); });
         async function boot() {
             setView((<><section className="empty-state"><p>Đang mở giáo trình local…</p></section></>));
             try {
@@ -626,30 +640,34 @@ export default function Lexora() {
         }
         return () => { lifecycle.abort(); clearTimeout(toastTimer); stopAudio(); };
     }, []);
+    const learningNavigation = <nav className={integrated ? 'faedra-context-links' : undefined} aria-label={integrated ? 'Điều hướng Lexora' : 'Điều hướng chính'}>
+      <a href="#home" data-nav="home" className={activeRoute === 'home' ? 'active' : ''} aria-current={activeRoute === 'home' ? 'page' : undefined}><span>{icon('home')}</span>Học mỗi ngày</a>
+      <a href="#practice" data-nav="practice" className={activeRoute === 'practice' ? 'active' : ''} aria-current={activeRoute === 'practice' ? 'page' : undefined}><span>{icon('layers')}</span>Luyện tập</a>
+      <a href="#resources" data-nav="resources" className={activeRoute === 'resources' ? 'active' : ''} aria-current={activeRoute === 'resources' ? 'page' : undefined}><span>{icon('book')}</span>Bài học</a>
+      <a href="#notebook" data-nav="notebook" className={activeRoute === 'notebook' ? 'active' : ''} aria-current={activeRoute === 'notebook' ? 'page' : undefined}><span>{icon('bookmark')}</span>Sổ tay của tôi</a>
+      <a href="#progress" data-nav="progress" className={activeRoute === 'progress' ? 'active' : ''} aria-current={activeRoute === 'progress' ? 'page' : undefined}><span>{icon('chart')}</span>Tiến bộ</a>
+    </nav>;
     return <SelectProvider><Dictionary.Provider value={dictionary}><AudioMessage.Provider value={audioStatus}><>
   <a className="skip-link" href="#main">Đến nội dung học</a>
-  <aside className="sidebar" aria-label="Thanh bên">
-    <a href="#home" className="brand" aria-label="Lexora, trang chủ"><img src="assets/emblem.webp" alt="" width="58" height="58"/><span className="brand-copy"><span className="brand-name">Lexora</span><span className="brand-caption">Ngôn ngữ &amp; tri thức</span></span></a>
+  {integrated ? <>
+    {navigationTarget && createPortal(learningNavigation, navigationTarget)}
+    {toolsTarget && createPortal(<button type="button" data-action="preferences">Cài đặt học tập</button>, toolsTarget)}
+  </> : <aside className="sidebar" aria-label="Thanh bên">
+    <a href="#home" className="brand" aria-label="Lexora, trang chủ"><img src={appPath('/assets/emblem.webp')} alt="" width="58" height="58"/><span className="brand-copy"><span className="brand-name">Lexora</span><span className="brand-caption">Ngôn ngữ &amp; tri thức</span></span></a>
     <p className="brand-line">Hệ sinh thái Faedra</p>
     <div className="workspace"><span className="language-mark" id="sidebar-language">{shell.code}</span><div><strong id="sidebar-course">{shell.name}</strong><small id="sidebar-goal">{shell.goal}</small></div><button className="icon-button" data-action="preferences" aria-label="Đổi ngôn ngữ học" title="Đổi ngôn ngữ học">{icon("chevrons")}</button></div>
-    <nav aria-label="Điều hướng chính">
-      <a href="#home" data-nav="home" className={activeRoute === "home" ? "active" : ""} aria-current={activeRoute === "home" ? "page" : undefined}><span>{icon("home")}</span>Học mỗi ngày</a>
-      <a href="#practice" data-nav="practice" className={activeRoute === "practice" ? "active" : ""} aria-current={activeRoute === "practice" ? "page" : undefined}><span>{icon("layers")}</span>Luyện tập</a>
-      <a href="#resources" data-nav="resources" className={activeRoute === "resources" ? "active" : ""} aria-current={activeRoute === "resources" ? "page" : undefined}><span>{icon("book")}</span>Bài học</a>
-      <a href="#notebook" data-nav="notebook" className={activeRoute === "notebook" ? "active" : ""} aria-current={activeRoute === "notebook" ? "page" : undefined}><span>{icon("bookmark")}</span>Sổ tay của tôi</a>
-      <a href="#progress" data-nav="progress" className={activeRoute === "progress" ? "active" : ""} aria-current={activeRoute === "progress" ? "page" : undefined}><span>{icon("chart")}</span>Tiến bộ</a>
-    </nav>
+    {learningNavigation}
     <div className="sidebar-bottom">
       <div className="small-reminder"><span>{icon("book")}</span><p>Đọc tài liệu theo chủ đề,<br />rồi luyện để kiểm tra mức hiểu.</p></div>
       <button className="settings-button" data-action="preferences"><span>{icon("settings")}</span>Cài đặt học tập</button>
       <div className="profile"><span className="avatar">B</span><div><strong>{shell.profile}</strong><small>Lưu trong SQLite local</small></div><span className="local-dot" title="Dữ liệu lưu trong trình duyệt"></span></div>
     </div>
-  </aside>
-  <div className="mobile-header"><a href="#home" aria-label="Lexora, trang chủ"><img src="assets/emblem.webp" alt="" width="42" height="42"/><span className="brand-copy"><span className="brand-name">Lexora</span><span className="brand-caption">Ngôn ngữ &amp; tri thức</span></span></a><button className="icon-button" data-action="preferences" aria-label="Cài đặt học tập">{icon("settings")}</button></div>
+  </aside>}
+  {!integrated && <div className="mobile-header"><a href="#home" aria-label="Lexora, trang chủ"><img src={appPath('/assets/emblem.webp')} alt="" width="42" height="42"/><span className="brand-copy"><span className="brand-name">Lexora</span><span className="brand-caption">Ngôn ngữ &amp; tri thức</span></span></a><button className="icon-button" data-action="preferences" aria-label="Cài đặt học tập">{icon("settings")}</button></div>}
   <main id="main" tabIndex={-1} ref={mainRef}>{view}<AudioStatus /></main>
-  <nav className="mobile-nav" aria-label="Điều hướng trên điện thoại">
+  {!integrated && <nav className="mobile-nav" aria-label="Điều hướng trên điện thoại">
     <a href="#home" data-nav="home" className={activeRoute === "home" ? "active" : ""} aria-current={activeRoute === "home" ? "page" : undefined}><span>{icon("home")}</span><span>Học</span></a><a href="#practice" data-nav="practice" className={activeRoute === "practice" ? "active" : ""} aria-current={activeRoute === "practice" ? "page" : undefined}><span>{icon("layers")}</span><span>Luyện</span></a><a href="#resources" data-nav="resources" className={activeRoute === "resources" ? "active" : ""} aria-current={activeRoute === "resources" ? "page" : undefined}><span>{icon("book")}</span><span>Bài học</span></a><a href="#notebook" data-nav="notebook" className={activeRoute === "notebook" ? "active" : ""} aria-current={activeRoute === "notebook" ? "page" : undefined}><span>{icon("bookmark")}</span><span>Sổ tay</span></a><a href="#progress" data-nav="progress" className={activeRoute === "progress" ? "active" : ""} aria-current={activeRoute === "progress" ? "page" : undefined}><span>{icon("chart")}</span><span>Tiến bộ</span></a>
-  </nav>
+  </nav>}
   <dialog ref={dialogRef} id="preferences" aria-labelledby="preferences-title">
     <form id="preferences-form">
       <div className="preferences-header">

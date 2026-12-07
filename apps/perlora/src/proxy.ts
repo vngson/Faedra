@@ -23,6 +23,7 @@ import { updateSession } from '@/lib/supabase/middleware';
 import { authCookieBinding, REQUEST_USER_HEADER, signRequestUser } from '@/lib/supabase/request-user';
 import { paraglideMiddleware } from '@/paraglide/server';
 import { locales, type Locale } from '@/paraglide/runtime';
+import {requireLocalGateway,requestLocalSession,localCookieHeaders,safeLocalReturnTo} from '@faedra/auth/local';
 
 /**
  * Resolve locale ưu tiên khi URL không có prefix:
@@ -44,11 +45,27 @@ function resolvePreferredLocale(request: NextRequest): Locale {
 }
 
 export async function proxy(request: NextRequest) {
+  const sharedCookies:string[]=[];
+  if(process.env.FAEDRA_INTEGRATED==='1'){
+    let gateway:ReturnType<typeof requireLocalGateway>;
+    try{gateway=requireLocalGateway(request.headers,!['GET','HEAD','OPTIONS'].includes(request.method));}
+    catch{return NextResponse.json({error:'Chỉ chấp nhận truy cập qua Faedra.'},{status:403});}
+    const path=request.nextUrl.pathname;
+    if(/\/(login|signup|forgot-password|verify-otp)$/.test(path))return NextResponse.redirect(new URL('/auth/login?returnTo=/perlora/vi/dashboard',gateway.origin));
+    try{
+      const session=await requestLocalSession(request.headers);
+      if(!session.user){const response=NextResponse.redirect(new URL('/auth/login?returnTo='+encodeURIComponent(safeLocalReturnTo('/perlora'+path)),gateway.origin));for(const c of localCookieHeaders(session.changes))response.headers.append('Set-Cookie',c);return response;}
+      request.headers.set('cookie',session.cookie);
+      sharedCookies.push(...localCookieHeaders(session.changes));
+      for(const cookie of session.cookie.split(';')){const at=cookie.indexOf('=');if(at>0)request.cookies.set(cookie.slice(0,at).trim(),decodeURIComponent(cookie.slice(at+1)));}
+    }catch{return NextResponse.json({error:'Chưa kết nối được dịch vụ đăng nhập.'},{status:503});}
+  }
   // Browser-provided identity hints are never trusted or forwarded.
   request.headers.delete(REQUEST_USER_HEADER);
   // Detect locale từ URL prefix. Paraglide URL strategy cũng detect, nhưng ta
   // cần locale TRƯỚC khi build response headers/cookies.
   const url = new URL(request.url);
+  url.pathname = request.nextUrl.pathname;
   const segment = url.pathname.split('/').filter(Boolean)[0];
   const localeFromUrl: Locale | undefined = (locales as readonly string[]).includes(
     segment ?? '',
@@ -72,7 +89,7 @@ export async function proxy(request: NextRequest) {
     const preferred = resolvePreferredLocale(request);
     const localizedPath = `/${preferred}${url.pathname === '/' ? '' : url.pathname}${url.search}`;
     const redirectResponse = NextResponse.redirect(
-      new URL(localizedPath, request.url),
+      new URL((process.env.FAEDRA_INTEGRATED==='1'?'/perlora':'')+localizedPath, request.url),
     );
     // Set cookie để browser nhớ locale lần sau (chỉ cần set khi first visit).
     if (!request.cookies.get('PARAGLIDE_LOCALE')) {
@@ -82,6 +99,7 @@ export async function proxy(request: NextRequest) {
         sameSite: 'lax',
       });
     }
+    for(const cookie of sharedCookies)redirectResponse.headers.append('Set-Cookie',cookie);
     return redirectResponse;
   }
 
@@ -131,6 +149,7 @@ export async function proxy(request: NextRequest) {
     for (const cookie of supabaseResponse.cookies.getAll()) {
       response.cookies.set(cookie);
     }
+    for(const cookie of sharedCookies)response.headers.append('Set-Cookie',cookie);
 
     // Set PARAGLIDE_LOCALE cookie cho browser (request sau không cần parse URL).
     response.cookies.set('PARAGLIDE_LOCALE', localeValue, {
@@ -143,7 +162,7 @@ export async function proxy(request: NextRequest) {
     // redirect tới /account-deleted. Ngoại trừ trang đó + /login + /privacy + /terms.
     if (!isAllowedPath && profile?.deleted_at) {
       const redirectResponse = NextResponse.redirect(
-        new URL(`/${localeValue}/account-deleted`, request.url),
+        new URL(`${process.env.FAEDRA_INTEGRATED==='1'?'/perlora':''}/${localeValue}/account-deleted`, request.url),
       );
       for (const cookie of response.cookies.getAll()) redirectResponse.cookies.set(cookie);
       return redirectResponse;

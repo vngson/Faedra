@@ -5,7 +5,7 @@
 import { redirect } from 'next/navigation';
 import Link from 'next/link';
 import { getUser } from '@/lib/supabase/server';
-import { NavLinks } from '@/features/dashboard/nav-links';
+import { NavLinks, PerloraWorkspaceNavigation } from '@/features/dashboard/nav-links';
 import { QuickAddFab } from '@/features/dashboard/mobile-nav';
 import { BrandLogo } from '@/components/branding/brand-logo';
 import { UserAvatar } from '@/components/branding/user-avatar';
@@ -35,6 +35,14 @@ export default async function ProtectedLayout({
     redirect(`/${locale}/login`);
   }
 
+  const integrated = process.env.FAEDRA_INTEGRATED === '1';
+  const actions = <div className="perlora-actions flex items-center gap-2 max-[360px]:gap-1">
+    <SearchTrigger />
+    <LanguageSwitcher />
+    <ThemeToggle />
+    <UserAvatar email={user.email ?? ''} />
+  </div>;
+
   // min-h-dvh (dynamic viewport height) thay vì min-h-svh để layout root
 // theo visible viewport hiện tại, kể cả khi mobile address bar ẩn/hiện.
 // Quan trọng cho MobileNav fixed bottom-0: trên mobile Safari/Chrome,
@@ -46,7 +54,7 @@ export default async function ProtectedLayout({
   return (
     <TransactionPreferenceScope userId={user.id}>
     <div className="perlora-shell flex min-h-dvh flex-1 flex-col pb-[calc(5rem+env(safe-area-inset-bottom))] lg:pb-0">
-      <header className="perlora-topbar relative isolate border-b border-border bg-card shadow-brutal">
+      {integrated ? <PerloraWorkspaceNavigation>{actions}</PerloraWorkspaceNavigation> : <header className="perlora-topbar relative isolate border-b border-border bg-card shadow-brutal">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
           <div className="dong-son-pattern absolute -right-12 -top-40 size-[400px] opacity-[0.12] sm:right-16 sm:-top-56 sm:size-[520px] dark:opacity-[0.1]" />
         </div>
@@ -59,14 +67,9 @@ export default async function ProtectedLayout({
             <BrandLogo />
             <NavLinks />
           </div>
-          <div className="perlora-actions flex items-center gap-2 max-[360px]:gap-1">
-            <SearchTrigger />
-            <LanguageSwitcher />
-            <ThemeToggle />
-            <UserAvatar email={user.email ?? ''} />
-          </div>
+          {actions}
         </div>
-      </header>
+      </header>}
       <main id="main-content" className="min-h-[60vh] flex-1">
         <PageTransition>{children}</PageTransition>
       </main>

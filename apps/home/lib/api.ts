@@ -1,6 +1,7 @@
 import { resolve } from 'node:path';
 import { createStore, ValidationError } from './store.ts';
 import { requestError } from './security.ts';
+import { requestLocalSession, requireLocalGateway } from '@faedra/auth/local';
 type Store = ReturnType<typeof createStore>;
 const cached = globalThis as typeof globalThis & { faedraStore?: Store };
 export function getStore() {
@@ -11,6 +12,10 @@ export async function handleApi(req: Request, injected?: Store): Promise<Respons
   const error = requestError(req.headers);
   if (error) return send(403, {error});
   try {
+    if(process.env.FAEDRA_INTEGRATED==='1'){
+      requireLocalGateway(req.headers,!['GET','HEAD','OPTIONS'].includes(req.method));
+      if(!(await requestLocalSession(req.headers)).user)return send(401,{error:'Vui lòng đăng nhập Faedra.'});
+    }
     const url = new URL(req.url), store = injected ?? getStore();
     if (req.method === 'GET' && url.pathname === '/api/state') return send(200, store.snapshot());
     if (req.method === 'GET' && url.pathname === '/api/backup') return send(200, store.snapshot(), {'Content-Disposition':`attachment; filename="faedra-${new Date().toISOString().slice(0,10)}.json"`});

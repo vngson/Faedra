@@ -1,0 +1,28 @@
+import type {ReactNode} from 'react';
+const icons: Record<string,ReactNode>={
+home:<><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></>,
+wallet:<><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 9h18m-5 5h2"/></>,
+calendar:<><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h2m4 0h2m-8 3h2"/></>,
+checklist:<><rect x="5" y="4" width="14" height="17" rx="2"/><path d="m8 10 1 1 2-3m2 2h3m-8 6 1 1 2-3m2 2h3"/></>,
+heart:<><path d="M20.8 8.5c0 4.6-8.8 10-8.8 10s-8.8-5.4-8.8-10a4.7 4.7 0 0 1 8.8-2.3 4.7 4.7 0 0 1 8.8 2.3Z"/></>,
+food:<><path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M20 3c-4 2-5 6-5 10h5m0-10v18"/></>,
+car:<><path d="m5 11 2-6h10l2 6M3 17v-4l2-2h14l2 2v4H3Zm2 0v3m14-3v3M6 14h2m8 0h2"/></>,
+book:<><path d="M12 6c-3-3-6-3-9-2v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-3-1-6-1-9 2v15"/></>,
+image:<><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="2"/><path d="m3 17 5-5 4 4 4-6 5 6"/></>,
+users:<><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v2"/></>,
+shield:<><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6zM9 12l2 2 4-4"/></>,
+target:<><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></>,
+settings:<><circle cx="12" cy="12" r="3"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3M6 6l2 2m8 8 2 2M6 18l2-2m8-8 2-2"/></>,
+bell:<><path d="M18 8a6 6 0 0 0-12 0c0 8-3 8-3 10h18c0-2-3-2-3-10m-9 13h6"/></>,
+plus:<><path d="M12 5v14M5 12h14"/></>,
+arrow:<><path d="M4 12h15m-6-6 6 6-6 6"/></>,
+left:<><path d="m15 6-6 6 6 6"/></>,
+right:<><path d="m9 6 6 6-6 6"/></>,
+x:<><path d="m6 6 12 12M18 6 6 18"/></>,
+check:<><path d="m5 12 4 4L19 6"/></>,
+grid:<><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></>,
+tool:<><path d="M14 6a5 5 0 0 0-6 6L3 17l4 4 5-5a5 5 0 0 0 6-6l-4 2-2-2z"/></>,
+edit:<><path d="m15 4 5 5M4 20l5-1L21 7l-5-5L4 14z"/></>,
+trash:<><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></>,
+};
+export default function Icon({name}:{name:string}){return <svg viewBox="0 0 24 24" aria-hidden="true">{icons[name]||icons.grid}</svg>;}

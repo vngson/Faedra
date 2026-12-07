@@ -137,12 +137,12 @@ header .perlora-brand>img.perlora-header-wordmark{width:113px;height:auto}
 .dark .perlora-topbar{background:#251b17;color:#f7e7d3;border-color:#53372b}
 .dark header .perlora-brand>img{mix-blend-mode:normal;border-radius:0}
 .dark header .perlora-brand{background:#fffdfa;border-radius:8px;padding:4px 7px}
-.dark .perlora-main-nav>a,.dark .perlora-actions>button{color:#e1cdb8}
+.dark .perlora-main-nav>a,.dark .perlora-topbar .perlora-actions>button{color:#e1cdb8}
 .dark .perlora-main-nav>a svg{color:#d3ac75}
-.dark .perlora-main-nav>a:hover,.dark .perlora-actions>button:hover{background:#48312a;color:#fff0db}
+.dark .perlora-main-nav>a:hover,.dark .perlora-topbar .perlora-actions>button:hover{background:#48312a;color:#fff0db}
 .dark .perlora-main-nav>a[aria-current=page]{background:#58302a;color:#ffded0;border-color:#75443a}
 .dark .perlora-main-nav>a[aria-current=page] svg{color:#f0af99}
-.dark .perlora-actions>button:first-child{border-color:#64483a}
-.dark .perlora-actions>button kbd{background:#412d25;border-color:#64483a;color:#e2cbb1}
+.dark .perlora-topbar .perlora-actions>button:first-child{border-color:#64483a}
+.dark .perlora-topbar .perlora-actions>button kbd{background:#412d25;border-color:#64483a;color:#e2cbb1}
 @media(max-width:1023px){.perlora-topbar-inner{min-height:0}.perlora-topbar .perlora-brand{gap:5px}header .perlora-brand>img.perlora-header-emblem{width:39px;height:39px}header .perlora-brand>img.perlora-header-wordmark{width:96px}.perlora-main-nav>a{padding-inline:9px}}
 @media(max-width:480px){.perlora-main-nav>a{padding-inline:7px;font-size:10px}.dark header .perlora-brand{padding:3px 5px}}

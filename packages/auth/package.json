@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "exports": { ".": "./src/index.ts", "./next": "./src/next.ts", "./ownership": "./src/ownership.ts" },
+  "exports": { ".": "./src/index.ts", "./next": "./src/next.ts", "./ownership": "./src/ownership.ts", "./local": "./src/local.ts" },
   "scripts": { "typecheck": "tsc --noEmit" },
   "dependencies": { "@supabase/ssr": "0.12.4", "@supabase/supabase-js": "2.111.0" },
   "peerDependencies": { "next": "16.2.12", "react": "19.2.4" },

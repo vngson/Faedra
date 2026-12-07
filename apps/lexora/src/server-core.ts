@@ -10,11 +10,14 @@ import { Store } from '../lib/store.js';
 import {lanInterfaces,lanAccess,loopback} from '../lib/lan.js';
 import {openCourses,byteRange,lessonReferenceMap} from '../lib/open-resources.js';
 import { learningPath,reviewQueue,library,startDiagnostic,answerDiagnostic } from '../lib/learning-store.js';
+import { createSharedLinks, linkedCurrent } from './shared-auth.ts';
 const files=new Map<string,string>([['/','index.html'],['/login','login.html'],['/login.js','login.js'],['/index.html','index.html'],...['styles.css','components.css','app.js','components.js','learning.js','assets/logo.svg','assets/favicon.svg','assets/logo.png','assets/emblem.webp','assets/heritage-pattern.svg'].map(f=>['/'+f,f] as [string,string])]);
 export function createApp({database='runtime/lexora.sqlite',root=process.cwd(),seed=true,lan=null,portOverride=undefined}: {database?:string;root?:string;seed?:boolean;lan?:Parameters<typeof lanAccess>[0];portOverride?:number}={}){
   const access=lan?lanAccess(lan):null;
   const store=new Store(database,root);
-  const auth=accountAuth(store.db);
+  const legacyAuth=accountAuth(store.db);
+  const sharedLinks=process.env.FAEDRA_INTEGRATED==='1'?createSharedLinks(process.env.FAEDRA_LINKS_PATH||resolve(root,'runtime/faedra-links.sqlite')):null;
+  const auth=sharedLinks?{...legacyAuth,enabled:()=>true,current:req=>linkedCurrent(req,sharedLinks,store.db)}:legacyAuth;
   const supplements=openCourses(root),openFiles=new Map<string,any>(supplements.flatMap(g=>g.items.map(r=>[r.url,r])));
   const lessonReferences=lessonReferenceMap(root,supplements);
   if(seed){store.importLocalPacks();if(!store.profiles().length)store.createProfile('Gia đình');}
@@ -31,6 +34,9 @@ export function createApp({database='runtime/lexora.sqlite',root=process.cwd(),s
       const pageNavigation=['GET','HEAD'].includes(method)&&['/','/index.html','/login'].includes(path)&&req.headers['sec-fetch-mode']==='navigate'&&req.headers['sec-fetch-dest']==='document';
       if((access?!access.allowedHost(host,port):!/^(127\.0\.0\.1|localhost)(:\d+)?$/.test(host))||req.headers.origin&&req.headers.origin!==`http://${host}`||(req.headers['sec-fetch-site']==='cross-site'&&!pageNavigation)||(access?!access.allowedPeer(req.socket.remoteAddress):!loopback(req.socket.remoteAddress))){send(res,{error:'Chỉ chấp nhận truy cập cùng nguồn từ máy chủ hoặc mạng LAN đã chọn'},403);return;}
       const secured=auth.enabled(),account=secured?auth.current(req):null;
+      if(sharedLinks&&['/api/auth/login','/api/auth/logout'].includes(path)){
+        send(res,{error:'Dùng đăng nhập và đăng xuất chung của Faedra.'},403);return;
+      }
       if(secured&&path==='/api/auth/login'&&method==='POST'){
         if(req.headers.origin!==`http://${host}`){send(res,{error:'Nguồn đăng nhập không hợp lệ'},403);return;}
         const data=await body(req,4096),result=await auth.login(req.socket.remoteAddress,data.username,data.password);
@@ -118,5 +124,5 @@ export function createApp({database='runtime/lexora.sqlite',root=process.cwd(),s
     }catch(error){send(res,{error:error.message},400);}
   };
   const server=createServer(handler);
-  server.on('close',()=>store.close());return {server,store,handler,auth};
+  server.on('close',()=>{store.close();sharedLinks?.close();});return {server,store,handler,auth,legacyAuth,sharedLinks};
 }

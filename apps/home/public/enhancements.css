@@ -4,6 +4,9 @@
 .app-card .app-bottom{justify-content:flex-end}
 .app-mark.app-logo{background:#fffdf7;border:1px solid #dfc995;border-radius:11px;padding:5px;overflow:hidden;box-shadow:none}
 .app-mark img{display:block;width:100%;height:100%;object-fit:contain}
+.app-brand-name{display:block;margin-top:2px;font:400 11px/1.4 'Segoe UI',Arial,sans-serif;color:var(--muted)}
+.sidebar .app-nav-label{line-height:1.4}
+.sidebar .app-nav-label .app-brand-name{color:#e9d0bb;margin-top:1px}
 .sidebar .heritage-ring{
   width:360px;height:360px;left:-56px;bottom:-80px;opacity:.15;
   background:currentColor;

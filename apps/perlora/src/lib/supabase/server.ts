@@ -1,6 +1,8 @@
 // Server client — dùng trong Server Components, Server Actions, Route Handlers
 // Đọc/ghi cookies qua Next.js cookies() API
-import { createServerClient } from '@supabase/ssr';
+import { createServerClient as sdkClient } from '@supabase/ssr';
+import { createLocalServerClient } from '@faedra/auth/local';
+const createServerClient=process.env.FAEDRA_INTEGRATED==='1'?createLocalServerClient:sdkClient;
 import { cookies } from 'next/headers';
 import { cache } from 'react';
 import { headers } from 'next/headers';

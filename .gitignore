@@ -3,7 +3,9 @@ backups/
 .taste-skill/
 .test-artifacts/
 node_modules/
+.pnpm-store/
 .next/
+.next-faedra/
 coverage/
 __pycache__/
 .venv*/
@@ -19,3 +21,4 @@ tmp/
 # Reproducible local reports and UI exports
 apps/perlora/reports/
 apps/lexora/mockups/
+mockups/faedra-ui-mockup.html
