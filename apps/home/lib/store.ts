@@ -47,6 +47,10 @@ export function createStore(path: string) {
     appInsert.run('perlora', 'Perlora', 'Thu chi, ngân sách và tài chính cá nhân.', 'http://localhost:3456/', 'wallet', now);
     appInsert.run('lexora', 'Lexora', 'Tiếng Anh và tiếng Trung, theo nhịp học của bạn.', 'http://localhost:5173/', 'book', now);
   });
+  if (!db.prepare("SELECT value FROM meta WHERE key = 'nodora-app'").get()) transaction(() => {
+    db.prepare('INSERT OR IGNORE INTO apps VALUES (?, ?, ?, ?, ?, ?)').run('nodora', 'Nodora', 'Công việc, dự án và lịch hằng ngày.', 'http://localhost:6173/', 'grid', new Date().toISOString());
+    db.prepare("INSERT INTO meta VALUES ('nodora-app', '1')").run();
+  });
   const snapshot = (): Snapshot => ({ version: 1, tasks: (db.prepare('SELECT * FROM tasks ORDER BY createdAt DESC, id').all() as unknown as Array<Omit<Task, 'done'> & {done: number}>).map(t => ({ ...t, done: !!t.done })), apps: db.prepare('SELECT * FROM apps ORDER BY createdAt, id').all() as unknown as AppLink[] });
   return {
     snapshot, close: () => db.close(),

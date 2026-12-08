@@ -7,12 +7,12 @@ import { fileURLToPath } from 'node:url';
 
 const exec = promisify(execFile);
 const cwd = fileURLToPath(new URL('..', import.meta.url));
-const envForPort = port => ({ ...process.env, FAEDRA_PORT: String(port), PERLORA_PORT: String(port), LEXORA_PORT: String(port) });
+const envForPort = port => ({ ...process.env, FAEDRA_PORT: String(port), PERLORA_PORT: String(port), LEXORA_PORT: String(port), NODORA_PORT: String(port) });
 
 test('launcher rejects invalid port overrides before starting any app', async () => {
   await assert.rejects(exec(process.execPath, ['scripts/ecosystem.mjs'], { cwd, env: envForPort('invalid') }), error => {
     assert.equal(error.code, 1);
-    assert.equal((error.stderr.match(/Cấu hình ứng dụng không hợp lệ/g) || []).length, 3);
+    assert.equal((error.stderr.match(/Cấu hình ứng dụng không hợp lệ/g) || []).length, 4);
     assert.doesNotMatch(error.stdout, /Đang khởi động/);
     return true;
   });
@@ -23,7 +23,7 @@ test('launcher leaves an existing listener running on overridden ports', async t
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   t.after(() => new Promise(resolve => server.close(resolve)));
   const { stdout } = await exec(process.execPath, ['scripts/ecosystem.mjs'], { cwd, env: envForPort(server.address().port) });
-  assert.equal((stdout.match(/giữ tiến trình hiện có/g) || []).length, 3);
+  assert.equal((stdout.match(/giữ tiến trình hiện có/g) || []).length, 4);
   assert.doesNotMatch(stdout, /Đang khởi động/);
   assert.equal(server.listening, true);
 });

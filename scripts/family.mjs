@@ -1,3 +1,4 @@
+import {applications} from '../packages/navigation/src/apps.ts';
 import {readFileSync,writeFileSync,existsSync,statSync,mkdirSync,openSync,closeSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -34,25 +35,25 @@ if(action==='configure'){
   else{mkdirSync(directory,{recursive:true});writeFileSync(configFile,JSON.stringify({version:1,ownerId:matches[0].id,gatewayKey:randomBytes(32).toString('hex'),createdAt:new Date().toISOString()},null,2),{mode:0o600,flag:'wx'});console.log('Đã chọn tài khoản chủ hiện có; không tạo user hay đổi dữ liệu Supabase.');}
 }else if(action==='build'){
   const env=environment();
-  for(const port of [14173,13456,15173])if(await busy(port))throw Error(`Cổng ${port} đang chạy; dừng bản tích hợp trước khi build. Không ghi đè build đang phục vụ.`);
+  for(const port of applications.map(app=>app.port))if(await busy(port))throw Error(`Cổng ${port} đang chạy; dừng bản tích hợp trước khi build. Không ghi đè build đang phục vụ.`);
   const compile=spawnSync(process.execPath,['scripts/paraglide-compile.mjs'],{cwd:resolve(root,'apps/perlora'),env,stdio:'inherit',timeout:120000});if(compile.status!==0)throw Error('Không tạo được tài nguyên ngôn ngữ.');
   const patch=spawnSync(process.execPath,['scripts/patch-paraglide-runtime.mjs'],{cwd:resolve(root,'apps/perlora'),env,stdio:'inherit'});if(patch.status!==0)throw Error('Không hoàn tất tài nguyên ngôn ngữ.');
-  for(const app of ['home','perlora','lexora']){
+  for(const app of applications.map(app=>app.id)){
     const logPath=resolve(directory,'build-'+app+'.log'),log=openSync(logPath,'w');console.log('Đang build '+app+'…');
     const result=spawnSync(process.execPath,['node_modules/next/dist/bin/next','build','--webpack'],{cwd:resolve(root,'apps',app),env:{...env,NODE_ENV:'production'},stdio:['ignore',log,log],timeout:600000});closeSync(log);
     if(result.status!==0)throw Error(`Build ${app} chưa đạt. Xem ${logPath}`);console.log('Đã build '+app+'.');
   }
-  writeFileSync(resolve(directory,'build.json'),JSON.stringify({at:new Date().toISOString(),apps:3}));
+  writeFileSync(resolve(directory,'build.json'),JSON.stringify({at:new Date().toISOString(),apps:applications.length}));
 }else if(['start','dev'].includes(action)){
   const env=environment(),development=action==='dev',port=Number(process.env.FAEDRA_LAN_PORT||4173);
   if(!Number.isInteger(port)||port<1024||port>65535)throw Error('Cổng Faedra không hợp lệ.');
-  for(const number of [port,14173,13456,15173])if(await busy(number))throw Error(`Cổng ${number} đang được dùng. Dừng đúng bản cũ trước; không tự dừng tiến trình khác.`);
-  for(const app of ['home','perlora','lexora'])if(!development&&!existsSync(resolve(root,'apps',app,'.next-faedra/BUILD_ID')))throw Error('Chạy pnpm family:build trước khi khởi động bản LAN.');
+  for(const number of [port,...applications.map(app=>app.port)])if(await busy(number))throw Error(`Cổng ${number} đang được dùng. Dừng đúng bản cũ trước; không tự dừng tiến trình khác.`);
+  for(const app of applications.map(app=>app.id))if(!development&&!existsSync(resolve(root,'apps',app,'.next-faedra/BUILD_ID')))throw Error('Chạy pnpm family:build trước khi khởi động bản LAN.');
   Object.assign(process.env,env);
   const children=new Set();let stopping=false,gateway;
   function stop(){if(stopping)return;stopping=true;gateway?.close();for(const child of children){if(process.platform==='win32'&&child.pid)spawnSync('taskkill',['/PID',String(child.pid),'/T','/F'],{windowsHide:true,stdio:'ignore'});else child.kill('SIGTERM');}}
   for(const signal of ['SIGINT','SIGTERM'])process.once(signal,stop);
-  for(const [app,number] of [['home',14173],['perlora',13456],['lexora',15173]]){
+  for(const [app,number] of applications.map(app=>[app.id,app.port])){
     const args=app==='lexora'?['server.ts','--local',...(!development?['--production']:[])]:['node_modules/next/dist/bin/next',...(development?['dev','--webpack']:['start']),'--hostname','127.0.0.1','-p',String(number)];
     const child=spawn(process.execPath,args,{cwd:resolve(root,'apps',app),env:{...env,PORT:String(number),NODE_ENV:development?'development':'production'},windowsHide:true,stdio:['ignore','pipe','pipe']});children.add(child);
     for(const stream of [child.stdout,child.stderr])stream.on('data',data=>process.stdout.write(`[${app}] ${data}`));
@@ -60,8 +61,8 @@ if(action==='configure'){
   }
   gateway=createFamilyGateway({port});gateway.on('error',error=>{console.error(error.message);process.exitCode=1;stop();});
   gateway.listen(port,'0.0.0.0',()=>{console.log(`Faedra chung: http://localhost:${port}`);for(const rows of Object.values(networkInterfaces()))for(const row of rows??[])if(row.family==='IPv4'&&!row.internal&&localPeer(row.address))console.log(`LAN: http://${row.address}:${port}`);});
-  console.log('Ctrl+C dừng cổng Faedra và đúng ba app do lệnh này tạo.');
+  console.log(`Ctrl+C dừng cổng Faedra và đúng ${applications.length} app do lệnh này tạo.`);
 }else if(action==='status'){
-  for(const port of [4173,14173,13456,15173])console.log(port,(await busy(port))?'đang mở':'đã dừng');
+  for(const port of [4173,...applications.map(app=>app.port)])console.log(port,(await busy(port))?'đang mở':'đã dừng');
 }else throw Error('Dùng configure, build, start, dev hoặc status.');
 }

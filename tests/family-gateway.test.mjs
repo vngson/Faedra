@@ -11,14 +11,15 @@ test('gateway strips spoofed identity, preserves ranges, scopes cookies and bloc
   let received;
   const backend=createServer((req,res)=>{received=req.headers;res.writeHead(206,{'Content-Range':'bytes 0-3/10','Set-Cookie':['faedra-local-auth=one; Path=/; HttpOnly','other=secret; Path=/']});res.end('test');});
   await new Promise(r=>backend.listen(0,'127.0.0.1',r));
-  const gateway=createFamilyGateway({port:4173,ports:{home:backend.address().port,perlora:backend.address().port,lexora:backend.address().port},gatewayKey:'a'.repeat(64),interfaces});
+  const gateway=createFamilyGateway({port:4173,ports:{home:backend.address().port,perlora:backend.address().port,lexora:backend.address().port,nodora:backend.address().port},gatewayKey:'a'.repeat(64),interfaces});
   await new Promise(r=>gateway.listen(0,'127.0.0.1',r));
   t.after(()=>Promise.all([new Promise(r=>gateway.close(r)),new Promise(r=>backend.close(r))]));
-  const call=(headers={},method='GET')=>new Promise((resolve,reject)=>{const req=request({hostname:'127.0.0.1',port:gateway.address().port,path:'/lexora/assets/test.pdf',method,headers:{Host:'192.168.1.8:4173',...headers}},res=>{let body='';res.on('data',c=>body+=c);res.on('end',()=>resolve({status:res.statusCode,headers:res.headers,body}));});req.on('error',reject);req.end();});
+  const call=(headers={},method='GET',path='/lexora/assets/test.pdf')=>new Promise((resolve,reject)=>{const req=request({hostname:'127.0.0.1',port:gateway.address().port,path,method,headers:{Host:'192.168.1.8:4173',...headers}},res=>{let body='';res.on('data',c=>body+=c);res.on('end',()=>resolve({status:res.statusCode,headers:res.headers,body}));});req.on('error',reject);req.end();});
   const response=await call({'x-faedra-context':'forged','x-faedra-gateway':'bad','cookie':'faedra-local-auth=one; lexora-session=bad','range':'bytes=0-3'});
   assert.equal(response.status,206);assert.equal(response.headers['content-range'],'bytes 0-3/10');assert.equal(response.body,'test');
   assert.equal(received['x-faedra-gateway'],'a'.repeat(64));assert.equal(received['x-faedra-context'],undefined);assert.equal(received.cookie,'faedra-local-auth=one');assert.equal(received.range,'bytes=0-3');
   assert.equal(response.headers['set-cookie'].length,1);
+  assert.equal((await call({},'GET','/nodora/api/state')).status,206);
   assert.equal((await call({Origin:'http://evil.test'},'POST')).status,403);
   assert.equal((await call({},'POST')).status,403);
   assert.equal((await call({Host:'evil.test:4173'})).status,403);
@@ -32,7 +33,7 @@ test('development WebSocket tunnel only permits same-origin Next HMR and strips 
     socket.on('data',chunk=>socket.write(chunk));
   });
   await new Promise(r=>backend.listen(0,'127.0.0.1',r));
-  const gateway=createFamilyGateway({port:4173,ports:{home:backend.address().port,perlora:backend.address().port,lexora:backend.address().port},gatewayKey:'a'.repeat(64),interfaces});
+  const gateway=createFamilyGateway({port:4173,ports:{home:backend.address().port,perlora:backend.address().port,lexora:backend.address().port,nodora:backend.address().port},gatewayKey:'a'.repeat(64),interfaces});
   await new Promise(r=>gateway.listen(0,'127.0.0.1',r));
   t.after(()=>{for(const socket of sockets)socket.destroy();gateway.closeAllConnections();backend.closeAllConnections();return Promise.all([new Promise(r=>gateway.close(r)),new Promise(r=>backend.close(r))]);});
   const upgrade=(path,origin='http://192.168.1.8:4173')=>new Promise((resolve,reject)=>{

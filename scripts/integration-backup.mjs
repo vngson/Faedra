@@ -41,6 +41,7 @@ export async function createSqliteCheckpoint() {
   mkdirSync(directory, { recursive: true, mode: 0o700 });
   const manifest = { createdAt: new Date().toISOString(), databases: [], configurations: [] };
   const databases = [['home', 'apps/home/runtime/faedra.sqlite'], ['lexora', 'apps/lexora/runtime/lexora.sqlite']];
+  if (existsSync(resolve(root,'apps/nodora/runtime/nodora.sqlite'))) databases.push(['nodora','apps/nodora/runtime/nodora.sqlite']);
   const links = 'apps/lexora/runtime/faedra-links.sqlite';
   if (existsSync(resolve(root, links))) databases.push(['lexora-links', links]);
   for (const [name, relative] of databases) {

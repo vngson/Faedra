@@ -4,7 +4,7 @@ Không gian gia đình chạy local: quản lý việc cần làm, mở Perlora/
 
 ## Faedra tích hợp — một đăng nhập, một địa chỉ LAN
 
-Các lệnh `family:*` chạy Home, Perlora và Lexora trong cùng một origin: `/`, `/perlora` và `/lexora`. Hai app con mở cùng tab, có khung điều hướng Faedra bên ngoài và giữ giao diện nghiệp vụ hiện có; không dùng iframe. Các tiến trình app phía sau chỉ nghe loopback, gateway Faedra phục vụ tại **http://localhost:4173** và địa chỉ LAN được in khi khởi động.
+Các lệnh `family:*` chạy Home, Perlora, Lexora và Nodora trong cùng một origin: `/`, `/perlora`, `/lexora` và `/nodora`. Các app con mở cùng tab, có điều hướng về Faedra và giữ giao diện nghiệp vụ riêng; không dùng iframe. Các tiến trình app phía sau chỉ nghe loopback, gateway Faedra phục vụ tại **http://localhost:4173** và địa chỉ LAN được in khi khởi động.
 
 Chế độ này dùng **tài khoản Supabase/Perlora hiện tại** làm đăng nhập chung. Chỉ tài khoản chủ được người vận hành chọn rõ ràng có quyền vào; không tự nhận người đăng nhập đầu tiên làm chủ, không tự gộp tài khoản theo email/tên. Đây là bản dùng cá nhân trước, chưa có luồng mời thêm thành viên.
 
@@ -29,14 +29,14 @@ Checkpoint nằm trong `.test-artifacts/integration/checkpoints/<thoi-diem>`, c�
 
 ### Build và chạy
 
-Dừng bản đang chiếm cổng 4173 cùng các process nội bộ 14173/13456/15173 trước khi đổi chế độ; launcher từ chối cổng bận thay vì tự kill tiến trình khác.
+Dừng bản đang chiếm cổng 4173 cùng các process nội bộ 14173/13456/15173/16173 trước khi đổi chế độ; launcher từ chối cổng bận thay vì tự kill tiến trình khác.
 
 ```sh
 pnpm family:build
 pnpm family:start
 ```
 
-Build tích hợp dùng `.next-faedra`, tách khỏi `.next` của bản standalone. Khi phát triển có thể dùng `pnpm family:dev` thay `family:start`; không chạy hai lệnh cùng lúc. `pnpm family:status` kiểm tra các cổng. **Ctrl+C tại terminal khởi chạy** dừng gateway và đúng ba tiến trình app mà launcher đó tạo.
+Build tích hợp dùng `.next-faedra`, tách khỏi `.next` của bản standalone. Khi phát triển có thể dùng `pnpm family:dev` thay `family:start`; không chạy hai lệnh cùng lúc. `pnpm family:status` kiểm tra các cổng. **Ctrl+C tại terminal khởi chạy** dừng gateway và đúng bốn tiến trình app mà launcher đó tạo.
 
 Mở **http://localhost:4173/auth/login** trên máy chủ. Thiết bị khác cùng mạng mở **http://<IP-LAN-may-chu>:4173**; xem dòng `LAN:` trong terminal. IP có thể đổi theo mạng, không dùng `localhost` trên điện thoại để chỉ máy tính. Máy chủ cần bật và server cần đang chạy.
 
@@ -54,7 +54,7 @@ Rule chỉ cho Node/cổng Faedra trên interface đã chọn từ `LocalSubnet`
 
 Sau khi đăng nhập Faedra, lần đầu vào `/lexora` sẽ yêu cầu **tên đăng nhập và mật khẩu Lexora cũ** tại `/auth/link-lexora`. Nhập thông tin trực tiếp trên trang; xác minh thành công sẽ ánh xạ UUID chủ sang đúng hồ sơ/tiến độ đã có. Không lưu mật khẩu rõ, không đổi salt/hash cũ hoặc tạo lại lịch sử học. Mapping riêng nằm trong `apps/lexora/runtime/faedra-links.sqlite`; helper checkpoint ở trên sao lưu thêm file này khi đã tồn tại và cấu hình tích hợp. Hồ sơ đã liên kết không tự đổi sang hồ sơ khác khi nhập một username mới.
 
-Những lần sau, session chung dùng cho cả ba app. Đăng xuất Faedra xóa phiên của trình duyệt hiện tại trên cả ba đường dẫn; đăng nhập trên từng thiết bị LAN tạo phiên riêng, không sao chép cookie qua thiết bị.
+Những lần sau, session chung dùng cho cả bốn app. Đăng xuất Faedra xóa phiên của trình duyệt hiện tại trên cả bốn đường dẫn; đăng nhập trên từng thiết bị LAN tạo phiên riêng, không sao chép cookie qua thiết bị.
 
 ### Dữ liệu, phụ thuộc mạng và quay lại bản cũ
 
@@ -66,12 +66,13 @@ Những lần sau, session chung dùng cho cả ba app. Đăng xuất Faedra xó
 
 ## Cấu trúc và chạy
 
-Faedra là pnpm workspace. Cả ba app dùng Next.js/React/TypeScript, giữ API và dữ liệu riêng:
+Faedra là pnpm workspace. Cả bốn app dùng Next.js/React/TypeScript, giữ API và dữ liệu riêng:
 
 ```text
 apps/home/       Next.js + React + TypeScript + SQLite
 apps/perlora/    Next.js + React + TypeScript + Supabase
 apps/lexora/     Next.js + React + TypeScript + SQLite
+apps/nodora/     Next.js + React + TypeScript + SQLite
 scripts/        launcher chung
 docs/           kế hoạch và biên bản chuyển đổi
 ```
@@ -101,7 +102,7 @@ pnpm install --frozen-lockfile
 Perlora dùng `apps/perlora/.env`. Trên máy hiện tại đã copy file cấu hình local, không đưa secrets vào Git. Với checkout mới, copy `apps/perlora/.env.example` thành `.env` rồi điền cấu hình Supabase. Không chạy seed/reset hoặc áp migration lên database đang dùng chỉ để khởi chạy workspace.
 
 ```bash
-pnpm dev:all       # Chạy cả ba ứng dụng
+pnpm dev:all       # Chạy cả bốn ứng dụng
 pnpm dev:home      # Chỉ Faedra; pnpm dev cũng chạy Faedra
 pnpm --filter faedra-home build
 pnpm start         # Faedra production, cần build Home trước
@@ -114,6 +115,7 @@ pnpm dev:lexora    # Chỉ Lexora, giới hạn localhost
 | Faedra | http://localhost:4173 | apps/home |
 | Perlora | http://localhost:3456 | apps/perlora |
 | Lexora | http://localhost:5173 | apps/lexora |
+| Nodora | http://localhost:6173 | apps/nodora |
 
 Các cổng trong bảng dành cho chế độ standalone. Bản tích hợp dùng `pnpm family:start` và các cổng nội bộ như đầu trang; không dùng metadata tiến trình cũ để dừng bản family. Thông tin vận hành và backup của giai đoạn standalone được lưu tại [biên bản giai đoạn 4](docs/phase4-next-ecosystem.md).
 
@@ -183,3 +185,11 @@ Với checkout mới, phục hồi SQLite vào `apps/home/runtime/` và `apps/le
 Hostname/cổng sử dụng đã được giữ nguyên khi chuyển bản chính thức; không để hai bản SQLite độc lập cùng nhận ghi rồi xem chúng là đồng bộ. Chỉ dùng runtime trong `apps/` cho dữ liệu đang hoạt động; thư mục nguồn cũ là bản tham chiếu, không tự cập nhật theo monorepo. Chưa thay Supabase, gộp tài khoản hoặc tự chuyển dữ liệu máy nhà. Xem [baseline](docs/phase0-baseline.md), [biên bản chuyển bản sử dụng](docs/phase2-cutover.md) và [kế hoạch](docs/technology-migration.md).
 
 Không build vào `.next` của Home/Lexora production đang phục vụ: dừng app đó hoặc dùng bản copy kiểm chứng riêng. Lexora production local: `pnpm --filter lexora build`, rồi `pnpm --filter lexora start:local`. Phải dùng entrypoint `server.ts` qua scripts; `next start` trực tiếp không cung cấp kiểm tra peer/LAN của Lexora.
+
+## URL và nhận diện trình duyệt
+
+Các app dùng chung danh mục route, tên tab và favicon. Xem [quy ước và cách tích hợp app mới](docs/browser-identity.md).
+
+## Nodora — công việc và dự án
+
+App mới theo thiết kế Nodora, truy cập `/nodora` trong chế độ `family:*` hoặc `pnpm dev:nodora` tại cổng 6173. Dùng đăng nhập chung Faedra, theme chung, lưu SQLite riêng và checkpoint chung. Hỗ trợ danh sách, bảng kéo thả, lịch, dự án, tìm kiếm và hoàn tác xóa. Dữ liệu công việc Home hiện có giữ riêng, không tự chuyển hay gộp vào Nodora. Xem [hướng dẫn Nodora](apps/nodora/README.md).

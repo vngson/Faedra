@@ -21,8 +21,8 @@ test('integrated mode requires an explicit owner, scoped public key and fixed Su
 test('gateway accepts LAN/loopback only and rejects forged context and cross-origin writes', () => withEnv(env, () => {
   const headers = gatewayHeaders();
   assert.equal(requireLocalGateway(headers, true).origin, 'http://192.168.1.10:4173');
-  for (const address of ['127.0.0.1', '::1', '::ffff:192.168.20.3', '10.0.0.2', '172.31.2.1']) assert.equal(localPeer(address), true);
-  for (const address of ['8.8.8.8', '100.64.0.1', '172.32.0.1', '192.168.1.999', '127.0.0.1.evil.test']) assert.equal(localPeer(address), false);
+  for (const address of ['127.0.0.1', '::1', '::ffff:192.168.20.3', '10.0.0.2', '172.31.2.1', '100.64.0.1', '100.99.185.80', '100.127.255.254']) assert.equal(localPeer(address), true);
+  for (const address of ['8.8.8.8', '100.63.255.255', '100.128.0.0', '100.256.0.1', '172.32.0.1', '192.168.1.999', '127.0.0.1.evil.test']) assert.equal(localPeer(address), false);
   for (const [key, value] of [['x-faedra-gateway', 'b'.repeat(64)], ['host', 'evil.example:4173'], ['host', '192.168.1.10:99999'], ['x-faedra-peer', '8.8.8.8'], ['origin', 'http://192.168.1.11:4173'], ['sec-fetch-site', 'cross-site'], ['x-forwarded-host', 'other.example'], ['x-forwarded-proto', 'https']]) {
     const altered = new Headers(headers); altered.set(key, value); assert.throws(() => requireLocalGateway(altered, true), key);
   }
@@ -30,7 +30,7 @@ test('gateway accepts LAN/loopback only and rejects forged context and cross-ori
 }));
 
 test('returnTo permits app routes but rejects external, encoded and normalized redirects', () => {
-  for (const path of ['/', '/perlora/vi/dashboard?month=2026-12', '/lexora#path']) assert.equal(safeLocalReturnTo(path), path);
+  for (const path of ['/', '/tasks', '/family', '/nodora', '/nodora/inbox', '/perlora/vi/dashboard?month=2026-12', '/lexora#path', '/lexora/practice', '/lexora/resources/en-found-01']) assert.equal(safeLocalReturnTo(path), path);
   for (const path of ['https://evil.example', '//evil.example', '/\\evil.example', '/%2f%2fevil.example', '/%252f%252fevil', '/perlora/../../auth/action', '/perlora%0aLocation:evil', '/auth/action', '/api/backup', '/lexora/../private']) assert.equal(safeLocalReturnTo(path), '/');
 });
 

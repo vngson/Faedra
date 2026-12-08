@@ -39,7 +39,7 @@ export default async function ProtectedLayout({
   const actions = <div className="perlora-actions flex items-center gap-2 max-[360px]:gap-1">
     <SearchTrigger />
     <LanguageSwitcher />
-    <ThemeToggle />
+    {!integrated && <ThemeToggle />}
     <UserAvatar email={user.email ?? ''} />
   </div>;
 

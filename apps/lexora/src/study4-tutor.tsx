@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import icon from './icon';
+import {browserTitle} from '@faedra/navigation/browser';
 import Select, { syncControls } from './select';
 import type { study4View } from '../lib/study4-tutor';
 type Course = ReturnType<typeof study4View>;
@@ -22,6 +23,7 @@ export default function Study4Tutor({ initial, save }: { initial: Course; save: 
   const feedbackRef=useRef<HTMLDivElement>(null),answerActionsRef=useRef<HTMLDivElement>(null),answersRef=useRef<HTMLFieldSetElement>(null),questionTitleRef=useRef<HTMLHeadingElement>(null),stepTitleRef=useRef<HTMLHeadingElement>(null);
   const [busy, setBusy] = useState(false), [error, setError] = useState('');
   const [answerError,setAnswerError] = useState('');
+  useEffect(()=>{document.title=browserTitle('lexora',course.title);},[course.title]);
   const step = course.steps[stepIndex], question = step.questions[questionIndex];
   const answered = !!question && 'response' in question;
   const showResult=answered&&choice===null&&!retrying;
@@ -144,7 +146,12 @@ export default function Study4Tutor({ initial, save }: { initial: Course; save: 
       {course.relatedId&&<button type="button" className="secondary" disabled={busy} onClick={()=>chooseLesson(course.relatedId!)}>Ôn phần ngữ pháp liên quan trong Lexora</button>}
       <details className="study-transcript"><summary>Hoạt động gốc trên Study4 · {course.activities.length} mục</summary><ul>{course.activities.map(a=><li key={a.url}><a href={a.url} target="_blank" rel="noopener noreferrer">{a.title}</a></li>)}</ul></details>
       <details className="study-transcript"><summary>Về nội dung và cách lưu tiến độ</summary><p>{course.notice}</p><p>Khóa có {course.lessons.length} mục đã đối chiếu và {course.uniqueExerciseCount} câu luyện bổ trợ khác nhau. Số mục không phải số bài luyện đã chuyển về. Đề, flashcard và bản thu gốc vẫn mở qua Study4.</p>{course.nounStudy4CompletionReportedAt&&<p>Bạn đã báo học xong Danh từ trên Study4; kết quả làm câu luyện trong Lexora vẫn tính riêng.</p>}<p>Tiến độ lưu trên máy chạy Lexora. Hai máy local riêng chưa tự đồng bộ.</p></details>
-      {course.assessmentStepCount>0&&course.completed.length===course.assessmentStepCount&&<section className="noun-feedback"><h3>Bạn đã hoàn thành phần luyện bổ trợ trong bài này</h3><p>Hãy quay lại Study4 để làm bài gốc và ghi lại câu còn vướng. Kết quả này không đánh dấu hoàn thành bài hay khóa Study4.</p><a href={course.sourceUrl} target="_blank" rel="noopener noreferrer">Mở bài tương ứng trên Study4</a></section>}
+      {(course.assessmentStepCount===0||course.completed.length===course.assessmentStepCount)&&<section className="noun-feedback">
+        <h3>{course.assessmentStepCount?'Bạn đã hoàn thành phần luyện bổ trợ trong bài này':'Tiếp tục lộ trình học'}</h3>
+        <p>Hãy quay lại Study4 để làm bài gốc và ghi lại câu còn vướng. Kết quả này không đánh dấu hoàn thành bài hay khóa Study4.</p>
+        {course.nextLesson?<div className="summary-actions"><button type="button" className="primary" disabled={busy} onClick={()=>chooseLesson(course.nextLesson!.id)}>Bài tiếp theo: {course.nextLesson.title}</button></div>:<><p>Bạn đã đến bài cuối trong danh sách. Chọn một bài để ôn lại nhé.</p><div className="summary-actions"><button type="button" className="primary" disabled={busy} onClick={toggleCatalog}>Chọn bài để ôn lại</button></div></>}
+        <a href={course.sourceUrl} target="_blank" rel="noopener noreferrer">Mở bài tương ứng trên Study4</a>
+      </section>}
     </article>
     </div>
   </div>;

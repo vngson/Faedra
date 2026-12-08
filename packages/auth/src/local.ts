@@ -1,3 +1,5 @@
+import {applications} from '@faedra/navigation/apps';
+import {validScreen} from '@faedra/navigation/browser';
 import { createServerClient as sdkClient, parseCookieHeader, serializeCookieHeader, type CookieMethodsServer, type CookieOptions } from '@supabase/ssr';
 import { timingSafeEqual } from 'node:crypto';
 import { isIP } from 'node:net';
@@ -25,9 +27,14 @@ export function localConfig(env: NodeJS.ProcessEnv = process.env) {
 }
 
 const ipv4 = (address: string) => address.startsWith('::ffff:') ? address.slice(7) : address;
+// Tailscale assigns 100.64.0.0/10 (RFC 6598 CGNAT); treat it as part of the private family network.
+export const isTailscaleIp = (ip: string) => {
+  const parts = ip.split('.').map(Number);
+  return parts.length === 4 && parts.every(n => Number.isInteger(n) && n >= 0 && n <= 255) && parts[0] === 100 && parts[1] >= 64 && parts[1] <= 127;
+};
 export function localPeer(address: string) {
   const ip = ipv4(address);
-  return ip === '::1' || isIP(ip) === 4 && (ip === '127.0.0.1' || /^10\./.test(ip) || /^192\.168\./.test(ip) || /^172\.(1[6-9]|2\d|3[01])\./.test(ip));
+  return ip === '::1' || isIP(ip) === 4 && (ip === '127.0.0.1' || /^10\./.test(ip) || /^192\.168\./.test(ip) || /^172\.(1[6-9]|2\d|3[01])\./.test(ip) || isTailscaleIp(ip));
 }
 function localHost(host: string) {
   const match = /^(localhost|\[::1\]|[0-9.]+):(\d{1,5})$/.exec(host);
@@ -52,7 +59,7 @@ export function safeLocalReturnTo(value: unknown, fallback = '/') {
     const decoded = decodeURIComponent(value);
     if (decoded.startsWith('//') || /[\\\x00-\x20\x7f]/.test(decoded) || /%[a-f0-9]{2}/i.test(decoded)) return fallback;
     const url = new URL(value, 'http://localhost');
-    if (url.origin !== 'http://localhost' || !(url.pathname === '/' || /^\/(perlora|lexora)(?:\/|$)/.test(url.pathname))) return fallback;
+    if (url.origin !== 'http://localhost' || !(url.pathname==='/'||validScreen('home',url.pathname.slice(1))||applications.some(app=>app.prefix&&(url.pathname===app.prefix||url.pathname.startsWith(app.prefix+'/'))))) return fallback;
     return url.pathname + url.search + url.hash;
   } catch { return fallback; }
 }

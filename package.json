@@ -25,7 +25,7 @@
     "test:perlora": "pnpm --filter perlora test",
     "test:lexora": "pnpm --filter lexora test",
     "lint": "pnpm --filter perlora lint",
-    "build": "pnpm --filter faedra-home build && pnpm --filter perlora build && pnpm --filter lexora build",
+    "build": "pnpm --filter faedra-home build && pnpm --filter perlora build && pnpm --filter lexora build && pnpm --filter nodora build",
     "typecheck:home": "pnpm --filter faedra-home typecheck",
     "typecheck": "pnpm -r --workspace-concurrency=1 --if-present typecheck",
     "typecheck:perlora": "pnpm --filter perlora typecheck",
@@ -69,6 +69,9 @@
     "ecosystem:local:verify-backup": "python3 scripts/ecosystem-local-backup.py verify",
     "local:up": "node scripts/ecosystem-local.mjs up",
     "local:down": "node scripts/ecosystem-local.mjs down",
-    "local:status": "node scripts/ecosystem-local.mjs status"
+    "local:status": "node scripts/ecosystem-local.mjs status",
+    "dev:nodora": "pnpm --filter nodora dev",
+    "test:nodora": "pnpm --filter nodora test",
+    "typecheck:nodora": "pnpm --filter nodora typecheck"
   }
 }

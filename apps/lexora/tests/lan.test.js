@@ -10,8 +10,8 @@ const config=()=>({address:'192.168.34.102',interfaces:()=>[{address:'192.168.34
 test('LAN follows current host IP and allows routed private networks without per-subnet configuration',()=>{
  let rows=[{address:'192.168.34.102',cidr:'192.168.34.102/24'}];
  const a=lanAccess({...config(),interfaces:()=>rows});
- for(const ip of ['192.168.34.1','::ffff:192.168.3.44','192.168.1.2','192.168.0.250','10.0.0.1','172.16.1.2','127.0.0.1'])assert.equal(a.allowedPeer(ip),true,ip);
- for(const ip of ['100.124.208.70','8.8.8.8','169.254.1.2','172.32.1.2','192.168.1.999'])assert.equal(a.allowedPeer(ip),false,ip);
+ for(const ip of ['192.168.34.1','::ffff:192.168.3.44','192.168.1.2','192.168.0.250','10.0.0.1','172.16.1.2','127.0.0.1','100.124.208.70','100.127.255.254'])assert.equal(a.allowedPeer(ip),true,ip);
+ for(const ip of ['8.8.8.8','100.63.255.255','100.128.0.0','169.254.1.2','172.32.1.2','192.168.1.999'])assert.equal(a.allowedPeer(ip),false,ip);
  assert.equal(a.allowedHost('192.168.34.102:5173',5173),true);
  rows=[{address:'192.168.1.14',cidr:'192.168.1.14/24'}];
  assert.equal(a.allowedPeer('192.168.1.2'),true);assert.equal(a.allowedPeer('192.168.34.2'),true);
@@ -21,10 +21,10 @@ test('LAN follows current host IP and allows routed private networks without per
  rows=[];assert.equal(a.allowedHost('192.168.1.14:5173',5173),false);assert.equal(a.allowedPeer('192.168.1.2'),true);assert.equal(a.allowedPeer('127.0.0.1'),true);
  assert.equal(sameSubnet('192.168.0.1','192.168.0.0/24'),true);assert.equal(sameSubnet('192.168.1.1','192.168.0.0/24'),false);
 });
-test('LAN discovery excludes public, Tailscale, link-local, loopback and IPv6 addresses',()=>{
+test('LAN discovery includes private and Tailscale ranges but excludes public, link-local, loopback and IPv6 addresses',()=>{
  const row=(address,extra={})=>({address,cidr:address+'/24',family:'IPv4',internal:false,...extra});
- const rows=lanInterfaces({wifi:[row('192.168.1.14'),row('10.1.1.5'),row('172.16.1.4'),row('172.32.1.4'),row('100.124.208.70'),row('169.254.1.2'),row('8.8.8.8'),row('127.0.0.1',{internal:true}),row('::1',{family:'IPv6'}),row('192.168.1.999')]});
- assert.deepEqual(rows.map(r=>r.address),['192.168.1.14','10.1.1.5','172.16.1.4']);
+ const rows=lanInterfaces({wifi:[row('192.168.1.14'),row('10.1.1.5'),row('172.16.1.4'),row('172.32.1.4'),row('100.124.208.70'),row('100.200.1.2'),row('169.254.1.2'),row('8.8.8.8'),row('127.0.0.1',{internal:true}),row('::1',{family:'IPv6'}),row('192.168.1.999')]});
+ assert.deepEqual(rows.map(r=>r.address),['192.168.1.14','10.1.1.5','172.16.1.4','100.124.208.70']);
 });
 test('LAN opens directly without a code or cookie and retains same-origin and file access checks',async t=>{
  const c=config(),{server}=createApp({database:':memory:',lan:c});await new Promise(r=>server.listen(0,'127.0.0.1',r));t.after(()=>new Promise(r=>server.close(r)));

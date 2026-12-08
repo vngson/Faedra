@@ -1,0 +1,60 @@
+/* Ecosystem theme: preserve the heritage sidebar and adapt working surfaces. */
+button.faedra-theme-toggle,.faedra-frame button.faedra-theme-toggle{display:inline-flex;align-items:center;justify-content:center;flex:none;width:40px;height:40px;min-height:40px;padding:0;border:1px solid #dfd2c4;border-radius:10px;background:#fffdf9;color:#81231e;cursor:pointer}
+button.faedra-theme-toggle:hover{background:#f6e9e0}
+button.faedra-theme-toggle:focus-visible{outline:3px solid #b57342;outline-offset:3px}
+button.faedra-theme-toggle:disabled{cursor:default;opacity:.6}
+.faedra-theme-toggle svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+html.dark{color-scheme:dark;--faedra-page:#211916;--faedra-surface:#30231f;--faedra-raised:#3c2d26;--faedra-ink:#f7e9d9;--faedra-muted:#c5afa0;--faedra-line:#58433a;--faedra-accent:#e8a08c;--faedra-soft:#492d26;--faedra-success-bg:#203c30;--faedra-success:#b3dfc6;--faedra-error-bg:#482822;--faedra-error:#ffc0b4}
+html.dark button.faedra-theme-toggle,html.dark .faedra-frame button.faedra-theme-toggle{background:var(--faedra-surface);border-color:var(--faedra-line);color:var(--faedra-accent)}
+html.dark button.faedra-theme-toggle:hover{background:var(--faedra-raised)}
+html.dark .faedra-frame :is(.workspace-top,.workspace-head,.workspace-tabs){background:var(--faedra-surface);color:var(--faedra-ink);border-color:var(--faedra-line)}
+html.dark .workspace-identity :is(.workspace-name,.workspace-description,.workspace-crumb,.workspace-crumb a){color:var(--faedra-ink)}
+html.dark .workspace-tabs :is(a,button){color:var(--faedra-muted)}
+html.dark .workspace-tabs :is(a,button):hover,html.dark .workspace-tabs :is(a,button)[aria-current=page]{color:var(--faedra-accent);background:var(--faedra-soft)}
+html.dark .workspace-tabs :is(a,button)[aria-current=page]{border-bottom-color:var(--faedra-accent)}
+html.dark .workspace-tools>button:not(.faedra-theme-toggle){background:var(--faedra-surface);color:var(--faedra-accent);border-color:var(--faedra-line)}
+
+html.dark[data-faedra-theme-app=home]{--canvas:var(--faedra-page);--paper:var(--faedra-surface);--ink:var(--faedra-ink);--muted:var(--faedra-muted);--line:var(--faedra-line);--accent:var(--faedra-accent);--accent-dark:var(--faedra-accent);--soft:var(--faedra-raised)}
+html.dark[data-faedra-theme-app=home] :is(.topbar,.card,.overview-side,.module,.app-card,.app-card:nth-child(2),.popover,.bottom-nav,dialog,.faedra-auth-card){background:var(--faedra-surface);border-color:var(--faedra-line);color:var(--faedra-ink)}
+html.dark[data-faedra-theme-app=home] .overview-main,html.dark[data-faedra-theme-app=home] .overview-main::before{background:var(--faedra-surface);border-color:var(--faedra-line)}
+html.dark[data-faedra-theme-app=home] :is(.overview h2,.overview-side h3,.app-copy h3,.app-card:nth-child(2) h3,.main-footer b,.mobile-lockup b){color:var(--faedra-accent)}
+html.dark[data-faedra-theme-app=home] :is(.overview-main p,.app-copy p,.app-status,.overline,.overview-kicker,.task-body small){color:var(--faedra-muted)}
+html.dark[data-faedra-theme-app=home] :is(.search-trigger,.icon-btn,.secondary,.task-summary,.event-date,.module-icon,.search-trigger kbd){background:var(--faedra-raised);border-color:var(--faedra-line);color:var(--faedra-ink)}
+html.dark[data-faedra-theme-app=home] :is(.primary,.overview-link){background:#a32c24;color:#fff4e9}
+html.dark[data-faedra-theme-app=home] :is(.app-open,.app-card:nth-child(2) .app-open){color:var(--faedra-accent)}
+html.dark[data-faedra-theme-app=home] :is(input,textarea,select,#searchDialog input,.faedra-auth-card input){background:var(--faedra-page);color:var(--faedra-ink);border-color:var(--faedra-line)}
+html.dark[data-faedra-theme-app=home] :is(.module:hover,.search-result:hover,.filters button:hover,.bottom-nav button.active){background:var(--faedra-soft);color:var(--faedra-accent)}
+html.dark[data-faedra-theme-app=home] :is(.task,.event-row,.family-note,.app-bottom,.app-card:nth-child(2) .app-bottom){border-color:var(--faedra-line)}
+html.dark[data-faedra-theme-app=home] .task-status.complete{background:var(--faedra-success-bg);color:var(--faedra-success)}
+html.dark[data-faedra-theme-app=home] :is(.task-status.overdue,.task-status.due,#connection-error){background:var(--faedra-error-bg);color:var(--faedra-error)}
+html.dark[data-faedra-theme-app=home] .heritage-art img{mix-blend-mode:normal;opacity:.8}
+html.dark[data-faedra-theme-app=home] .overview-side::after{display:none}
+html.dark[data-faedra-theme-app=home] .overview-text{color:var(--faedra-ink)}
+html.dark[data-faedra-theme-app=home] input::placeholder,html.dark[data-faedra-theme-app=lexora] input::placeholder{color:var(--faedra-muted);opacity:1}
+
+html.dark[data-faedra-theme-app=lexora]{--page:var(--faedra-page);--surface:var(--faedra-surface);--raised:var(--faedra-raised);--ink:var(--faedra-ink);--muted:var(--faedra-muted);--line:var(--faedra-line);--control:#93776b;--accent:var(--faedra-accent);--accent-dark:var(--faedra-accent);--soft:var(--faedra-raised)}
+html.dark[data-faedra-theme-app=lexora] :is(.practice-card,.library-cards .practice-card,.material-card,.saved-card,.progress-panel,.curriculum-intro,.empty-state,.lesson-list,.stats-strip>div,.stats-strip>div:last-child,.lx-note-empty,.lexora-view>.material-section,.learning-meter,.noun-outline,.noun-lesson,.study4-catalog,.study4-sidebar-header,.question-panel,.tutor-panel,.summary-panel,dialog,.preferences-header,.preferences-footer,.select-popover,.login-card){background:var(--faedra-surface);color:var(--faedra-ink);border-color:var(--faedra-line)}
+html.dark[data-faedra-theme-app=lexora] :is(.secondary,.tabs button,.course-button,.study4-catalog-toggle,.lx-course-link .primary,.study4-catalog .select-trigger,input,textarea,select,.library-search input,.lx-notebook-toolbar input){background:var(--faedra-surface);color:var(--faedra-ink);border-color:var(--faedra-line)}
+html.dark[data-faedra-theme-app=lexora] :is(.primary,.noun-option.is-selected .noun-option-letter){background:#a32c24;color:#fff4e9}
+html.dark[data-faedra-theme-app=lexora] :is(.noun-question,.noun-lesson>p:first-of-type,.noun-lesson blockquote,.noun-lesson>.study-transcript>summary,.lx-progress-empty,.noun-option-letter,.study4-sidebar-header .text-button,.row-icon,.row-status,.skill-icon,.lx-unit span:last-child){background:var(--faedra-raised);color:var(--faedra-ink);border-color:var(--faedra-line)}
+html.dark[data-faedra-theme-app=lexora] :is(.noun-lesson>p,.noun-lesson blockquote p[lang=en],.study-transcript summary,.material-card h2,.noun-question h3){color:var(--faedra-ink)}
+html.dark[data-faedra-theme-app=lexora] :is(.noun-lesson>.study-transcript>summary:hover,.noun-lesson>.study-transcript>summary:focus-visible,.tabs button.selected,.noun-steps button.selected,.study4-lesson-grid button.is-current,.noun-tutor .study4-catalog-toggle[aria-expanded=true],.lesson-row:hover,.select-option:hover,.secondary:hover){background:var(--faedra-soft);color:var(--faedra-accent);border-color:var(--faedra-accent)}
+html.dark[data-faedra-theme-app=lexora] .study4-lesson-grid button:hover:not(:disabled){background:var(--faedra-raised);color:var(--faedra-ink)}
+html.dark[data-faedra-theme-app=lexora] .noun-option{background:var(--faedra-surface);color:var(--faedra-ink);border-color:var(--faedra-line)}
+html.dark[data-faedra-theme-app=lexora] .noun-option.is-selected{background:var(--faedra-soft);border-color:var(--faedra-accent)}
+html.dark[data-faedra-theme-app=lexora] :is(.noun-option.is-correct,.noun-answer-feedback.is-correct){background:var(--faedra-success-bg);color:var(--faedra-success);border-color:#719781}
+html.dark[data-faedra-theme-app=lexora] :is(.noun-option.is-incorrect,.noun-answer-feedback.is-incorrect){background:var(--faedra-error-bg);color:var(--faedra-error);border-color:#bd8b80}
+html.dark[data-faedra-theme-app=lexora] .noun-answer-feedback.is-correct .noun-feedback-heading{color:var(--faedra-success)}
+html.dark[data-faedra-theme-app=lexora] .noun-answer-feedback.is-incorrect .noun-feedback-heading{color:var(--faedra-error)}
+html.dark[data-faedra-theme-app=lexora] .noun-option.is-correct .noun-option-letter{background:#235239;color:#fff}
+html.dark[data-faedra-theme-app=lexora] .noun-option.is-incorrect .noun-option-letter{background:#81372c;color:#fff}
+html.dark[data-faedra-theme-app=lexora] :is(.progress-track,.learning-segments i:not(.is-current):not(.is-complete)){background:var(--faedra-line)}
+html.dark[data-faedra-theme-app=lexora] :is(.subtle-label,.lx-unit,.saved-card .section-heading .muted,.sample-note){color:var(--faedra-muted)}
+@media(prefers-reduced-motion:reduce){button.faedra-theme-toggle{transition:none}}
+html.dark[data-faedra-theme-app=lexora] :is(.select-trigger,.select-menu,.search-field,.daily-panel,.rhythm-panel,.focus-panel,.phrase-panel,.resource-entry,.word-card,.reading-passage,.grammar-guide blockquote,.audio-player,.transcript,.study-transcript,.lesson-preview,.tutor-message,.login-page .login-panel,.mobile-header,.mobile-nav,.sidebar){background:var(--faedra-surface);color:var(--faedra-ink);border-color:var(--faedra-line)}
+html.dark[data-faedra-theme-app=lexora] :is(.answer,.typed-answer,#profile-name,.login-panel input){background:var(--faedra-page);color:var(--faedra-ink);border-color:var(--faedra-line)}
+html.dark[data-faedra-theme-app=lexora] .answer.chosen{background:var(--faedra-soft);border-color:var(--faedra-accent)}
+html.dark[data-faedra-theme-app=lexora] :is(.answer.correct,.answer-feedback.is-correct){background:var(--faedra-success-bg);color:var(--faedra-success);border-color:#719781}
+html.dark[data-faedra-theme-app=lexora] :is(.answer.incorrect,.answer-feedback:not(.is-correct)){background:var(--faedra-error-bg);color:var(--faedra-error);border-color:#bd8b80}
+html.dark[data-faedra-theme-app=lexora] :is(.answer-letter,.play-audio,.workspace,.language-mark,.small-reminder){background:var(--faedra-raised);color:var(--faedra-ink)}
+html.dark[data-faedra-theme-app=lexora] :is(.sidebar nav a.active,.sidebar nav a:hover:not(.active),.select-option.is-highlighted){background:var(--faedra-soft);color:var(--faedra-accent)}

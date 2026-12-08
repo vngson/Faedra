@@ -180,3 +180,23 @@ test('resume keeps the exact question after grading, navigation, completion and 
   const imported=store.restoreProgress(legacy)[0];
   assert.deepEqual(study4View(store,imported.id).position,target,'old progress resumes from its last recorded answer');
 });
+
+test('next lesson follows catalog order across groups, preserves completed work and stops at the final lesson', t => {
+  const store = new Store(':memory:'); t.after(() => store.close());
+  const profile = store.createProfile('Next lesson');
+  enrollStudy4(store, profile.id, 'sonvo1611@gmail.com');
+  answerStudy4(store, profile.id, {lessonId:'pronouns'});
+  let completed;
+  for (const step of pronounSteps) for (const q of step.questions) completed=answerStudy4(store,profile.id,{lessonId:'pronouns',questionId:q.id,response:q.answer});
+  assert.equal(completed.completed.length, completed.assessmentStepCount);
+  assert.deepEqual(completed.nextLesson,{id:'s4-6479',title:'Tính từ'});
+  const next=answerStudy4(store,profile.id,{lessonId:completed.nextLesson.id});
+  assert.equal(next.lessonId,'s4-6479');assert.deepEqual(next.completed,[]);
+  assert.equal(study4View(store,profile.id).lessonId,'s4-6479');
+  assert.deepEqual(answerStudy4(store,profile.id,{lessonId:'pronouns'}).completed,completed.completed);
+  const lessons=Object.values(study4Lessons);
+  for(let i=0;i<lessons.length;i++){
+    const view=answerStudy4(store,profile.id,{lessonId:lessons[i].id});
+    assert.deepEqual(view.nextLesson,lessons[i+1]?{id:lessons[i+1].id,title:lessons[i+1].title}:null);
+  }
+});

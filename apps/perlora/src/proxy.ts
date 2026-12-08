@@ -109,6 +109,7 @@ export async function proxy(request: NextRequest) {
   // request — URL vẫn có prefix /en/ ở đây.
   const fwdHeaders = new Headers(request.headers);
   fwdHeaders.set('x-paraglide-locale', localeValue);
+  fwdHeaders.set('x-faedra-path',url.pathname);
 
   const pathname = url.pathname;
   const isAllowedPath = pathname.endsWith('/account-deleted') || pathname.endsWith('/login') ||

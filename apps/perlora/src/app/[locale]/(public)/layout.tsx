@@ -29,7 +29,7 @@ export default async function PublicLayout({
               {m.public_back_home()}
             </Link>
             <LanguageSwitcher />
-            <ThemeToggle />
+            {process.env.FAEDRA_INTEGRATED !== '1' && <ThemeToggle />}
           </div>
         </div>
       </header>

@@ -1,3 +1,4 @@
+import {applications} from '../packages/navigation/src/apps.ts';
 import {createServer,request as upstreamRequest} from 'node:http';
 import {networkInterfaces} from 'node:os';
 import {isIP} from 'node:net';
@@ -8,7 +9,7 @@ export function allowedGatewayHost(host,port,interfaces=networkInterfaces()){
   const hosts=new Set(['localhost','127.0.0.1',...Object.values(interfaces).flatMap(rows=>(rows??[]).filter(row=>row.family==='IPv4'&&isIP(row.address)===4&&localPeer(row.address)).map(row=>row.address))]);
   return [...hosts].some(address=>host===`${address}:${port}`);
 }
-export function createFamilyGateway({port=4173,ports={home:14173,perlora:13456,lexora:15173},gatewayKey=localConfig().gatewayKey,interfaces=networkInterfaces}={}){
+export function createFamilyGateway({port=4173,ports=Object.fromEntries(applications.map(app=>[app.id,app.port])),gatewayKey=localConfig().gatewayKey,interfaces=networkInterfaces}={}){
   const failures=new Map();
   const server=createServer((req,res)=>{
     const host=req.headers.host??'',peer=req.socket.remoteAddress??'',path=req.url??'/';
@@ -17,7 +18,7 @@ export function createFamilyGateway({port=4173,ports={home:14173,perlora:13456,l
     const origin=`http://${host}`;
     if(req.headers['sec-fetch-site']==='cross-site'||(req.headers.origin&&req.headers.origin!==origin)||(!['GET','HEAD','OPTIONS'].includes(req.method)&&req.headers.origin!==origin))return reject();
     const pathname=new URL(path,origin).pathname;
-    const app=/^\/perlora(?:\/|$)/.test(pathname)?'perlora':/^\/lexora(?:\/|$)/.test(pathname)?'lexora':'home';
+    const app=applications.find(app=>app.prefix&&(pathname===app.prefix||pathname.startsWith(app.prefix+'/')))?.id||'home';
     if(req.method==='POST'&&/^\/auth\/action(?:\?|$)/.test(path)){
       const now=Date.now();for(const[k,v]of failures)if(now-v.at>=600000)failures.delete(k);
       const previous=failures.get(peer);if((previous?.count??0)>=40||(!previous&&failures.size>=1000))return reject(429);
@@ -49,8 +50,9 @@ export function createFamilyGateway({port=4173,ports={home:14173,perlora:13456,l
     if(!localPeer(peer)||!allowedGatewayHost(host,port,interfaces())||!path.startsWith('/')||path.startsWith('//')||/[\\\r\n\x00]/.test(path)||req.headers.origin!==`http://${host}`||req.headers.upgrade?.toLowerCase()!=='websocket')return deny();
     // Only Next development updates use WebSockets in this integration.
     const pathname=new URL(path,`http://${host}`).pathname;
-    if(!/^\/(?:perlora\/|lexora\/)?_next\/webpack-hmr$/.test(pathname))return deny();
-    const app=pathname.startsWith('/perlora/')?'perlora':pathname.startsWith('/lexora/')?'lexora':'home';
+    const application=applications.find(app=>pathname===app.prefix+'/_next/webpack-hmr');
+    if(!application)return deny();
+    const app=application.id;
     const headers={...req.headers};
     for(const name of Object.keys(headers))if(/^x-(faedra|lexora|perlora|forwarded)-/.test(name)||name==='forwarded')delete headers[name];
     Object.assign(headers,{host,'x-faedra-gateway':gatewayKey,'x-faedra-peer':peer});

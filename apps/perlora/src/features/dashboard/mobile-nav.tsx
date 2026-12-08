@@ -31,6 +31,7 @@ import { cn } from '@/lib/utils';
 import { buildLocalizedHref, getLocale } from '@/lib/i18n/locale-path';
 import * as m from '@/paraglide/messages';
 import { NavLinkIcon } from './nav-link-icon';
+import { preventCurrentPageNavigation } from './navigation-click';
 
 interface NavLink {
   href: string;
@@ -84,6 +85,7 @@ export function MobileNav() {
                 prefetch={false}
                 key={link.href}
                 href={localizedHref}
+                onClick={preventCurrentPageNavigation}
                 aria-current={active ? 'page' : undefined}
                 aria-label={label}
                 title={label}

@@ -3,9 +3,13 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it, vi } from 'vitest';
 
 const navigation = vi.hoisted(() => ({ pathname: '/vi/categories/food', locale: 'vi' }));
+const renderedLinks = vi.hoisted(() => new Map<string, ComponentProps<'a'>>());
 vi.mock('next/navigation', () => ({ usePathname: () => navigation.pathname }));
 vi.mock('next/link', () => ({
-  default: ({ prefetch, ...props }: ComponentProps<'a'> & { prefetch?: boolean }) => <a data-prefetch={String(prefetch)} {...props} />,
+  default: ({ prefetch, ...props }: ComponentProps<'a'> & { prefetch?: boolean }) => {
+    renderedLinks.set(String(props.href), props);
+    return <a data-prefetch={String(prefetch)} {...props} />;
+  },
   useLinkStatus: () => ({ pending: false }),
 }));
 vi.mock('@/lib/i18n/locale-path', async (importOriginal) => ({
@@ -15,8 +19,26 @@ vi.mock('@/lib/i18n/locale-path', async (importOriginal) => ({
 
 import { NavLinks } from './nav-links';
 import { FaedraShell } from '@faedra/navigation';
+import {FaedraSidebar} from '@faedra/navigation/sidebar';
 
 describe('Perlora workspace navigation', () => {
+  it('cancels repeated clicks on the open settings tab before Next starts loading', () => {
+    navigation.locale = 'vi';
+    navigation.pathname = '/vi/settings';
+    renderToStaticMarkup(<NavLinks workspace />);
+    const href = 'http://localhost:4173/perlora/vi/settings';
+    vi.stubGlobal('window', { location: { href } });
+    try {
+      const preventDefault = vi.fn();
+      renderedLinks.get('/vi/settings')!.onClick!({
+        button: 0, currentTarget: { href, target: '' }, preventDefault,
+      } as unknown as Parameters<NonNullable<ComponentProps<'a'>['onClick']>>[0]);
+      expect(preventDefault).toHaveBeenCalledOnce();
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
   it.each(['vi', 'en'])('keeps all seven destinations and the active nested route in %s', locale => {
     navigation.locale = locale;
     navigation.pathname = `/${locale}/categories/food`;
@@ -52,21 +74,21 @@ describe('shared workspace shell', () => {
 
     for (const [label, href] of [
       ['Tổng quan', '/'],
-      ['Lịch gia đình', '/#calendar'],
-      ['Việc cần làm', '/#tasks'],
-      ['Sức khỏe', '/#health'],
-      ['Bếp & mua sắm', '/#kitchen'],
-      ['Nhà cửa', '/#house'],
-      ['Thành viên', '/#family'],
-      ['Kỷ niệm', '/#memories'],
-      ['Giấy tờ', '/#documents'],
-      ['Phương tiện', '/#vehicle'],
-      ['Mục tiêu', '/#goals'],
+      ['Lịch gia đình', '/calendar'],
+      ['Việc cần làm', '/tasks'],
+      ['Sức khỏe', '/health'],
+      ['Bếp & mua sắm', '/kitchen'],
+      ['Nhà cửa', '/house'],
+      ['Thành viên', '/family'],
+      ['Kỷ niệm', '/memories'],
+      ['Giấy tờ', '/documents'],
+      ['Phương tiện', '/vehicle'],
+      ['Mục tiêu', '/goals'],
     ]) {
       expect(links.filter(link => link.href === href && link.text === label), label).toHaveLength(1);
       expect(headerLinks.some(link => link.href === href && link.text === label), label).toBe(false);
     }
-    expect(links.some(link => link.href === '/#settings' && link.text.startsWith('Cài đặt'))).toBe(true);
+    expect(links.some(link => link.href === '/settings' && link.text.startsWith('Cài đặt'))).toBe(true);
     expect(sidebar).toContain('Không gian riêng');
     expect(sidebar).toContain('Gia đình');
     expect(sidebar).toContain('<p class="faedra-frame__label">Hệ sinh thái</p>');
@@ -96,6 +118,21 @@ describe('shared workspace shell', () => {
     expect(header).toContain(`aria-label="Không gian ${name}"`);
     expect(header).toContain(`src="${image}"`);
     expect(header).toContain(caption);
+    expect(header.match(/class="faedra-theme-toggle"/g)).toHaveLength(1);
     expect(html).toContain('</header><main>Nội dung ứng dụng</main>');
+  });
+});
+
+
+describe('one ecosystem sidebar in every app',()=>{
+  it('shares all markup and logos; only the current destination changes',()=>{
+    const aside=(app:'home'|'perlora'|'lexora')=>renderToStaticMarkup(<FaedraSidebar app={app}/>).replace(/ aria-current="page"/g,'');
+    expect(aside('home')).toBe(aside('perlora'));expect(aside('home')).toBe(aside('lexora'));
+    for(const image of ['perlora-emblem.webp','lexora-emblem.webp'])expect(aside('home')).toContain(image);
+  });
+  it('preserves custom app links and marks the exact Home section',()=>{
+    const html=renderToStaticMarkup(<FaedraSidebar app="home" activeSection="tasks" appLinks={[{id:'custom',name:'App riêng',url:'https://example.com',icon:'grid'}]}/>);
+    expect(html).toContain('href="/tasks" aria-current="page"');expect(html).toContain('https://example.com');expect(html).toContain('App riêng');
+    expect(html.match(/aria-current="page"/g)).toHaveLength(1);
   });
 });

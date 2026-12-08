@@ -24,6 +24,10 @@ const json=(base,path,method='GET',data,cookie)=>fetch(base+path,{method,headers
 test('Next production keeps scoped learning, idempotent grading/SRS, restore and acquired asset byte ranges',async t=>{
  const {base,first,second,question,database}=await start(t);
  assert.equal((await fetch(base)).status,200);assert.match(await(await fetch(base)).text(),/_next\//);
+ for(const [path,title] of [['/practice','Luyện tập'],['/resources','Bài học'],['/notebook','Sổ tay của tôi'],['/progress','Tiến bộ'],['/resources/en-found-01','Bài học']]){
+  const response=await fetch(base+path);assert.equal(response.status,200,path);const html=await response.text();assert.ok(html.includes(`<title>${title} · Lexora | Faedra</title>`),path+' title');assert.ok(html.includes('/assets/favicon.svg?v=20261208-framed'),path+' favicon');assert.ok(html.includes('href="/practice"'),path+' native clean links');
+ }
+
  const profiles=await(await json(base,'/api/profiles')).json();assert.equal(profiles.length,2);
  const lesson=await(await json(base,'/api/lessons/en-found-01')).json();assert.equal(lesson.id,'en-found-01');assert.ok(lesson.vocabulary.length);
  const session=await(await json(base,`/api/profiles/${first.id}/session`,'POST',{questionId:question.id})).json();assert.equal(session[0].id,question.id);assert.equal(session[0].answer,undefined);
@@ -49,7 +53,7 @@ test('Next production keeps scoped learning, idempotent grading/SRS, restore and
 
 test('Next production preserves auth cookies, profile isolation, public login assets and concurrent login limits',async t=>{
  const {base,first,second,credentials}=await start(t,{secured:true});
- assert.equal((await fetch(base,{redirect:'manual'})).status,302);assert.equal((await fetch(base+'/login')).status,200);assert.equal((await fetch(base+'/api/profiles')).status,401);assert.equal((await fetch(base+'/assets/fonts/BeVietnamPro-Regular.ttf')).status,200);assert.equal((await fetch(base+'/redesign.css')).status,200);
+ assert.equal((await fetch(base,{redirect:'manual'})).status,302);assert.equal((await fetch(base+'/login')).status,200);assert.match(await(await fetch(base+'/login')).text(),/<title>Đăng nhập · Lexora \| Faedra<\/title>/);assert.equal((await fetch(base+'/api/profiles')).status,401);assert.equal((await fetch(base+'/assets/fonts/BeVietnamPro-Regular.ttf')).status,200);assert.equal((await fetch(base+'/redesign.css')).status,200);
  assert.equal((await fetch(base+'/api/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(credentials)})).status,403);
  const login=await json(base,'/api/auth/login','POST',credentials);assert.equal(login.status,200);const cookie=login.headers.get('set-cookie');assert.match(cookie,/HttpOnly; SameSite=Strict; Path=\/; Max-Age=43200/);
  const me=await(await json(base,'/api/auth/me','GET',undefined,cookie)).json();assert.equal(me.account.profileId,first.id);

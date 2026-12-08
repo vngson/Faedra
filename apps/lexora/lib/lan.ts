@@ -3,7 +3,9 @@ import {isIP} from 'node:net';
 
 const ipv4=ip=>ip?.replace(/^::ffff:/,'');
 export const loopback=ip=>['127.0.0.1','::1'].includes(ipv4(ip));
-const privateIp=ip=>/^10\./.test(ip)||/^192\.168\./.test(ip)||/^172\.(1[6-9]|2\d|3[01])\./.test(ip);
+// Tailscale assigns 100.64.0.0/10 (RFC 6598 CGNAT); treat it as part of the private family network.
+const tailscaleIp=ip=>{const p=ip.split('.').map(Number);return p.length===4&&p.every(n=>Number.isInteger(n)&&n>=0&&n<=255)&&p[0]===100&&p[1]>=64&&p[1]<=127;};
+const privateIp=ip=>/^10\./.test(ip)||/^192\.168\./.test(ip)||/^172\.(1[6-9]|2\d|3[01])\./.test(ip)||tailscaleIp(ip);
 export function lanInterfaces(interfaces=networkInterfaces()){
  return Object.entries(interfaces).flatMap(([name,rows])=>rows.filter(r=>r.family==='IPv4'&&!r.internal&&isIP(r.address)===4&&privateIp(r.address)&&r.cidr).map(r=>({...r,name})));
 }

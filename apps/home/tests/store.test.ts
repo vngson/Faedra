@@ -18,7 +18,7 @@ test('SQLite survives reopening; deleting all apps does not reseed; invalid rest
   let store: ReturnType<typeof createStore> | undefined;
   try {
     store = createStore(path);
-    assert.deepEqual(store.snapshot().apps.map(a => a.id).sort(), ['lexora', 'perlora']);
+    assert.deepEqual(store.snapshot().apps.map(a => a.id).sort(), ['lexora', 'nodora', 'perlora']);
     const id = store.saveTask({ title: 'Mua đồ ăn', note: 'Rau và trái cây', due: '2026-12-04' });
     assert.ok(id);
     store.saveTask({ title: 'Mua đồ ăn', done: true }, id);

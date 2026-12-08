@@ -38,9 +38,11 @@ export function study4View(s: Store, profileId: string) {
   const lessonId = data.currentLesson || 'nouns';
   assert(knownLesson(lessonId),'Bài học đã lưu không còn trong danh mục.');
   const lesson = lessons[lessonId], steps = lesson.steps;
+  const orderedLessons = Object.values(lessons), nextLesson = orderedLessons[orderedLessons.findIndex(l => l.id === lessonId) + 1];
   return {
     title: lesson.title + ' · Học cùng Study4', lessonId, position:resumePosition(data,lessonId), sourceUrl: lesson.sourceUrl, groupTitle:lesson.groupTitle, groupId:lesson.groupId,
     activities:lesson.activities, relatedId:lesson.relatedId, groups:study4Groups,
+    nextLesson: nextLesson ? {id:nextLesson.id,title:nextLesson.title} : null,
     textExampleOnly:['188','189','190','191','200'].includes(lesson.groupId),
     lessons: Object.values(lessons).map(l => ({id:l.id,title:l.title,groupId:l.groupId,hasExercises:l.steps.some(s=>s.questions.length>0)})),
     uniqueExerciseCount:study4Questions.size,assessmentStepCount:steps.filter(s=>s.questions.length>0).length,

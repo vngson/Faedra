@@ -24,6 +24,7 @@ export async function proxy(request: NextRequest) {
       headers.set('cookie',session.cookie);
     }
   }
+  headers.set('x-faedra-path',request.nextUrl.pathname);
   headers.set('x-nonce', nonce);
   headers.set('Content-Security-Policy', csp);
   const response = NextResponse.next({request:{headers}});

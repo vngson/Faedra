@@ -1,3 +1,4 @@
+import {screenFromUrl} from '@faedra/navigation/browser';
 import next from 'next';
 import {getBackend} from './src/backend.ts';
 import {createServer} from 'node:http';
@@ -17,7 +18,7 @@ await application.prepare();
 const handler=application.getRequestHandler();
 async function sharedRequest(req,res){
  const send=(status,body)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'private, no-store'});res.end(JSON.stringify(body));};
- const headers=new Headers(Object.entries(req.headers).flatMap(([key,value])=>typeof value==='string'?[[key,value]]:[]));
+ const headers=new Headers(Object.entries(req.headers).flatMap(([key,value])=>typeof value==='string'?[[key,value] as [string,string]]:[]));
  let trusted;
  try{trusted=requireLocalGateway(headers,!['GET','HEAD','OPTIONS'].includes(req.method||'GET'));}catch{return send(403,{error:'Nguồn truy cập không hợp lệ.'});}
  const path=lexoraRequestPath(req.url||'/'),pathname=path.split('?')[0],method=req.method||'GET';
@@ -71,7 +72,7 @@ const server=createServer(async(req,res)=>{
  if((access?!access.allowedHost(host,port):!/^(127\.0\.0\.1|localhost)(:\d+)?$/.test(host))||(req.headers.origin&&req.headers.origin!==`http://${host}`)||(req.headers['sec-fetch-site']==='cross-site'&&!pageNavigation)||(access?!access.allowedPeer(req.socket.remoteAddress):!loopback(req.socket.remoteAddress))){res.writeHead(403,{'Content-Type':'application/json','Cache-Control':'no-store'});res.end(JSON.stringify({error:'Chỉ chấp nhận truy cập cùng nguồn từ máy chủ hoặc mạng LAN đã chọn'}));return;}
  req.headers['x-lexora-peer']=req.socket.remoteAddress||'';
  req.headers['x-lexora-path']=pathname;
- if(pathname==='/'&&getBackend().auth.enabled()&&!getBackend().auth.current(req)){res.writeHead(302,{Location:'/login','Cache-Control':'no-store'});res.end();return;}
+ if(pathname!=='/login'&&screenFromUrl('lexora',pathname,'',false)!==null&&getBackend().auth.enabled()&&!getBackend().auth.current(req)){res.writeHead(302,{Location:'/login','Cache-Control':'no-store'});res.end();return;}
  if(pathname==='/index.html'){res.writeHead(302,{Location:'/','Cache-Control':'no-store'});res.end();return;}
  try{await handler(req,res);}catch{if(!res.headersSent)res.writeHead(500);res.end();}
 });

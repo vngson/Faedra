@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {applicationLink,integratedPath,resourcePaths} from '../src/paths.ts';
 
 test('built-in defaults become same-origin links without changing custom/external applications',()=>{
+  assert.deepEqual(applicationLink('nodora','http://localhost:6173/',true),{href:'/nodora',internal:true});
   assert.deepEqual(applicationLink('perlora','http://localhost:3456/',true),{href:'/perlora/vi/dashboard',internal:true});
   assert.deepEqual(applicationLink('lexora','http://127.0.0.1:5173/',true),{href:'/lexora',internal:true});
   for(const url of ['https://example.com/','http://localhost:5173/custom','http://localhost:5173/?course=other'])assert.deepEqual(applicationLink('lexora',url,true),{href:url,internal:false});

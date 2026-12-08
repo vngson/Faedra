@@ -1,8 +1,11 @@
+import {browserMetadata,titleForPath} from '@faedra/navigation/browser';
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { FaedraShell } from '@faedra/navigation';
 import '@faedra/navigation/styles.css';
+import '@faedra/navigation/theme.css';
 import "./fonts.css";
+import {BrowserTitle} from "@/components/branding/browser-title";
 import { Toaster } from "@/components/ui/sonner";
 import { ThemeProvider } from "@/components/theme/theme-provider";
 import { SkipLink } from "@/components/a11y/skip-link";
@@ -10,10 +13,7 @@ import { baseLocale, locales } from "@/paraglide/runtime";
 import * as m from "@/paraglide/messages";
 import "./globals.css";
 
-export const metadata: Metadata = {
-  title: "Perlora",
-  description: m.app_tagline(),
-};
+export async function generateMetadata():Promise<Metadata>{const path=(await headers()).get('x-faedra-path')||'/vi/dashboard';return {...browserMetadata('perlora',process.env.FAEDRA_INTEGRATED==='1'),title:titleForPath('perlora',path,false),description:m.app_tagline()};}
 
 // Resolve <html lang> server-side từ x-paraglide-locale header do proxy set
 // sau khi phát hiện locale từ URL prefix. Header này ổn định trong cùng
@@ -41,15 +41,11 @@ export default async function RootLayout({
   const fontClassName = "perlora-fonts h-full antialiased";
   const htmlLang = await resolveHtmlLang();
   return (
-    <html lang={htmlLang} className={fontClassName} suppressHydrationWarning>
+    <html lang={htmlLang} data-faedra-theme-app="perlora" className={fontClassName} suppressHydrationWarning>
       <body className="perlora-app min-h-full flex flex-col font-body">
         <SkipLink />
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="system"
-          enableSystem
-          disableTransitionOnChange
-        >
+        <BrowserTitle/>
+        <ThemeProvider>
           {process.env.FAEDRA_INTEGRATED === '1' ? <FaedraShell app="perlora">{children}</FaedraShell> : children}
           <Toaster richColors position="bottom-right" />
         </ThemeProvider>
