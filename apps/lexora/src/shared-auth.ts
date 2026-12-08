@@ -50,7 +50,7 @@ export function lexoraRequestPath(value: string) {
 }
 export function publicSharedPath(value: string) {
   const path = value.split('?')[0];
-  return path.startsWith('/_next/static/') || path === '/_next/image' || ['/styles.css', '/components.css', '/assets/logo.svg', '/assets/favicon.svg', '/assets/logo.png', '/assets/emblem.webp', '/assets/heritage-pattern.svg'].includes(path) || /^\/assets\/fonts\/BeVietnamPro-(Regular|Medium|SemiBold|Bold)\.ttf$/.test(path);
+  return path.startsWith('/_next/static/') || path === '/_next/image' || ['/styles.css', '/components.css', '/redesign.css', '/assets/logo.svg', '/assets/favicon.svg', '/assets/logo.png', '/assets/emblem.webp', '/assets/heritage-pattern.svg'].includes(path) || /^\/assets\/fonts\/BeVietnamPro-(Regular|Medium|SemiBold|Bold)\.ttf$/.test(path);
 }
 export function signSharedContext(userId: string | null, account: LinkedAccount | null, cookie: string, path: string, method: string) {
   const payload = Buffer.from(JSON.stringify({ userId, account, path, method, at: Date.now() } satisfies SharedContext)).toString('base64url');

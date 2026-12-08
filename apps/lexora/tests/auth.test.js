@@ -31,7 +31,7 @@ test('HTTP login selects own existing profile and denies cross-account progress 
   assert.equal((await fetch(base+'/app.js')).status,401);
   assert.equal((await fetch(base+'/login')).status,200);
   assert.equal((await fetch(base+'/login.js')).status,200);
-  for(const [path,type] of [['/components.css','text/css'],['/assets/logo.png','image/png'],['/assets/emblem.webp','image/webp'],['/assets/heritage-pattern.svg','image/svg+xml']]){
+  for(const [path,type] of [['/components.css','text/css'],['/redesign.css','text/css'],['/assets/logo.png','image/png'],['/assets/emblem.webp','image/webp'],['/assets/heritage-pattern.svg','image/svg+xml']]){
     const response=await fetch(base+path);
     assert.equal(response.status,200,`${path} must load before login`);
     assert.ok(response.headers.get('content-type').startsWith(type),path);

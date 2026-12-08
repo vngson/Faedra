@@ -50,6 +50,17 @@ test('one-time SRS migration includes earlier foundation history without inventi
 
 test('notebook returns bounded content and separates languages',t=>{const s=setup(t),p=s.createProfile('A');for(const id of ['en-found-01-q01','en-found-01-q02','zh-found-01-q01'])s.bookmark(p.id,id,true);const page=s.savedQuestions(p.id,{limit:1,offset:0});assert.equal(page.total,2);assert.equal(page.items.length,1);assert.ok(page.items.every(q=>q.language==='en'));assert.equal(s.savedQuestions(p.id,{limit:1,offset:1}).items.length,1);assert.throws(()=>s.savedQuestions(p.id,{limit:1000}));});
 
+test('notebook search folds Vietnamese before pagination and stays within the learner language',t=>{
+ const s=setup(t),p=s.createProfile('Notebook search'),other=s.createProfile('Other');
+ for(const id of ['en-found-01-q01','en-found-01-q02','zh-found-01-q01'])s.bookmark(p.id,id,true);
+ const q=s.entity('exercises','en-found-01-q02');q.phrase='Please spell your name.';q.meaning='Đánh vần mã xác nhận';s.db.prepare('UPDATE exercises SET data=? WHERE id=?').run(JSON.stringify(q),q.id);
+ const found=s.savedQuestions(p.id,{q:'DANH VAN MA',limit:1,offset:0});assert.equal(found.total,1);assert.equal(found.items[0].id,q.id);
+ assert.equal(s.savedQuestions(p.id,{q:'DANH VAN MA',limit:1,offset:1}).items.length,0);
+ assert.equal(s.savedQuestions(other.id,{q:'DANH VAN MA'}).total,0);
+ assert.equal(s.savedQuestions(p.id,{q:"' OR 1=1 --"}).total,0);
+ assert.throws(()=>s.savedQuestions(p.id,{q:'a'.repeat(121)}));
+});
+
 test('exam branch respects foundation prerequisite and a 30-question lesson needs every answer',t=>{
  const s=setup(t),p=s.createProfile('Exam',{language:'en',level:'toeic-part-5',goal:'exam'});
  assert.throws(()=>s.session(p.id,{unitId:'en-toeic5-01'}),/tiên quyết/);

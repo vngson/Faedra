@@ -33,7 +33,7 @@ test('Next production keeps scoped learning, idempotent grading/SRS, restore and
  assert.equal((await(await json(base,`/api/profiles/${second.id}/state`)).json()).history.length,0);
  const review=await(await json(base,`/api/profiles/${first.id}/review?date=2026-12-05`)).json();assert.ok(review.items.some(q=>q.id===question.id));
  await json(base,`/api/profiles/${first.id}/bookmarks`,'PUT',{questionId:question.id,saved:true});
- const saved=await(await json(base,`/api/profiles/${first.id}/bookmarks`)).json();assert.equal(saved.total,1);
+ const saved=await(await json(base,`/api/profiles/${first.id}/bookmarks`)).json();assert.equal(saved.total,1);const found=await(await json(base,`/api/profiles/${first.id}/bookmarks?q=${encodeURIComponent(question.phrase)}`)).json();assert.equal(found.total,1);assert.equal((await(await json(base,`/api/profiles/${first.id}/bookmarks?q=no-such-bookmark-xyz`)).json()).total,0);
  const diagnostic=await(await json(base,`/api/profiles/${first.id}/diagnostics`,'POST',{})).json();assert.equal(diagnostic.questions.length,10);const answers=new Store(database,root);try{for(const q of diagnostic.questions){const full=answers.entity('exercises',q.id),response=full.format==='mcq'||!full.format?full.answer:full.acceptedAnswers[0];const result=await(await json(base,`/api/profiles/${first.id}/diagnostics`,'POST',{diagnosticId:diagnostic.id,questionId:q.id,response})).json();assert.equal(result.correct,true);}}finally{answers.close();}
  assert.equal((await(await json(base,`/api/profiles/${first.id}/state`)).json()).history.length,1,'diagnostic does not count as practice');
  const legacy={preferences:{language:'en',level:'foundation',goal:'both'},history:[{lessonId:'en-f1',correct:true,hinted:false,date:'2026-01-02'}],saved:['en-f1']};const imported=await(await json(base,'/api/migrate-v1','POST',legacy)).json();assert.equal(imported.verified,true);const repeated=await(await json(base,'/api/migrate-v1','POST',legacy)).json();assert.equal(repeated.profileId,imported.profileId);assert.equal(repeated.reused,true);
@@ -49,7 +49,7 @@ test('Next production keeps scoped learning, idempotent grading/SRS, restore and
 
 test('Next production preserves auth cookies, profile isolation, public login assets and concurrent login limits',async t=>{
  const {base,first,second,credentials}=await start(t,{secured:true});
- assert.equal((await fetch(base,{redirect:'manual'})).status,302);assert.equal((await fetch(base+'/login')).status,200);assert.equal((await fetch(base+'/api/profiles')).status,401);assert.equal((await fetch(base+'/assets/fonts/BeVietnamPro-Regular.ttf')).status,200);
+ assert.equal((await fetch(base,{redirect:'manual'})).status,302);assert.equal((await fetch(base+'/login')).status,200);assert.equal((await fetch(base+'/api/profiles')).status,401);assert.equal((await fetch(base+'/assets/fonts/BeVietnamPro-Regular.ttf')).status,200);assert.equal((await fetch(base+'/redesign.css')).status,200);
  assert.equal((await fetch(base+'/api/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(credentials)})).status,403);
  const login=await json(base,'/api/auth/login','POST',credentials);assert.equal(login.status,200);const cookie=login.headers.get('set-cookie');assert.match(cookie,/HttpOnly; SameSite=Strict; Path=\/; Max-Age=43200/);
  const me=await(await json(base,'/api/auth/me','GET',undefined,cookie)).json();assert.equal(me.account.profileId,first.id);
