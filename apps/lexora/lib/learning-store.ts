@@ -1,6 +1,7 @@
 import type {ContentEntity} from './types.ts';
 import { randomUUID } from 'node:crypto';
 import { assert,grade,validId } from './content.ts';
+import { exportStudy4, restoreStudy4 } from './study4-tutor.ts';
 export function initLearning(s){
   s.db.exec(`CREATE TABLE IF NOT EXISTS review_cards(profile_id TEXT NOT NULL REFERENCES profiles(id),question_id TEXT NOT NULL,due TEXT NOT NULL,interval_days INTEGER NOT NULL,repetitions INTEGER NOT NULL,PRIMARY KEY(profile_id,question_id));
     CREATE TABLE IF NOT EXISTS diagnostics(id TEXT PRIMARY KEY,profile_id TEXT NOT NULL REFERENCES profiles(id),data TEXT NOT NULL);`);
@@ -69,8 +70,9 @@ export function answerDiagnostic(s,profileId,input){
   s.db.prepare('UPDATE diagnostics SET data=? WHERE id=? AND profile_id=?').run(JSON.stringify(data),input.diagnosticId,profileId);
   return {correct,answer:q.answer??null,acceptedAnswers:q.acceptedAnswers||[],explanation:q.explanation,diagnostic:data.finished?{score:data.score,total:data.questionIds.length,recommendedLessonId:data.recommendedLessonId}:null};
 }
-export function extraProgress(s,profileId){return {reviewCards:s.db.prepare('SELECT question_id,due,interval_days,repetitions FROM review_cards WHERE profile_id=?').all(profileId),diagnostics:s.db.prepare('SELECT data FROM diagnostics WHERE profile_id=?').all(profileId).map(r=>JSON.parse(r.data))};}
+export function extraProgress(s,profileId){return {study4:exportStudy4(s,profileId),reviewCards:s.db.prepare('SELECT question_id,due,interval_days,repetitions FROM review_cards WHERE profile_id=?').all(profileId),diagnostics:s.db.prepare('SELECT data FROM diagnostics WHERE profile_id=?').all(profileId).map(r=>JSON.parse(r.data))};}
 export function restoreExtra(s,profileId,old){
+  restoreStudy4(s,profileId,old.study4);
   for(const r of old.reviewCards||[]){assert(s.entity('exercises',r.question_id),'Thẻ ôn trỏ câu chưa có');validDay(r.due);assert(Number.isInteger(r.interval_days)&&r.interval_days>=0&&r.interval_days<=180&&Number.isInteger(r.repetitions)&&r.repetitions>=0,'Thẻ ôn không hợp lệ');s.db.prepare('INSERT INTO review_cards VALUES(?,?,?,?,?)').run(profileId,r.question_id,r.due,r.interval_days,r.repetitions);}
   for(const d of old.diagnostics||[]){assert(['en','zh'].includes(d.language)&&Array.isArray(d.questionIds)&&d.questionIds.length<=30&&d.questionIds.every(id=>s.entity('exercises',id))&&Array.isArray(d.answers),'Kiểm tra sao lưu không hợp lệ');s.db.prepare('INSERT INTO diagnostics VALUES(?,?,?)').run(randomUUID(),profileId,JSON.stringify(d));}
 }

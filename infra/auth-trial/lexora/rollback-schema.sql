@@ -19,6 +19,7 @@ CREATE TABLE profiles(id TEXT PRIMARY KEY,name TEXT NOT NULL,preferences TEXT NO
 CREATE TABLE reference_entries(source TEXT NOT NULL,entry_key TEXT NOT NULL,data TEXT NOT NULL,PRIMARY KEY(source,entry_key));
 CREATE TABLE reference_imports(source TEXT PRIMARY KEY,checksum TEXT NOT NULL,entry_count INTEGER NOT NULL,metadata TEXT NOT NULL);
 CREATE TABLE review_cards(profile_id TEXT NOT NULL REFERENCES profiles(id),question_id TEXT NOT NULL,due TEXT NOT NULL,interval_days INTEGER NOT NULL,repetitions INTEGER NOT NULL,PRIMARY KEY(profile_id,question_id));
+CREATE TABLE study_tutor(profile_id TEXT PRIMARY KEY REFERENCES profiles(id),email TEXT NOT NULL,data TEXT NOT NULL);
 CREATE INDEX attempts_profile ON attempts(profile_id,question_id);
 CREATE INDEX exercises_scope ON exercises(language,level);
 CREATE INDEX lessons_scope ON lessons(language,level);

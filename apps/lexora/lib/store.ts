@@ -5,6 +5,7 @@ import { readFileSync, readdirSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { assert, validId, validatePack, hash, grade, lessonView } from './content.ts';
 import { initLearning,scheduleReview,validDay,extraProgress,restoreExtra,learningPath } from './learning-store.ts';
+import { initStudy4 } from './study4-tutor.ts';
 
 const json=value=>JSON.stringify(value);
 const parse=row=>row?JSON.parse(row.data):null;
@@ -35,6 +36,7 @@ export class Store {
     this.db.exec('CREATE INDEX IF NOT EXISTS lessons_scope ON lessons(language,level);CREATE INDEX IF NOT EXISTS exercises_scope ON exercises(language,level);');
     this.db.prepare('INSERT OR IGNORE INTO migrations VALUES(1,?)').run(new Date().toISOString());
     initLearning(this);
+    initStudy4(this);
     this.curriculum=JSON.parse(readFileSync(resolve(root,'content/curriculum.json'),'utf8'));
     const objectiveInsert=this.db.prepare('INSERT OR IGNORE INTO objectives VALUES(?,?,?,?,?)');
     this.transaction(()=>this.curriculum.objectives.forEach(o=>objectiveInsert.run(o.id,'curriculum',o.language,o.level,json(o))));
@@ -143,11 +145,14 @@ export class Store {
     return {correct,answer:question.answer??null,acceptedAnswers:question.acceptedAnswers||[],explanation:question.explanation};
   }
   bookmark(profileId,questionId,saved){this.profile(profileId);assert(this.entity('exercises',questionId),'Câu không tồn tại');assert(typeof saved==='boolean','Trạng thái lưu không hợp lệ');if(saved)this.db.prepare('INSERT OR IGNORE INTO bookmarks VALUES(?,?)').run(profileId,questionId);else this.db.prepare('DELETE FROM bookmarks WHERE profile_id=? AND question_id=?').run(profileId,questionId);return this.state(profileId).saved;}
-  savedQuestions(profileId,{limit=12,offset=0}={}){
+  savedQuestions(profileId,{limit=12,offset=0,q=''}={}){
     const language=this.profile(profileId).preferences.language;
     assert(Number.isInteger(limit)&&limit>0&&limit<=50&&Number.isInteger(offset)&&offset>=0,'Phân trang sổ tay không hợp lệ');
-    const clause='FROM exercises e JOIN bookmarks b ON e.id=b.question_id WHERE b.profile_id=? AND e.language=?';
-    return {total:this.db.prepare('SELECT COUNT(*) n '+clause).get(profileId,language).n,items:this.db.prepare('SELECT e.data '+clause+' ORDER BY e.id LIMIT ? OFFSET ?').all(profileId,language,limit,offset).map(parse).map(q=>this.publicQuestion(q))};
+    assert(typeof q==='string'&&q.length<=120,'Từ khóa sổ tay không hợp lệ');
+    const params=[profileId,language];
+    let clause='FROM exercises e JOIN bookmarks b ON e.id=b.question_id WHERE b.profile_id=? AND e.language=?';
+    if(q.trim()){clause+=" AND instr(fold_text(coalesce(json_extract(e.data,'$.phrase'),'')||' '||coalesce(json_extract(e.data,'$.meaning'),'')||' '||coalesce(json_extract(e.data,'$.topic'),'')),fold_text(?))>0";params.push(q.trim());}
+    return {total:this.db.prepare('SELECT COUNT(*) n '+clause).get(...params).n,items:this.db.prepare('SELECT e.data '+clause+' ORDER BY e.id LIMIT ? OFFSET ?').all(...params,limit,offset).map(parse).map(q=>this.publicQuestion(q))};
   }
   migrateLegacy(raw){
     assert(raw&&typeof raw==='object'&&!Array.isArray(raw),'Dữ liệu cũ không hợp lệ');

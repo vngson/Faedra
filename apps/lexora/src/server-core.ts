@@ -11,7 +11,8 @@ import {lanInterfaces,lanAccess,loopback} from '../lib/lan.js';
 import {openCourses,byteRange,lessonReferenceMap} from '../lib/open-resources.js';
 import { learningPath,reviewQueue,library,startDiagnostic,answerDiagnostic } from '../lib/learning-store.js';
 import { createSharedLinks, linkedCurrent } from './shared-auth.ts';
-const files=new Map<string,string>([['/','index.html'],['/login','login.html'],['/login.js','login.js'],['/index.html','index.html'],...['styles.css','components.css','app.js','components.js','learning.js','assets/logo.svg','assets/favicon.svg','assets/logo.png','assets/emblem.webp','assets/heritage-pattern.svg'].map(f=>['/'+f,f] as [string,string])]);
+import { study4View, answerStudy4 } from '../lib/study4-tutor.ts';
+const files=new Map<string,string>([['/','index.html'],['/login','login.html'],['/login.js','login.js'],['/index.html','index.html'],...['styles.css','components.css','redesign.css','app.js','components.js','learning.js','assets/logo.svg','assets/favicon.svg','assets/logo.png','assets/emblem.webp','assets/heritage-pattern.svg'].map(f=>['/'+f,f] as [string,string])]);
 export function createApp({database='runtime/lexora.sqlite',root=process.cwd(),seed=true,lan=null,portOverride=undefined}: {database?:string;root?:string;seed?:boolean;lan?:Parameters<typeof lanAccess>[0];portOverride?:number}={}){
   const access=lan?lanAccess(lan):null;
   const store=new Store(database,root);
@@ -47,12 +48,20 @@ export function createApp({database='runtime/lexora.sqlite',root=process.cwd(),s
         if(req.headers.origin!==`http://${host}`){send(res,{error:'Nguồn không hợp lệ'},403);return;}
         res.setHeader('Set-Cookie',auth.logout(req));send(res,{ok:true});return;
       }
-      const publicFile=['/login','/login.js','/styles.css','/components.css','/assets/logo.svg','/assets/favicon.svg','/assets/logo.png','/assets/emblem.webp','/assets/heritage-pattern.svg'].includes(path)||/^\/assets\/fonts\/BeVietnamPro-(Regular|Medium|SemiBold|Bold)\.ttf$/.test(path);
+      const publicFile=['/login','/login.js','/styles.css','/components.css','/redesign.css','/assets/logo.svg','/assets/favicon.svg','/assets/logo.png','/assets/emblem.webp','/assets/heritage-pattern.svg'].includes(path)||/^\/assets\/fonts\/BeVietnamPro-(Regular|Medium|SemiBold|Bold)\.ttf$/.test(path);
       if(secured&&!account&&!publicFile){
         if(path==='/'||path==='/index.html'){res.writeHead(302,{'Location':'/login','Cache-Control':'no-store'});res.end();}
         else send(res,{error:'Vui lòng đăng nhập'},401);return;
       }
-      if(path==='/api/auth/me'&&method==='GET'){send(res,{enabled:secured,account});return;}
+      if(path==='/api/auth/me'&&method==='GET'){send(res,{enabled:secured,account,study4Enrolled:!!account&&!!store.db.prepare('SELECT 1 FROM study_tutor WHERE profile_id=?').get(account.profileId)});return;}
+      const tutorMatch=path.match(/^\/api\/profiles\/([^/]+)\/study4$/);
+      if(tutorMatch){
+        if(!account||account.profileId!==tutorMatch[1]){send(res,{error:'Đăng nhập đúng tài khoản để học khóa riêng.'},403);return;}
+        if(method==='GET')send(res,study4View(store,account.profileId));
+        else if(method==='POST')send(res,answerStudy4(store,account.profileId,await body(req,4096)));
+        else send(res,{error:'Phương thức không hợp lệ.'},405);
+        return;
+      }
       if(account){
         if(path==='/api/profiles'&&method==='GET'){send(res,[store.profile(account.profileId)]);return;}
         if(path.startsWith('/api/profiles/')&&path.split('/')[3]!==account.profileId){send(res,{error:'Không có quyền truy cập hồ sơ này'},403);return;}
@@ -116,7 +125,7 @@ export function createApp({database='runtime/lexora.sqlite',root=process.cwd(),s
         else if(action==='preferences'&&method==='PUT')send(res,store.updatePreferences(id,await body(req)));
         else if(action==='session'&&method==='POST')send(res,store.session(id,await body(req)));
         else if(action==='attempts'&&method==='POST')send(res,store.attempt(id,await body(req)));
-        else if(action==='bookmarks'&&method==='GET')send(res,store.savedQuestions(id,{limit:Number(url.searchParams.get('limit')||12),offset:Number(url.searchParams.get('offset')||0)}));
+        else if(action==='bookmarks'&&method==='GET')send(res,store.savedQuestions(id,{limit:Number(url.searchParams.get('limit')||12),offset:Number(url.searchParams.get('offset')||0),q:url.searchParams.get('q')||''}));
         else if(action==='bookmarks'&&method==='PUT'){const data=await body(req);send(res,store.bookmark(id,data.questionId,data.saved));}
         else throw Error('Phương thức không hợp lệ');return;
       }
