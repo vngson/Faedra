@@ -37,6 +37,8 @@ Nội dung là AI biên soạn/tự đối chiếu, **chưa có người duyệt
 
 ## Sách và bản thu đã tải về
 
+Khóa riêng **Học cùng Study4** có danh mục 145 mục/10 phần, tìm kiếm theo tên và liên kết 463 hoạt động gốc. Có 70 mục với phần luyện bổ trợ (164 câu khác nhau); 75 mục chỉ có hướng dẫn dùng tài liệu Study4. Bản thu, flashcard, đề và đáp án gốc không được nhập vào Lexora. Danh từ đã học trên Study4 và kết quả luyện bổ trợ được ghi nhận riêng; Đại từ là bài đang học của hồ sơ đã đăng ký. Xem [phạm vi và vận hành khóa riêng](docs/STUDY4_NOUNS.md).
+
 Mở [Sách và bản thu offline](http://127.0.0.1:5173/#open-courses), đổi ngôn ngữ để chọn kho tương ứng. Có tìm tên, lọc phần/loại và phân trang; MP3 dùng nút nghe/tốc độ/dừng riêng của Lexora.
 
 - MIT OCW *Learning Chinese*, bản 2011 của Julian K. Wheatley: **33 PDF + 78 MP3**, đủ PDF Unit 1–12, Character Lessons 1–7 và Stroke Order 1–7. Giữ bản gốc và attribution theo CC BY-NC-SA 4.0. Mục 9.12 ở trang MIT trùng liên kết 9.11; chưa có file 9.12 độc lập được xác minh.
