@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { sql } from './supabase-local.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const apps = [['home', 'faedra'], ['lexora', 'lexora_data']];
+const apps = [['home', 'faedra'], ['aucora', 'aucora_data']];
 
 export function assertPreparationEmpty(work) {
   assert.ok(!existsSync(work) || readdirSync(work).length === 0,
@@ -27,7 +27,7 @@ export function validateBackendState(config, states, overlays) {
 export function assertBackendState(work) {
   assert.equal(work, resolve(root, '.test-artifacts/phase5b/workspace'));
   const config = JSON.parse(readFileSync(work + '/trial-env.json', 'utf8'));
-  assert.equal(config.LEXORA_DATABASE_PATH, work + '/data/lexora.sqlite', 'Lexora database must remain inside the isolated trial');
+  assert.equal(config.AUCORA_DATABASE_PATH, work + '/data/aucora.sqlite', 'Aucora database must remain inside the isolated trial');
   const overlays = Object.fromEntries(apps.map(([app]) => [app, existsSync(work + '/' + app + '-postgres-overlay.json')]));
   const advanced = apps.some(([app]) => overlays[app] || config['FAEDRA_' + app.toUpperCase() + '_BACKEND'] !== undefined);
   const states = {};
@@ -45,10 +45,10 @@ export function assertBackendState(work) {
   validateBackendState(config, states, overlays);
 }
 
-export function lexoraStartup(source) {
-  const guarded = "if(process.env.FAEDRA_LEXORA_BACKEND!=='postgres')await getBackend().store.importLocalPacks();";
+export function aucoraStartup(source) {
+  const guarded = "if(process.env.FAEDRA_AUCORA_BACKEND!=='postgres')await getBackend().store.importLocalPacks();";
   if (source.includes(guarded)) return source;
   const anchor = 'getBackend().store.importLocalPacks();';
-  assert.ok(source.includes(anchor), 'Lexora startup overlay anchor changed');
+  assert.ok(source.includes(anchor), 'Aucora startup overlay anchor changed');
   return source.replace(anchor, guarded);
 }

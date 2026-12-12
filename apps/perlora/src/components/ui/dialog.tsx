@@ -71,7 +71,7 @@ function DialogContent({
           // touch-pan-y cho phép pan gesture dọc cho inner scroll.
           "fixed top-[calc(var(--form-viewport-top,0px)+var(--form-viewport-height,100dvh)/2)] left-1/2 z-50 flex flex-col max-h-[calc(var(--form-viewport-height,100dvh)-2rem)] max-w-[calc(100vw-2rem)] w-full -translate-x-1/2 -translate-y-1/2 gap-4 rounded-xl border border-border bg-popover p-4 text-sm text-popover-foreground shadow-brutal-lg overflow-hidden overscroll-contain touch-pan-y outline-none",
           // Desktop: max-w-md centered, padding rộng hơn.
-          "sm:h-auto sm:max-h-[min(90vh,calc(var(--form-viewport-height,100dvh)-2rem))] sm:max-w-md sm:p-6",
+          "sm:h-auto sm:max-h-[calc(var(--form-viewport-height,100dvh)-2rem)] sm:max-w-md sm:p-6",
           className
         )}
         {...props}

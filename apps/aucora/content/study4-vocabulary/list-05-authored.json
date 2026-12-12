@@ -1,0 +1,447 @@
+{
+  "version": "1.0.0",
+  "sourceActivity": "6808",
+  "authorship": "Independently authored Vietnamese explanations and original English examples; headword order follows the Study4 catalog.",
+  "words": [
+    [
+      "affordable",
+      "có giá vừa khả năng chi trả",
+      "affordable housing; affordable price",
+      "The store offers an affordable alternative to expensive office chairs.",
+      "Cửa hàng cung cấp lựa chọn vừa túi tiền thay cho ghế văn phòng đắt đỏ.",
+      "Affordable nói người mua có khả năng chi trả trong ngân sách, không nhất thiết rẻ nhất; afford là động từ thường đi với to do hoặc danh từ."
+    ],
+    [
+      "annoy",
+      "làm khó chịu",
+      "annoy customers; annoy someone with",
+      "Repeated promotional calls can annoy customers.",
+      "Cuộc gọi quảng cáo lặp lại có thể làm khách khó chịu.",
+      "Annoy là động từ cần tân ngữ người; annoyed mô tả người bực mình, annoying mô tả điều gây phiền, như an annoying noise."
+    ],
+    [
+      "authority",
+      "quyền hạn; nhà chức trách",
+      "authority to; local authority",
+      "The manager has authority to approve refunds below this amount.",
+      "Quản lý có quyền duyệt hoàn tiền dưới mức này.",
+      "Authority có thể là quyền quyết định hoặc cơ quan có thẩm quyền; authorities số nhiều thường là nhà chức trách, không chỉ nhiều sự cho phép riêng lẻ."
+    ],
+    [
+      "automobile",
+      "ô tô",
+      "automobile manufacturer; automobile industry",
+      "The automobile manufacturer will open a new assembly plant next year.",
+      "Nhà sản xuất ô tô sẽ mở nhà máy lắp ráp mới vào năm sau.",
+      "Automobile là từ trang trọng, phổ biến ở Mỹ cho car; automotive thường là tính từ thuộc ngành xe, không dùng thay danh từ một chiếc xe."
+    ],
+    [
+      "availability",
+      "tình trạng có sẵn",
+      "check availability; subject to availability",
+      "Please check room availability before confirming your travel dates.",
+      "Vui lòng kiểm tra phòng còn trống trước khi xác nhận ngày đi.",
+      "Availability là danh từ chỉ có sẵn hoặc có thời gian rảnh; subject to availability nghĩa tùy tình trạng còn chỗ, chưa bảo đảm đặt được."
+    ],
+    [
+      "bargain",
+      "món hời; thương lượng",
+      "a real bargain; bargain with",
+      "The used desk was a bargain at half the price of a new one.",
+      "Bàn cũ là món hời với giá bằng nửa bàn mới.",
+      "Bargain làm danh từ là giao dịch có lợi về giá, làm động từ là thương lượng; một sản phẩm rẻ chưa chắc là bargain nếu không đáp ứng nhu cầu."
+    ],
+    [
+      "baseball",
+      "bóng chày",
+      "baseball game; baseball stadium",
+      "The company reserved tickets for a baseball game on Sunday.",
+      "Công ty giữ vé xem trận bóng chày Chủ nhật.",
+      "Baseball là tên môn thể thao thường không đếm được; a baseball có thể chỉ một quả bóng dùng trong môn đó, nên mạo từ có thể làm nghĩa khác."
+    ],
+    [
+      "bookstore",
+      "hiệu sách",
+      "local bookstore; independent bookstore",
+      "The bookstore will host an author interview this weekend.",
+      "Hiệu sách sẽ tổ chức buổi phỏng vấn tác giả cuối tuần.",
+      "Bookstore là cửa hàng bán sách, library là thư viện chủ yếu cho mượn; sự kiện ở bookstore không tự có nghĩa mọi sách được mượn miễn phí."
+    ],
+    [
+      "captain",
+      "thuyền trưởng; đội trưởng",
+      "ship captain; team captain",
+      "The captain announced that the ferry would depart in ten minutes.",
+      "Thuyền trưởng thông báo phà sẽ khởi hành sau mười phút.",
+      "Captain là người chỉ huy tàu, máy bay hoặc đội thể thao tùy ngữ cảnh; không đồng nghĩa mọi thành viên crew đều là captain."
+    ],
+    [
+      "carrier",
+      "hãng vận chuyển; vật mang",
+      "air carrier; freight carrier",
+      "The carrier will notify us when the shipment reaches the port.",
+      "Hãng vận chuyển sẽ báo khi lô hàng tới cảng.",
+      "Carrier có thể là hãng vận tải, nhà mạng hoặc vật/người mang thứ gì; delivery hay mobile network giúp xác định đúng nghĩa thay vì chỉ nhìn một từ."
+    ],
+    [
+      "cater",
+      "cung cấp tiệc, đáp ứng nhu cầu",
+      "cater an event; cater to",
+      "A local restaurant will cater the awards dinner.",
+      "Một nhà hàng địa phương sẽ phục vụ tiệc trao giải.",
+      "Cater an event là cung cấp đồ ăn cho sự kiện, cater to needs là đáp ứng nhu cầu; catering là dịch vụ ăn uống, không phải người phục vụ riêng."
+    ],
+    [
+      "commute",
+      "đi lại giữa nhà và nơi làm",
+      "commute to work; daily commute",
+      "I commute to the office by train three days a week.",
+      "Tôi đi làm bằng tàu ba ngày một tuần.",
+      "Commute là động từ hoặc danh từ chuyến đi thường xuyên vì làm việc/học tập; không dùng để chỉ mọi hành trình du lịch hoặc chuyến công tác xa."
+    ],
+    [
+      "complimentary",
+      "miễn phí; mang tính khen ngợi",
+      "complimentary breakfast; complimentary ticket",
+      "Guests receive a complimentary breakfast with this room package.",
+      "Khách được bữa sáng miễn phí với gói phòng này.",
+      "Complimentary trong dịch vụ thường là miễn phí, complementary là bổ sung cho nhau; chỉ khác một nguyên âm nhưng có thể làm sai hiểu biết về chi phí."
+    ],
+    [
+      "coordinate",
+      "phối hợp",
+      "coordinate with; coordinate an event",
+      "Please coordinate with the warehouse before changing the delivery date.",
+      "Vui lòng phối hợp với kho trước khi đổi ngày giao hàng.",
+      "Coordinate with someone nêu bên cùng làm, coordinate a project nêu hoạt động tổ chức; coordinator là người điều phối, không phải động từ."
+    ],
+    [
+      "courier",
+      "người hoặc dịch vụ chuyển phát",
+      "courier service; send by courier",
+      "The courier collected the contract from our reception desk.",
+      "Người chuyển phát lấy hợp đồng tại quầy lễ tân của chúng tôi.",
+      "Courier thường chở tài liệu hoặc bưu kiện nhanh giữa điểm gửi và nhận; customer là khách mua, không cùng vai trò dù đều có thể tới quầy."
+    ],
+    [
+      "dental",
+      "thuộc nha khoa",
+      "dental appointment; dental insurance",
+      "The benefits package includes dental insurance for employees.",
+      "Gói phúc lợi bao gồm bảo hiểm nha khoa cho nhân viên.",
+      "Dental là tính từ liên quan răng hoặc nha khoa; dentist là nha sĩ, dentistry là ngành, không dùng dental như danh từ chỉ người điều trị."
+    ],
+    [
+      "designate",
+      "chỉ định",
+      "designate as; designate someone to",
+      "The manager will designate one employee to lead the safety inspection.",
+      "Quản lý sẽ chỉ định một nhân viên dẫn đầu kiểm tra an toàn.",
+      "Designate someone to do nêu người được giao việc, designate something as nêu vai trò hoặc mục đích; không đồng nghĩa tự nguyện đăng ký."
+    ],
+    [
+      "dock",
+      "bến tàu; cập bến",
+      "loading dock; dock a ship",
+      "The ferry will dock beside the visitor center.",
+      "Phà sẽ cập bến cạnh trung tâm du khách.",
+      "Dock là danh từ bến và động từ cập bến; loading dock ở kho là sàn bốc hàng, không phải mọi dock đều tiếp giáp sông biển."
+    ],
+    [
+      "duration",
+      "khoảng thời gian kéo dài",
+      "duration of; for the duration",
+      "Please silence your phone for the duration of the presentation.",
+      "Vui lòng tắt chuông điện thoại trong suốt bài trình bày.",
+      "Duration nhấn mạnh độ dài hoặc toàn thời gian của sự việc; deadline là hạn cuối, không dùng hai danh từ này thay nhau trong hướng dẫn lịch."
+    ],
+    [
+      "exclusive",
+      "độc quyền; không gồm",
+      "exclusive offer; exclusive of tax",
+      "The quoted price is exclusive of local taxes.",
+      "Giá được báo chưa bao gồm thuế địa phương.",
+      "Exclusive of nêu khoản chưa gồm trong giá, inclusive of là đã gồm; exclusive offer lại chỉ ưu đãi dành riêng một nhóm, cần đọc cả cụm."
+    ],
+    [
+      "flu",
+      "cúm",
+      "have the flu; flu season",
+      "Several employees stayed home because they had the flu.",
+      "Một số nhân viên ở nhà vì bị cúm.",
+      "Flu thường dùng the flu, là bệnh nhiễm virus chứ không phải mọi cảm lạnh; cold là bệnh cảm khác, tránh đánh đồng chỉ vì triệu chứng có thể gần nhau."
+    ],
+    [
+      "grocery",
+      "thực phẩm, hàng tạp hóa",
+      "grocery store; grocery shopping",
+      "The grocery store delivers fresh produce to nearby homes.",
+      "Cửa hàng tạp hóa giao nông sản tươi tới nhà gần đó.",
+      "Grocery thường bổ nghĩa store hoặc shopping; groceries số nhiều là thực phẩm và đồ thiết yếu mua về, không phải mọi loại cửa hàng bán lẻ."
+    ],
+    [
+      "hike",
+      "đi bộ đường dài; sự tăng mạnh",
+      "hike a trail; price hike",
+      "Visitors can hike the forest trail with a local guide.",
+      "Du khách có thể đi bộ đường dài theo đường rừng cùng hướng dẫn viên.",
+      "Hike trong du lịch là đi bộ đường dài, a price hike là đợt tăng giá; động từ hike prices nghĩa nâng giá chứ không đưa giá đi bộ."
+    ],
+    [
+      "homework",
+      "bài tập về nhà",
+      "do homework; homework assignment",
+      "Please complete the homework before the next language class.",
+      "Vui lòng hoàn thành bài tập về nhà trước buổi học ngoại ngữ tiếp theo.",
+      "Homework thường không đếm được; nói some homework hoặc a homework assignment, không dùng a homework hay homeworks trong nghĩa bài tập nói chung."
+    ],
+    [
+      "incomplete",
+      "chưa đầy đủ, chưa hoàn tất",
+      "incomplete form; incomplete information",
+      "The application was returned because the address section was incomplete.",
+      "Đơn bị trả lại vì phần địa chỉ chưa đầy đủ.",
+      "Incomplete nói thiếu phần cần có hoặc chưa xong; incorrect nói có thông tin sai, hai lý do trả hồ sơ khác nhau và có thể cùng xuất hiện."
+    ],
+    [
+      "installation",
+      "việc lắp đặt",
+      "installation fee; installation of equipment",
+      "The installation of the security cameras will take two days.",
+      "Việc lắp camera an ninh sẽ mất hai ngày.",
+      "Installation là quá trình hoặc hệ thống được lắp, installer là người hoặc chương trình cài đặt; phí installation không nhất thiết gồm giá mua thiết bị."
+    ],
+    [
+      "lamp",
+      "đèn",
+      "desk lamp; floor lamp",
+      "A desk lamp provides extra light for reading the drawings.",
+      "Đèn bàn cung cấp thêm ánh sáng để đọc bản vẽ.",
+      "Lamp thường chỉ bộ đèn, bulb là bóng tạo ánh sáng bên trong; replacing a bulb không nhất thiết phải thay cả chiếc lamp."
+    ],
+    [
+      "lately",
+      "gần đây",
+      "lately, we have; not lately",
+      "We have received more online orders lately.",
+      "Gần đây chúng tôi nhận nhiều đơn trực tuyến hơn.",
+      "Lately thường đi với hiện tại hoàn thành để nói khoảng thời gian gần đây; late là trễ và later là sau đó, không cùng nghĩa với lately."
+    ],
+    [
+      "lounge",
+      "phòng chờ, sảnh nghỉ",
+      "departure lounge; hotel lounge",
+      "Passengers can wait in the lounge until boarding begins.",
+      "Hành khách có thể chờ tại phòng chờ đến khi bắt đầu lên máy bay.",
+      "Lounge là khu nghỉ hoặc chờ thoải mái, thường có ghế; không mặc nhiên cho quyền vào miễn phí, vì một số phòng chờ yêu cầu vé hoặc hội viên."
+    ],
+    [
+      "machinery",
+      "máy móc",
+      "heavy machinery; operate machinery",
+      "Only trained employees may operate this machinery.",
+      "Chỉ nhân viên được đào tạo mới được vận hành máy móc này.",
+      "Machinery là danh từ tập hợp không đếm được; a machine là một chiếc máy, không dùng a machinery hay machineries trong nghĩa máy móc nói chung."
+    ],
+    [
+      "memorandum",
+      "bản ghi nhớ, thông báo nội bộ",
+      "internal memorandum; issue a memorandum",
+      "The memorandum explains the revised travel reimbursement rules.",
+      "Bản ghi nhớ giải thích quy định hoàn chi phí đi lại đã sửa.",
+      "Memorandum thường là văn bản nội bộ trang trọng, dạng rút gọn memo; nó có thể thông báo chính sách chứ không chỉ nhắc việc cá nhân."
+    ],
+    [
+      "midnight",
+      "nửa đêm",
+      "at midnight; midnight deadline",
+      "Online registration closes at midnight on Friday.",
+      "Đăng ký trực tuyến đóng lúc nửa đêm thứ Sáu.",
+      "Midnight là mười hai giờ đêm, khác noon là mười hai giờ trưa; mốc midnight có thể mơ hồ về ngày nên nên kiểm tra ngày và múi giờ cụ thể."
+    ],
+    [
+      "painter",
+      "thợ sơn; họa sĩ",
+      "house painter; portrait painter",
+      "The painter covered the furniture before painting the walls.",
+      "Thợ sơn che đồ nội thất trước khi sơn tường.",
+      "Painter có thể là họa sĩ sáng tác hoặc thợ sơn công trình; wall, ladder và furniture thường gợi công việc sơn nhà thay vì triển lãm mỹ thuật."
+    ],
+    [
+      "paperwork",
+      "công việc giấy tờ, hồ sơ",
+      "complete paperwork; administrative paperwork",
+      "Please complete the paperwork before collecting your access card.",
+      "Vui lòng hoàn thành hồ sơ trước khi lấy thẻ ra vào.",
+      "Paperwork thường không đếm được và chỉ thủ tục tài liệu; a piece of paperwork là một giấy tờ, không thêm s để nói nhiều việc giấy tờ nói chung."
+    ],
+    [
+      "patron",
+      "khách quen; người bảo trợ",
+      "restaurant patron; arts patron",
+      "Each patron must show a ticket before entering the theater.",
+      "Mỗi khán giả phải xuất trình vé trước khi vào nhà hát.",
+      "Patron có thể là khách dùng dịch vụ hoặc người tài trợ nghệ thuật; không phải lúc nào cũng chủ sở hữu địa điểm, cần dựa vào hành động và bối cảnh."
+    ],
+    [
+      "photocopier",
+      "máy photocopy",
+      "office photocopier; photocopier paper",
+      "The photocopier is unavailable while a technician replaces a part.",
+      "Máy photocopy chưa dùng được trong khi kỹ thuật viên thay linh kiện.",
+      "Photocopier là thiết bị sao chép giấy, photocopy là bản sao hoặc hành động sao; unavailable trong lúc sửa chỉ tạm thời, không khẳng định máy bị bỏ hẳn."
+    ],
+    [
+      "prescription",
+      "đơn thuốc",
+      "fill a prescription; prescription medicine",
+      "The pharmacist checked the prescription before preparing the medicine.",
+      "Dược sĩ kiểm tra đơn trước khi chuẩn bị thuốc.",
+      "Prescription là chỉ định thuốc của người có thẩm quyền, fill a prescription là cấp thuốc theo đơn; không phải biên lai thanh toán tại nhà thuốc."
+    ],
+    [
+      "presenter",
+      "người trình bày, người dẫn",
+      "conference presenter; guest presenter",
+      "The presenter invited questions after explaining the survey results.",
+      "Người trình bày mời đặt câu hỏi sau khi giải thích kết quả khảo sát.",
+      "Presenter là người đưa nội dung cho khán giả, presentation là bài hoặc buổi trình bày; attendee là người dự và không mặc nhiên đứng lên trình bày."
+    ],
+    [
+      "productive",
+      "hiệu quả, tạo nhiều kết quả",
+      "productive meeting; productive worker",
+      "A clear agenda helped us have a productive meeting.",
+      "Chương trình rõ ràng giúp chúng tôi có cuộc họp hiệu quả.",
+      "Productive là tính từ nhấn mạnh tạo kết quả hữu ích, busy chỉ bận; một cuộc họp dài và đông người chưa chắc productive nếu không đạt mục tiêu."
+    ],
+    [
+      "productivity",
+      "năng suất",
+      "increase productivity; labor productivity",
+      "Better tools increased productivity without extending working hours.",
+      "Công cụ tốt hơn tăng năng suất mà không kéo dài giờ làm.",
+      "Productivity là đầu ra so với nguồn lực hoặc thời gian, không chỉ tổng sản lượng; production tăng có thể do làm thêm dù productivity không tăng."
+    ],
+    [
+      "questionnaire",
+      "bảng câu hỏi khảo sát",
+      "complete a questionnaire; online questionnaire",
+      "Please complete the questionnaire about your training experience.",
+      "Vui lòng điền bảng khảo sát về trải nghiệm đào tạo.",
+      "Questionnaire là bộ câu hỏi để thu dữ liệu, question là một câu hỏi; survey là quá trình khảo sát rộng hơn và có thể dùng questionnaire làm công cụ."
+    ],
+    [
+      "quit",
+      "nghỉ, bỏ, ngừng",
+      "quit a job; quit doing",
+      "He plans to quit his weekend job when the new semester starts.",
+      "Anh ấy định nghỉ việc cuối tuần khi học kỳ mới bắt đầu.",
+      "Quit nhận danh từ hoặc V-ing như quit smoking, không thường dùng quit to smoke theo nghĩa bỏ hút; quit cũng có thể là thoát ứng dụng."
+    ],
+    [
+      "rainy",
+      "có mưa",
+      "rainy season; rainy day",
+      "The outdoor market closes early on rainy days.",
+      "Chợ ngoài trời đóng sớm vào những ngày mưa.",
+      "Rainy là tính từ mô tả có mưa hoặc thường mưa; raining là phân từ dùng khi mưa đang rơi, rainy season không có nghĩa mưa liên tục mọi giờ."
+    ],
+    [
+      "relocate",
+      "chuyển địa điểm",
+      "relocate to; relocate an office",
+      "The accounting team will relocate to the third floor next month.",
+      "Nhóm kế toán sẽ chuyển lên tầng ba vào tháng tới.",
+      "Relocate có thể tự chuyển hoặc chuyển một bộ phận đi, đi với to để nêu nơi mới; renovate là sửa lại nơi hiện tại và không nhất thiết di chuyển."
+    ],
+    [
+      "salad",
+      "rau trộn, món salad",
+      "green salad; salad dressing",
+      "The meal includes a small salad with a lemon dressing.",
+      "Bữa ăn gồm một phần salad nhỏ với xốt chanh.",
+      "Salad có thể đếm theo phần hoặc chỉ món nói chung; salad dressing là xốt trộn chứ không phải cách mặc đồ dù dressing có nghĩa khác."
+    ],
+    [
+      "seldom",
+      "hiếm khi",
+      "seldom used; seldom visit",
+      "The small conference room is seldom used on Fridays.",
+      "Phòng hội nghị nhỏ hiếm khi được dùng vào thứ Sáu.",
+      "Seldom có nghĩa gần như không thường xảy ra, không phải never tuyệt đối; thường đứng trước động từ chính và sau be như is seldom used."
+    ],
+    [
+      "signature",
+      "chữ ký",
+      "signature required; obtain a signature",
+      "The courier needs your signature before handing over the parcel.",
+      "Người chuyển phát cần chữ ký của bạn trước khi giao bưu kiện.",
+      "Signature là chữ ký trên giấy hoặc điện tử, sign là hành động ký; signature dish lại là món đặc trưng, không liên quan việc viết tên lên món ăn."
+    ],
+    [
+      "suite",
+      "phòng bộ, bộ phần mềm",
+      "hotel suite; office suite",
+      "The hotel suite has a separate bedroom and a small sitting room.",
+      "Phòng bộ khách sạn có phòng ngủ riêng và phòng khách nhỏ.",
+      "Suite thường là nhóm phòng hoặc bộ chương trình, không phải suit là bộ com lê; suite thường có âm giống sweet nên cần ngữ cảnh để tránh nhầm."
+    ],
+    [
+      "thorough",
+      "kỹ lưỡng, toàn diện",
+      "thorough inspection; thorough review",
+      "The engineer conducted a thorough inspection before approving the repairs.",
+      "Kỹ sư kiểm tra kỹ lưỡng trước khi duyệt việc sửa chữa.",
+      "Thorough là tính từ, thoroughly là trạng từ như thoroughly checked; through nghĩa xuyên qua hoặc hoàn tất, không dùng thay vì chính tả gần nhau."
+    ],
+    [
+      "trainee",
+      "người đang được đào tạo",
+      "new trainee; management trainee",
+      "Each trainee will shadow an experienced employee for a week.",
+      "Mỗi học viên sẽ theo quan sát một nhân viên có kinh nghiệm trong một tuần.",
+      "Trainee nhận sự đào tạo, trainer là người hướng dẫn; hậu tố ee thường gợi người nhận hành động, tránh đảo vai trong câu mô tả lớp tập huấn."
+    ],
+    [
+      "trainer",
+      "người đào tạo, huấn luyện viên",
+      "fitness trainer; professional trainer",
+      "The trainer demonstrated how to operate the machine safely.",
+      "Người đào tạo trình diễn cách vận hành máy an toàn.",
+      "Trainer dạy kỹ năng cho người khác, trainee là người học; trainers số nhiều trong tiếng Anh Anh cũng có thể là giày thể thao nên đọc theo ngữ cảnh."
+    ],
+    [
+      "transaction",
+      "giao dịch",
+      "bank transaction; complete a transaction",
+      "The receipt confirms that the transaction was completed successfully.",
+      "Biên lai xác nhận giao dịch đã hoàn tất thành công.",
+      "Transaction là một lần mua bán hoặc chuyển tiền, có thể đếm được; transfer chỉ chuyển, không phải mọi transaction đều là chuyển tiền giữa hai tài khoản."
+    ],
+    [
+      "unhappy",
+      "không vui, không hài lòng",
+      "unhappy with; unhappy customer",
+      "The customer was unhappy with the delayed delivery.",
+      "Khách hàng không hài lòng vì giao hàng chậm.",
+      "Unhappy with thường nói không hài lòng với thứ gì, không chỉ buồn nói chung; unhappiness là danh từ, không thay trực tiếp tính từ sau be."
+    ],
+    [
+      "verify",
+      "xác minh",
+      "verify an address; verify that",
+      "Please verify the account number before sending the payment.",
+      "Vui lòng xác minh số tài khoản trước khi gửi thanh toán.",
+      "Verify là kiểm tra để bảo đảm đúng, không chỉ đọc lại hay làm rõ; verification là danh từ, verified cho biết đã qua kiểm tra chứ không phải tự sửa mọi lỗi."
+    ],
+    [
+      "worldwide",
+      "trên toàn thế giới",
+      "worldwide delivery; available worldwide",
+      "The company sells its training software worldwide.",
+      "Công ty bán phần mềm đào tạo trên toàn thế giới.",
+      "Worldwide có thể là tính từ hoặc trạng từ, phạm vi rộng hơn nationwide là trong một quốc gia; bán worldwide không bảo đảm giao tới mọi địa chỉ không ngoại lệ."
+    ]
+  ]
+}

@@ -12,6 +12,7 @@ import { useEffect, useRef, useSyncExternalStore, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { usePathname } from 'next/navigation';
 import { LayoutDashboard, Wallet, Receipt, Target, Tag, Repeat, Settings } from 'lucide-react';
+import { WorkspaceTools } from '@faedra/navigation/tools';
 import { cn } from '@/lib/utils';
 import { buildLocalizedHref, getLocale } from '@/lib/i18n/locale-path';
 import * as m from '@/paraglide/messages';
@@ -96,6 +97,6 @@ export function PerloraWorkspaceNavigation({ children }: { children: ReactNode }
   const toolsTarget = mounted ? document.getElementById('faedra-app-tools') : null;
   return <>
     {navigationTarget && createPortal(<div className="faedra-context-navigation"><NavLinks workspace /></div>, navigationTarget)}
-    {toolsTarget && createPortal(children, toolsTarget)}
+    {toolsTarget && createPortal(<WorkspaceTools>{children}</WorkspaceTools>, toolsTarget)}
   </>;
 }

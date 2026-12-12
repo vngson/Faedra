@@ -8,7 +8,7 @@ test('standalone favicon assets use the same light rounded frame and original lo
   const root=resolve(import.meta.dirname,'../../..');
   for(const app of applications){
     const logo=readFileSync(resolve(root,'apps/home/public',app.image.slice(1)));
-    const file=resolve(root,'apps',app.id,app.id==='lexora'?'.':'public',app.standaloneIcon.slice(1));
+    const file=resolve(root,'apps',app.id,app.id==='aucora'?'.':'public',app.standaloneIcon.slice(1));
     assert.equal(readFileSync(file,'utf8'),framedFavicon(logo.toString('base64')),app.id);
   }
 });

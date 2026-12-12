@@ -15,9 +15,9 @@
       ]
     },
     {
-      "id": "lexora",
-      "name": "Lexora",
-      "directory": "apps/lexora",
+      "id": "aucora",
+      "name": "Aucora",
+      "directory": "apps/aucora",
       "port": 5173,
       "command": [
         "node",
@@ -26,9 +26,9 @@
       ]
     },
     {
-      "id": "nodora",
-      "name": "Nodora",
-      "directory": "apps/nodora",
+      "id": "solora",
+      "name": "Solora",
+      "directory": "apps/solora",
       "port": 6173,
       "command": [
         "node",

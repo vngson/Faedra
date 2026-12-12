@@ -1,0 +1,447 @@
+{
+  "version": "1.0.0",
+  "sourceActivity": "6850",
+  "authorship": "Independently authored Vietnamese explanations and original English examples; headword order follows the Study4 catalog.",
+  "words": [
+    [
+      "accordingly",
+      "theo đó, cho phù hợp",
+      "adjust accordingly; act accordingly",
+      "The venue is smaller, so we will reduce the guest list accordingly.",
+      "Địa điểm nhỏ hơn nên chúng tôi sẽ giảm danh sách khách cho phù hợp.",
+      "Accordingly liên kết quyết định với tình huống vừa nêu; đứng cuối câu với nghĩa điều chỉnh cho phù hợp, không mang nghĩa đúng giờ."
+    ],
+    [
+      "apple",
+      "quả táo",
+      "apple juice; an apple",
+      "Each lunch box contains an apple and a sandwich.",
+      "Mỗi hộp ăn trưa có một quả táo và một bánh mì kẹp.",
+      "Apple là danh từ đếm được; dùng an apple vì bắt đầu bằng nguyên âm, còn apple juice chỉ nước táo và thường không đếm được."
+    ],
+    [
+      "applicable",
+      "có thể áp dụng",
+      "applicable to; applicable law",
+      "The discount is applicable to online purchases only.",
+      "Mức giảm giá chỉ áp dụng cho các giao dịch mua trực tuyến.",
+      "Applicable to chỉ đối tượng một quy định áp dụng; phân biệt available là sẵn có, không cho biết ai đủ điều kiện hưởng quy định."
+    ],
+    [
+      "auction",
+      "cuộc đấu giá",
+      "at auction; auction house",
+      "The museum bought the painting at an auction.",
+      "Bảo tàng mua bức tranh tại một cuộc đấu giá.",
+      "At auction diễn tả hình thức bán cho người trả giá; auction khác sale thông thường vì người mua cạnh tranh bằng mức giá đưa ra."
+    ],
+    [
+      "balcony",
+      "ban công",
+      "private balcony; balcony overlooking",
+      "Our hotel room has a balcony overlooking the harbor.",
+      "Phòng khách sạn của chúng tôi có ban công nhìn ra cảng.",
+      "Balcony gắn với tầng trên của tòa nhà; terrace có thể là sân hiên rộng trên mái hoặc mặt đất, không nhất thiết nhô ra ngoài."
+    ],
+    [
+      "basement",
+      "tầng hầm",
+      "in the basement; basement storage",
+      "Please store the spare chairs in the basement.",
+      "Vui lòng cất ghế dự phòng trong tầng hầm.",
+      "Dùng in the basement khi nói vị trí bên trong tầng hầm; basement nằm dưới mặt đất, khác ground floor là tầng ngang mặt đường."
+    ],
+    [
+      "beforehand",
+      "trước đó, từ trước",
+      "prepare beforehand; notify beforehand",
+      "Please read the agenda beforehand so we can begin promptly.",
+      "Vui lòng đọc chương trình họp từ trước để chúng ta bắt đầu đúng giờ.",
+      "Beforehand là trạng từ đứng độc lập; nếu nêu rõ mốc theo sau cần before the meeting, không viết beforehand the meeting."
+    ],
+    [
+      "culinary",
+      "thuộc nấu nướng",
+      "culinary school; culinary skills",
+      "The chef teaches culinary skills at a local college.",
+      "Đầu bếp dạy kỹ năng nấu ăn tại một trường cao đẳng địa phương.",
+      "Culinary là tính từ thường bổ nghĩa school, arts hoặc skills; chỉ lĩnh vực chế biến món ăn chứ không phải mọi hoạt động ăn uống."
+    ],
+    [
+      "documentary",
+      "phim tài liệu",
+      "a documentary about; documentary film",
+      "The channel will show a documentary about urban gardens.",
+      "Kênh sẽ chiếu một phim tài liệu về vườn trong đô thị.",
+      "Documentary là phim dựa trên sự việc thực; đi với about để nêu chủ đề, còn document là tài liệu hoặc hành động ghi chép."
+    ],
+    [
+      "downturn",
+      "sự suy giảm kinh tế",
+      "economic downturn; downturn in sales",
+      "The factory reduced overtime during the economic downturn.",
+      "Nhà máy giảm giờ làm thêm trong giai đoạn kinh tế suy giảm.",
+      "Downturn thường nói một giai đoạn hoạt động kinh doanh đi xuống; downturn in sales nêu rõ chỉ số giảm, không có nghĩa công ty phá sản."
+    ],
+    [
+      "earthquake",
+      "động đất",
+      "major earthquake; earthquake damage",
+      "Engineers inspected the bridge after the earthquake.",
+      "Các kỹ sư kiểm tra cây cầu sau trận động đất.",
+      "Earthquake là danh từ đếm được chỉ một trận động đất; dùng damage from an earthquake khi nói thiệt hại, không dùng damages theo nghĩa chung."
+    ],
+    [
+      "elegant",
+      "thanh lịch, trang nhã",
+      "elegant design; elegant solution",
+      "The restaurant has an elegant dining room with soft lighting.",
+      "Nhà hàng có phòng ăn trang nhã với ánh sáng dịu.",
+      "Elegant có thể khen vẻ ngoài tinh tế hoặc một giải pháp gọn đẹp; không đồng nghĩa expensive vì giá cao không bảo đảm sự thanh lịch."
+    ],
+    [
+      "embassy",
+      "đại sứ quán",
+      "at the embassy; embassy staff",
+      "Travelers should contact the embassy if they lose their passports.",
+      "Du khách nên liên hệ đại sứ quán nếu mất hộ chiếu.",
+      "Embassy đại diện ngoại giao của một quốc gia; consulate thường xử lý dịch vụ lãnh sự tại thành phố khác, hai từ không luôn thay nhau."
+    ],
+    [
+      "excessive",
+      "quá mức",
+      "excessive noise; excessive fees",
+      "The landlord received complaints about excessive noise at night.",
+      "Chủ nhà nhận được khiếu nại về tiếng ồn quá mức vào ban đêm.",
+      "Excessive thể hiện mức vượt quá hợp lý và thường mang đánh giá tiêu cực; numerous chỉ số lượng nhiều mà không nhất thiết quá mức."
+    ],
+    [
+      "fasten",
+      "buộc, cài chặt",
+      "fasten a seat belt; fasten securely",
+      "Please fasten your seat belt before the vehicle moves.",
+      "Vui lòng cài dây an toàn trước khi xe chạy.",
+      "Fasten nhấn mạnh làm cho vật được giữ chắc bằng khóa hoặc dây; fasten a belt là cài dây, khác tighten là siết cho chặt hơn."
+    ],
+    [
+      "generic",
+      "chung, không mang thương hiệu",
+      "generic product; generic name",
+      "The pharmacy offers a cheaper generic version of the medicine.",
+      "Nhà thuốc cung cấp phiên bản thuốc không mang thương hiệu với giá rẻ hơn.",
+      "Generic có thể chỉ tên gọi chung hoặc sản phẩm không mang thương hiệu; không tự động mang nghĩa kém chất lượng so với hàng có nhãn hiệu."
+    ],
+    [
+      "harmful",
+      "có hại",
+      "harmful to; harmful chemicals",
+      "These chemicals can be harmful to fish in nearby streams.",
+      "Những hóa chất này có thể gây hại cho cá trong các dòng suối gần đó.",
+      "Cấu trúc harmful to someone/something nêu đối tượng chịu hại; harmless có nghĩa ngược lại, còn hurtful thường nói lời nói gây tổn thương."
+    ],
+    [
+      "informative",
+      "cung cấp nhiều thông tin hữu ích",
+      "informative presentation; highly informative",
+      "The orientation was informative and answered my questions about benefits.",
+      "Buổi định hướng cung cấp nhiều thông tin và giải đáp thắc mắc của tôi về phúc lợi.",
+      "Informative đánh giá nội dung giúp người nghe hiểu thêm; informed mô tả người hoặc quyết định dựa trên thông tin, không mô tả bài thuyết trình."
+    ],
+    [
+      "institute",
+      "viện, học viện",
+      "research institute; technical institute",
+      "The research institute is recruiting two laboratory assistants.",
+      "Viện nghiên cứu đang tuyển hai trợ lý phòng thí nghiệm.",
+      "Institute khi là danh từ thường chỉ tổ chức đào tạo hay nghiên cứu; làm động từ mang nghĩa thiết lập một hệ thống hoặc chính sách mới."
+    ],
+    [
+      "jazz",
+      "nhạc jazz",
+      "jazz band; jazz concert",
+      "A jazz band will perform in the hotel lounge tonight.",
+      "Một ban nhạc jazz sẽ biểu diễn tại sảnh khách sạn tối nay.",
+      "Jazz thường không đếm được khi chỉ thể loại âm nhạc; có thể nói a jazz concert hoặc a jazz musician vì danh từ chính mới là từ đếm được."
+    ],
+    [
+      "kit",
+      "bộ dụng cụ",
+      "first-aid kit; repair kit",
+      "Keep a first-aid kit near the loading area.",
+      "Hãy để một bộ sơ cứu gần khu vực bốc hàng.",
+      "Kit là một bộ vật dụng cho cùng mục đích; a tool chỉ một dụng cụ riêng lẻ, vì vậy số bộ và số món trong bộ là hai thông tin khác nhau."
+    ],
+    [
+      "lifetime",
+      "cả đời, tuổi thọ",
+      "lifetime warranty; once in a lifetime",
+      "The manufacturer provides a lifetime warranty on the metal frame.",
+      "Nhà sản xuất bảo hành trọn đời cho khung kim loại.",
+      "Lifetime warranty phải đọc điều kiện để biết tuổi thọ sản phẩm hay đời người mua; lifetime là danh từ cũng dùng bổ nghĩa danh từ khác."
+    ],
+    [
+      "locally",
+      "tại địa phương",
+      "locally grown; locally produced",
+      "The cafe buys vegetables that are grown locally.",
+      "Quán cà phê mua rau được trồng tại địa phương.",
+      "Locally là trạng từ bổ nghĩa grown hoặc produced; local là tính từ trong local farmers, không thay locally trực tiếp sau động từ."
+    ],
+    [
+      "massage",
+      "sự xoa bóp, mát xa",
+      "book a massage; massage therapist",
+      "Guests can book a massage at the reception desk.",
+      "Khách có thể đặt một buổi mát xa tại quầy lễ tân.",
+      "Massage là buổi trị liệu hoặc động tác xoa bóp; đừng nhầm với message là thông điệp dù hai từ có hình thức gần giống nhau."
+    ],
+    [
+      "maximize",
+      "tối đa hóa",
+      "maximize efficiency; maximize space",
+      "We can maximize storage space by adding adjustable shelves.",
+      "Chúng ta có thể tận dụng tối đa chỗ chứa bằng cách thêm kệ điều chỉnh được.",
+      "Maximize diễn tả đưa lợi ích hoặc hiệu suất lên mức cao nhất có thể; maximize space thường là sử dụng hiệu quả, không nhất thiết xây rộng thêm."
+    ],
+    [
+      "mentor",
+      "người hướng dẫn",
+      "experienced mentor; mentor a colleague",
+      "Each new analyst works with a mentor for three months.",
+      "Mỗi chuyên viên phân tích mới làm việc với một người hướng dẫn trong ba tháng.",
+      "Mentor hướng dẫn lâu dài bằng kinh nghiệm nghề nghiệp; supervisor có trách nhiệm quản lý, một người có thể giữ cả hai vai trò nhưng không luôn vậy."
+    ],
+    [
+      "mild",
+      "nhẹ, ôn hòa",
+      "mild weather; mild symptoms",
+      "The coastal town usually has mild weather in winter.",
+      "Thị trấn ven biển thường có thời tiết ôn hòa vào mùa đông.",
+      "Mild mô tả thời tiết không khắc nghiệt, bệnh nhẹ hoặc vị không cay; không dịch máy móc thành nhỏ vì nó nói mức độ hay tính chất."
+    ],
+    [
+      "nominate",
+      "đề cử",
+      "nominate someone for; nominate a candidate",
+      "Employees may nominate a colleague for the service award.",
+      "Nhân viên có thể đề cử đồng nghiệp cho giải thưởng phục vụ.",
+      "Nominate someone for an award là đề cử chứ chưa trao giải; winner chỉ người đã được chọn, tránh suy ra người được đề cử chắc chắn thắng."
+    ],
+    [
+      "ongoing",
+      "đang tiếp diễn",
+      "ongoing project; ongoing investigation",
+      "The lobby renovation is an ongoing project expected to finish in June.",
+      "Việc sửa sảnh là dự án đang diễn ra và dự kiến hoàn thành vào tháng Sáu.",
+      "Ongoing đứng trước danh từ hoặc sau be để nói còn tiếp tục; khác upcoming là sắp diễn ra và completed là đã hoàn tất."
+    ],
+    [
+      "opt",
+      "chọn",
+      "opt for; opt to do",
+      "Employees can opt for a digital copy of the handbook.",
+      "Nhân viên có thể chọn bản sổ tay điện tử.",
+      "Dùng opt for cộng danh từ và opt to cộng động từ; opt out of là chọn không tham gia, không phải chọn một phương án thay thế cụ thể."
+    ],
+    [
+      "parade",
+      "cuộc diễu hành",
+      "annual parade; parade route",
+      "Several streets will close during the annual parade.",
+      "Một số con phố sẽ đóng trong cuộc diễu hành hằng năm.",
+      "Parade là đoàn người hoặc xe đi theo lộ trình để kỷ niệm; parade route là tuyến diễu hành nên có thể khiến lịch giao thông thay đổi."
+    ],
+    [
+      "periodically",
+      "định kỳ, thỉnh thoảng lặp lại",
+      "inspect periodically; update periodically",
+      "Technicians inspect the emergency lights periodically.",
+      "Kỹ thuật viên kiểm tra đèn khẩn cấp định kỳ.",
+      "Periodically cho biết việc lặp lại theo thời gian nhưng chưa nêu khoảng cách chính xác; cần every month để kết luận tần suất hằng tháng."
+    ],
+    [
+      "physician",
+      "bác sĩ",
+      "consult a physician; family physician",
+      "Consult a physician if the pain continues after several days.",
+      "Hãy hỏi bác sĩ nếu cơn đau kéo dài sau vài ngày.",
+      "Physician thường chỉ bác sĩ y khoa điều trị; physicist là nhà vật lý, hai từ dễ bị nhầm khi nghe nhưng khác hoàn toàn nghề nghiệp."
+    ],
+    [
+      "pie",
+      "bánh nướng nhân",
+      "apple pie; a slice of pie",
+      "The bakery sells apple pie by the slice.",
+      "Tiệm bánh bán bánh nướng nhân táo theo từng miếng.",
+      "Pie thường có lớp vỏ và nhân ngọt hoặc mặn; a slice of pie là một phần bánh, còn a pie là cả chiếc bánh."
+    ],
+    [
+      "plug",
+      "phích cắm; cắm điện",
+      "plug in; electrical plug",
+      "Please plug the scanner into the socket beside the desk.",
+      "Vui lòng cắm máy quét vào ổ điện cạnh bàn.",
+      "Plug something into a socket nêu nơi cắm; plug in the scanner cũng đúng, còn unplug là rút điện chứ không chỉ tắt nút nguồn."
+    ],
+    [
+      "polish",
+      "đánh bóng",
+      "polish shoes; polish a surface",
+      "Use a soft cloth to polish the silver tray.",
+      "Hãy dùng khăn mềm để đánh bóng khay bạc.",
+      "Polish làm bề mặt sáng hơn; nghĩa bóng polish a report là trau chuốt bản báo cáo, khác clean chỉ loại bụi hoặc vết bẩn."
+    ],
+    [
+      "postage",
+      "cước bưu điện",
+      "postage cost; postage included",
+      "The price includes postage within the country.",
+      "Giá đã bao gồm cước gửi bưu điện trong nước.",
+      "Postage là chi phí gửi thư hoặc bưu kiện, thường không đếm được; stamp là con tem cụ thể dùng để thể hiện đã trả cước."
+    ],
+    [
+      "recreational",
+      "thuộc giải trí, thư giãn",
+      "recreational facilities; recreational activities",
+      "The park offers several recreational activities for families.",
+      "Công viên cung cấp nhiều hoạt động giải trí cho gia đình.",
+      "Recreational là tính từ bổ nghĩa activities hoặc facilities; recreation là danh từ chỉ việc thư giãn, không thay trực tiếp tính từ trong cụm này."
+    ],
+    [
+      "recruitment",
+      "việc tuyển dụng",
+      "recruitment process; recruitment agency",
+      "The recruitment process includes an interview and a writing task.",
+      "Quy trình tuyển dụng gồm phỏng vấn và một bài viết.",
+      "Recruitment chỉ quá trình tìm và tuyển người; recruit có thể là động từ tuyển dụng hoặc danh từ chỉ người mới được tuyển."
+    ],
+    [
+      "referee",
+      "trọng tài; người tham chiếu",
+      "match referee; provide a referee",
+      "The referee stopped the match because of heavy rain.",
+      "Trọng tài dừng trận đấu vì mưa lớn.",
+      "Referee là trọng tài thể thao, trong hồ sơ việc làm có thể là người cung cấp nhận xét; ngữ cảnh quyết định nghĩa, không phải luôn người giới thiệu khách."
+    ],
+    [
+      "referral",
+      "sự giới thiệu, chuyển gửi",
+      "customer referral; referral from a doctor",
+      "We received a referral from a satisfied customer.",
+      "Chúng tôi nhận được lời giới thiệu từ một khách hàng hài lòng.",
+      "Referral là hành động hoặc trường hợp chuyển người tới dịch vụ; referee là người làm chứng hoặc trọng tài, không phải tên của hành động giới thiệu."
+    ],
+    [
+      "rehearse",
+      "diễn tập, tập dượt",
+      "rehearse a presentation; rehearse for a show",
+      "The team will rehearse the presentation before meeting the investors.",
+      "Nhóm sẽ tập dượt bài thuyết trình trước khi gặp nhà đầu tư.",
+      "Rehearse là luyện trình bày hoặc biểu diễn trước sự kiện thật; revise thường là sửa nội dung hay ôn kiến thức, không thay thế hoàn toàn rehearse."
+    ],
+    [
+      "removal",
+      "việc dỡ bỏ, chuyển đi",
+      "removal of; waste removal",
+      "The building manager arranged the removal of the old signs.",
+      "Quản lý tòa nhà thu xếp tháo bỏ các biển cũ.",
+      "Removal là danh từ của remove; the removal of something nêu vật bị dỡ bỏ, còn remove cần tân ngữ trực tiếp khi dùng làm động từ."
+    ],
+    [
+      "renown",
+      "danh tiếng lớn",
+      "international renown; achieve renown",
+      "The architect achieved international renown for sustainable buildings.",
+      "Kiến trúc sư có danh tiếng quốc tế nhờ các công trình bền vững.",
+      "Renown là danh từ không đếm được chỉ tiếng tăm; renowned là tính từ trong a renowned architect, tránh dùng renown như tính từ thông thường."
+    ],
+    [
+      "runner",
+      "người chạy bộ",
+      "marathon runner; experienced runner",
+      "Every runner receives water at the halfway point.",
+      "Mỗi người chạy nhận nước tại điểm giữa đường.",
+      "Runner là người tham gia chạy; running có thể là hoạt động hoặc bổ nghĩa như running shoes, không dùng a running để chỉ một vận động viên."
+    ],
+    [
+      "satisfactory",
+      "đạt yêu cầu",
+      "satisfactory result; satisfactory performance",
+      "The equipment passed inspection with satisfactory results.",
+      "Thiết bị vượt qua kiểm tra với kết quả đạt yêu cầu.",
+      "Satisfactory nghĩa là đủ tốt theo tiêu chuẩn, không nhất thiết xuất sắc; satisfied mô tả người hài lòng còn satisfying mô tả điều tạo sự hài lòng."
+    ],
+    [
+      "seasonal",
+      "theo mùa",
+      "seasonal worker; seasonal demand",
+      "The resort hires seasonal workers for the summer rush.",
+      "Khu nghỉ dưỡng thuê lao động thời vụ cho đợt cao điểm mùa hè.",
+      "Seasonal gắn với một mùa hoặc thời kỳ lặp lại trong năm; seasonal workers không mặc nhiên là nhân viên toàn thời gian lâu dài."
+    ],
+    [
+      "separately",
+      "riêng biệt",
+      "sold separately; pay separately",
+      "The keyboard is sold separately from the tablet.",
+      "Bàn phím được bán riêng với máy tính bảng.",
+      "Sold separately báo phụ kiện không nằm trong giá sản phẩm chính; separate là tính từ hoặc động từ, còn separately bổ nghĩa cách bán hoặc thanh toán."
+    ],
+    [
+      "sock",
+      "tất, vớ",
+      "a pair of socks; wool sock",
+      "I found one sock under the hotel bed.",
+      "Tôi tìm thấy một chiếc tất dưới giường khách sạn.",
+      "Sock là một chiếc, a pair of socks là một đôi gồm hai chiếc; sau pair of vẫn dùng danh từ socks số nhiều."
+    ],
+    [
+      "spam",
+      "thư rác",
+      "spam folder; spam message",
+      "Check the spam folder if the confirmation email does not arrive.",
+      "Hãy kiểm tra thư mục thư rác nếu email xác nhận chưa đến.",
+      "Spam thường không đếm được khi chỉ thư rác nói chung; a spam message là một tin riêng, và thư vào spam không nhất thiết chưa được gửi."
+    ],
+    [
+      "surf",
+      "lướt sóng; lướt mạng",
+      "surf the web; learn to surf",
+      "Visitors can learn to surf at the beach school.",
+      "Du khách có thể học lướt sóng tại trường ở bãi biển.",
+      "Surf ngoài biển là lướt sóng; surf the web là duyệt mạng, vì vậy nghe thêm beach hay website để phân biệt đúng bối cảnh."
+    ],
+    [
+      "timetable",
+      "thời khóa biểu, lịch chạy",
+      "train timetable; revised timetable",
+      "Check the revised timetable before going to the station.",
+      "Hãy xem lịch chạy đã sửa trước khi tới ga.",
+      "Timetable thường là bảng giờ cố định của lớp học hoặc phương tiện; appointment chỉ một cuộc hẹn cụ thể, không phải cả bảng lịch."
+    ],
+    [
+      "turnover",
+      "doanh thu; tỷ lệ thay người",
+      "annual turnover; staff turnover",
+      "High staff turnover has increased our training costs.",
+      "Tỷ lệ nhân viên nghỉ và thay mới cao đã làm tăng chi phí đào tạo.",
+      "Turnover có thể là doanh thu hoặc tốc độ thay nhân sự; staff turnover nói luân chuyển người, không dùng để kết luận doanh số cao."
+    ],
+    [
+      "unnecessary",
+      "không cần thiết",
+      "unnecessary expense; unnecessary delay",
+      "Online registration eliminates an unnecessary trip to the office.",
+      "Đăng ký trực tuyến loại bỏ một chuyến đi không cần thiết tới văn phòng.",
+      "Unnecessary nghĩa không cần để đạt mục tiêu; không nhất thiết harmful hoặc prohibited, nên đừng suy ra việc đó bị cấm chỉ vì không cần thiết."
+    ],
+    [
+      "vase",
+      "bình hoa",
+      "glass vase; vase of flowers",
+      "The receptionist placed a vase of flowers on the counter.",
+      "Lễ tân đặt một bình hoa trên quầy.",
+      "Vase chủ yếu dùng đựng hoa trang trí, khác pot thường trồng cây có đất; a vase of flowers nói cả bình cùng hoa bên trong."
+    ]
+  ]
+}

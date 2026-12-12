@@ -4,7 +4,7 @@ import {ThemeProvider} from '@faedra/navigation/theme';
 import type { Metadata, Viewport } from 'next';
 import {headers} from 'next/headers';
 import {browserMetadata,titleForPath} from '@faedra/navigation/browser';
-export async function generateMetadata():Promise<Metadata>{const path=(await headers()).get('x-faedra-path')||'/';return {...browserMetadata('home'),title:path.startsWith('/auth/')?(path.includes('link-lexora')?'Liên kết Lexora · Faedra':'Đăng nhập · Faedra'):titleForPath('home',path)};}
+export async function generateMetadata():Promise<Metadata>{const path=(await headers()).get('x-faedra-path')||'/';return {...browserMetadata('home'),title:path.startsWith('/auth/')?(path.includes('link-aucora')?'Liên kết Aucora · Faedra':'Đăng nhập · Faedra'):titleForPath('home',path)};}
 export const viewport: Viewport = {themeColor:'#81231e',viewportFit:'cover'};
 export const dynamic = 'force-dynamic';
 export default function RootLayout({children}: {children:React.ReactNode}) {

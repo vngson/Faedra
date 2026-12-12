@@ -1,0 +1,447 @@
+{
+  "version": "1.0.0",
+  "sourceActivity": "6814",
+  "authorship": "Independently authored Vietnamese explanations and original English examples; headword order follows the Study4 catalog.",
+  "words": [
+    [
+      "accurately",
+      "một cách chính xác",
+      "record accurately; accurately measure",
+      "Please record the package weight accurately before printing the label.",
+      "Vui lòng ghi chính xác trọng lượng gói hàng trước khi in nhãn.",
+      "Accurately là trạng từ bổ nghĩa record hoặc measure; accurate là tính từ như accurate records, accuracy là danh từ, cần phân biệt khi chọn loại từ."
+    ],
+    [
+      "anniversary",
+      "ngày kỷ niệm thường niên",
+      "wedding anniversary; tenth anniversary",
+      "The restaurant will celebrate its tenth anniversary with a special menu.",
+      "Nhà hàng sẽ kỷ niệm mười năm với thực đơn đặc biệt.",
+      "Anniversary là ngày đánh dấu một sự kiện trong năm trước, không chỉ sinh nhật cá nhân; tenth anniversary nghĩa tròn mười năm chứ không phải sự kiện lần đầu."
+    ],
+    [
+      "annually",
+      "hằng năm",
+      "review annually; held annually",
+      "The safety policy is reviewed annually by an independent committee.",
+      "Chính sách an toàn được hội đồng độc lập xem xét hằng năm.",
+      "Annually là mỗi năm một lần hoặc theo năm, annual là tính từ; biannually thường là hai lần mỗi năm, cần đọc chính xác tần suất để tránh nhầm."
+    ],
+    [
+      "banker",
+      "người làm ngân hàng",
+      "investment banker; experienced banker",
+      "A banker explained the loan options available to the business.",
+      "Một nhân viên ngân hàng giải thích các lựa chọn vay dành cho doanh nghiệp.",
+      "Banker là người làm hoặc quản lý trong lĩnh vực ngân hàng, bank là tổ chức; teller cụ thể hơn cho giao dịch viên tại quầy, không phải mọi banker đều là teller."
+    ],
+    [
+      "basketball",
+      "bóng rổ",
+      "basketball court; play basketball",
+      "The recreation center offers basketball after school.",
+      "Trung tâm giải trí mở hoạt động bóng rổ sau giờ học.",
+      "Basketball là tên môn thường không đếm được, nhưng a basketball chỉ một quả bóng; basketball court là sân còn stadium là cả công trình lớn."
+    ],
+    [
+      "bathroom",
+      "phòng tắm; nhà vệ sinh",
+      "private bathroom; bathroom facilities",
+      "Each guest room has a private bathroom with a shower.",
+      "Mỗi phòng khách có phòng tắm riêng với vòi sen.",
+      "Bathroom trong Mỹ có thể chỉ nhà vệ sinh ngay cả khi không có bồn tắm; shower room nhấn mạnh có vòi tắm, không tự suy có bathtub."
+    ],
+    [
+      "behalf",
+      "phía đại diện cho ai",
+      "on behalf of; on someone's behalf",
+      "I am writing on behalf of the customer service team.",
+      "Tôi viết thay mặt nhóm dịch vụ khách hàng.",
+      "Behalf thường nằm trong cụm on behalf of someone, không dùng đơn lẻ như một động từ; cụm cho biết đại diện chứ không tự xác nhận người kia trực tiếp viết thư."
+    ],
+    [
+      "buffet",
+      "bữa ăn tự chọn",
+      "breakfast buffet; buffet table",
+      "The breakfast buffet opens at six in the hotel dining room.",
+      "Tiệc sáng tự chọn mở lúc sáu giờ tại phòng ăn khách sạn.",
+      "Buffet là hình thức tự lấy món được bày sẵn; không tự có nghĩa miễn phí hoặc không giới hạn mọi món, phải đọc giá và điều kiện phục vụ."
+    ],
+    [
+      "cab",
+      "taxi; buồng lái",
+      "take a cab; cab driver",
+      "We can take a cab if the last shuttle has already left.",
+      "Chúng ta có thể đi taxi nếu xe đưa đón cuối đã rời đi.",
+      "Cab thường là taxi trong giao tiếp, cũng là buồng lái xe tải; cabin lại là khoang hoặc căn nhà nhỏ, không đổi hai từ tùy ý."
+    ],
+    [
+      "cabin",
+      "khoang máy bay; nhà gỗ nhỏ",
+      "aircraft cabin; mountain cabin",
+      "The crew checked the cabin before passengers boarded.",
+      "Phi hành đoàn kiểm tra khoang trước khi hành khách lên máy bay.",
+      "Cabin có thể là khoang hành khách trên máy bay, buồng tàu hoặc nhà nhỏ; crew và boarded gợi phương tiện, không phải chỗ nghỉ trên núi."
+    ],
+    [
+      "calculator",
+      "máy tính cầm tay",
+      "use a calculator; calculator battery",
+      "Use a calculator to check the total before submitting the invoice.",
+      "Hãy dùng máy tính cầm tay kiểm tra tổng trước khi nộp hóa đơn.",
+      "Calculator thực hiện phép tính, computer là máy tính đa năng; calculate là động từ, calculation là phép tính hoặc kết quả tính, không chỉ một thiết bị."
+    ],
+    [
+      "completion",
+      "sự hoàn tất",
+      "upon completion; completion date",
+      "Payment is due upon completion of the installation.",
+      "Khoản thanh toán đến hạn khi hoàn tất việc lắp đặt.",
+      "Upon completion of something nghĩa ngay khi việc đó hoàn thành; estimated completion date chỉ ngày dự kiến, chưa xác nhận công trình đã xong."
+    ],
+    [
+      "conductor",
+      "người soát vé; nhạc trưởng",
+      "train conductor; orchestra conductor",
+      "The conductor checked our tickets after the train departed.",
+      "Nhân viên soát vé kiểm tra vé sau khi tàu khởi hành.",
+      "Conductor có thể là người phụ trách hoặc soát vé tàu, nhạc trưởng, hoặc chất dẫn điện; ticket và orchestra phân biệt hai nghề dễ gặp trong bài nghe."
+    ],
+    [
+      "confirmation",
+      "sự xác nhận",
+      "booking confirmation; confirmation email",
+      "Keep the confirmation email until you receive the tickets.",
+      "Hãy giữ email xác nhận cho tới khi nhận được vé.",
+      "Confirmation xác nhận một thông tin hoặc đặt chỗ; reservation là việc giữ chỗ, nên yêu cầu confirmation không tự có nghĩa cần đặt lại một lần nữa."
+    ],
+    [
+      "congratulation",
+      "lời chúc mừng",
+      "a letter of congratulation; congratulations on",
+      "She received a letter of congratulation after winning the design award.",
+      "Cô ấy nhận thư chúc mừng sau khi giành giải thiết kế.",
+      "Congratulation dùng số ít trong cụm như a letter of congratulation; lời chúc trực tiếp thường là Congratulations on your award với s cuối."
+    ],
+    [
+      "correspondence",
+      "thư từ, việc trao đổi thư",
+      "business correspondence; correspondence with",
+      "Please keep all correspondence with the supplier in this folder.",
+      "Vui lòng giữ toàn bộ thư trao đổi với nhà cung cấp trong thư mục này.",
+      "Correspondence thường không đếm được khi chỉ thư từ tập hợp, một thư là a letter hoặc an email; correspondent mới là người viết hoặc phóng viên."
+    ],
+    [
+      "defect",
+      "khuyết tật, lỗi",
+      "manufacturing defect; detect a defect",
+      "The inspection revealed a defect in the metal frame.",
+      "Kiểm tra phát hiện một lỗi trong khung kim loại.",
+      "Defect là danh từ một lỗi, defective là tính từ bị lỗi; a defective product chứa lỗi chứ không phải bản báo cáo mô tả lỗi của sản phẩm."
+    ],
+    [
+      "defective",
+      "bị lỗi",
+      "defective item; defective equipment",
+      "Customers may return any defective item within the warranty period.",
+      "Khách có thể trả lại món bị lỗi trong thời hạn bảo hành.",
+      "Defective là tính từ mô tả sản phẩm không hoạt động đúng vì lỗi; defect là danh từ, không dùng a defective để chỉ một khuyết tật nếu thiếu danh từ chính."
+    ],
+    [
+      "delegate",
+      "giao việc; đại biểu",
+      "delegate tasks; conference delegate",
+      "The supervisor will delegate routine checks to experienced staff.",
+      "Giám sát sẽ giao các kiểm tra thường lệ cho nhân viên có kinh nghiệm.",
+      "Delegate là động từ giao nhiệm vụ hoặc danh từ đại biểu; delegate something to someone khác designate someone to do là chỉ định người thực hiện."
+    ],
+    [
+      "delete",
+      "xóa",
+      "delete a file; delete from",
+      "Please delete the outdated draft from the shared folder.",
+      "Vui lòng xóa bản nháp lỗi thời khỏi thư mục dùng chung.",
+      "Delete loại bỏ dữ liệu hoặc văn bản, không nhất thiết xóa vĩnh viễn khỏi mọi bản sao lưu; archive là lưu trữ lại để tra cứu, có mục đích khác."
+    ],
+    [
+      "expertise",
+      "chuyên môn sâu",
+      "technical expertise; expertise in",
+      "We need someone with expertise in restoring historic buildings.",
+      "Chúng tôi cần người có chuyên môn phục hồi công trình lịch sử.",
+      "Expertise là kiến thức hoặc kỹ năng chuyên sâu và thường không đếm được; expert là người chuyên gia đếm được, không dùng an expertise để gọi một người."
+    ],
+    [
+      "garbage",
+      "rác",
+      "garbage collection; garbage bin",
+      "Place the garbage in the outdoor bin before closing.",
+      "Hãy bỏ rác vào thùng ngoài trời trước khi đóng cửa.",
+      "Garbage thường không đếm được trong tiếng Anh Mỹ; a bag of garbage đếm theo túi, trash gần nghĩa, còn litter thường là rác vứt không đúng chỗ."
+    ],
+    [
+      "graph",
+      "đồ thị",
+      "line graph; graph of sales",
+      "The graph shows a steady rise in monthly membership.",
+      "Đồ thị cho thấy số hội viên hằng tháng tăng đều.",
+      "Graph trình bày quan hệ hoặc số liệu trực quan, paragraph là đoạn văn; tăng trên graph không tự là lợi nhuận tăng nếu trục đang đo số hội viên."
+    ],
+    [
+      "ice cream",
+      "kem ăn",
+      "ice cream cone; vanilla ice cream",
+      "The cafe serves ice cream made with local milk.",
+      "Quán phục vụ kem làm từ sữa địa phương.",
+      "Ice cream thường không đếm được khi chỉ món, an ice cream có thể là một phần trong giao tiếp; ice là nước đá, không thay cho món tráng miệng này."
+    ],
+    [
+      "illogical",
+      "phi lý, thiếu logic",
+      "illogical conclusion; illogical argument",
+      "It would be illogical to expand storage before checking current capacity.",
+      "Sẽ thiếu logic nếu mở rộng kho trước khi kiểm tra sức chứa hiện tại.",
+      "Illogical có tiền tố phủ định il trước logical, nói lập luận không hợp lý; illegal nghĩa trái pháp luật, không phải mọi ý phi lý đều bất hợp pháp."
+    ],
+    [
+      "inspector",
+      "người kiểm tra, thanh tra",
+      "safety inspector; building inspector",
+      "The inspector checked the emergency exits before the event.",
+      "Thanh tra kiểm tra các lối thoát hiểm trước sự kiện.",
+      "Inspector là người kiểm tra tiêu chuẩn, inspection là hoạt động hoặc lần kiểm tra; không mặc định inspector là người sẽ sửa mọi lỗi tìm thấy."
+    ],
+    [
+      "intern",
+      "thực tập sinh",
+      "summer intern; paid intern",
+      "The intern will help organize customer feedback for six weeks.",
+      "Thực tập sinh sẽ giúp sắp xếp phản hồi khách hàng trong sáu tuần.",
+      "Intern là người thực tập để học kinh nghiệm; internship là kỳ thực tập, và không thể suy ra có lương hay không nếu tin tuyển dụng chưa nói."
+    ],
+    [
+      "ladder",
+      "thang di động",
+      "climb a ladder; safety ladder",
+      "Use a ladder to reach the boxes on the highest shelf.",
+      "Hãy dùng thang để lấy các thùng trên kệ cao nhất.",
+      "Ladder thường là thang có thanh ngang để leo và có thể di chuyển; stairs là cầu thang cố định, không dùng thay khi mô tả dụng cụ trong ảnh."
+    ],
+    [
+      "leak",
+      "rò rỉ; chỗ rò",
+      "water leak; leak from",
+      "Report any leak near the storage tanks immediately.",
+      "Hãy báo ngay mọi chỗ rò gần bồn chứa.",
+      "Leak là danh từ chỗ rò hoặc động từ chất thoát qua khe; spill là làm đổ ra ngoài, nguyên nhân khác nhau dù cả hai có thể tạo vũng chất lỏng."
+    ],
+    [
+      "minimize",
+      "giảm thiểu",
+      "minimize waste; minimize disruption",
+      "The team will work at night to minimize disruption to customers.",
+      "Nhóm sẽ làm đêm để giảm thiểu gián đoạn cho khách.",
+      "Minimize là giảm xuống mức thấp nhất có thể, không chắc bằng không; eliminate mới là loại bỏ hoàn toàn, nên đừng coi minimize delays là không bao giờ trễ."
+    ],
+    [
+      "occupancy",
+      "tình trạng sử dụng, tỷ lệ lấp đầy",
+      "occupancy rate; maximum occupancy",
+      "The hotel's occupancy rose sharply during the festival.",
+      "Tỷ lệ phòng có khách của khách sạn tăng mạnh trong lễ hội.",
+      "Occupancy ở khách sạn thường chỉ mức phòng được sử dụng, occupant là người ở; maximum occupancy trên biển phòng thường là số người tối đa cho phép."
+    ],
+    [
+      "omit",
+      "bỏ sót, lược bỏ",
+      "omit a detail; omit from",
+      "Please do not omit the order number from your message.",
+      "Vui lòng đừng bỏ số đơn hàng khỏi tin nhắn.",
+      "Omit something from something nêu phần bị lược và nơi thiếu; omission là danh từ, omit có thể chủ ý hoặc vô ý nên cần ngữ cảnh để xác định."
+    ],
+    [
+      "optional",
+      "không bắt buộc",
+      "optional course; attendance is optional",
+      "Attendance at the evening reception is optional.",
+      "Việc dự tiệc tối là không bắt buộc.",
+      "Optional cho phép chọn tham gia hoặc không, không có nghĩa miễn phí; mandatory hoặc compulsory là bắt buộc, cần phân biệt khi đọc yêu cầu khóa học."
+    ],
+    [
+      "paycheck",
+      "tiền lương kỳ trả, séc lương",
+      "monthly paycheck; first paycheck",
+      "The overtime payment will appear in your next paycheck.",
+      "Tiền làm thêm sẽ có trong kỳ lương tiếp theo của bạn.",
+      "Paycheck trong Mỹ có thể nói khoản lương nhận kỳ đó dù chuyển khoản chứ không có séc giấy; payroll là hệ thống hoặc danh sách trả lương."
+    ],
+    [
+      "pet",
+      "thú cưng",
+      "pet owner; pet policy",
+      "The hotel allows one small pet in designated rooms.",
+      "Khách sạn cho phép một thú cưng nhỏ trong các phòng được chỉ định.",
+      "Pet là vật nuôi để làm bạn và là danh từ đếm được; cho phép một pet ở phòng chỉ định không đồng nghĩa mọi con vật được vào mọi khu vực."
+    ],
+    [
+      "photography",
+      "nhiếp ảnh",
+      "digital photography; photography course",
+      "The museum offers a course in architectural photography.",
+      "Bảo tàng mở khóa chụp ảnh kiến trúc.",
+      "Photography là lĩnh vực hoặc hoạt động chụp ảnh thường không đếm được; photographer là người và photograph là một bức ảnh cụ thể."
+    ],
+    [
+      "polite",
+      "lịch sự",
+      "polite response; polite to",
+      "Staff should remain polite to customers even during busy periods.",
+      "Nhân viên nên giữ lịch sự với khách ngay cả lúc đông.",
+      "Polite là tính từ, politely là trạng từ và politeness là danh từ; polite to someone dùng to để nêu người được đối xử lịch sự."
+    ],
+    [
+      "proficiency",
+      "mức thành thạo",
+      "proficiency in; language proficiency",
+      "The role requires proficiency in spreadsheet software.",
+      "Công việc đòi hỏi thành thạo phần mềm bảng tính.",
+      "Proficiency là danh từ chỉ mức kỹ năng, thường đi với in; proficient là tính từ trong proficient in English, không dùng proficiency trực tiếp sau be như tính từ."
+    ],
+    [
+      "protective",
+      "mang tính bảo vệ",
+      "protective gloves; protective equipment",
+      "Workers must wear protective gloves when handling sharp metal.",
+      "Công nhân phải đeo găng bảo hộ khi xử lý kim loại sắc.",
+      "Protective là tính từ bổ nghĩa thiết bị có chức năng bảo vệ; protection là danh từ và protect là động từ, không nhầm protected là đã được bảo vệ."
+    ],
+    [
+      "renewal",
+      "sự gia hạn, làm mới",
+      "membership renewal; renewal notice",
+      "You will receive a renewal notice one month before the policy expires.",
+      "Bạn sẽ nhận thông báo gia hạn một tháng trước khi hợp đồng hết hạn.",
+      "Renewal là quá trình kéo dài hiệu lực hoặc làm mới; a renewal notice chỉ lời nhắc, chưa chứng minh người nhận đã trả tiền và gia hạn xong."
+    ],
+    [
+      "salesperson",
+      "nhân viên bán hàng",
+      "experienced salesperson; contact a salesperson",
+      "A salesperson can demonstrate the printer's scanning features.",
+      "Nhân viên bán hàng có thể trình diễn chức năng quét của máy in.",
+      "Salesperson là danh từ trung tính về giới, số nhiều salespeople hoặc salespersons; sales là hoạt động hoặc doanh số, không phải tên một nhân viên riêng."
+    ],
+    [
+      "sculpture",
+      "tác phẩm điêu khắc",
+      "bronze sculpture; sculpture exhibition",
+      "The sculpture will be displayed in the courtyard for three months.",
+      "Tác phẩm điêu khắc sẽ được trưng bày trong sân ba tháng.",
+      "Sculpture có thể là nghệ thuật không đếm được hoặc một tác phẩm đếm được; sculptor là nghệ sĩ tạo tác phẩm, không dùng sculpture để gọi người."
+    ],
+    [
+      "seller",
+      "người bán",
+      "online seller; private seller",
+      "The seller agreed to include delivery in the final price.",
+      "Người bán đồng ý gồm giao hàng trong giá cuối.",
+      "Seller là bên bán, buyer là bên mua; bestseller viết liền là sách hoặc sản phẩm bán chạy, không phải lúc nào cũng là người bán giỏi nhất."
+    ],
+    [
+      "semester",
+      "học kỳ",
+      "fall semester; next semester",
+      "Registration for the fall semester opens in July.",
+      "Đăng ký học kỳ mùa thu mở vào tháng Bảy.",
+      "Semester thường là một trong hai học kỳ chính trong năm học; term là cách gọi rộng hơn, không tự đổi số tháng nếu trường chưa nêu lịch."
+    ],
+    [
+      "sidewalk",
+      "vỉa hè",
+      "walk on the sidewalk; sidewalk repair",
+      "Please use the sidewalk while trucks enter the loading area.",
+      "Vui lòng đi trên vỉa hè khi xe tải vào khu bốc hàng.",
+      "Sidewalk là lối đi bộ dọc đường trong tiếng Anh Mỹ, pavement là cách gọi Anh; không phải phần đường chạy xe dù ở ngay cạnh nhau."
+    ],
+    [
+      "sightsee",
+      "đi tham quan thắng cảnh",
+      "go sightseeing; sightsee in a city",
+      "Visitors can sightsee on their own after the morning meeting.",
+      "Du khách có thể tự đi tham quan sau cuộc họp sáng.",
+      "Sightsee là động từ hợp lệ nhưng dạng go sightseeing phổ biến hơn; sightseeing thường không đếm được, không dùng a sightseeing để gọi một chuyến tham quan riêng."
+    ],
+    [
+      "soup",
+      "súp, canh",
+      "vegetable soup; bowl of soup",
+      "The lunch menu includes a bowl of soup with fresh bread.",
+      "Thực đơn trưa gồm một bát súp và bánh mì mới.",
+      "Soup thường không đếm được khi chỉ món nói chung, a soup có thể là một loại hoặc phần ăn; a bowl of soup đếm theo bát để rõ số lượng."
+    ],
+    [
+      "spite",
+      "sự ác ý; bất chấp trong cụm",
+      "in spite of; out of spite",
+      "The outdoor concert continued in spite of the light rain.",
+      "Buổi hòa nhạc ngoài trời tiếp tục bất chấp mưa nhẹ.",
+      "In spite of nhận danh từ hoặc V-ing, còn although nhận mệnh đề; không viết in spite of it rained nếu không thêm the fact that."
+    ],
+    [
+      "stack",
+      "chồng đồ; xếp chồng",
+      "stack boxes; a stack of papers",
+      "Please stack the empty trays beside the service counter.",
+      "Vui lòng xếp chồng khay trống cạnh quầy phục vụ.",
+      "Stack là động từ xếp lớp hoặc danh từ chồng vật; a stack of papers đếm một chồng, không tự cho biết chính xác số tờ bên trong."
+    ],
+    [
+      "taker",
+      "người nhận hoặc chấp nhận",
+      "test taker; risk taker",
+      "Each test taker must bring valid identification.",
+      "Mỗi thí sinh phải mang giấy tờ tùy thân hợp lệ.",
+      "Taker thường xuất hiện trong từ ghép như test taker hoặc risk taker, không dùng một mình để gọi mọi người nhận đồ; phần đứng trước quyết định vai trò."
+    ],
+    [
+      "textbook",
+      "sách giáo khoa, giáo trình",
+      "course textbook; textbook example",
+      "Students may borrow the textbook from the library for the semester.",
+      "Sinh viên có thể mượn giáo trình từ thư viện trong học kỳ.",
+      "Textbook là sách dùng giảng dạy có hệ thống, không phải mọi book đều là textbook; a textbook example nghĩa ví dụ điển hình, không nhất thiết nằm trong sách."
+    ],
+    [
+      "transit",
+      "sự vận chuyển, quá cảnh",
+      "public transit; in transit",
+      "The replacement parts are still in transit and should arrive tomorrow.",
+      "Phụ tùng thay thế vẫn đang vận chuyển và dự kiến tới ngày mai.",
+      "In transit nghĩa đang trên đường vận chuyển, không phải đã giao đến; public transit là giao thông công cộng, khác một lần chuyển hàng cụ thể."
+    ],
+    [
+      "urgent",
+      "khẩn cấp, gấp",
+      "urgent request; urgent repairs",
+      "The building needs urgent repairs before the next storm.",
+      "Tòa nhà cần sửa khẩn cấp trước cơn bão tiếp theo.",
+      "Urgent là tính từ nói việc cần làm ngay, urgently là trạng từ như urgently needed; important có thể quan trọng nhưng chưa chắc cần xử lý lập tức."
+    ],
+    [
+      "utility",
+      "dịch vụ thiết yếu; tính hữu ích",
+      "utility bill; utility company",
+      "The tenant pays each utility bill directly to the provider.",
+      "Người thuê trả từng hóa đơn tiện ích trực tiếp cho đơn vị cung cấp.",
+      "Utility trong hóa đơn thường chỉ điện, nước hoặc khí; utilities số nhiều là các dịch vụ, không tự gồm tiền thuê nhà hoặc mọi phí quản lý."
+    ],
+    [
+      "voucher",
+      "phiếu đổi, phiếu ưu đãi",
+      "gift voucher; travel voucher",
+      "Present this voucher to receive a free drink with your meal.",
+      "Hãy đưa phiếu này để nhận đồ uống miễn phí cùng bữa ăn.",
+      "Voucher là chứng từ đổi dịch vụ hoặc quyền lợi theo điều kiện, không luôn là tiền mặt; phải đọc hạn và điều khoản chứ không mặc định đổi được mọi món."
+    ]
+  ]
+}

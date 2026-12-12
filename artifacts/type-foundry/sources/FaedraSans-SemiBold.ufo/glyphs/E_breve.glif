@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ebreve" format="2">
+  <advance width="540"/>
+  <unicode hex="0114"/>
+  <anchor x="270.0" y="854" name="top"/>
+  <anchor x="270.0" y="-34" name="bottom"/>
+  <anchor x="482" y="640" name="horn"/>
+  <outline>
+    <component base="E"/>
+    <component base="brevecomb" xOffset="270.0" yOffset="748"/>
+  </outline>
+</glyph>

@@ -1,0 +1,6 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem latn VIT;
+feature ccmp { sub i' [gravecomb acutecomb circumflexcomb tildecomb brevecomb hookabovecomb horncomb dotbelowcomb] by dotlessi; sub j' [gravecomb acutecomb circumflexcomb tildecomb brevecomb hookabovecomb horncomb dotbelowcomb] by uni0237; } ccmp;
+feature pnum { sub [zero one two three four five six seven eight nine] by [zero.pnum one.pnum two.pnum three.pnum four.pnum five.pnum six.pnum seven.pnum eight.pnum nine.pnum]; } pnum;
+feature tnum { sub [zero.pnum one.pnum two.pnum three.pnum four.pnum five.pnum six.pnum seven.pnum eight.pnum nine.pnum] by [zero one two three four five six seven eight nine]; } tnum;

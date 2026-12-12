@@ -1,4 +1,5 @@
 'use client';
+import { FormActions } from '@/components/ui/form-actions';
 
 // AccountForm: dialog tạo/sửa tài khoản.
 // - Nếu truyền `account` → mode edit
@@ -18,7 +19,6 @@ import {
   Dialog,
   DialogContent,
   DialogDescription,
-  DialogFooter,
   DialogHeader,
   DialogTitle,
   DialogTrigger,
@@ -266,18 +266,7 @@ export function AccountForm({
             </div>
           </div>
 
-          <DialogFooter className="mt-6">
-            <Button
-              type="button"
-              variant="outline"
-              onClick={() => setOpen(false)}
-            >
-              {m.common_cancel()}
-            </Button>
-            <Button type="submit" disabled={pending}>
-              {pending ? m.common_saving() : isEdit ? m.common_update() : m.common_create()}
-            </Button>
-          </DialogFooter>
+          <FormActions pending={pending} onCancel={() => setOpen(false)} submitLabel={isEdit ? m.common_update() : m.common_create()} />
         </form>
       </DialogContent>
     </Dialog>

@@ -1,4 +1,5 @@
 'use client';
+import { FormActions } from '@/components/ui/form-actions';
 
 // WithdrawalForm: dialog rút tiền mặt qua ATM.
 //
@@ -35,7 +36,6 @@ import {
   Dialog,
   DialogContent,
   DialogDescription,
-  DialogFooter,
   DialogHeader,
   DialogTitle,
   DialogTrigger,
@@ -156,7 +156,7 @@ export function WithdrawalForm({
     }
   };
 
-  // Auto-close dialog khi submit thành công (useDialogFormState detect pending flip + null state).
+  // Auto-close dialog khi submit thành công (useDialogFormState nhận kết quả lưu thành công).
   // Pattern giống account-form/transaction-form: setOpen(false) trong effect để match với lifecycle
   // của useActionState. KHÔNG dùng derived isOpen = open && !closeOnSuccess — setTimeout(0) reset
   // của hook sẽ ngay lập tức đảo closeOnSuccess về false, làm isOpen flip true → dialog bật lại.
@@ -497,27 +497,7 @@ export function WithdrawalForm({
             </div>
           </div>
 
-          <DialogFooter className="mt-6">
-            <Button
-              type="button"
-              variant="outline"
-              onClick={() => setOpen(false)}
-            >
-              {m.common_cancel()}
-            </Button>
-            <Button
-              type="submit"
-              disabled={
-                pending ||
-                noSources ||
-                noBanks ||
-                amountNum <= 0 ||
-                !bankId
-              }
-            >
-              {pending ? m.common_saving() : m.withdrawal_create_btn()}
-            </Button>
-          </DialogFooter>
+          <FormActions pending={pending} disabled={noSources || noBanks || amountNum <= 0 || !bankId} onCancel={() => setOpen(false)} submitLabel={m.withdrawal_create_btn()} />
         </form>
       </DialogContent>
     </Dialog>

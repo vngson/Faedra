@@ -1,0 +1,6474 @@
+{
+  "checkedAt": "2026-12-09",
+  "lists": [
+    {
+      "title": "List 1",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6784/",
+      "listUrl": "https://study4.com/flashcards/lists/45101/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "accountant",
+          "ipa": "/əˈkaʊn.tənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "airport",
+          "ipa": "/ˈeə.pɔːt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "applicant",
+          "ipa": "/ˈæp.lɪ.kənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "attendant",
+          "ipa": "/ə'ten.dənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bicycle",
+          "ipa": "/ˈbaɪ.sɪ.kəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "brochure",
+          "ipa": "/ˈbrəʊ.ʃər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cafeteria",
+          "ipa": "/ˌkæf.əˈtɪə.ri.ə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "caller",
+          "ipa": "/ˈkɔː.lər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "candidate",
+          "ipa": "/ˈkæn.dɪ.dət/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "chef",
+          "ipa": "/ʃef/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "clerk",
+          "ipa": "/klɑːrk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "client",
+          "ipa": "/ˈklaɪənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cloth",
+          "ipa": "/klɒθ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "conference",
+          "ipa": "/ˈkɒn.fər.əns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "correctly",
+          "ipa": "/kəˈrekt.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "deadline",
+          "ipa": "/ˈded.laɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "downtown",
+          "ipa": "/ˌdaʊnˈtaʊn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "e-book",
+          "ipa": "/ˈiː.bʊk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "elevator",
+          "ipa": "/ˈel.ɪ.veɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "enclose",
+          "ipa": "/ɪnˈkləʊz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "fare",
+          "ipa": "/feər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "fax",
+          "ipa": "/fæks/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "goods",
+          "ipa": "/ɡʊdz/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "infer",
+          "ipa": "/ɪnˈfɜːr/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "invoice",
+          "ipa": "/ˈɪn.vɔɪs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "lease",
+          "ipa": "/liːs/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "lobby",
+          "ipa": "/ˈlɒb.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "logical",
+          "ipa": "/ˈlɒdʒ.ɪ.kəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "luggage",
+          "ipa": "/ˈlʌɡ.ɪdʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "memo",
+          "ipa": "/ˈmem.əʊ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "mister",
+          "ipa": "/ˈmɪs.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "noon",
+          "ipa": "/nuːn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "notify",
+          "ipa": "/ˈnəʊ.tɪ.faɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "o'clock",
+          "ipa": "/əˈklɒk/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "preview",
+          "ipa": "/ˈpriː.vjuː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "publish",
+          "ipa": "/ˈpʌb.lɪʃ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "receipt",
+          "ipa": "/rɪˈsiːt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "reception",
+          "ipa": "/rɪˈsep.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "refund",
+          "ipa": "/rɪˈfʌnd, ˈriˌfʌnd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "rental",
+          "ipa": "/ˈren.təl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "reservation",
+          "ipa": "/ˌrez.əˈveɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "seminar",
+          "ipa": "/ˈsem.ɪ.nɑːr/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "shipment",
+          "ipa": "/ˈʃɪp.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "sincerely",
+          "ipa": "/sɪnˈsɪə.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "sometime",
+          "ipa": "/ˈsʌm.taɪm/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "subscription",
+          "ipa": "/səbˈskrɪp.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "subway",
+          "ipa": "/ˈsʌb.weɪ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "supervisor",
+          "ipa": "/ˈsuː.pə.vaɪ.zər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "technician",
+          "ipa": "/tekˈnɪʃ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "traveler",
+          "ipa": "/ˈtræv.əl.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "vacation",
+          "ipa": "/veɪˈkeɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "waiter",
+          "ipa": "/ˈweɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "warranty",
+          "ipa": "/ˈwɒr.ən.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "website",
+          "ipa": "/ˈweb.saɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "workshop",
+          "ipa": "/ˈwɜːk.ʃɒp/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 2",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6790/",
+      "listUrl": "https://study4.com/flashcards/lists/45102/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "admission",
+          "ipa": "/ədˈmɪʃ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "airplane",
+          "ipa": "/ˈeə.pleɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "appliance",
+          "ipa": "/əˈplaɪ.əns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "assignment",
+          "ipa": "/əˈsaɪn.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "attendee",
+          "ipa": "/əˌtenˈdiː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "birthday",
+          "ipa": "/ˈbɜːθ.deɪ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cabinet",
+          "ipa": "/ˈkæb.ɪ.nət/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "café",
+          "ipa": "/ˈkæf.eɪ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cellphone",
+          "ipa": "/ˈsel.fəʊn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "clue",
+          "ipa": "/kluː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "compact",
+          "ipa": "/kəmˈpækt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "comprehension",
+          "ipa": "/ˌkɒm.prɪˈhen.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "contradict",
+          "ipa": "/ˌkɒn.trəˈdɪkt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "convenient",
+          "ipa": "/kənˈviː.ni.ənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "coupon",
+          "ipa": "/ˈkuː.pɒn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "coworker",
+          "ipa": "/ˌkəʊˈwɜː.kər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cruise",
+          "ipa": "/kruːz/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "dentist",
+          "ipa": "/ˈden.tɪst/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "depart",
+          "ipa": "/dɪˈpɑːt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "destination",
+          "ipa": "/ˌdes.tɪˈneɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "dine",
+          "ipa": "/daɪn/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "electrical",
+          "ipa": "/ɪˈlek.trɪ.kəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "exit",
+          "ipa": "/ˈeɡ.zɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "explanatory",
+          "ipa": "/ɪkˈsplæn.ə.tər.i/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "garage",
+          "ipa": "/ɡəˈrɑːʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "identification",
+          "ipa": "/aɪˌden.tɪ.fɪˈkeɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "inference",
+          "ipa": "/ˈɪn.fər.əns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "instructor",
+          "ipa": "/ɪnˈstrʌk.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "inventory",
+          "ipa": "/ˈɪn.vən.tər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "keyboard",
+          "ipa": "/ˈkiː.bɔːd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "laptop",
+          "ipa": "/ˈlæp.tɒp/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "mall",
+          "ipa": "/mɔːl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "manual",
+          "ipa": "/ˈmæn.ju.əl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "media",
+          "ipa": "/ˈmiː.di.ə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "medication",
+          "ipa": "/ˌmed.ɪˈkeɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "merchandise",
+          "ipa": "/ˈmɜː.tʃən.daɪz/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "obtain",
+          "ipa": "/əbˈteɪn/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "occupation",
+          "ipa": "/ˌɒk.jʊˈpeɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "outdoor",
+          "ipa": "/ˌaʊtˈdɔːr/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "oval",
+          "ipa": "/ˈəʊ.vəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "passport",
+          "ipa": "/ˈpɑːs.pɔːt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "postpone",
+          "ipa": "/pəʊstˈpəʊn/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "precede",
+          "ipa": "/prɪˈsiːd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "receptionist",
+          "ipa": "/rɪˈsepʃənɪst/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "renovation",
+          "ipa": "/ˌren.əˈveɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "replacement",
+          "ipa": "/rɪˈpleɪs.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "reschedule",
+          "ipa": "/ˌriːˈskedʒuːl/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "suitcase",
+          "ipa": "/ˈsuːt.keɪs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "supermarket",
+          "ipa": "/ˈsuː.pəˌmɑː.kɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "tactic",
+          "ipa": "/ˈtæk.tɪk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "umbrella",
+          "ipa": "/ʌmˈbrel.ə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "underline",
+          "ipa": "/ˌʌn.dəˈlaɪn/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "upcoming",
+          "ipa": "/ˈʌpˌkʌm.ɪŋ/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "upgrade",
+          "ipa": "/ʌpˈɡreɪd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "valid",
+          "ipa": "/ˈvæl.ɪd/",
+          "partOfSpeech": "(adj)"
+        }
+      ]
+    },
+    {
+      "title": "List 3",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6796/",
+      "listUrl": "https://study4.com/flashcards/lists/45103/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "aisle",
+          "ipa": "/aɪl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "architect",
+          "ipa": "/ˈɑː.kɪ.tekt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "baggage",
+          "ipa": "/ˈbæɡ.ɪdʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "banquet",
+          "ipa": "/ˈbæŋ.kwɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "beverage",
+          "ipa": "/ˈbev.ər.ɪdʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bulletin",
+          "ipa": "/ˈbʊl.ə.t̬ɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "calendar",
+          "ipa": "/ˈkæl.ən.dər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "certificate",
+          "ipa": "/səˈtɪf.ɪ.kət/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "click",
+          "ipa": "/klɪk/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "closet",
+          "ipa": "/ˈklɒzɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "container",
+          "ipa": "/kənˈteɪ.nər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "convenience",
+          "ipa": "/kənˈviː.ni.əns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "copier",
+          "ipa": "/ˈkɒp.i.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "departure",
+          "ipa": "/dɪˈpɑː.tʃər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "dial",
+          "ipa": "/daɪəl/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "distractor",
+          "ipa": "/dɪ'stræk.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "donation",
+          "ipa": "/dəʊˈneɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "drawer",
+          "ipa": "/drɔːr/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "eligible",
+          "ipa": "/ˈel.ɪ.dʒə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "expire",
+          "ipa": "/ɪkˈspaɪər/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "feedback",
+          "ipa": "/ˈfiːd.bæk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "fitness",
+          "ipa": "/ˈfɪt.nəs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "folder",
+          "ipa": "/ˈfəʊl.dər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "gym",
+          "ipa": "/dʒɪm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "highway",
+          "ipa": "/ˈhaɪ.weɪ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "hungry",
+          "ipa": "/ˈhʌŋ.ɡri/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "inconvenience",
+          "ipa": "/ˌɪnkənˈviːniəns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "indoor",
+          "ipa": "/ˈɪn.dɔːr/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "ingredient",
+          "ipa": "/ɪnˈɡriː.di.ənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "inspect",
+          "ipa": "/ɪnˈspekt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "inspection",
+          "ipa": "/ɪnˈspek.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "itinerary",
+          "ipa": "/aɪˈtɪn.ər.ər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "lab",
+          "ipa": "/læb/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "mechanic",
+          "ipa": "/məˈkæn.ɪk, mɪˈkænɪk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "merger",
+          "ipa": "/ˈmɜː.dʒər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "mini",
+          "ipa": "/ˈmɪn.i/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "photocopy",
+          "ipa": "/ˈfəʊ.təʊˌkɒp.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "provider",
+          "ipa": "/prəˈvaɪ.dər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "recipient",
+          "ipa": "/rɪˈsɪpiənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "recycle",
+          "ipa": "/ˌriːˈsaɪ.kəl/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "renew",
+          "ipa": "/rɪˈnjuː/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "renovate",
+          "ipa": "/ˈren.ə.veɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "respondent",
+          "ipa": "/rɪˈspɒn.dənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "rewrite",
+          "ipa": "/ˌriːˈraɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "sandwich",
+          "ipa": "/ˈsæn.wɪdʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "shortly",
+          "ipa": "/ˈʃɔːt.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "snack",
+          "ipa": "/snæk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "soccer",
+          "ipa": "/ˈsɒk.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "submission",
+          "ipa": "/səbˈmɪʃ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "sunny",
+          "ipa": "/ˈsʌn.i/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "sweater",
+          "ipa": "/ˈswet.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "tenant",
+          "ipa": "/ˈten.ənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "unreal",
+          "ipa": "/ʌnˈrɪəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "warehouse",
+          "ipa": "/ˈweə.haʊs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "workplace",
+          "ipa": "/ˈwɜːk.pleɪs/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 4",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6802/",
+      "listUrl": "https://study4.com/flashcards/lists/45104/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "accommodate",
+          "ipa": "/əˈkɒm.ə.deɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "administrative",
+          "ipa": "/ədˈmɪn.ɪ.strə.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "advisor",
+          "ipa": "/əd'vaɪ.zər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "alike",
+          "ipa": "/əˈlaɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "announcer",
+          "ipa": "/əˈnaʊnsər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "aspect",
+          "ipa": "/ˈæs.pekt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "audit",
+          "ipa": "/ˈɔː.dɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "authorize",
+          "ipa": "/ˈɔː.θər.aɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "battery",
+          "ipa": "/ˈbæt.ər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bonus",
+          "ipa": "/ˈbəʊ.nəs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "briefcase",
+          "ipa": "/ˈbriːfˌkeɪs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cart",
+          "ipa": "/kɑːt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cartridge",
+          "ipa": "/ˈkɑː.trɪdʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cleaner",
+          "ipa": "/ˈkliː.nər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cloudy",
+          "ipa": "/ˈklaʊ.di/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "commonly",
+          "ipa": "/ˈkɒm.ən.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "commuter",
+          "ipa": "/kəˈmjuː.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "contractor",
+          "ipa": "/kənˈtræk.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "delicious",
+          "ipa": "/dɪˈlɪʃ.əs/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "dessert",
+          "ipa": "/dɪˈzɜrt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "developer",
+          "ipa": "/dɪˈveləpər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "distribution",
+          "ipa": "/ˌdɪs.trɪˈbjuː.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "donate",
+          "ipa": "/dəʊˈneɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "download",
+          "ipa": "/ˌdaʊnˈləʊd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "flavor",
+          "ipa": "/ˈfleɪ.vər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "headquarters",
+          "ipa": "/ˌhedˈkwɔː.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "impact",
+          "ipa": "/ˈɪm.pækt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "ink",
+          "ipa": "/ɪŋk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "innovative",
+          "ipa": "/ˈɪn.ə.veɪ.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "inquire",
+          "ipa": "/ɪnˈkwaɪər/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "jewelry",
+          "ipa": "/ˈdʒuː.əl.ri/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "logo",
+          "ipa": "/ˈləʊ.ɡəʊ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "newsletter",
+          "ipa": "/ˈnjuːzˌlet.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "outstanding",
+          "ipa": "/aʊtˈstæn.dɪŋ/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "overnight",
+          "ipa": "/ˌəʊvəˈnaɪt/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "overtime",
+          "ipa": "/ˈəʊ.və.taɪm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "password",
+          "ipa": "/ˈpɑːs.wɝːd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "photographer",
+          "ipa": "/fəˈtɒɡrəfər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "picnic",
+          "ipa": "/ˈpɪk.nɪk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "prohibit",
+          "ipa": "/prəˈhɪb.ɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "recipe",
+          "ipa": "/ˈres.ɪ.pi/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "refreshment",
+          "ipa": "/rɪˈfreʃ.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "shopper",
+          "ipa": "/ˈʃɒp.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "shuttle",
+          "ipa": "/ˈʃʌt.əl/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "skim",
+          "ipa": "/skɪm/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "sofa",
+          "ipa": "/ˈsəʊ.fə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "stadium",
+          "ipa": "/ˈsteɪ.di.əm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "stationery",
+          "ipa": "/ˈsteɪ.ʃən.ər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "subscribe",
+          "ipa": "/səbˈskraɪb/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "supervise",
+          "ipa": "/ˈsuː.pə.vaɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "tag",
+          "ipa": "/tæɡ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "terminal",
+          "ipa": "/ˈtɜː.mɪ.nəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "venue",
+          "ipa": "/ˈven.juː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "waitress",
+          "ipa": "/ˈweɪ.trəs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "weekday",
+          "ipa": "/ˈwiːk.deɪ/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 5",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6808/",
+      "listUrl": "https://study4.com/flashcards/lists/45105/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "affordable",
+          "ipa": "/əˈfɔː.də.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "annoy",
+          "ipa": "/əˈnɔɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "authority",
+          "ipa": "/ɔːˈθɒr.ə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "automobile",
+          "ipa": "/ˈɔː.tə.mə.biːl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "availability",
+          "ipa": "/əˌveɪ.ləˈbɪl.ə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bargain",
+          "ipa": "/ˈbɑː.ɡɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "baseball",
+          "ipa": "/ˈbeɪsˌbɔːl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bookstore",
+          "ipa": "/ˈbʊk.stɔːr/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "captain",
+          "ipa": "/ˈkæp.tɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "carrier",
+          "ipa": "/ˈkær.i.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cater",
+          "ipa": "/ˈkeɪ.tər/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "commute",
+          "ipa": "/kəˈmjuːt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "complimentary",
+          "ipa": "/ˌkɒmplɪˈmentəri/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "coordinate",
+          "ipa": "/kəʊˈɔː.dɪ.neɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "courier",
+          "ipa": "/ˈkʊr.i.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "dental",
+          "ipa": "/ˈden.təl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "designate",
+          "ipa": "/ˈdez.ɪɡ.neɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "dock",
+          "ipa": "/dɒk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "duration",
+          "ipa": "/djʊˈreɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "exclusive",
+          "ipa": "/ɪkˈskluː.sɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "flu",
+          "ipa": "/fluː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "grocery",
+          "ipa": "/ˈɡroʊ.sər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "hike",
+          "ipa": "/haɪk/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "homework",
+          "ipa": "/ˈhəʊm.wɜːk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "incomplete",
+          "ipa": "/ˌɪn.kəmˈpliːt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "installation",
+          "ipa": "/ˌɪn.stəˈleɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "lamp",
+          "ipa": "/læmp/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "lately",
+          "ipa": "/ˈleɪt.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "lounge",
+          "ipa": "/laʊndʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "machinery",
+          "ipa": "/məˈʃiː.nər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "memorandum",
+          "ipa": "/ˌmem.əˈræn.dəm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "midnight",
+          "ipa": "/ˈmɪd.naɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "painter",
+          "ipa": "/ˈpeɪn.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "paperwork",
+          "ipa": "/ˈpeɪ.pə.wɜːk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "patron",
+          "ipa": "/ˈpeɪ.trən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "photocopier",
+          "ipa": "/ˈfəʊ.təʊˌkɒp.i.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "prescription",
+          "ipa": "/prɪˈskrɪp.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "presenter",
+          "ipa": "/prɪˈzen.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "productive",
+          "ipa": "/prəˈdʌk.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "productivity",
+          "ipa": "/ˌprɒd.ʌkˈtɪv.ɪ.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "questionnaire",
+          "ipa": "/ˌkwes.tʃəˈneər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "quit",
+          "ipa": "/kwɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "rainy",
+          "ipa": "/ˈreɪ.ni/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "relocate",
+          "ipa": "/ˌriː.ləʊˈkeɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "salad",
+          "ipa": "/ˈsæl.əd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "seldom",
+          "ipa": "/ˈsel.dəm/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "signature",
+          "ipa": "/ˈsɪɡ.nə.tʃər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "suite",
+          "ipa": "/swiːt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "thorough",
+          "ipa": "/ˈθʌr.ə/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "trainee",
+          "ipa": "/ˌtreɪˈniː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "trainer",
+          "ipa": "/ˈtreɪ.nər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "transaction",
+          "ipa": "/trænˈzæk.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "unhappy",
+          "ipa": "/ʌnˈhæpi/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "verify",
+          "ipa": "/ˈver.ɪ.faɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "worldwide",
+          "ipa": "/ˌwɜːldˈwaɪd/",
+          "partOfSpeech": "(adv/adj)"
+        }
+      ]
+    },
+    {
+      "title": "List 6",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6814/",
+      "listUrl": "https://study4.com/flashcards/lists/45106/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "accurately",
+          "ipa": "/ˈæk.jʊr.ət.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "anniversary",
+          "ipa": "/ˌæn.ɪˈvɜː.sər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "annually",
+          "ipa": "/ˈæn.ju.ə.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "banker",
+          "ipa": "/ˈbæŋ.kər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "basketball",
+          "ipa": "/ˈbɑː.skɪtˌbɔːl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bathroom",
+          "ipa": "/ˈbɑːθ.ruːm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "behalf",
+          "ipa": "/bɪˈhɑːf/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "buffet",
+          "ipa": "/ˈbʌf.eɪ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cab",
+          "ipa": "/kæb/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cabin",
+          "ipa": "/ˈkæb.ɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "calculator",
+          "ipa": "/ˈkæl.kjə.leɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "completion",
+          "ipa": "/kəmˈpliː.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "conductor",
+          "ipa": "/kənˈdʌk.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "confirmation",
+          "ipa": "/ˌkɒn.fəˈmeɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "congratulation",
+          "ipa": "/kənˌɡrætʃ·əˈleɪ·ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "correspondence",
+          "ipa": "/ˌkɒr.ɪˈspɒn.dəns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "defect",
+          "ipa": "/ˈdiː.fekt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "defective",
+          "ipa": "/dɪˈfek.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "delegate",
+          "ipa": "/ˈdel.ɪ.ɡeɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "delete",
+          "ipa": "/dɪˈliːt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "expertise",
+          "ipa": "/ˌek.spɜːˈtiːz/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "garbage",
+          "ipa": "/ˈɡɑː.bɪdʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "graph",
+          "ipa": "/ɡrɑːf/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "ice cream",
+          "ipa": "/ˈaɪs ˌkriːm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "illogical",
+          "ipa": "/ɪˈlɒdʒ.ɪ.kəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "inspector",
+          "ipa": "/ɪnˈspek.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "intern",
+          "ipa": "/ˈɪn.tɜːn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "ladder",
+          "ipa": "/ˈlæd.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "leak",
+          "ipa": "/liːk/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "minimize",
+          "ipa": "/ˈmɪn.ɪ.maɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "occupancy",
+          "ipa": "/ˈɒk.jʊ.pən.si/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "omit",
+          "ipa": "/əˈmɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "optional",
+          "ipa": "/ˈɒpʃənəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "paycheck",
+          "ipa": "/ˈpeɪ.tʃek/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pet",
+          "ipa": "/pet/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "photography",
+          "ipa": "/fəˈtɒɡ.rə.fi/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "polite",
+          "ipa": "/pəˈlaɪt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "proficiency",
+          "ipa": "/prəˈfɪʃ.ən.si/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "protective",
+          "ipa": "/prəˈtektɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "renewal",
+          "ipa": "/rɪˈnjuːəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "salesperson",
+          "ipa": "/ˈseɪlzˌpɜː.sən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "sculpture",
+          "ipa": "/ˈskʌlp.tʃər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "seller",
+          "ipa": "/ˈsel.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "semester",
+          "ipa": "/sɪˈmes.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "sidewalk",
+          "ipa": "/ˈsaɪd.wɔːk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "sightsee",
+          "ipa": "/ˈsaɪt.siː/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "soup",
+          "ipa": "/suːp/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "spite",
+          "ipa": "/spaɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "stack",
+          "ipa": "/stæk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "taker",
+          "ipa": "/ˈteɪ.kər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "textbook",
+          "ipa": "/ˈtɛkst.bʊk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "transit",
+          "ipa": "/ˈtræn.zɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "urgent",
+          "ipa": "/ˈɜː.dʒənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "utility",
+          "ipa": "/juːˈtɪl.ə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "voucher",
+          "ipa": "/ˈvaʊ.tʃər/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 7",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6820/",
+      "listUrl": "https://study4.com/flashcards/lists/45107/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "administrator",
+          "ipa": "/ədˈmɪn.ɪ.streɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "auto",
+          "ipa": "/ˈɔː.təʊ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bench",
+          "ipa": "/bentʃ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "booklet",
+          "ipa": "/ˈbʊk.lɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "born",
+          "ipa": "/bɔːn/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "broker",
+          "ipa": "/ˈbrəʊ.kər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cancellation",
+          "ipa": "/ˌkæn.səlˈeɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cashier",
+          "ipa": "/kæˈʃɪər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "casual",
+          "ipa": "/ˈkæʒ.u.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "conditioner",
+          "ipa": "/kənˈdɪʃ.ən.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "confidential",
+          "ipa": "/ˌkɒn.fɪˈden.ʃəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "cumulative",
+          "ipa": "/ˈkjuː.mjə.lə.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "decorate",
+          "ipa": "/ˈdek.ə.reɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "deduction",
+          "ipa": "/dɪˈdʌk.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "definite",
+          "ipa": "/ˈdef.ɪ.nət/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "directory",
+          "ipa": "/dɪˈrek.tər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "disposal",
+          "ipa": "/dɪˈspəʊ.zəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "drill",
+          "ipa": "/drɪl/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "economical",
+          "ipa": "/ˌiː.kəˈnɒm.ɪ.kəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "efficiently",
+          "ipa": "/ɪˈfɪʃ.ənt.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "enroll",
+          "ipa": "/ɪnˈrəʊl/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "flyer",
+          "ipa": "/ˈflaɪ.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "fountain",
+          "ipa": "/ˈfaʊn.tɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "franchise",
+          "ipa": "/ˈfræn.tʃaɪz/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "frustrate",
+          "ipa": "/frʌsˈtreɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "garment",
+          "ipa": "/ˈɡɑː.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "generous",
+          "ipa": "/ˈdʒen.ər.əs/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "housekeeper",
+          "ipa": "/ˈhaʊsˌkiː.pər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "internship",
+          "ipa": "/ˈɪn.tɜːn.ʃɪp/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "interrupt",
+          "ipa": "/ˌɪn.təˈrʌpt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "juice",
+          "ipa": "/dʒuːs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "knowledgeable",
+          "ipa": "/ˈnɒl.ɪ.dʒə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "lane",
+          "ipa": "/leɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "organizer",
+          "ipa": "/ˈɔː.ɡən.aɪ.zər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "orientation",
+          "ipa": "/ˌɔː.ri.enˈteɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "outlet",
+          "ipa": "/ˈaʊt.let/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "oven",
+          "ipa": "/ˈʌv.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "overdue",
+          "ipa": "/ˌəʊ.vəˈdjuː/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "packet",
+          "ipa": "/ˈpæk.ɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pant",
+          "ipa": "/pænt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "plumber",
+          "ipa": "/ˈplʌm.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "popularity",
+          "ipa": "/ˌpɒp.jʊˈlær.ə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "poster",
+          "ipa": "/ˈpəʊ.stər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "prediction",
+          "ipa": "/prɪˈdɪk.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "profitable",
+          "ipa": "/ˈprɒf.ɪ.tə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "promptly",
+          "ipa": "/ˈprɒmpt.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "refrigerator",
+          "ipa": "/rɪˈfrɪdʒ.ər.eɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "reimburse",
+          "ipa": "/ˌriːɪmˈbɜːs/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "retailer",
+          "ipa": "/ˈriː.teɪ.lər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "showroom",
+          "ipa": "/ˈʃoʊ.ruːm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "specification",
+          "ipa": "/ˌspesɪfɪˈkeɪʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "subscriber",
+          "ipa": "/səbˈskraɪ.bər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "vacancy",
+          "ipa": "/ˈveɪ.kən.si/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "vegetarian",
+          "ipa": "/ˌvedʒ.ɪˈteə.ri.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "wallet",
+          "ipa": "/ˈwɒl.ɪt/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 8",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6826/",
+      "listUrl": "https://study4.com/flashcards/lists/45108/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "accessible",
+          "ipa": "/əkˈses.ə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "accomplishment",
+          "ipa": "/əˈkʌmplɪʃmənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "accustom",
+          "ipa": "/əˈkʌs.təm/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "afterward",
+          "ipa": "/ˈæftərwərd/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "apology",
+          "ipa": "/əˈpɒl.ə.dʒi/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "appreciation",
+          "ipa": "/əˌpriːʃiˈeɪʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "assemble",
+          "ipa": "/əˈsem.bəl/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "automate",
+          "ipa": "/ˈɔː.tə.meɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "automatic",
+          "ipa": "/ˌɔː.təˈmæt.ɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "cargo",
+          "ipa": "/ˈkɑː.ɡəʊ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "clinic",
+          "ipa": "/ˈklɪn.ɪk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cooperate",
+          "ipa": "/kəʊˈɒp.ər.eɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "desktop",
+          "ipa": "/ˈdesk.tɒp/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "distract",
+          "ipa": "/dɪˈstrækt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "dividend",
+          "ipa": "/ˈdɪv.ɪ.dend/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "exemption",
+          "ipa": "/ɪɡˈzemp.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "ferry",
+          "ipa": "/ˈfer.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "finalize",
+          "ipa": "/ˈfaɪ.nəl.aɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "furnish",
+          "ipa": "/ˈfɜː.nɪʃ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "hourly",
+          "ipa": "/ˈaʊə.li/",
+          "partOfSpeech": "(adv/adj)"
+        },
+        {
+          "headword": "incur",
+          "ipa": "/ɪnˈkɜːr/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "instruct",
+          "ipa": "/ɪnˈstrʌkt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "jet",
+          "ipa": "/dʒet/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "jog",
+          "ipa": "/dʒɒɡ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "laundry",
+          "ipa": "/ˈlɔːn.dri/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "leisure",
+          "ipa": "/ˈleʒ.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "loyal",
+          "ipa": "/ˈlɔɪ.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "luncheon",
+          "ipa": "/ˈlʌn.tʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "mandatory",
+          "ipa": "/ˈmæn.də.tɔː.ri/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "mechanical",
+          "ipa": "/məˈkæn.ɪ.kəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "microphone",
+          "ipa": "/ˈmaɪ.krə.foʊn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "nap",
+          "ipa": "/næp/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "overview",
+          "ipa": "/ˈəʊ.və.vjuː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pharmacy",
+          "ipa": "/ˈfɑː.mə.si/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "projector",
+          "ipa": "/prəˈdʒek.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "promotional",
+          "ipa": "/prəˈməʊ.ʃən.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "quarterly",
+          "ipa": "/ˈkwɔː.təl.i/",
+          "partOfSpeech": "(adv/adj)"
+        },
+        {
+          "headword": "realistic",
+          "ipa": "/ˌrɪəˈlɪs.tɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "reinforce",
+          "ipa": "/ˌriː.ɪnˈfɔːs/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "residential",
+          "ipa": "/ˌrez.ɪˈden.ʃəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "scholarship",
+          "ipa": "/ˈskɒl.ə.ʃɪp/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "seeker",
+          "ipa": "/ˈsiː.kər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "sender",
+          "ipa": "/ˈsen.dər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "shortage",
+          "ipa": "/ˈʃɔː.tɪdʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "spacious",
+          "ipa": "/ˈspeɪ.ʃəs/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "temporarily",
+          "ipa": "/ˈtem.pər.er.əl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "thoroughly",
+          "ipa": "/ˈθʌr.ə.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "towel",
+          "ipa": "/taʊəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "trash",
+          "ipa": "/træʃ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "unattended",
+          "ipa": "/ˌʌn.əˈten.dɪd/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "usage",
+          "ipa": "/ˈjuː.sɪdʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "vacuum",
+          "ipa": "/ˈvæk.juːm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "windy",
+          "ipa": "/ˈwɪn.di/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "wireless",
+          "ipa": "/ˈwaɪə.ləs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "yearly",
+          "ipa": "/ˈjɪə.li/",
+          "partOfSpeech": "(adv/adj)"
+        }
+      ]
+    },
+    {
+      "title": "List 9",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6832/",
+      "listUrl": "https://study4.com/flashcards/lists/45109/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "actress",
+          "ipa": "/ˈæk.trəs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "adjacent",
+          "ipa": "/əˈdʒeɪ.sənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "alternate",
+          "ipa": "/ˈɔːl.tə.nət/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "anytime",
+          "ipa": "/ˈen.i.taɪm/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "badge",
+          "ipa": "/bædʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "boardroom",
+          "ipa": "/ˈbɔːd.ruːm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "brake",
+          "ipa": "/breɪk/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "calculation",
+          "ipa": "/ˌkæl.kjəˈleɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "carpenter",
+          "ipa": "/ˈkɑː.pɪn.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "caterer",
+          "ipa": "/ˈkeɪ.tər.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "classify",
+          "ipa": "/ˈklæs.ɪ.faɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "congratulate",
+          "ipa": "/kənˈɡrætʃ.ə.leɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "consultation",
+          "ipa": "/ˌkɒn.səlˈteɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "coordinator",
+          "ipa": "/kəʊˈɔː.dɪ.neɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "costly",
+          "ipa": "/ˈkɒst.li/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "durable",
+          "ipa": "/ˈdjʊə.rə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "equip",
+          "ipa": "/ɪˈkwɪp/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "escort",
+          "ipa": "/ɪˈskɔːt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "excursion",
+          "ipa": "/ɪkˈskɜː.ʒən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "glove",
+          "ipa": "/ɡlʌv/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "graphic",
+          "ipa": "/ˈɡræfɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "hardware",
+          "ipa": "/ˈhɑːd.weər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "inexpensive",
+          "ipa": "/ˌɪnɪkˈspensɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "inexperience",
+          "ipa": "/ˌɪn.ɪkˈsper.i.əns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "lengthy",
+          "ipa": "/ˈleŋ.θi/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "librarian",
+          "ipa": "/laɪˈbreəriən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "malfunction",
+          "ipa": "/ˌmælˈfʌŋkʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "mask",
+          "ipa": "/mɑːsk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "meantime",
+          "ipa": "/ˈmiːnˌtaɪm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "merge",
+          "ipa": "/mɜːdʒ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "outdate",
+          "ipa": "/aʊtˈdeɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "patience",
+          "ipa": "/ˈpeɪ.ʃəns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "performer",
+          "ipa": "/pəˈfɔː.mər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pharmacist",
+          "ipa": "/ˈfɑː.mə.sɪst/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pizza",
+          "ipa": "/ˈpiːt.sə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "postcard",
+          "ipa": "/ˈpoʊst.kɑrd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "prospective",
+          "ipa": "/prəˈspek.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "purchaser",
+          "ipa": "/ˈpɜː.tʃə.sər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "purse",
+          "ipa": "/pɜːs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "realtor",
+          "ipa": "/ˈriːəl.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "rearrange",
+          "ipa": "/ˌriː.əˈreɪndʒ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "reopen",
+          "ipa": "/ˌriːˈəʊ.pən/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "resignation",
+          "ipa": "/ˌrez.ɪɡˈneɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "reviewer",
+          "ipa": "/rɪˈvjuː.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "revision",
+          "ipa": "/rɪˈvɪʒ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "soap",
+          "ipa": "/səʊp/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "spokesperson",
+          "ipa": "/ˈspoʊksˌpɜː.sən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "strictly",
+          "ipa": "/ˈstrɪkt.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "terminate",
+          "ipa": "/ˈtɜː.mɪ.neɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "tomato",
+          "ipa": "/təˈmɑː.təʊ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "translation",
+          "ipa": "/trænzˈleɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "tray",
+          "ipa": "/treɪ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "unfamiliar",
+          "ipa": "/ˌʌnfəˈmɪliər/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "vendor",
+          "ipa": "/ˈven.dər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "withdrawal",
+          "ipa": "/wɪðˈdrɔː.əl/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 10",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6838/",
+      "listUrl": "https://study4.com/flashcards/lists/45110/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "accessory",
+          "ipa": "/əkˈses.ər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "airfare",
+          "ipa": "/ˈeə.feər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "alert",
+          "ipa": "/əˈlɜːt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "assembly",
+          "ipa": "/əˈsem.bli/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "auditorium",
+          "ipa": "/ˌɔː.dɪˈtɔː.ri.əm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bake",
+          "ipa": "/beɪk/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "basket",
+          "ipa": "/ˈbɑː.skɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "businessperson",
+          "ipa": "/ˈbɪz.nɪsˌpɜː.sən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "celebrity",
+          "ipa": "/səˈlebrəti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "certification",
+          "ipa": "/ˌsɜː.tɪ.fɪˈkeɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "closure",
+          "ipa": "/ˈkləʊ.ʒər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "considerably",
+          "ipa": "/kənˈsɪd.ər.ə.bli/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "deduct",
+          "ipa": "/dɪˈdʌkt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "dislike",
+          "ipa": "/dɪsˈlaɪk/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "disruption",
+          "ipa": "/dɪsˈrʌp.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "downstairs",
+          "ipa": "/ˌdaʊnˈsteəz/",
+          "partOfSpeech": "(adv/adj)"
+        },
+        {
+          "headword": "electrician",
+          "ipa": "/ɪˌlekˈtrɪʃ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "enthusiastic",
+          "ipa": "/ɪnˌθjuːziˈæstɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "faulty",
+          "ipa": "/ˈfɔːl.ti/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "graduation",
+          "ipa": "/ˌɡrædʒuˈeɪʃn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "hobby",
+          "ipa": "/ˈhɒb.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "icy",
+          "ipa": "/ˈaɪ.si/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "informal",
+          "ipa": "/ɪnˈfɔː.məl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "irregular",
+          "ipa": "/ɪˈreɡ.jə.lər/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "kilometer",
+          "ipa": "/ˈkɪl.əˌmiː.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "lawn",
+          "ipa": "/lɔːn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "login",
+          "ipa": "/ˈlɒɡ.ɪn/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "managerial",
+          "ipa": "/ˌmæn.ɪˈdʒɪə.ri.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "microscope",
+          "ipa": "/ˈmaɪ.krə.skoʊp/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "mineral",
+          "ipa": "/ˈmɪn.ər.əl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "mislead",
+          "ipa": "/ˌmɪsˈliːd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "misplace",
+          "ipa": "/mɪsˈpleɪs/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "motorcycle",
+          "ipa": "/ˈməʊ.təˌsaɪ.kəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "necessity",
+          "ipa": "/nəˈses.ə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "newsstand",
+          "ipa": "/ˈnjuːz.stænd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "overhead",
+          "ipa": "/ˈoʊ.vɚ.hed/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "planner",
+          "ipa": "/ˈplæn.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "portfolio",
+          "ipa": "/pɔːrtˈfəʊ.li.əʊ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "programmer",
+          "ipa": "/ˈprəʊ.ɡræm.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "proofread",
+          "ipa": "/ˈpruːf.riːd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "rack",
+          "ipa": "/ræk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "recruiter",
+          "ipa": "/rɪˈkruː.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "remainder",
+          "ipa": "/rɪˈmeɪn.dər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "remodel",
+          "ipa": "/ˌriːˈmɒd.əl/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "rose",
+          "ipa": "/rəʊz/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "statistics",
+          "ipa": "/stəˈtɪs.tɪks/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "statue",
+          "ipa": "/ˈstætʃ.uː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "steadily",
+          "ipa": "/ˈsted.əl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "stockholder",
+          "ipa": "/ˈstɒkˌhəʊl.dər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "superior",
+          "ipa": "/suːˈpɪəriər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "tunnel",
+          "ipa": "/ˈtʌn.əl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "unlimited",
+          "ipa": "/ʌnˈlɪm.ɪ.tɪd/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "vacant",
+          "ipa": "/ˈveɪ.kənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "vitamin",
+          "ipa": "/ˈvɪt.ə.mɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "zoo",
+          "ipa": "/zuː/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 11",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6844/",
+      "listUrl": "https://study4.com/flashcards/lists/45111/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "absent",
+          "ipa": "/ˈæb.sənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "accumulate",
+          "ipa": "/əˈkjuː.mjə.leɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "adhere",
+          "ipa": "/ədˈhɪər/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "appraisal",
+          "ipa": "/əˈpreɪ.zəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "apprentice",
+          "ipa": "/əˈpren.tɪs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bankrupt",
+          "ipa": "/ˈbæŋ.krʌpt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "businessman",
+          "ipa": "/ˈbɪz.nɪs.mæn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "caution",
+          "ipa": "/ˈkɔː.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "ceiling",
+          "ipa": "/ˈsiː.lɪŋ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "clip",
+          "ipa": "/klɪp/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "colorful",
+          "ipa": "/ˈkʌl·ə·fəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "compensate",
+          "ipa": "/ˈkɒm.pən.seɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "comply",
+          "ipa": "/kəmˈplaɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "costume",
+          "ipa": "/ˈkɒs.tʃuːm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "diner",
+          "ipa": "/ˈdaɪ.nər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "duplicate",
+          "ipa": "/ˈdjuː.plɪ.keɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "eager",
+          "ipa": "/ˈiː.ɡər/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "economist",
+          "ipa": "/ɪˈkɒn.ə.mɪst/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "editorial",
+          "ipa": "/ˌed.ɪˈtɔː.ri.əl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "effectiveness",
+          "ipa": "/ɪˈfek.tɪv.nəs, əˈfek.tɪv.nəs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "expiration",
+          "ipa": "/ˌek.spɪˈreɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "facilitate",
+          "ipa": "/fəˈsɪl.ɪ.teɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "firefighter",
+          "ipa": "/ˈfaɪəˌfaɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "gasoline",
+          "ipa": "/ˈɡæs.əˌliːn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "headache",
+          "ipa": "/ˈhed.eɪk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "inappropriate",
+          "ipa": "/ˌɪnəˈprəʊpriət/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "internet",
+          "ipa": "/ˈɪn.tə.net/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "jam",
+          "ipa": "/dʒæm/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "landlord",
+          "ipa": "/ˈlænd.lɔːd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "layout",
+          "ipa": "/ˈleɪ.aʊt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "lunchtime",
+          "ipa": "/ˈlʌn.tʃ.taɪm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "nail",
+          "ipa": "/neɪl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "optimistic",
+          "ipa": "/ˌɒp.tɪˈmɪs.tɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "payroll",
+          "ipa": "/ˈpeɪ.rəʊl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pedestrian",
+          "ipa": "/pəˈdestriən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pharmaceutical",
+          "ipa": "/ˌfɑː.məˈsuː.tɪ.kəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "plausible",
+          "ipa": "/ˈplɔː.zə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "premium",
+          "ipa": "/ˈpriː.mi.əm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "projection",
+          "ipa": "/prəˈdʒek.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "safely",
+          "ipa": "/ˈseɪf.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "simplify",
+          "ipa": "/ˈsɪm.plɪ.faɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "sleeve",
+          "ipa": "/sliːv/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "solar",
+          "ipa": "/ˈsəʊ.lər/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "specialty",
+          "ipa": "/ˈspeʃ.əl.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "suburb",
+          "ipa": "/ˈsʌb.ɜːb/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "takeover",
+          "ipa": "/ˈteɪkˌəʊ.vər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "tech",
+          "ipa": "/tek/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "unexpected",
+          "ipa": "/ˌʌnɪkˈspektɪd/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "unspecified",
+          "ipa": "/ˌʌn.spəˈsɪf.aɪd/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "unsure",
+          "ipa": "/ʌnˈʃɔːr/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "upstairs",
+          "ipa": "/ˌʌpˈsteəz/",
+          "partOfSpeech": "(adv/adj)"
+        },
+        {
+          "headword": "verbal",
+          "ipa": "/ˈvɜː.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "visa",
+          "ipa": "/ˈviː.zə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "wildlife",
+          "ipa": "/ˈwaɪld.laɪf/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "workforce",
+          "ipa": "/ˈwɜːk.fɔːs/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 12",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6850/",
+      "listUrl": "https://study4.com/flashcards/lists/45112/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "accordingly",
+          "ipa": "/əˈkɔː.dɪŋ.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "apple",
+          "ipa": "/ˈæp.əl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "applicable",
+          "ipa": "/ˈæp.lɪ.kə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "auction",
+          "ipa": "/ˈɔːk.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "balcony",
+          "ipa": "/ˈbæl.kə.ni/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "basement",
+          "ipa": "/ˈbeɪs.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "beforehand",
+          "ipa": "/bɪˈfɔː.hænd/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "culinary",
+          "ipa": "/ˈkʌl.ɪ.nər.i/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "documentary",
+          "ipa": "/ˌdɒk.jʊˈmen.tər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "downturn",
+          "ipa": "/ˈdaʊn.tɜːn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "earthquake",
+          "ipa": "/ˈɜːθ.kweɪk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "elegant",
+          "ipa": "/ˈel.ɪ.ɡənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "embassy",
+          "ipa": "/ˈem.bə.si/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "excessive",
+          "ipa": "/ɪkˈses.ɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "fasten",
+          "ipa": "/ˈfɑː.sən/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "generic",
+          "ipa": "/dʒəˈner.ɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "harmful",
+          "ipa": "/ˈhɑːm.fəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "informative",
+          "ipa": "/ɪnˈfɔː.mə.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "institute",
+          "ipa": "/ˈɪn.stɪ.tjuːt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "jazz",
+          "ipa": "/dʒæz/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "kit",
+          "ipa": "/kɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "lifetime",
+          "ipa": "/ˈlaɪf.taɪm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "locally",
+          "ipa": "/ˈləʊ.kəl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "massage",
+          "ipa": "/məˈsɑːʒ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "maximize",
+          "ipa": "/ˈmæk.sɪ.maɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "mentor",
+          "ipa": "/ˈmen.tɔːr/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "mild",
+          "ipa": "/maɪld/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "nominate",
+          "ipa": "/ˈnɒm.ɪ.neɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "ongoing",
+          "ipa": "/ˈɒŋˌɡəʊ.ɪŋ/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "opt",
+          "ipa": "/ɒpt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "parade",
+          "ipa": "/pəˈreɪd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "periodically",
+          "ipa": "/ˌpɪə.riˈɒd.ɪ.kəl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "physician",
+          "ipa": "/fɪˈzɪʃ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pie",
+          "ipa": "/paɪ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "plug",
+          "ipa": "/plʌɡ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "polish",
+          "ipa": "/ˈpɒl.ɪʃ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "postage",
+          "ipa": "/ˈpəʊ.stɪdʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "recreational",
+          "ipa": "/ˌrek.riˈeɪ.ʃən.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "recruitment",
+          "ipa": "/rɪˈkruːt.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "referee",
+          "ipa": "/ˌref.əˈriː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "referral",
+          "ipa": "/rɪˈfɜː.rəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "rehearse",
+          "ipa": "/rɪˈhɜːs/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "removal",
+          "ipa": "/rɪˈmuː.vəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "renown",
+          "ipa": "/rɪˈnaʊn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "runner",
+          "ipa": "/ˈrʌn.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "satisfactory",
+          "ipa": "/ˌsætɪsˈfæktəri/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "seasonal",
+          "ipa": "/ˈsiː.zən.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "separately",
+          "ipa": "/ˈsep.ər.ət.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "sock",
+          "ipa": "/sɒk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "spam",
+          "ipa": "/spæm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "surf",
+          "ipa": "/sɜːf/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "timetable",
+          "ipa": "/ˈtaɪmˌteɪ.bəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "turnover",
+          "ipa": "/ˈtɜːnˌəʊ.vər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "unnecessary",
+          "ipa": "/ʌnˈnes.ə.ser.i/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "vase",
+          "ipa": "/vɑːz/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 13",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6856/",
+      "listUrl": "https://study4.com/flashcards/lists/45113/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "aboard",
+          "ipa": "/əˈbɔrd/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "acceptance",
+          "ipa": "/əkˈsɛptəns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "advancement",
+          "ipa": "/ədˈvɑːns.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "advertiser",
+          "ipa": "/ˈæd.və.taɪ.zər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "allocate",
+          "ipa": "/ˈæl.ə.keɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "alternatively",
+          "ipa": "/ɔːlˈtɜː.nə.tɪv.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "ambitious",
+          "ipa": "/æmˈbɪʃ.əs/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "amuse",
+          "ipa": "/əˈmjuːz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "appendix",
+          "ipa": "/əˈpen.dɪks/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "attorney",
+          "ipa": "/əˈtɜː.ni/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "authorization",
+          "ipa": "/ˌɔː.θər.aɪˈzeɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "booth",
+          "ipa": "/buːθ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "campus",
+          "ipa": "/ˈkæm.pəs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "candy",
+          "ipa": "/ˈkæn.di/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "certify",
+          "ipa": "/ˈsɜː.tɪ.faɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "checkout",
+          "ipa": "/ˈtʃek.aʊt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "chemistry",
+          "ipa": "/ˈkem.ɪ.stri/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "circulation",
+          "ipa": "/ˌsɜː.kjəˈleɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "clarify",
+          "ipa": "/ˈklær.ɪ.faɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "classmate",
+          "ipa": "/ˈklɑːs.meɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "compile",
+          "ipa": "/kəmˈpaɪl/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "concierge",
+          "ipa": "/ˌkɒn.siˈeəʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "consent",
+          "ipa": "/kənˈsent/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "consistently",
+          "ipa": "/kənˈsɪs.tənt.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "cookie",
+          "ipa": "/ˈkʊk.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "correction",
+          "ipa": "/kəˈrek.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "customize",
+          "ipa": "/ˈkʌs.tə.maɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "deck",
+          "ipa": "/dek/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "dedication",
+          "ipa": "/ˌded.ɪˈkeɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "descriptive",
+          "ipa": "/dɪˈskrɪp.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "detach",
+          "ipa": "/dɪˈtætʃ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "diagnose",
+          "ipa": "/ˌdaɪ.əɡˈnoʊz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "documentation",
+          "ipa": "/ˌdɒk.jə.menˈteɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "entrepreneur",
+          "ipa": "/ˌɒn.trə.prəˈnɜːr/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "exceptional",
+          "ipa": "/ɪkˈsep.ʃən.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "familiarize",
+          "ipa": "/fəˈmɪl.i.ə.raɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "hotline",
+          "ipa": "/ˈhɒt.laɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "intonation",
+          "ipa": "/ˌɪn.təˈneɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "invention",
+          "ipa": "/ɪnˈven.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "irritate",
+          "ipa": "/ˈɪr.ɪ.teɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "locker",
+          "ipa": "/ˈlɒk.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "overlook",
+          "ipa": "/ˌəʊ.vəˈlʊk/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "patent",
+          "ipa": "/ˈpæt.ənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "payable",
+          "ipa": "/ˈpeɪ.ə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "preliminary",
+          "ipa": "/prɪˈlɪm.ɪ.nər.i/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "salesman",
+          "ipa": "/ˈseɪlz.mən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "sauna",
+          "ipa": "/ˈsaʊ.nə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "smoothly",
+          "ipa": "/ˈsmuːð.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "sunshine",
+          "ipa": "/ˈsʌn.ʃaɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "tow",
+          "ipa": "/təʊ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "translator",
+          "ipa": "/trænzˈleɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "tuition",
+          "ipa": "/tjuˈɪʃ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "unavailable",
+          "ipa": "/ˌʌnəˈveɪləbl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "violation",
+          "ipa": "/ˌvaɪəˈleɪʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "webpage",
+          "ipa": "/ˈweb.peɪdʒ/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 14",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6862/",
+      "listUrl": "https://study4.com/flashcards/lists/45114/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "accent",
+          "ipa": "/ˈæk.sənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "advisory",
+          "ipa": "/ədˈvaɪ.zər.i/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "asleep",
+          "ipa": "/ə'sliːp/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "authentic",
+          "ipa": "/ɔːˈθen.tɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "bakery",
+          "ipa": "/ˈbeɪ.kər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "carton",
+          "ipa": "/ˈkɑː.tən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "compartment",
+          "ipa": "/kəmˈpɑːt.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "compatible",
+          "ipa": "/kəmˈpæt.ə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "consumption",
+          "ipa": "/kənˈsʌmp.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "conveniently",
+          "ipa": "/kənˈviː.ni.ənt.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "cosmetic",
+          "ipa": "/kɒzˈmet.ɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "courtesy",
+          "ipa": "/ˈkɜː.tə.si/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "creativity",
+          "ipa": "/ˌkriː.eɪˈtɪv.ə.t̬i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "criteria",
+          "ipa": "/kraɪˈtɪəriə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "disagreement",
+          "ipa": "/ˌdɪs.əˈɡriː.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "discontinue",
+          "ipa": "/ˌdɪs.kənˈtɪn.juː/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "dishwasher",
+          "ipa": "/ˈdɪʃˌwɒʃ.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "drought",
+          "ipa": "/draʊt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "economize",
+          "ipa": "/ɪˈkɒn.ə.maɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "entrée",
+          "ipa": "/ˈɒn.treɪ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "firework",
+          "ipa": "/ˈfaɪə.wɜːk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "freight",
+          "ipa": "/freɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "fry",
+          "ipa": "/fraɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "gallon",
+          "ipa": "/ˈɡæl.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "gardener",
+          "ipa": "/ˈɡɑː.dən.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "ideally",
+          "ipa": "/aɪˈdɪə.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "inclusive",
+          "ipa": "/ɪnˈkluː.sɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "insufficient",
+          "ipa": "/ˌɪn.səˈfɪʃ.ənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "introductory",
+          "ipa": "/ˌɪn.trəˈdʌk.tər.i/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "junk",
+          "ipa": "/dʒʌŋk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "ma'am",
+          "ipa": "/mæm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "mileage",
+          "ipa": "/ˈmaɪ.lɪdʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "noisy",
+          "ipa": "/ˈnɔɪ.zi/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "pan",
+          "ipa": "/pæn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "parcel",
+          "ipa": "/ˈpɑː.səl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pasta",
+          "ipa": "/ˈpæs.tə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "periodical",
+          "ipa": "/ˌpɪəriˈɒdɪkl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pill",
+          "ipa": "/pɪl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "portable",
+          "ipa": "/ˈpɔː.tə.bəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "punctual",
+          "ipa": "/ˈpʌŋk.tʃu.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "recreation",
+          "ipa": "/ˌrek.riˈeɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "relieve",
+          "ipa": "/rɪˈliːv/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "reminder",
+          "ipa": "/rɪˈmaɪn.dər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "rumor",
+          "ipa": "/ˈruː.mər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "scarf",
+          "ipa": "/skɑːrf/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "seaside",
+          "ipa": "/ˈsiː.saɪd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "shorten",
+          "ipa": "/ˈʃɔː.tən/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "specially",
+          "ipa": "/ˈspeʃ.əl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "spill",
+          "ipa": "/spɪl/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "spouse",
+          "ipa": "/spaʊs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "subtract",
+          "ipa": "/səbˈtrækt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "tablet",
+          "ipa": "/ˈtæb.lət/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "ton",
+          "ipa": "/tʌn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "vend",
+          "ipa": "/vend/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "yoga",
+          "ipa": "/ˈjəʊ.ɡə/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 15",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6868/",
+      "listUrl": "https://study4.com/flashcards/lists/45115/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "absorb",
+          "ipa": "/əbˈzɔːb/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "administer",
+          "ipa": "/ədˈmɪn.ɪ.stər/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "ample",
+          "ipa": "/ˈæm.pəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "antique",
+          "ipa": "/ænˈtiːk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bean",
+          "ipa": "/biːn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "browse",
+          "ipa": "/braʊz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "bye",
+          "ipa": "/baɪ/",
+          "partOfSpeech": "(exclamation)"
+        },
+        {
+          "headword": "careless",
+          "ipa": "/ˈkeə.ləs/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "collector",
+          "ipa": "/kəˈlek.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "conform",
+          "ipa": "/kənˈfɔːm/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "congestion",
+          "ipa": "/kənˈdʒes.tʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "contradiction",
+          "ipa": "/ˌkɒn.trəˈdɪk.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "contrary",
+          "ipa": "/ˈkɒn.trə.ri/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "diploma",
+          "ipa": "/dɪˈpləʊ.mə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "disappointment",
+          "ipa": "/ˌdɪs.əˈpɔɪnt.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "dissatisfy",
+          "ipa": "/dɪˈsætɪsfaɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "distributor",
+          "ipa": "/dɪˈstrɪb.jə.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "dive",
+          "ipa": "/daɪv/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "energetic",
+          "ipa": "/ˌen.əˈdʒet.ɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "enjoyable",
+          "ipa": "/ɪnˈdʒɔɪ.ə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "faculty",
+          "ipa": "/ˈfæk.əl.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "favorable",
+          "ipa": "/ˈfeɪ.vər.ə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "foreman",
+          "ipa": "/ˈfɔː.mən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "forum",
+          "ipa": "/ˈfɔː.rəm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "founder",
+          "ipa": "/ˈfaʊn.dər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "fundraise",
+          "ipa": "/ˈfʌnd.reɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "graphics",
+          "ipa": "/ˈɡræf.ɪks/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "handy",
+          "ipa": "/ˈhæn.di/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "hazardous",
+          "ipa": "/ˈhæz.ə.dəs/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "healthcare",
+          "ipa": "/ˈhelθkeər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "humidity",
+          "ipa": "/hjuːˈmɪd.ə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "immigration",
+          "ipa": "/ˌɪm.ɪˈɡreɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "influential",
+          "ipa": "/ˌɪn.fluˈen.ʃəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "nationwide",
+          "ipa": "/ˌneɪ.ʃənˈwaɪd/",
+          "partOfSpeech": "(adv/adj)"
+        },
+        {
+          "headword": "pad",
+          "ipa": "/pæd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "paraphrase",
+          "ipa": "/ˈpær.ə.freɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "placement",
+          "ipa": "/ˈpleɪs.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "postal",
+          "ipa": "/ˈpəʊ.stəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "publicity",
+          "ipa": "/pʌbˈlɪs.ə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "renter",
+          "ipa": "/ˈren.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "repairperson",
+          "ipa": "/rɪˈpeəˌpɜː.sən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "repeatedly",
+          "ipa": "/rɪˈpiː.tɪd.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "restroom",
+          "ipa": "/ˈrest.ruːm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "silently",
+          "ipa": "/ˈsaɪ.lənt.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "spa",
+          "ipa": "/spɑː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "spreadsheet",
+          "ipa": "/ˈspred.ʃiːt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "stapler",
+          "ipa": "/ˈsteɪ.plər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "streamline",
+          "ipa": "/ˈstriːm.laɪn/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "substantially",
+          "ipa": "/səbˈstæn.ʃəl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "teller",
+          "ipa": "/ˈtel.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "tidy",
+          "ipa": "/ˈtaɪ.di/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "toll",
+          "ipa": "/təʊl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "toner",
+          "ipa": "/ˈtəʊ.nər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "urgently",
+          "ipa": "/ˈɜː.dʒənt.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "walkway",
+          "ipa": "/ˈwɔːk.weɪ/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 16",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6874/",
+      "listUrl": "https://study4.com/flashcards/lists/45116/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "amenity",
+          "ipa": "/əˈmiː.nə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "approximate",
+          "ipa": "/əˈprɒk.sɪ.meɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "await",
+          "ipa": "/əˈweɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "barbecue",
+          "ipa": "/ˈbɑː.bɪ.kjuː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "beginner",
+          "ipa": "/bɪˈɡɪn.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "biology",
+          "ipa": "/baɪˈɒl.ə.dʒi/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "blanket",
+          "ipa": "/ˈblæŋ.kɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "chairperson",
+          "ipa": "/ˈtʃeəˌpɜː.sən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "charitable",
+          "ipa": "/ˈtʃær.ɪ.tə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "checkup",
+          "ipa": "/ˈtʃekˌʌp/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cooler",
+          "ipa": "/ˈkuː.lər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "crane",
+          "ipa": "/kreɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "dealership",
+          "ipa": "/ˈdiː.lə.ʃɪp/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "dependable",
+          "ipa": "/dɪˈpen.də.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "disconnect",
+          "ipa": "/ˌdɪs.kəˈnekt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "dispose",
+          "ipa": "/dɪˈspəʊz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "disrupt",
+          "ipa": "/dɪsˈrʌpt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "dynamic",
+          "ipa": "/daɪˈnæm.ɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "enthusiastically",
+          "ipa": "/ɪnˌθjuː.ziˈæs.tɪ.kəl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "environmentally",
+          "ipa": "/ɪnˌvaɪ.rənˈmen.təl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "escalator",
+          "ipa": "/ˈes.kə.leɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "exotic",
+          "ipa": "/ɪɡˈzɒt.ɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "fabric",
+          "ipa": "/ˈfæb.rɪk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "freelance",
+          "ipa": "/ˈfriː.lɑːns/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "generalization",
+          "ipa": "/ˌdʒenərəlaɪˈzeɪʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "grill",
+          "ipa": "/ɡrɪl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "guidance",
+          "ipa": "/ˈɡaɪ.dəns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "gum",
+          "ipa": "/ɡʌm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "habitual",
+          "ipa": "/həˈbɪtʃ.u.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "hesitant",
+          "ipa": "/ˈhez.ɪ.tənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "indicator",
+          "ipa": "/ˈɪn.dɪ.keɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "individually",
+          "ipa": "/ˌɪn.dɪˈvɪdʒ.u.ə.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "internationally",
+          "ipa": "/ˌɪn.təˈnæʃ.ən.əl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "invaluable",
+          "ipa": "/ɪnˈvæl.jə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "junior",
+          "ipa": "/ˈdʒuː.ni.ər/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "lifestyle",
+          "ipa": "/ˈlaɪf.staɪl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "likewise",
+          "ipa": "/ˈlaɪk.waɪz/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "messenger",
+          "ipa": "/ˈmes.ɪn.dʒər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "morale",
+          "ipa": "/məˈrɑːl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "orchestra",
+          "ipa": "/ˈɔː.kɪ.strə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "organizational",
+          "ipa": "/ˌɔːɡənaɪˈzeɪʃənəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "outlook",
+          "ipa": "/ˈaʊt.lʊk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "paperback",
+          "ipa": "/ˈpeɪ.pə.bæk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "physics",
+          "ipa": "/ˈfɪz.ɪks/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pole",
+          "ipa": "/poʊl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "puzzle",
+          "ipa": "/ˈpʌz.əl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "rebate",
+          "ipa": "/ˈriː.beɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "recur",
+          "ipa": "/rɪˈkɜːr/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "reflexive",
+          "ipa": "/rɪˈflek.sɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "snowy",
+          "ipa": "/ˈsnəʊ.i/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "steak",
+          "ipa": "/steɪk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "sticker",
+          "ipa": "/ˈstɪk.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "telecommunication",
+          "ipa": "/tɪˌlekəˌmjuːnɪˈkeɪʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "timely",
+          "ipa": "/ˈtaɪm.li/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "uncomfortable",
+          "ipa": "/ʌnˈkʌmf.tə.bl̩/",
+          "partOfSpeech": "(adj)"
+        }
+      ]
+    },
+    {
+      "title": "List 17",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6880/",
+      "listUrl": "https://study4.com/flashcards/lists/45117/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "amateur",
+          "ipa": "/ˈæm.ə.tʃər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "ambassador",
+          "ipa": "/æmˈbæs.ə.dər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "anew",
+          "ipa": "/əˈnjuː/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "architectural",
+          "ipa": "/ˌɑːkɪˈtek.tʃər.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "attain",
+          "ipa": "/əˈteɪn/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "balloon",
+          "ipa": "/bəˈluːn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "blueprint",
+          "ipa": "/ˈbluː.prɪnt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bug",
+          "ipa": "/bʌɡ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cautious",
+          "ipa": "/ˈkɔː.ʃəs/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "circuit",
+          "ipa": "/ˈsɜː.kɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "clap",
+          "ipa": "/klæp/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "commerce",
+          "ipa": "/ˈkɒm.ɜːs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "convey",
+          "ipa": "/kənˈveɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "cord",
+          "ipa": "/kɔːd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "counselor",
+          "ipa": "/ˈkaʊn.səl.ɚ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "debit",
+          "ipa": "/ˈdeb.ɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "delicate",
+          "ipa": "/ˈdelɪkət/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "dependence",
+          "ipa": "/dɪˈpen.dəns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "distraction",
+          "ipa": "/dɪˈstræk.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "downsize",
+          "ipa": "/ˈdaʊnˌsaɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "elephant",
+          "ipa": "/ˈel.ɪ.fənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "enthusiasm",
+          "ipa": "/ɪnˈθjuː.zi.æz.əm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "enthusiast",
+          "ipa": "/ɪnˈθjuː.zi.æst/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "evident",
+          "ipa": "/ˈev.ɪ.dənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "flexibility",
+          "ipa": "/ˌflɛk.səˈbɪl.ə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "flextime",
+          "ipa": "/ˈfleks.taɪm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "fortunately",
+          "ipa": "/ˈfɔː.tʃən.ət.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "freighter",
+          "ipa": "/ˈfreɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "generator",
+          "ipa": "/ˈdʒen.ə.reɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "hallway",
+          "ipa": "/ˈhɔːl.weɪ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "hamburger",
+          "ipa": "/ˈhæmˌbɜː.ɡər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "hazard",
+          "ipa": "/ˈhæz.əd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "homeowner",
+          "ipa": "/ˈhəʊmˌəʊ.nər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "imperative",
+          "ipa": "/ɪmˈper.ə.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "inflate",
+          "ipa": "/ɪnˈfleɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "insert",
+          "ipa": "/ɪnˈsɜːt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "lecturer",
+          "ipa": "/ˈlek.tʃər.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "meaningful",
+          "ipa": "/ˈmiː.nɪŋ.fəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "memorize",
+          "ipa": "/ˈmem.ə.raɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "merchant",
+          "ipa": "/ˈmɜː.tʃənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "modification",
+          "ipa": "/ˌmɒdɪfɪˈkeɪʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "occupant",
+          "ipa": "/ˈɒk.jə.pənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "reproduce",
+          "ipa": "/ˌriː.prəˈduːs/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "spray",
+          "ipa": "/spreɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "staple",
+          "ipa": "/ˈsteɪ.pəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "strategic",
+          "ipa": "/strəˈtiː.dʒɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "stripe",
+          "ipa": "/straɪp/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "teen",
+          "ipa": "/tiːn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "tempt",
+          "ipa": "/tempt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "timer",
+          "ipa": "/ˈtaɪ.mər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "unload",
+          "ipa": "/ʌnˈləʊd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "unusually",
+          "ipa": "/ʌnˈjuː.ʒu.ə.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "vacate",
+          "ipa": "/veɪˈkeɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "whale",
+          "ipa": "/weɪl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "wisely",
+          "ipa": "/ˈwaɪz.li/",
+          "partOfSpeech": "(adv)"
+        }
+      ]
+    },
+    {
+      "title": "List 18",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6886/",
+      "listUrl": "https://study4.com/flashcards/lists/45118/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "activate",
+          "ipa": "/ˈæk.tɪ.veɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "additionally",
+          "ipa": "/əˈdɪʃ.ən.əl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "affirmative",
+          "ipa": "/əˈfɜː.mə.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "baker",
+          "ipa": "/ˈbeɪ.kər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "brainstorm",
+          "ipa": "/ˈbreɪn.stɔːm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cage",
+          "ipa": "/keɪdʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cinema",
+          "ipa": "/ˈsɪn.ɪ.mə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "collaboration",
+          "ipa": "/kəˌlæbəˈreɪʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "condominium",
+          "ipa": "/ˌkɒn.dəˈmɪn.i.əm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "consecutive",
+          "ipa": "/kənˈsek.jʊ.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "cordless",
+          "ipa": "/ˈkɔːd.ləs/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "deluxe",
+          "ipa": "/dɪˈlʌks/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "desirable",
+          "ipa": "/dɪˈzaɪə.rə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "discrepancy",
+          "ipa": "/dɪˈskrepənsi/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "dispatch",
+          "ipa": "/dɪˈspætʃ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "drawback",
+          "ipa": "/ˈdrɔː.bæk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "dull",
+          "ipa": "/dʌl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "economically",
+          "ipa": "/ˌiː.kəˈnɒm.ɪ.kəl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "evenly",
+          "ipa": "/ˈiː.vən.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "excellence",
+          "ipa": "/ˈeksələns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "exclusively",
+          "ipa": "/ɪkˈskluː.sɪv.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "farewell",
+          "ipa": "/ˌfeəˈwel/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "fatigue",
+          "ipa": "/fəˈtiːɡ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "fiscal",
+          "ipa": "/ˈfɪs.kəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "fleet",
+          "ipa": "/fliːt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "flour",
+          "ipa": "/flaʊər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "overcharge",
+          "ipa": "/ˌəʊ.vəˈtʃɑːdʒ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "oversee",
+          "ipa": "/ˌəʊ.vəˈsiː/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "petition",
+          "ipa": "/pəˈtɪʃ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pillow",
+          "ipa": "/ˈpɪl.oʊ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "popcorn",
+          "ipa": "/ˈpɒpkɔːn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pottery",
+          "ipa": "/ˈpɒt.ər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "professionally",
+          "ipa": "/prəˈfeʃ.ən.əl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "publicize",
+          "ipa": "/ˈpʌb.lɪ.saɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "ray",
+          "ipa": "/reɪ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "redecorate",
+          "ipa": "/ˌriːˈdek.ə.reɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "refinery",
+          "ipa": "/rɪˈfaɪ.nər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "refresh",
+          "ipa": "/rɪˈfreʃ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "refundable",
+          "ipa": "/rɪˈfʌndəbəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "reimbursement",
+          "ipa": "/ˌriːɪmˈbɜːsmənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "reliability",
+          "ipa": "/rɪˌlaɪ.əˈbɪl.ə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "reluctant",
+          "ipa": "/rɪˈlʌk.tənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "sewer",
+          "ipa": "/ˈsuː.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "skate",
+          "ipa": "/skeɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "skateboard",
+          "ipa": "/ˈskeɪtbɔːd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "sleepy",
+          "ipa": "/ˈsliː.pi/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "tailor",
+          "ipa": "/ˈteɪ.lər/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "termination",
+          "ipa": "/ˌtɜː.mɪˈneɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "theft",
+          "ipa": "/θeft/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "thunderstorm",
+          "ipa": "/ˈθʌn.də.stɔːm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "transmission",
+          "ipa": "/trænzˈmɪʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "transmit",
+          "ipa": "/trænsˈmɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "unused",
+          "ipa": "/ˌʌnˈjuːzd/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "waive",
+          "ipa": "/weɪv/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "yen",
+          "ipa": "/jen/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 19",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6892/",
+      "listUrl": "https://study4.com/flashcards/lists/45119/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "adapter",
+          "ipa": "/əˈdæp.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "advisable",
+          "ipa": "/ədˈvaɪ.zə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "archive",
+          "ipa": "/ˈɑː.kaɪv/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "artistic",
+          "ipa": "/ɑːˈtɪs.tɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "assurance",
+          "ipa": "/əˈʃʊə.rəns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "athletic",
+          "ipa": "/æθˈletɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "attire",
+          "ipa": "/əˈtaɪər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "auditor",
+          "ipa": "/ˈɔː.dɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bankruptcy",
+          "ipa": "/ˈbæŋk.rəp.si/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bulk",
+          "ipa": "/bʌlk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "butter",
+          "ipa": "/ˈbʌt.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "centimeter",
+          "ipa": "/ˈsen.tɪˌmiː.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "circulate",
+          "ipa": "/ˈsɜː.kjə.leɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "comb",
+          "ipa": "/koʊm/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "comfortably",
+          "ipa": "/ˈkʌmftəbli/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "fog",
+          "ipa": "/fɒɡ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "formally",
+          "ipa": "/ˈfɔː.mə.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "gram",
+          "ipa": "/ɡræm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "handbook",
+          "ipa": "/ˈhænd.bʊk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "headphone",
+          "ipa": "/ˈhed.fəʊn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "heater",
+          "ipa": "/ˈhiː.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "helmet",
+          "ipa": "/ˈhel.mət/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "hiker",
+          "ipa": "/ˈhaɪ.kər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "homeless",
+          "ipa": "/ˈhəʊm.ləs/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "lighter",
+          "ipa": "/ˈlaɪ.tər/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "loudly",
+          "ipa": "/ˈlaʊd.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "loyalty",
+          "ipa": "/ˈlɔɪ.əl.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "microwave",
+          "ipa": "/ˈmaɪ.krə.weɪv/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "misidentify",
+          "ipa": "/ˌmɪs.aɪˈden.tɪ.faɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "neat",
+          "ipa": "/niːt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "nomination",
+          "ipa": "/ˌnɒmɪˈneɪʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "officially",
+          "ipa": "/əˈfɪʃ.əl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "outfit",
+          "ipa": "/ˈaʊt.fɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "pastry",
+          "ipa": "/ˈpeɪ.stri/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "personalize",
+          "ipa": "/ˈpɜː.sən.əl.aɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "poorly",
+          "ipa": "/ˈpʊə.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "prestigious",
+          "ipa": "/presˈtɪdʒ.əs/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "purser",
+          "ipa": "/ˈpɜː.sər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "reassure",
+          "ipa": "/ˌriː.əˈʃɔːr/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "resume",
+          "ipa": "/rɪ'zjuːm/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "reunion",
+          "ipa": "/riːˈjuː.ni.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "revolutionize",
+          "ipa": "/ˌrev.əˈluː.ʃən.aɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "seafood",
+          "ipa": "/ˈsiː.fuːd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "signify",
+          "ipa": "/ˈsɪɡ.nɪ.faɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "slot",
+          "ipa": "/slɒt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "steer",
+          "ipa": "/stɪər/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "sue",
+          "ipa": "/suː/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "superb",
+          "ipa": "/suːˈpɜːb/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "traditionally",
+          "ipa": "/trəˈdɪʃ.ən.əl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "tremendous",
+          "ipa": "/trɪˈmen.dəs/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "underway",
+          "ipa": "/ˌʌn.dəˈweɪ/",
+          "partOfSpeech": "(adv/adj)"
+        },
+        {
+          "headword": "unpleasant",
+          "ipa": "/ʌnˈplez.ənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "violin",
+          "ipa": "/ˌvaɪəˈlɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "ward",
+          "ipa": "/wɔːd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "worthwhile",
+          "ipa": "/ˌwɜːθˈwaɪl/",
+          "partOfSpeech": "(adj)"
+        }
+      ]
+    },
+    {
+      "title": "List 20",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6898/",
+      "listUrl": "https://study4.com/flashcards/lists/45120/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "compliance",
+          "ipa": "/kəmˈplaɪ.əns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "contraction",
+          "ipa": "/kənˈtræk.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cookbook",
+          "ipa": "/ˈkʊk.bʊk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cushion",
+          "ipa": "/ˈkʊʃ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "dose",
+          "ipa": "/dəʊs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "drum",
+          "ipa": "/drʌm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "embed",
+          "ipa": "/ɪmˈbed/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "evacuate",
+          "ipa": "/ɪˈvæk.ju.eɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "expedite",
+          "ipa": "/ˈek.spə.daɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "extinguisher",
+          "ipa": "/ɪkˈstɪŋ.ɡwɪ.ʃər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "familiarity",
+          "ipa": "/fəˌmɪl.iˈær.ə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "flaw",
+          "ipa": "/flɔː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "fluctuate",
+          "ipa": "/ˈflʌk.tʃu.eɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "fluent",
+          "ipa": "/ˈfluː.ənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "honestly",
+          "ipa": "/ˈɒnɪstli/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "housekeep",
+          "ipa": "/ˈhaʊs.kiːp/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "hurricane",
+          "ipa": "/ˈhʌr.ɪ.kən/, /-keɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "hygiene",
+          "ipa": "/ˈhaɪ.dʒiːn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "integral",
+          "ipa": "/ˈɪn.tɪ.ɡrəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "interactive",
+          "ipa": "/ˌɪn.təˈræk.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "interfere",
+          "ipa": "/ˌɪntəˈfɪər/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "kilogram",
+          "ipa": "/ˈkɪl.ə.ɡræm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "layoff",
+          "ipa": "/ˈleɪ.ɒf/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "lightweight",
+          "ipa": "/ˈlaɪt.weɪt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "merit",
+          "ipa": "/ˈmer.ɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "necklace",
+          "ipa": "/ˈnek.ləs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "needy",
+          "ipa": "/ˈniː.di/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "overpay",
+          "ipa": "/ˌoʊ.vɚˈpeɪ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "pamphlet",
+          "ipa": "/ˈpæm.flət/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "partial",
+          "ipa": "/ˈpɑː.ʃəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "penalize",
+          "ipa": "/ˈpiː.nəl.aɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "pollute",
+          "ipa": "/pəˈluːt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "prescribe",
+          "ipa": "/prɪˈskraɪb/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "probable",
+          "ipa": "/ˈprɒb.ə.bəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "prominent",
+          "ipa": "/ˈprɒm.ɪ.nənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "rainfall",
+          "ipa": "/ˈreɪn.fɔːl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "relocation",
+          "ipa": "/ˌriː.ləʊˈkeɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "residence",
+          "ipa": "/ˈrez.ɪ.dəns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "retrieve",
+          "ipa": "/rɪˈtriːv/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "rider",
+          "ipa": "/ˈraɪ.dər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "rubber",
+          "ipa": "/ˈrʌb.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "rug",
+          "ipa": "/rʌɡ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "salespeople",
+          "ipa": "/ˈseɪlzˌpiː.pəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "sharply",
+          "ipa": "/ˈʃɑːp.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "similarity",
+          "ipa": "/ˌsɪm.ɪˈlær.ə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "someday",
+          "ipa": "/ˈsʌm.deɪ/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "spectator",
+          "ipa": "/spekˈteɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "stereo",
+          "ipa": "/ˈster.i.əʊ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "storeroom",
+          "ipa": "/ˈstɔː.ruːm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "subsidize",
+          "ipa": "/ˈsʌb.sɪ.daɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "suspicious",
+          "ipa": "/səˈspɪʃ.əs/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "tasty",
+          "ipa": "/ˈteɪ.sti/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "terrific",
+          "ipa": "/təˈrɪf.ɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "underground",
+          "ipa": "/ˌʌn.dəˈɡraʊnd/",
+          "partOfSpeech": "(adv/adj)"
+        },
+        {
+          "headword": "unpaid",
+          "ipa": "/ʌnˈpeɪd/",
+          "partOfSpeech": "(adj)"
+        }
+      ]
+    },
+    {
+      "title": "List 21",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6904/",
+      "listUrl": "https://study4.com/flashcards/lists/45121/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "accuracy",
+          "ipa": "/ˈæk.jə.rə.si/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "anyhow",
+          "ipa": "/ˈeni.haʊ/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "appetizer",
+          "ipa": "/ˈæpɪtaɪzər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "arc",
+          "ipa": "/ɑːk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "audition",
+          "ipa": "/ɔːˈdɪʃ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "backpack",
+          "ipa": "/ˈbæk.pæk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "ballroom",
+          "ipa": "/ˈbɔːl.ruːm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "beneficial",
+          "ipa": "/ˌben.ɪˈfɪʃ.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "biography",
+          "ipa": "/baɪˈɒɡ.rə.fi/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bound",
+          "ipa": "/baʊnd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "broom",
+          "ipa": "/bruːm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cheeseburger",
+          "ipa": "/ˈtʃiːzˌbɜː.ɡər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "chilly",
+          "ipa": "/ˈtʃɪl.i/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "circus",
+          "ipa": "/ˈsɜː.kəs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "compliment",
+          "ipa": "/ˈkɒm.plɪ.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "consignment",
+          "ipa": "/kənˈsaɪn.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "continental",
+          "ipa": "/ˌkɒn.tɪˈnen.təl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "copyright",
+          "ipa": "/ˈkɒp.i.raɪt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "countryside",
+          "ipa": "/ˈkʌn.tri.saɪd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "demolish",
+          "ipa": "/dɪˈmɒl.ɪʃ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "departmental",
+          "ipa": "/ˌdiː.pɑːtˈmen.təl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "desperate",
+          "ipa": "/ˈdes.pər.ət/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "devastate",
+          "ipa": "/ˈdev.ə.steɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "diagnostic",
+          "ipa": "/ˌdaɪəɡˈnɒstɪk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "diagram",
+          "ipa": "/ˈdaɪ.ə.ɡræm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "diamond",
+          "ipa": "/ˈdaɪə.mənd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "disable",
+          "ipa": "/dɪˈseɪ.bəl/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "disgust",
+          "ipa": "/dɪsˈɡʌst/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "donut",
+          "ipa": "/ˈdoʊ.nət/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "doorman",
+          "ipa": "/ˈdɔː.mæn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "electronically",
+          "ipa": "/ˌɪl.ekˈtrɒn.ɪ.kəl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "elevate",
+          "ipa": "/ˈel.ɪ.veɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "engagement",
+          "ipa": "/ɪnˈɡeɪdʒ.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "enrollment",
+          "ipa": "/ɪnˈrəʊl.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "euro",
+          "ipa": "/ˈjʊə.rəʊ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "forbid",
+          "ipa": "/fəˈbɪd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "fork",
+          "ipa": "/fɔːk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "foster",
+          "ipa": "/ˈfɒs.tər/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "getaway",
+          "ipa": "/ˈɡet.əˌweɪ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "gossip",
+          "ipa": "/ˈɡɒs.ɪp/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "hacker",
+          "ipa": "/ˈhæk.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "hardworking",
+          "ipa": "/ˌhɑːdˈwɜː.kɪŋ/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "impatient",
+          "ipa": "/ɪmˈpeɪ.ʃənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "indirect",
+          "ipa": "/ˌɪn.dɪˈrekt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "interpreter",
+          "ipa": "/ɪnˈtɜː.prɪ.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "intersection",
+          "ipa": "/ˌɪn.təˈsek.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "irrelevant",
+          "ipa": "/ɪˈrel.ə.vənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "jeans",
+          "ipa": "/dʒiːnz/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "journalism",
+          "ipa": "/ˈdʒɜː.nə.lɪ.zəm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "letterhead",
+          "ipa": "/ˈlet.ə.hed/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "volleyball",
+          "ipa": "/ˈvɒl.i.bɔːl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "wheelchair",
+          "ipa": "/ˈwiːl.tʃeər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "whoever",
+          "ipa": "/huːˈev.ər/",
+          "partOfSpeech": "(pronoun)"
+        },
+        {
+          "headword": "wool",
+          "ipa": "/wʊl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "wrinkle",
+          "ipa": "/ˈrɪŋ.kəl/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 22",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6910/",
+      "listUrl": "https://study4.com/flashcards/lists/45122/?view=embed",
+      "expected": 55,
+      "words": [
+        {
+          "headword": "abide",
+          "ipa": "/ə'baɪd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "actively",
+          "ipa": "/ˈæk.tɪv.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "allergy",
+          "ipa": "/ˈæl.ə.dʒi/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "apprehensive",
+          "ipa": "/ˌæp.rəˈhen.sɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "automotive",
+          "ipa": "/ˌɔː.təˈməʊ.tɪv/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "bacteria",
+          "ipa": "/bækˈtɪəriə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "broaden",
+          "ipa": "/ˈbrɔː.dən/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "bulb",
+          "ipa": "/bʌlb/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "by-law",
+          "ipa": "/ˈbaɪ.lɔː/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "lifeguard",
+          "ipa": "/ˈlaɪf.ɡɑːd/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "modem",
+          "ipa": "/ˈməʊ.dəm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "monument",
+          "ipa": "/ˈmɒn.jə.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "mosquito",
+          "ipa": "/məˈskiː.təʊ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "obligate",
+          "ipa": "/ˈɒblɪɡeɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "oblige",
+          "ipa": "/əˈblaɪdʒ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "occurrence",
+          "ipa": "/əˈkʌr.əns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "operational",
+          "ipa": "/ˌɒp.ərˈeɪ.ʃən.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "outage",
+          "ipa": "/ˈaʊ.tɪdʒ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "overcrowd",
+          "ipa": "/ˌəʊ.vəˈkraʊd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "paralegal",
+          "ipa": "/ˌpær.əˈliː.ɡəl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "partially",
+          "ipa": "/ˈpɑː.ʃəl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "pepper",
+          "ipa": "/ˈpep.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "permanently",
+          "ipa": "/ˈpɜː.mə.nənt.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "plow",
+          "ipa": "/plaʊ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "query",
+          "ipa": "/ˈkwɪə.ri/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "railway",
+          "ipa": "/ˈreɪl.weɪ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "raincoat",
+          "ipa": "/ˈreɪn.kəʊt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "reconsider",
+          "ipa": "/ˌriː.kənˈsɪd.ər/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "redesign",
+          "ipa": "/ˌriː.dɪˈzaɪn/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "rehearsal",
+          "ipa": "/rɪˈhɜː.səl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "relaxation",
+          "ipa": "/ˌrɛl.ækˈseɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "repetition",
+          "ipa": "/ˌrep.ɪˈtɪʃ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "retreat",
+          "ipa": "/rɪˈtriːt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "salon",
+          "ipa": "/səˈlɒn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "satellite office",
+          "ipa": "/ˈsæt.əl.aɪt ˈɒf.ɪs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "scenery",
+          "ipa": "/ˈsiː.nər.i/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "serial",
+          "ipa": "/ˈsɪə.ri.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "sew",
+          "ipa": "/səʊ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "sketch",
+          "ipa": "/sketʃ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "soar",
+          "ipa": "/sɔːr/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "stimulus",
+          "ipa": "/ˈstɪm.jə.ləs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "stockbroker",
+          "ipa": "/ˈstɒkˌbrəʊ.kər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "tablecloth",
+          "ipa": "/ˈteɪ.bl̩.klɒθ/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "thirsty",
+          "ipa": "/ˈθɜː.sti/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "thrill",
+          "ipa": "/θrɪl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "tile",
+          "ipa": "/taɪl/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "toiletry",
+          "ipa": "/ˈtɔɪ.lə.tri/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "trademark",
+          "ipa": "/ˈtreɪd.mɑːk/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "tropical",
+          "ipa": "/ˈtrɒp.ɪ.kəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "tuna",
+          "ipa": "/ˈtjuː.nə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "unemployed",
+          "ipa": "/ˌʌnɪmˈplɔɪd/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "validate",
+          "ipa": "/ˈvæl.ɪ.deɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "vanilla",
+          "ipa": "/vəˈnɪl.ə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "willingness",
+          "ipa": "/ˈwɪlɪŋnəs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "wristwatch",
+          "ipa": "/ˈrɪst.wɒtʃ/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    },
+    {
+      "title": "List 23",
+      "activity": "https://study4.com/courses/28/complete-toeic/learn/activities/6916/",
+      "listUrl": "https://study4.com/flashcards/lists/45123/?view=embed",
+      "expected": 47,
+      "words": [
+        {
+          "headword": "acclaim",
+          "ipa": "/əˈkleɪm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "bookcase",
+          "ipa": "/ˈbʊk.keɪs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "cheer",
+          "ipa": "/tʃɪər/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "chronic",
+          "ipa": "/ˈkrɒn.ɪk/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "cleanliness",
+          "ipa": "/ˈklen.li.nəs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "complication",
+          "ipa": "/ˌkɒm.plɪˈkeɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "considerate",
+          "ipa": "/kənˈsɪd.ər.ət/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "contestant",
+          "ipa": "/kənˈtes.tənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "daytime",
+          "ipa": "/ˈdeɪ.taɪm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "decoration",
+          "ipa": "/ˌdek.əˈreɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "deteriorate",
+          "ipa": "/dɪˈtɪə.ri.ə.reɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "discard",
+          "ipa": "/dɪˈskɑːd/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "drastically",
+          "ipa": "/ˈdræs.tɪ.kəl.i/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "erase",
+          "ipa": "/ɪˈreɪz/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "ethics",
+          "ipa": "/ˈeθ.ɪks/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "explorer",
+          "ipa": "/ɪkˈsplɔː.rər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "factual",
+          "ipa": "/ˈfæk.tʃu.əl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "fixture",
+          "ipa": "/ˈfɪks.tʃər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "footwear",
+          "ipa": "/ˈfʊt.weər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "genre",
+          "ipa": "/ˈʒɒn.rə/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "gymnasium",
+          "ipa": "/dʒɪmˈneɪ.zi.əm/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "healthful",
+          "ipa": "/ˈhelθ.fəl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "hereby",
+          "ipa": "/ˌhɪəˈbaɪ/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "hesitation",
+          "ipa": "/ˌhez.ɪˈteɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "homemade",
+          "ipa": "/ˌhəʊmˈmeɪd/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "hospitality",
+          "ipa": "/ˌhɒs.pɪˈtæl.ə.ti/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "incoming",
+          "ipa": "/ˈɪn.kʌm.ɪŋ/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "induction",
+          "ipa": "/ɪnˈdʌk.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "inefficient",
+          "ipa": "/ˌɪn.ɪˈfɪʃ.ənt/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "inspiration",
+          "ipa": "/ˌɪn.spəˈreɪ.ʃən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "intently",
+          "ipa": "/ɪnˈtent.li/",
+          "partOfSpeech": "(adv)"
+        },
+        {
+          "headword": "liter",
+          "ipa": "/ˈliː.tər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "mower",
+          "ipa": "/ˈməʊ.ər/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "nutrition",
+          "ipa": "/njuːˈtrɪʃ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "recession",
+          "ipa": "/rɪˈseʃ.ən/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "resemble",
+          "ipa": "/rɪˈzem.bəl/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "restatement",
+          "ipa": "/ˌriːˈsteɪt.mənt/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "sedan",
+          "ipa": "/sɪˈdæn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "sunscreen",
+          "ipa": "/ˈsʌn.skriːn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "timeline",
+          "ipa": "/ˈtaɪmˌlaɪn/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "unauthorized",
+          "ipa": "/ʌnˈɔː.θə.raɪzd/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "unplug",
+          "ipa": "/ʌnˈplʌɡ/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "unreliable",
+          "ipa": "/ˌʌnrɪˈlaɪəbl/",
+          "partOfSpeech": "(adj)"
+        },
+        {
+          "headword": "video conference",
+          "ipa": "/ˈvɪd.i.əʊ ˈkɒn.fər.əns/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "violate",
+          "ipa": "/ˈvaɪ.ə.leɪt/",
+          "partOfSpeech": "(v)"
+        },
+        {
+          "headword": "wellness",
+          "ipa": "/ˈwel.nəs/",
+          "partOfSpeech": "(n)"
+        },
+        {
+          "headword": "workbook",
+          "ipa": "/ˈwɜːk.bʊk/",
+          "partOfSpeech": "(n)"
+        }
+      ]
+    }
+  ]
+}

@@ -52,7 +52,7 @@ if not archive_dir:
     assert query(source, "select count(*)=2 and bool_and(email like '%@faedra.test') from auth.users;") == 't'
 
 def table_hashes(container):
-    tables = json.loads(query(container, "select json_agg(format('%I.%I',schemaname,tablename) order by schemaname,tablename) from pg_tables where schemaname in ('public','auth','storage','vault','core','lexora','faedra','lexora_data');"))
+    tables = json.loads(query(container, "select json_agg(format('%I.%I',schemaname,tablename) order by schemaname,tablename) from pg_tables where schemaname in ('public','auth','storage','vault','core','aucora','faedra','aucora_data');"))
     return {table: json.loads(query(container, "select json_build_object('count',count(*),'hash',md5(coalesce(string_agg(to_jsonb(t)::text,E'\\n' order by to_jsonb(t)::text),''))) from " + table + ' t;')) for table in tables}
 
 
@@ -109,11 +109,11 @@ try:
         home = json.loads(query(target, "BEGIN; SET LOCAL ROLE authenticated; SET LOCAL request.jwt.claim.sub='" + user_id + "'; SELECT json_build_object('visible',count(*),'forbidden',count(*) filter(where not core.can_workspace(workspace_id))) FROM faedra.stores; ROLLBACK;")) if 'faedra.stores' in expected else None
         if home is not None:
             assert home['forbidden'] == 0, 'Home workspace RLS failed after restore'
-        if 'lexora_data.profiles' in expected:
-            learning = json.loads(query(target, "BEGIN; SET LOCAL ROLE faedra_lexora_app; SET LOCAL request.jwt.claim.sub='" + user_id + "'; SELECT json_build_object('visible',count(*),'forbidden',count(*) filter(where not core.can_learner(id::uuid,false))) FROM lexora_data.profiles; ROLLBACK;"))
-            assert learning['visible'] > 0 and learning['forbidden'] == 0, 'Lexora RLS failed after restore'
+        if 'aucora_data.profiles' in expected:
+            learning = json.loads(query(target, "BEGIN; SET LOCAL ROLE faedra_aucora_app; SET LOCAL request.jwt.claim.sub='" + user_id + "'; SELECT json_build_object('visible',count(*),'forbidden',count(*) filter(where not core.can_learner(id::uuid,false))) FROM aucora_data.profiles; ROLLBACK;"))
+            assert learning['visible'] > 0 and learning['forbidden'] == 0, 'Aucora RLS failed after restore'
     report = {'checked_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'restored': True, 'tables_checked': len(expected), 'all_counts_hashes_match': True, 'consistent_exported_snapshot': True, 'schema_policies_functions_triggers_extensions_match': True, 'restored_rls_users_checked': 2, 'restored_home_workspace_rls_checked': 'faedra.stores' in expected, 'archive_sha256': hashlib.sha256(archive).hexdigest(), 'source': source, 'real_data_imported': False, 'scratch_network': 'none', 'scratch_removed': True}
-    report.update({'archive_input': str(archive_dir) if archive_dir else None, 'source_stack_required': not bool(archive_dir), 'artifact_directory': str(out), 'restored_lexora_rls_checked': 'lexora_data.profiles' in expected})
+    report.update({'archive_input': str(archive_dir) if archive_dir else None, 'source_stack_required': not bool(archive_dir), 'artifact_directory': str(out), 'restored_aucora_rls_checked': 'aucora_data.profiles' in expected})
     (out / 'report.json').write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))
 finally:

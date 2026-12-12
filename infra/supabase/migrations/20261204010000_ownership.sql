@@ -1,11 +1,11 @@
 -- Applied only by the guarded local fixture runner, never by app startup.
 create schema core authorization postgres;
-create schema lexora authorization postgres;
-revoke all on schema core,lexora from public,anon,authenticated;
-grant usage on schema core,lexora to authenticated;
+create schema aucora authorization postgres;
+revoke all on schema core,aucora from public,anon,authenticated;
+grant usage on schema core,aucora to authenticated;
 set role postgres;
 alter default privileges in schema core revoke execute on functions from public;
-alter default privileges in schema lexora revoke execute on functions from public;
+alter default privileges in schema aucora revoke execute on functions from public;
 
 create table core.users (
  id uuid primary key references auth.users(id) on delete restrict,
@@ -14,7 +14,7 @@ create table core.users (
  check ((status='pending_deletion')=(delete_after is not null))
 );
 create table core.user_app_access (
- user_id uuid not null references core.users(id), app text not null check(app in ('home','perlora','lexora')),
+ user_id uuid not null references core.users(id), app text not null check(app in ('home','perlora','aucora')),
  status text not null default 'active' check(status in ('active','deletion_requested','purging','deleted')),
  delete_after timestamptz, primary key(user_id,app)
 );
@@ -30,12 +30,12 @@ create table core.workspaces (
  status text not null default 'active' check(status in ('active','deleted')),
  check(num_nonnulls(owner_user_id,family_id)=1)
 );
-create table lexora.learners (
+create table aucora.learners (
  id uuid primary key default gen_random_uuid(),owner_user_id uuid not null references core.users(id),name text not null check(length(name) between 1 and 80),
  status text not null default 'active' check(status in ('active','deleted'))
 );
-create table lexora.learner_access (
- learner_id uuid not null references lexora.learners(id),user_id uuid not null references core.users(id),
+create table aucora.learner_access (
+ learner_id uuid not null references aucora.learners(id),user_id uuid not null references core.users(id),
  role text not null check(role in ('guardian','viewer')),status text not null default 'active' check(status in ('active','revoked')),
  primary key(learner_id,user_id)
 );
@@ -45,26 +45,26 @@ create table core.invites (
  expires_at timestamptz not null,used_at timestamptz,created_by uuid not null references core.users(id)
 );
 create table core.source_instances (
- id uuid primary key,app text not null check(app in ('home','perlora','lexora')),installation_key text not null,
+ id uuid primary key,app text not null check(app in ('home','perlora','aucora')),installation_key text not null,
  snapshot_sha256 text not null check(snapshot_sha256~'^[a-f0-9]{64}$'),unique(app,installation_key)
 );
 create table core.entity_links (
  source_id uuid not null references core.source_instances(id),entity_kind text not null check(entity_kind in ('dataset','account','profile','auth_user')),
  legacy_id text not null check(length(legacy_id) between 1 and 120),user_id uuid not null references core.users(id),
- workspace_id uuid references core.workspaces(id),learner_id uuid references lexora.learners(id),
+ workspace_id uuid references core.workspaces(id),learner_id uuid references aucora.learners(id),
  proof_kind text not null check(proof_kind in ('explicit_fixture','operator_snapshot','legacy_password')),
  snapshot_sha256 text not null check(snapshot_sha256~'^[a-f0-9]{64}$'),linked_at timestamptz not null default now(),
  primary key(source_id,entity_kind,legacy_id),check(num_nonnulls(workspace_id,learner_id)<=1)
 );
 create table core.claim_tickets (
  id uuid primary key default gen_random_uuid(),source_id uuid not null references core.source_instances(id),entity_kind text not null,
- legacy_id text not null,user_id uuid not null references core.users(id),workspace_id uuid references core.workspaces(id),learner_id uuid references lexora.learners(id),
+ legacy_id text not null,user_id uuid not null references core.users(id),workspace_id uuid references core.workspaces(id),learner_id uuid references aucora.learners(id),
  token_hash text not null unique,proof_kind text not null check(proof_kind in ('operator_snapshot','legacy_password')),
  snapshot_sha256 text not null,approved_at timestamptz not null default now(),expires_at timestamptz not null,consumed_at timestamptz
 );
 create table core.deletion_jobs (
  id uuid primary key default gen_random_uuid(),user_id uuid not null references core.users(id),
- app text check(app in ('home','perlora','lexora')),kind text not null check(kind in ('app','account')),
+ app text check(app in ('home','perlora','aucora')),kind text not null check(kind in ('app','account')),
  state text not null default 'pending' check(state in ('pending','running','completed','cancelled')),
  not_before timestamptz not null,created_at timestamptz not null default now(),
  check ((kind='app')=(app is not null))
@@ -90,8 +90,8 @@ create function core.can_workspace(p_id uuid) returns boolean language sql stabl
  select core.has_app_access('home') and exists(select from core.workspaces w where w.id=p_id and w.status='active' and (w.owner_user_id=auth.uid() or core.is_member(w.family_id)))
 $$;
 create function core.can_learner(p_id uuid,p_write boolean default false) returns boolean language sql stable security definer set search_path='' as $$
- select core.has_app_access('lexora') and exists(select from lexora.learners l where l.id=p_id and l.status='active' and
-  (l.owner_user_id=auth.uid() or exists(select from lexora.learner_access a where a.learner_id=l.id and a.user_id=auth.uid() and a.status='active' and (not p_write or a.role='guardian'))))
+ select core.has_app_access('aucora') and exists(select from aucora.learners l where l.id=p_id and l.status='active' and
+  (l.owner_user_id=auth.uid() or exists(select from aucora.learner_access a where a.learner_id=l.id and a.user_id=auth.uid() and a.status='active' and (not p_write or a.role='guardian'))))
 $$;
 create function core.require_recent_password() returns void language plpgsql stable security definer set search_path='' as $$
 begin
@@ -101,12 +101,12 @@ begin
 end $$;
 
 do $$declare t record;begin
- for t in select schemaname,tablename from pg_tables where schemaname in ('core','lexora') loop
+ for t in select schemaname,tablename from pg_tables where schemaname in ('core','aucora') loop
   execute format('alter table %I.%I enable row level security',t.schemaname,t.tablename);
   execute format('revoke all on %I.%I from public,anon,authenticated,service_role',t.schemaname,t.tablename);
  end loop;
 end $$;
-grant select on core.users,core.user_app_access,core.families,core.memberships,core.workspaces,core.entity_links,core.deletion_jobs,core.lifecycle_events,lexora.learners,lexora.learner_access to authenticated;
+grant select on core.users,core.user_app_access,core.families,core.memberships,core.workspaces,core.entity_links,core.deletion_jobs,core.lifecycle_events,aucora.learners,aucora.learner_access to authenticated;
 create policy own_identity on core.users for select to authenticated using(id=auth.uid());
 create policy own_app_access on core.user_app_access for select to authenticated using(user_id=auth.uid());
 create policy family_read on core.families for select to authenticated using(core.is_member(id));
@@ -115,8 +115,8 @@ create policy workspace_read on core.workspaces for select to authenticated usin
 create policy own_links on core.entity_links for select to authenticated using(user_id=auth.uid() and core.is_active());
 create policy own_jobs on core.deletion_jobs for select to authenticated using(user_id=auth.uid());
 create policy own_events on core.lifecycle_events for select to authenticated using(user_id=auth.uid());
-create policy learner_read on lexora.learners for select to authenticated using(core.can_learner(id));
-create policy learner_grants_read on lexora.learner_access for select to authenticated using(core.can_learner(learner_id) and (user_id=auth.uid() or exists(select from lexora.learners l where l.id=learner_id and l.owner_user_id=auth.uid())));
+create policy learner_read on aucora.learners for select to authenticated using(core.can_learner(id));
+create policy learner_grants_read on aucora.learner_access for select to authenticated using(core.can_learner(learner_id) and (user_id=auth.uid() or exists(select from aucora.learners l where l.id=learner_id and l.owner_user_id=auth.uid())));
 
 create function core.create_family(p_name text) returns uuid language plpgsql security definer set search_path='' as $$
 declare f uuid;begin
@@ -153,8 +153,8 @@ declare mine text;other text;begin
 end $$;
 create function core.set_learner_access(p_learner uuid,p_user uuid,p_role text,p_active boolean default true) returns void language plpgsql security definer set search_path='' as $$
 begin
- if not core.has_app_access('lexora') or not exists(select from lexora.learners where id=p_learner and owner_user_id=auth.uid() and status='active') or p_user=auth.uid() or p_role not in ('guardian','viewer') then raise insufficient_privilege;end if;
- insert into lexora.learner_access values(p_learner,p_user,p_role,case when p_active then 'active' else 'revoked' end)
+ if not core.has_app_access('aucora') or not exists(select from aucora.learners where id=p_learner and owner_user_id=auth.uid() and status='active') or p_user=auth.uid() or p_role not in ('guardian','viewer') then raise insufficient_privilege;end if;
+ insert into aucora.learner_access values(p_learner,p_user,p_role,case when p_active then 'active' else 'revoked' end)
  on conflict(learner_id,user_id) do update set role=excluded.role,status=excluded.status;
 end $$;
 create function core.claim_legacy(p_token text) returns jsonb language plpgsql security definer set search_path='' as $$
@@ -166,7 +166,7 @@ declare ticket core.claim_tickets;source core.source_instances;existing core.ent
  if source.snapshot_sha256<>ticket.snapshot_sha256 then raise exception 'Source snapshot changed';end if;
  if source.app='perlora' and (ticket.entity_kind<>'auth_user' or ticket.legacy_id<>auth.uid()::text) then raise insufficient_privilege;end if;
  if source.app='home' and not exists(select from core.workspaces where id=ticket.workspace_id and owner_user_id=auth.uid() and status='active') then raise insufficient_privilege;end if;
- if source.app='lexora' and (ticket.proof_kind<>'legacy_password' or not exists(select from lexora.learners where id=ticket.learner_id and owner_user_id=auth.uid() and status='active')) then raise insufficient_privilege;end if;
+ if source.app='aucora' and (ticket.proof_kind<>'legacy_password' or not exists(select from aucora.learners where id=ticket.learner_id and owner_user_id=auth.uid() and status='active')) then raise insufficient_privilege;end if;
  insert into core.entity_links(source_id,entity_kind,legacy_id,user_id,workspace_id,learner_id,proof_kind,snapshot_sha256)
  values(ticket.source_id,ticket.entity_kind,ticket.legacy_id,auth.uid(),ticket.workspace_id,ticket.learner_id,ticket.proof_kind,ticket.snapshot_sha256)
  on conflict do nothing;
@@ -179,7 +179,7 @@ end $$;
 create function core.request_app_deletion(p_app text,p_confirmation text) returns uuid language plpgsql security definer set search_path='' as $$
 declare job uuid;begin
  perform core.require_recent_password();
- if not core.is_active() or p_confirmation<>'DELETE '||upper(p_app) or p_app not in ('home','perlora','lexora') then raise insufficient_privilege;end if;
+ if not core.is_active() or p_confirmation<>'DELETE '||upper(p_app) or p_app not in ('home','perlora','aucora') then raise insufficient_privilege;end if;
  perform 1 from core.user_app_access where user_id=auth.uid() and app=p_app and status='active' for update;
  if not found then raise exception 'App is not active';end if;
  update core.user_app_access set status='deletion_requested',delete_after=now()+interval '30 days' where user_id=auth.uid() and app=p_app;
@@ -224,7 +224,7 @@ declare j core.deletion_jobs;begin
  update core.deletion_jobs set state='running' where id=j.id;
  return jsonb_build_object('job_id',j.id,'user_id',j.user_id,'app',j.app,
  'workspaces',(select coalesce(jsonb_agg(id),'[]') from core.workspaces where owner_user_id=j.user_id and status='active'),
- 'learners',(select coalesce(jsonb_agg(id),'[]') from lexora.learners where owner_user_id=j.user_id and status='active'));
+ 'learners',(select coalesce(jsonb_agg(id),'[]') from aucora.learners where owner_user_id=j.user_id and status='active'));
 end $$;
 create function core.finish_app_purge(p_job uuid) returns void language plpgsql security definer set search_path='' as $$
 declare j core.deletion_jobs;begin
@@ -235,9 +235,9 @@ declare j core.deletion_jobs;begin
   delete from public.budgets where user_id=j.user_id;delete from public.accounts where user_id=j.user_id;
   delete from public.categories where user_id=j.user_id;delete from public.profiles where id=j.user_id;
  elsif j.app='home' then update core.workspaces set status='deleted' where owner_user_id=j.user_id;
- elsif j.app='lexora' then
-  update lexora.learners set status='deleted' where owner_user_id=j.user_id;
-  update lexora.learner_access set status='revoked' where learner_id in(select id from lexora.learners where owner_user_id=j.user_id);
+ elsif j.app='aucora' then
+  update aucora.learners set status='deleted' where owner_user_id=j.user_id;
+  update aucora.learner_access set status='revoked' where learner_id in(select id from aucora.learners where owner_user_id=j.user_id);
  end if;
  update core.user_app_access set status='deleted' where user_id=j.user_id and app=j.app;
  update core.deletion_jobs set state='completed' where id=j.id;

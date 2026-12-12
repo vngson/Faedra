@@ -1,4 +1,5 @@
 'use client';
+import { FormActions } from '@/components/ui/form-actions';
 
 // BudgetForm: dialog tạo/sửa ngân sách cho 1 category trong 1 tháng.
 // - period_month: YYYY-MM (UI) → server convert sang YYYY-MM-01.
@@ -18,7 +19,6 @@ import {
   Dialog,
   DialogContent,
   DialogDescription,
-  DialogFooter,
   DialogHeader,
   DialogTitle,
   DialogTrigger,
@@ -219,18 +219,7 @@ export function BudgetForm({
             </div>
           </div>
 
-          <DialogFooter className="mt-6">
-            <Button
-              type="button"
-              variant="outline"
-              onClick={() => setOpen(false)}
-            >
-              {m.common_cancel()}
-            </Button>
-            <Button type="submit" disabled={pending || categories.length === 0}>
-              {pending ? m.common_saving() : isEdit ? m.common_update() : m.common_create()}
-            </Button>
-          </DialogFooter>
+          <FormActions pending={pending} disabled={categories.length === 0} onCancel={() => setOpen(false)} submitLabel={isEdit ? m.common_update() : m.common_create()} />
         </form>
       </DialogContent>
     </Dialog>

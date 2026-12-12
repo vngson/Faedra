@@ -48,8 +48,8 @@ async function withAuth(fn){
 const action=(data,headers=trusted())=>POST(new Request(origin+'/auth/action',{method:'POST',headers,body:new URLSearchParams(data)}));
 
 test('Home action uses common HttpOnly cookies, constrains returnTo and rejects a different owner',()=>withAuth(async({calls})=>{
-  const login=await action({op:'login',email:'owner@example.test',password:'mock-password',returnTo:'/lexora'});
-  assert.equal(login.status,303);assert.equal(login.headers.get('location'),origin+'/lexora');
+  const login=await action({op:'login',email:'owner@example.test',password:'mock-password',returnTo:'/aucora'});
+  assert.equal(login.status,303);assert.equal(login.headers.get('location'),origin+'/aucora');
   const cookies=login.headers.getSetCookie();assert.ok(cookies.length>=2);assert.ok(cookies.every(c=>c.startsWith(LOCAL_COOKIE_NAME)&&/HttpOnly/.test(c)&&/Path=\//.test(c)));
   const unsafe=await action({op:'login',email:'owner@example.test',password:'mock-password',returnTo:'//evil.test'});assert.equal(unsafe.headers.get('location'),origin+'/');
   const mismatch=await action({op:'login',email:'other@example.test',password:'mock-password',returnTo:'/perlora/vi/dashboard'});
@@ -70,33 +70,33 @@ test('Home action rejects CSRF before Auth calls and logout expires every shared
 test('Home proxy protects routes, refreshes Auth pages into browser and downstream, and fails closed',()=>withAuth(async({cookie,calls,fail})=>{
   const guest=await proxy(new NextRequest(origin+'/',{headers:trusted()}));assert.equal(guest.status,307);assert.equal(new URL(guest.headers.get('location')).pathname,'/auth/login');
   assert.equal((await proxy(new NextRequest(origin+'/api/state',{headers:trusted()}))).status,401);
-  const expired=await cookie(true),response=await proxy(new NextRequest(origin+'/auth/link-lexora',{headers:trusted({cookie:expired})}));
+  const expired=await cookie(true),response=await proxy(new NextRequest(origin+'/auth/link-aucora',{headers:trusted({cookie:expired})}));
   assert.equal(response.headers.get('x-middleware-next'),'1');assert.ok(response.headers.getSetCookie().length>=2);assert.notEqual(response.headers.get('x-middleware-request-cookie'),expired);assert.ok(calls.some(c=>c.path==='/auth/v1/token?grant_type=refresh_token'));
   assert.equal((await proxy(new NextRequest(origin+'/',{headers:trusted({'x-faedra-peer':'8.8.8.8'})}))).status,403);
   const valid=await cookie();fail();assert.equal((await proxy(new NextRequest(origin+'/',{headers:trusted({cookie:valid})}))).status,503);
 }));
 
-test('Lexora link keeps the original trusted host and peer, forwards refreshed session and returns the newest cookie last',()=>withAuth(async({cookie})=>{
+test('Aucora link keeps the original trusted host and peer, forwards refreshed session and returns the newest cookie last',()=>withAuth(async({cookie})=>{
   const expired=await cookie(true),original=http.request,downstream=LOCAL_COOKIE_NAME+'.0=downstream-refresh; Path=/; HttpOnly; SameSite=Lax';let captured;
   http.request=(options,callback)=>{
     const req=new EventEmitter();req.setTimeout=()=>req;req.destroy=error=>req.emit('error',error);
-    req.end=body=>{captured={options,body};const res=new Readable({read(){this.push(null);}});res.statusCode=200;res.headers={'set-cookie':[downstream,'lexora-session=must-not-leak; Path=/']};callback(res);};return req;
+    req.end=body=>{captured={options,body};const res=new Readable({read(){this.push(null);}});res.statusCode=200;res.headers={'set-cookie':[downstream,'aucora-session=must-not-leak; Path=/']};callback(res);};return req;
   };
   syncBuiltinESMExports();
   try{
     const response=await action({op:'link',username:'old-user',password:'mock-password'},trusted({cookie:expired}));
-    assert.equal(response.headers.get('location'),origin+'/lexora');
+    assert.equal(response.headers.get('location'),origin+'/aucora');
     assert.equal(captured.options.hostname,'127.0.0.1');assert.equal(captured.options.port,15173);
     assert.equal(captured.options.headers.host,'192.168.1.10:4173');assert.equal(captured.options.headers['x-faedra-peer'],'192.168.1.20');assert.equal(captured.options.headers['x-faedra-gateway'],env.FAEDRA_GATEWAY_KEY);
     assert.notEqual(captured.options.headers.cookie,expired);assert.deepEqual(JSON.parse(captured.body),{username:'old-user',password:'mock-password'});
     const refreshed=response.headers.getSetCookie().filter(c=>c.startsWith(LOCAL_COOKIE_NAME+'.0='));assert.ok(refreshed.length>=2);assert.equal(refreshed.at(-1),downstream);
-    assert.ok(!response.headers.getSetCookie().some(c=>c.startsWith('lexora-session=')));
+    assert.ok(!response.headers.getSetCookie().some(c=>c.startsWith('aucora-session=')));
   }finally{http.request=original;syncBuiltinESMExports();}
 }));
 
-test('Lexora custom server logout revokes the shared session and expires original and refreshed cookie chunks',()=>withAuth(async({cookie,calls})=>{
+test('Aucora custom server logout revokes the shared session and expires original and refreshed cookie chunks',()=>withAuth(async({cookie,calls})=>{
   const expired=await cookie(true),probe=createServer();await new Promise(resolve=>probe.listen(0,'127.0.0.1',resolve));const port=probe.address().port;await new Promise(resolve=>probe.close(resolve));
-  const entry=new URL('../apps/lexora/server.ts',import.meta.url).href,oldPort=process.env.PORT,oldLan=process.env.LEXORA_LAN;
+  const entry=new URL('../apps/aucora/server.ts',import.meta.url).href,oldPort=process.env.PORT,oldLan=process.env.AUCORA_LAN;
   const listeners=Object.fromEntries(['SIGINT','SIGTERM'].map(signal=>[signal,new Set(process.listeners(signal))]));
   const module=source=>'data:text/javascript,'+encodeURIComponent(source);
   globalThis.__faedraLogoutServer=null;process.env.PORT=String(port);
@@ -111,23 +111,23 @@ test('Lexora custom server logout revokes the shared session and expires origina
   let server;
   try{
     await import(entry);server=globalThis.__faedraLogoutServer;assert.ok(server);if(!server.listening)await new Promise(resolve=>server.once('listening',resolve));hook.deregister();
-    const jar=expired+'; '+LOCAL_COOKIE_NAME+'-code-verifier=stale; lexora-session=must-not-affect-shared-logout';
+    const jar=expired+'; '+LOCAL_COOKIE_NAME+'-code-verifier=stale; aucora-session=must-not-affect-shared-logout';
     const call=(path,method='POST',extra={})=>new Promise((resolve,reject)=>{
       const req=http.request({hostname:'127.0.0.1',port,path,method,headers:Object.fromEntries(trusted({cookie:jar,...extra}))},res=>{const chunks=[];res.on('data',part=>chunks.push(part));res.on('end',()=>{const headers=new Headers();for(const[name,value]of Object.entries(res.headers))for(const part of Array.isArray(value)?value:[value])if(part!==undefined)headers.append(name,part);resolve(new Response(Buffer.concat(chunks),{status:res.statusCode,headers}));});});
       req.once('error',reject);req.end(method==='POST'?'{}':undefined);
     });
-    assert.equal((await call('/lexora/api/auth/logout','POST',{origin:'http://evil.test'})).status,403);
+    assert.equal((await call('/aucora/api/auth/logout','POST',{origin:'http://evil.test'})).status,403);
     assert.ok(!calls.some(c=>c.path.startsWith('/auth/v1/logout')));
-    const response=await call('/lexora/api/auth/logout');assert.equal(response.status,200);assert.deepEqual(await response.json(),{ok:true});
+    const response=await call('/aucora/api/auth/logout');assert.equal(response.status,200);assert.deepEqual(await response.json(),{ok:true});
     assert.ok(calls.some(c=>c.path==='/auth/v1/token?grant_type=refresh_token'));assert.ok(calls.some(c=>c.path==='/auth/v1/logout?scope=local'));
     const set=response.headers.getSetCookie();
     for(const part of jar.split(';').filter(c=>c.trim().startsWith(LOCAL_COOKIE_NAME))){const name=part.trim().split('=')[0],last=set.filter(c=>c.startsWith(name+'=')).at(-1);assert.ok(last?.startsWith(name+'=;')&&/Max-Age=0/i.test(last),name);}
     assert.ok(set.every(c=>c.startsWith(LOCAL_COOKIE_NAME)&&/HttpOnly/.test(c)&&/Path=\//.test(c)));
-    const guest=await call('/lexora/api/faedra/account','GET',{cookie:''});assert.equal(guest.status,401);
+    const guest=await call('/aucora/api/faedra/account','GET',{cookie:''});assert.equal(guest.status,401);
   }finally{
     hook.deregister();server??=globalThis.__faedraLogoutServer;if(server)await new Promise(resolve=>server.close(resolve));delete globalThis.__faedraLogoutServer;
     if(oldPort===undefined)delete process.env.PORT;else process.env.PORT=oldPort;
-    if(oldLan===undefined)delete process.env.LEXORA_LAN;else process.env.LEXORA_LAN=oldLan;
+    if(oldLan===undefined)delete process.env.AUCORA_LAN;else process.env.AUCORA_LAN=oldLan;
     for(const signal of ['SIGINT','SIGTERM'])for(const listener of process.listeners(signal))if(!listeners[signal].has(listener))process.removeListener(signal,listener);
   }
 }));

@@ -23,7 +23,7 @@ export function FaedraSidebar({app,activeSection='home',appLinks,integrated=true
   },[app,integrated]);
   const links=appLinks??linked;
   const active=(section:string)=>app==='home'&&activeSection===section?'page' as const:undefined;
-  const group=(index:number)=><><p className="faedra-frame__label">{groups[index].title}</p><nav className="faedra-frame__nav" aria-label={groups[index].label}>{groups[index].items.map(([section,icon])=><a key={section} href={screenUrl('home',section)} aria-current={active(section)}><Icon name={icon}/><span>{sectionName(section)}</span></a>)}</nav></>;
+  const group=(index:number)=><><p className="faedra-frame__label">{groups[index].title}</p><nav className="faedra-frame__nav" aria-label={groups[index].label}>{groups[index].items.filter(([section])=>!integrated||section!=='tasks').map(([section,icon])=><a key={section} href={screenUrl('home',section)} aria-current={active(section)}><Icon name={icon}/><span>{sectionName(section)}</span></a>)}</nav></>;
   return <aside className="faedra-frame__sidebar" aria-label="Không gian Faedra">
     <a className="faedra-frame__brand" href="/"><span><img src={home.image} width="60" height="51" alt=""/></span><span><b>Faedra</b><small>Hệ sinh thái gia đình</small></span></a>
     <a className="faedra-frame__household" href="/family" aria-current={active('family')}><Icon name="users"/><span><b>Gia đình mình</b><small>Không gian chung</small></span></a>

@@ -18,7 +18,7 @@ const reply=(body:unknown,status=200)=>NextResponse.json(body,{status,headers:{'
 export async function GET(request:NextRequest){
  try{requireGateway(request.headers);const session=await requestSession(request.headers);if(!session.user)return reply({error:'Vui lòng đăng nhập.'},401);
   const result:Record<string,unknown>={id:session.user.id,email:session.user.email};
-  for(const[schema,table]of [['core','users'],['core','user_app_access'],['core','workspaces'],['core','memberships'],['core','entity_links'],['core','deletion_jobs'],['lexora','learners'],['lexora','learner_access']]){
+  for(const[schema,table]of [['core','users'],['core','user_app_access'],['core','workspaces'],['core','memberships'],['core','entity_links'],['core','deletion_jobs'],['aucora','learners'],['aucora','learner_access']]){
    const{data,error}=await session.client.schema(schema).from(table).select('*');if(error)throw error;result[table]=data;
   }return reply(result);
  }catch{return reply({error:'Dịch vụ quyền local chưa sẵn sàng.'},503);}

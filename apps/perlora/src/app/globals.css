@@ -388,28 +388,3 @@
 .lac-birds-pattern {
   mask-image: url('/lac-birds.webp');
 }
-
-/* Preserve the existing scroll container hook with a quiet warm-brown thumb. */
-.scrollbar-brutal {
-  scrollbar-width: thin;
-  scrollbar-color: var(--muted-foreground) transparent;
-}
-
-.scrollbar-brutal::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-.scrollbar-brutal::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-.scrollbar-brutal::-webkit-scrollbar-thumb {
-  background: var(--muted-foreground);
-  border: 2px solid var(--card);
-  border-radius: 8px;
-}
-
-.scrollbar-brutal::-webkit-scrollbar-thumb:hover {
-  background: var(--foreground);
-}

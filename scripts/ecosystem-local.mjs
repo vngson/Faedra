@@ -8,7 +8,7 @@ import {compose} from './supabase-local.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const work=resolve(root,'.test-artifacts/phase5b/workspace');
 const stateFile=resolve(root,'.test-artifacts/phase5b/processes.json');
-const definitions={home:{port:14173,cwd:work+'/apps/home'},perlora:{port:13456,cwd:work+'/apps/perlora'},lexora:{port:15173,cwd:work+'/apps/lexora'},gateway:{port:8080,cwd:root.replace(/\/$/,'')}};
+const definitions={home:{port:14173,cwd:work+'/apps/home'},perlora:{port:13456,cwd:work+'/apps/perlora'},aucora:{port:15173,cwd:work+'/apps/aucora'},gateway:{port:8080,cwd:root.replace(/\/$/,'')}};
 
 export function processState(rows,identity){
  assert.ok(Array.isArray(rows),'Invalid trial process metadata');
@@ -24,7 +24,7 @@ function processes(){return processState(existsSync(stateFile)?JSON.parse(readFi
 function run(script,args=[]){const result=spawnSync(process.execPath,[root+'scripts/'+script,...args],{cwd:root,env:{PATH:process.env.PATH,HOME:process.env.HOME,LANG:'C.UTF-8',TZ:'Asia/Ho_Chi_Minh'},stdio:'inherit',timeout:240000});assert.equal(result.status,0,script+' failed; no source data or Git was reset');}
 export function assertPrepared(config,hasPrepared,hasBuild){
  assert.ok(hasPrepared&&hasBuild,'Complete the local trial preparation/build first; this command never seeds or replaces a workspace');
- assert.equal(config.FAEDRA_AUTH_TRIAL,'1');assert.equal(config.FAEDRA_OWNERSHIP_TRIAL,'1');assert.equal(config.FAEDRA_TRIAL_ORIGIN,'http://localhost:8080');assert.equal(config.NEXT_PUBLIC_SUPABASE_URL,'http://127.0.0.1:55431');assert.equal(config.FAEDRA_TRIAL_DATA_ROOT,work+'/data');assert.equal(config.LEXORA_DATABASE_PATH,work+'/data/lexora.sqlite');
+ assert.equal(config.FAEDRA_AUTH_TRIAL,'1');assert.equal(config.FAEDRA_OWNERSHIP_TRIAL,'1');assert.equal(config.FAEDRA_TRIAL_ORIGIN,'http://localhost:8080');assert.equal(config.NEXT_PUBLIC_SUPABASE_URL,'http://127.0.0.1:55431');assert.equal(config.FAEDRA_TRIAL_DATA_ROOT,work+'/data');assert.equal(config.AUCORA_DATABASE_PATH,work+'/data/aucora.sqlite');
 }
 function existingVolume(){
  const result=spawnSync('docker',['volume','inspect','faedra-local-5a_data','--format','{{index .Labels "com.docker.compose.project"}}'],{env:{PATH:process.env.PATH,HOME:process.env.HOME,DOCKER_HOST:'unix:///var/run/docker.sock'},encoding:'utf8',timeout:15000});

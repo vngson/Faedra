@@ -10,8 +10,8 @@ const server=createServer((req,res)=>{
  if(req.headers.host!=='localhost:8080'||!['127.0.0.1','::1','::ffff:127.0.0.1'].includes(req.socket.remoteAddress)){res.writeHead(403);res.end();return;}
  if(!path.startsWith('/')||path.startsWith('//')||path.includes('\\')||req.headers['sec-fetch-site']==='cross-site'||req.headers.origin&&req.headers.origin!==env.FAEDRA_TRIAL_ORIGIN||!['GET','HEAD','OPTIONS'].includes(req.method)&&req.headers.origin!==env.FAEDRA_TRIAL_ORIGIN){res.writeHead(403);res.end();return;}
  const pathname=new URL(path,env.FAEDRA_TRIAL_ORIGIN).pathname;
- const app=/^\/perlora(?:\/|$)/.test(pathname)?'perlora':/^\/lexora(?:\/|$)/.test(pathname)?'lexora':'home';
- const port={home:14173,perlora:13456,lexora:15173}[app];
+ const app=/^\/perlora(?:\/|$)/.test(pathname)?'perlora':/^\/aucora(?:\/|$)/.test(pathname)?'aucora':'home';
+ const port={home:14173,perlora:13456,aucora:15173}[app];
  // Bound memory and count before forwarding asynchronous login attempts.
  if(req.method==='POST'&&(/\/login(?:\?|$)|\/auth\/(action|login)(?:\?|$)/.test(path))){
   const now=Date.now(),peer=req.socket.remoteAddress;
@@ -20,7 +20,7 @@ const server=createServer((req,res)=>{
   counts.set(peer,{count:(old?.count??0)+1,at:old?.at??now});
  }
  const headers={...req.headers,host:'localhost:8080','x-forwarded-host':'localhost:8080','x-forwarded-proto':'http','x-forwarded-for':req.socket.remoteAddress};
- for(const key of Object.keys(headers))if(key.startsWith('x-faedra-')||key.startsWith('x-lexora-')||key.startsWith('x-perlora-'))delete headers[key];
+ for(const key of Object.keys(headers))if(key.startsWith('x-faedra-')||key.startsWith('x-aucora-')||key.startsWith('x-perlora-'))delete headers[key];
  headers['x-faedra-gateway']=env.FAEDRA_TRIAL_GATEWAY_KEY;headers['x-faedra-peer']=req.socket.remoteAddress;
  headers.cookie=String(req.headers.cookie??'').split(';').filter(c=>/^\s*(faedra-5b-auth(?:[.\-][^=;]*)?|FAEDRA_5B_LOCALE)=/.test(c)).join('; ');
  delete headers.connection;delete headers.upgrade;

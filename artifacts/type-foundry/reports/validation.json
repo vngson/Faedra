@@ -1,0 +1,68 @@
+{
+  "production_ready": false,
+  "visual_review": "pending user and professional review",
+  "fontforge_version": "20230101",
+  "static": {
+    "Regular": {
+      "encoded": 299,
+      "glyphs": 310,
+      "min_latin_sidebearing": 36,
+      "measured_H_stems": [
+        76.0,
+        76.0
+      ],
+      "nfc_nfd_pairs": 146,
+      "tabular_advance": 590,
+      "fontforge_mask": "0x0",
+      "fontforge_issues": {},
+      "sha256": "6e87e3fc81cd074cc68468c9ecf3a77a6155c251369a0f29d404c82076cd1e66"
+    },
+    "SemiBold": {
+      "encoded": 299,
+      "glyphs": 310,
+      "min_latin_sidebearing": 38,
+      "measured_H_stems": [
+        104.0,
+        104.0
+      ],
+      "nfc_nfd_pairs": 146,
+      "tabular_advance": 590,
+      "fontforge_mask": "0x0",
+      "fontforge_issues": {},
+      "sha256": "9af5e3ef08bb2d7e7ea971b3c0aac4cdda952e0c599fc57d74830a0fcf19c9c6"
+    }
+  },
+  "interpolation": {
+    "compatible_masters": [
+      300,
+      400,
+      600,
+      800
+    ],
+    "sampled_weights": [
+      300,
+      325,
+      350,
+      375,
+      400,
+      425,
+      450,
+      475,
+      500,
+      525,
+      550,
+      575,
+      600,
+      625,
+      650,
+      675,
+      700,
+      725,
+      750,
+      775,
+      800
+    ]
+  },
+  "warnings": [],
+  "automated_status": "passed"
+}

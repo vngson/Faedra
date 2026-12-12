@@ -45,12 +45,16 @@ export function createStore(path: string) {
     db.prepare("INSERT INTO meta VALUES ('version', '1')").run();
     const now = new Date().toISOString();
     appInsert.run('perlora', 'Perlora', 'Thu chi, ngân sách và tài chính cá nhân.', 'http://localhost:3456/', 'wallet', now);
-    appInsert.run('lexora', 'Lexora', 'Tiếng Anh và tiếng Trung, theo nhịp học của bạn.', 'http://localhost:5173/', 'book', now);
+    appInsert.run('aucora', 'Aucora', 'Tiếng Anh và tiếng Trung, theo nhịp học của bạn.', 'http://localhost:5173/', 'book', now);
   });
-  if (!db.prepare("SELECT value FROM meta WHERE key = 'nodora-app'").get()) transaction(() => {
-    db.prepare('INSERT OR IGNORE INTO apps VALUES (?, ?, ?, ?, ?, ?)').run('nodora', 'Nodora', 'Công việc, dự án và lịch hằng ngày.', 'http://localhost:6173/', 'grid', new Date().toISOString());
-    db.prepare("INSERT INTO meta VALUES ('nodora-app', '1')").run();
+  // Preserve the previous seed marker so deleted app links are not recreated on rebrand.
+  db.prepare("INSERT OR IGNORE INTO meta SELECT 'solora-app', value FROM meta WHERE key='nodora-app'").run();
+  if (!db.prepare("SELECT value FROM meta WHERE key = 'solora-app'").get()) transaction(() => {
+    db.prepare('INSERT OR IGNORE INTO apps VALUES (?, ?, ?, ?, ?, ?)').run('solora', 'Solora', 'Công việc, dự án và lịch hằng ngày.', 'http://localhost:6173/', 'grid', new Date().toISOString());
+    db.prepare("INSERT INTO meta VALUES ('solora-app', '1')").run();
   });
+  db.prepare("UPDATE apps SET id='aucora', name=CASE WHEN name='Lexora' THEN 'Aucora' ELSE name END WHERE id='lexora' AND NOT EXISTS (SELECT 1 FROM apps WHERE id='aucora')").run();
+  db.prepare("UPDATE apps SET id='solora', name=CASE WHEN name='Nodora' THEN 'Solora' ELSE name END WHERE id='nodora' AND NOT EXISTS (SELECT 1 FROM apps WHERE id='solora')").run();
   const snapshot = (): Snapshot => ({ version: 1, tasks: (db.prepare('SELECT * FROM tasks ORDER BY createdAt DESC, id').all() as unknown as Array<Omit<Task, 'done'> & {done: number}>).map(t => ({ ...t, done: !!t.done })), apps: db.prepare('SELECT * FROM apps ORDER BY createdAt, id').all() as unknown as AppLink[] });
   return {
     snapshot, close: () => db.close(),

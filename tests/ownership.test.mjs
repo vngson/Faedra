@@ -16,6 +16,6 @@ test('learner writes are independently authorized; outage is not a guest fallbac
  assert.equal((await learnerScope(client({rows:[rows[1]]}),'alice')).profileId,'learner-shared','A guardian need not own a separate learner');
  await assert.rejects(learnerScope(client({rows,writeAllowed:false}),'alice','learner-shared',true),AccessDenied);
  await assert.rejects(learnerScope(client({rows}),'alice','unclaimed'),AccessDenied);
- await assert.rejects(appAccess(client({error:{code:'unavailable'}}),'lexora'),/unavailable/);
+ await assert.rejects(appAccess(client({error:{code:'unavailable'}}),'aucora'),/unavailable/);
  assert.equal(await appAccess(client({allowed:null}),'home'),false);
 });

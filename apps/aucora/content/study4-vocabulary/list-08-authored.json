@@ -1,0 +1,447 @@
+{
+  "version": "1.0.0",
+  "sourceActivity": "6826",
+  "authorship": "Mục từ đối chiếu với Study4 ngày 09/12/2026; nghĩa, cụm từ, ví dụ, bản dịch và ghi chú do Aucora biên soạn độc lập. Chưa có kiểm định giáo viên độc lập.",
+  "words": [
+    [
+      "accessible",
+      "có thể tiếp cận hoặc sử dụng",
+      "accessible to everyone; easily accessible",
+      "The meeting room is accessible by elevator.",
+      "Có thể đến phòng họp bằng thang máy.",
+      "Accessible có thể nói về địa điểm đi tới được, thông tin dễ hiểu hoặc dịch vụ dùng được; accessibility là danh từ. Accessible by elevator mô tả một đặc điểm, chưa chứng minh mọi nhu cầu tiếp cận đều được đáp ứng."
+    ],
+    [
+      "accomplishment",
+      "thành tựu; việc hoàn thành",
+      "a major accomplishment; a sense of accomplishment",
+      "Completing the first project was a major accomplishment for the team.",
+      "Hoàn thành dự án đầu tiên là một thành tựu lớn của nhóm.",
+      "Accomplishment đếm được khi chỉ kết quả đáng ghi nhận; a sense of accomplishment là cảm giác đã hoàn thành việc có ý nghĩa. Accomplish là động từ đạt hoặc hoàn thành."
+    ],
+    [
+      "accustom",
+      "làm cho quen",
+      "accustom yourself to; be accustomed to",
+      "It takes time to accustom yourself to a new routine.",
+      "Cần thời gian để làm quen với một nếp sinh hoạt mới.",
+      "Accustom someone to something hoặc to doing something; to ở đây là giới từ nên theo sau bằng danh từ hoặc V-ing. Be accustomed to là đã quen, không dùng to do trong nghĩa này."
+    ],
+    [
+      "afterward",
+      "sau đó",
+      "shortly afterward; meet afterward",
+      "We attended the lecture and discussed it afterward.",
+      "Chúng tôi dự bài giảng rồi thảo luận về nó sau đó.",
+      "Afterward là trạng từ nên không nhận trực tiếp danh từ như after; afterwards là biến thể phổ biến khác. After the lecture có bổ ngữ, còn afterward tự chỉ thời điểm sau việc đã nói."
+    ],
+    [
+      "apology",
+      "lời xin lỗi",
+      "offer an apology; an apology for the delay",
+      "The manager sent an apology for the delayed delivery.",
+      "Người quản lý gửi lời xin lỗi vì việc giao hàng chậm.",
+      "Apology là danh từ đếm được, thường đi với for để nêu lỗi và to để nêu người nhận; apologize là động từ. Apologies số nhiều cũng thường dùng trong cách xin lỗi lịch sự."
+    ],
+    [
+      "appreciation",
+      "sự trân trọng; sự đánh giá đúng giá trị",
+      "show appreciation; appreciation for support",
+      "We expressed our appreciation for the volunteers' support.",
+      "Chúng tôi bày tỏ sự trân trọng đối với sự hỗ trợ của tình nguyện viên.",
+      "Appreciation thường không đếm được khi nói lòng biết ơn; appreciation of art là khả năng đánh giá nghệ thuật. Trong tài chính, appreciation có thể là tăng giá trị, khác nghĩa cảm ơn."
+    ],
+    [
+      "assemble",
+      "lắp ráp; tập hợp",
+      "assemble furniture; assemble a team",
+      "The technicians will assemble the display before the exhibition.",
+      "Kỹ thuật viên sẽ lắp ráp khu trưng bày trước triển lãm.",
+      "Assemble có thể nhận tân ngữ như assemble furniture hoặc không có tân ngữ khi mọi người tụ họp; assembly là danh từ chỉ việc lắp ráp, cuộc tập hợp hoặc bộ phận đã lắp."
+    ],
+    [
+      "automate",
+      "tự động hóa",
+      "automate a task; automate billing",
+      "The new software can automate routine billing tasks.",
+      "Phần mềm mới có thể tự động hóa các công việc lập hóa đơn thường lệ.",
+      "Automate là động từ biến quy trình thành tự động; automatic là tính từ chỉ hoạt động tự động, automation là danh từ. Tự động hóa không có nghĩa mọi bước đều không cần người giám sát."
+    ],
+    [
+      "automatic",
+      "tự động",
+      "an automatic door; automatic updates",
+      "The automatic door opens when a visitor approaches.",
+      "Cửa tự động mở khi khách đến gần.",
+      "Automatic là tính từ, automatically là trạng từ; dùng an automatic system nhưng the system operates automatically. Automotive lại liên quan xe cơ giới, không phải từ đồng nghĩa."
+    ],
+    [
+      "cargo",
+      "hàng hóa được vận chuyển",
+      "air cargo; a cargo ship",
+      "The cargo arrived at the port early this morning.",
+      "Hàng hóa vận chuyển tới cảng vào sáng sớm nay.",
+      "Cargo thường chỉ hàng chở bằng tàu, máy bay hoặc phương tiện lớn; thường dùng như danh từ khối trong ngữ cảnh này. Passenger là hành khách, không thuộc cargo."
+    ],
+    [
+      "clinic",
+      "phòng khám; cơ sở khám ngoại trú",
+      "a dental clinic; a community clinic",
+      "The clinic is located beside the public library.",
+      "Phòng khám nằm cạnh thư viện công cộng.",
+      "Clinic thường là cơ sở cung cấp dịch vụ khám hoặc điều trị, hay ngoại trú; hospital có thể có quy mô và chức năng khác. Clinic cũng có thể chỉ lớp hướng dẫn thực hành ngắn."
+    ],
+    [
+      "cooperate",
+      "hợp tác",
+      "cooperate with colleagues; cooperate on a project",
+      "Both departments will cooperate on the training program.",
+      "Cả hai phòng ban sẽ hợp tác trong chương trình đào tạo.",
+      "Cooperate thường là nội động từ với with chỉ đối tác và on chỉ công việc; cooperation là danh từ, cooperative là tính từ. Không dùng cooperate someone trực tiếp."
+    ],
+    [
+      "desktop",
+      "mặt bàn; máy tính để bàn; màn hình làm việc",
+      "a desktop computer; a desktop icon",
+      "The shortcut appeared on my desktop after installation.",
+      "Lối tắt xuất hiện trên màn hình làm việc của tôi sau khi cài đặt.",
+      "Desktop trong máy tính có thể là không gian hiển thị biểu tượng hoặc máy để bàn; desktop computer khác laptop. Từ gốc còn chỉ bề mặt trên của chiếc bàn."
+    ],
+    [
+      "distract",
+      "làm phân tâm",
+      "distract someone from work; easily distracted",
+      "Frequent alerts can distract employees from their tasks.",
+      "Thông báo thường xuyên có thể làm nhân viên phân tâm khỏi công việc.",
+      "Distract someone from something hoặc from doing something nêu điều bị mất tập trung; distraction là danh từ. Không nhầm với attract là thu hút, vốn không luôn gây gián đoạn việc khác."
+    ],
+    [
+      "dividend",
+      "cổ tức; khoản lợi thu được",
+      "pay a dividend; a dividend payment",
+      "The company announced a dividend for its shareholders.",
+      "Công ty công bố cổ tức dành cho cổ đông.",
+      "Dividend là phần phân phối cho cổ đông khi được quyết định, không phải mọi công ty đều trả; pay dividends còn có nghĩa bóng đem lại kết quả tốt, khác với lợi nhuận được đảm bảo."
+    ],
+    [
+      "exemption",
+      "sự miễn trừ",
+      "an exemption from a fee; apply for an exemption",
+      "Students can apply for an exemption from the registration fee.",
+      "Sinh viên có thể xin miễn phí đăng ký.",
+      "Exemption thường đi với from để chỉ điều được miễn; exempt là tính từ hoặc động từ. Apply for an exemption là xin xét miễn, không đồng nghĩa đã chắc chắn được chấp thuận."
+    ],
+    [
+      "ferry",
+      "phà; tàu chở qua tuyến ngắn",
+      "take a ferry; a ferry terminal",
+      "The ferry carries passengers across the river every hour.",
+      "Chiếc phà chở khách qua sông mỗi giờ.",
+      "Ferry là phương tiện chở người và có thể cả xe theo tuyến qua mặt nước; ferry terminal là bến, không phải bản thân chiếc phà. Ferry cũng là động từ vận chuyển qua lại."
+    ],
+    [
+      "finalize",
+      "hoàn tất chi tiết; chốt",
+      "finalize a contract; finalize arrangements",
+      "We will finalize the schedule after all speakers reply.",
+      "Chúng tôi sẽ chốt lịch sau khi tất cả diễn giả trả lời.",
+      "Finalize thường dùng khi xử lý các chi tiết cuối để hoàn thành kế hoạch hoặc văn bản; finalise là cách viết Anh-Anh. Final là tính từ, không dùng để thay động từ finalize."
+    ],
+    [
+      "furnish",
+      "trang bị đồ đạc; cung cấp",
+      "furnish an apartment; furnish someone with details",
+      "The owner will furnish the apartment before the tenant arrives.",
+      "Chủ nhà sẽ trang bị đồ đạc cho căn hộ trước khi người thuê tới.",
+      "Furnish có thể là cung cấp đồ nội thất hoặc cung cấp thông tin trong văn phong trang trọng; furniture là danh từ không đếm được, không nói furnitures khi chỉ nhiều món đồ."
+    ],
+    [
+      "hourly",
+      "mỗi giờ; tính theo giờ",
+      "an hourly rate; depart hourly",
+      "Buses depart hourly from the central station.",
+      "Xe buýt khởi hành mỗi giờ từ ga trung tâm.",
+      "Hourly làm trạng từ trong depart hourly và tính từ trong an hourly rate; hourly pay là mức trả theo giờ, không nhất thiết tiền được phát thực tế sau từng giờ."
+    ],
+    [
+      "incur",
+      "phải chịu; phát sinh chi phí hoặc tổn thất",
+      "incur a fee; incur additional costs",
+      "Late changes may incur additional printing costs.",
+      "Thay đổi muộn có thể làm phát sinh thêm chi phí in.",
+      "Incur thường đi với điều bất lợi như costs, losses hoặc penalties; quá khứ incurred gấp đôi r. Không dùng incur a profit khi muốn nói thu lợi nhuận."
+    ],
+    [
+      "instruct",
+      "hướng dẫn; yêu cầu chính thức",
+      "instruct someone to do; instruct staff in safety",
+      "The supervisor will instruct the team to use the new checklist.",
+      "Người giám sát sẽ yêu cầu nhóm sử dụng danh sách kiểm tra mới.",
+      "Instruct someone to do something là chỉ thị ai làm gì; instruct someone in a subject là dạy về lĩnh vực. Instruction có thể là hướng dẫn nói chung hoặc một chỉ dẫn cụ thể."
+    ],
+    [
+      "jet",
+      "máy bay phản lực; luồng phun",
+      "a passenger jet; a jet engine",
+      "The jet landed shortly before noon.",
+      "Chiếc máy bay phản lực hạ cánh ngay trước buổi trưa.",
+      "Jet có thể là máy bay dùng động cơ phản lực hoặc luồng chất lỏng, khí phun mạnh; water jet là tia nước. Không phải mọi aircraft đều là jet vì còn có máy bay cánh quạt."
+    ],
+    [
+      "jog",
+      "buổi chạy bộ chậm",
+      "go for a jog; a morning jog",
+      "He went for a jog around the lake before breakfast.",
+      "Anh ấy đi chạy bộ chậm quanh hồ trước bữa sáng.",
+      "A jog là một lần chạy chậm để vận động; jogging thường chỉ hoạt động nói chung và không đếm được. Jog cũng là động từ, và jog someone's memory là gợi lại trí nhớ."
+    ],
+    [
+      "laundry",
+      "quần áo cần giặt; việc giặt giũ",
+      "do the laundry; a laundry basket",
+      "The laundry is drying on the balcony.",
+      "Quần áo đã giặt đang phơi khô trên ban công.",
+      "Laundry thường là danh từ không đếm được cho quần áo hoặc việc giặt; a laundry có thể chỉ cơ sở giặt là. Do the laundry là giặt đồ, không nói make the laundry."
+    ],
+    [
+      "leisure",
+      "thời gian nhàn rỗi",
+      "leisure time; leisure activities",
+      "The resort offers several leisure activities for families.",
+      "Khu nghỉ dưỡng có một số hoạt động giải trí cho gia đình.",
+      "Leisure là danh từ không đếm được chỉ thời gian ngoài nghĩa vụ công việc; at your leisure là lúc bạn thuận tiện, không nhất thiết yêu cầu làm ngay lập tức."
+    ],
+    [
+      "loyal",
+      "trung thành; gắn bó",
+      "loyal customers; loyal to a brand",
+      "The café thanked its loyal customers with a small gift.",
+      "Quán cà phê cảm ơn những khách gắn bó bằng một món quà nhỏ.",
+      "Loyal thường đi với to khi nêu người hoặc tổ chức được gắn bó; loyalty là danh từ. Loyal không đồng nghĩa legal là hợp pháp dù đôi khi người học dễ nhầm hình thức."
+    ],
+    [
+      "luncheon",
+      "bữa trưa trang trọng",
+      "a business luncheon; a luncheon meeting",
+      "The association hosted a luncheon for new members.",
+      "Hiệp hội tổ chức một bữa trưa cho thành viên mới.",
+      "Luncheon trang trọng hơn lunch và thường xuất hiện trong lịch sự kiện hoặc bữa ăn có tổ chức; không phải từ chỉ riêng món ăn nhẹ hay bữa tối."
+    ],
+    [
+      "mandatory",
+      "bắt buộc",
+      "mandatory training; mandatory attendance",
+      "Attendance at the safety briefing is mandatory.",
+      "Việc tham dự buổi hướng dẫn an toàn là bắt buộc.",
+      "Mandatory diễn tả yêu cầu phải làm, khác với optional là tùy chọn và recommended là được khuyến nghị; mandatory for someone nêu nhóm chịu yêu cầu."
+    ],
+    [
+      "mechanical",
+      "thuộc máy móc; cơ khí",
+      "a mechanical fault; mechanical engineering",
+      "A mechanical fault delayed the elevator inspection.",
+      "Một lỗi cơ khí làm chậm việc kiểm tra thang máy.",
+      "Mechanical liên quan bộ phận hoặc vận hành máy; mechanic là thợ máy, không phải cùng loại từ. Mechanical còn có thể mô tả hành động máy móc, thiếu suy nghĩ trong nghĩa bóng."
+    ],
+    [
+      "microphone",
+      "micrô",
+      "a wireless microphone; speak into a microphone",
+      "The speaker adjusted the microphone before beginning.",
+      "Diễn giả điều chỉnh micrô trước khi bắt đầu.",
+      "Microphone thu âm thanh để truyền hoặc ghi, khác speaker phát âm thanh; nói speak into a microphone. Wireless microphone không cần dây tín hiệu kết nối trực tiếp đến bộ nhận."
+    ],
+    [
+      "nap",
+      "giấc ngủ ngắn",
+      "take a nap; a short nap",
+      "She took a nap during the long train journey.",
+      "Cô ấy chợp mắt trong chuyến tàu dài.",
+      "Nap là giấc ngủ ngắn, thường ban ngày; take a nap là cụm phổ biến. Sleep có phạm vi rộng hơn và thường không đếm được khi nói trạng thái ngủ nói chung."
+    ],
+    [
+      "overview",
+      "bản tổng quan",
+      "an overview of a project; provide an overview",
+      "The first slide gives an overview of the proposal.",
+      "Trang trình chiếu đầu tiên trình bày tổng quan đề xuất.",
+      "Overview tóm lược bức tranh chung, thường đi với of; không phải bản liệt kê mọi chi tiết. Overlook là động từ bỏ sót hoặc nhìn ra, không phải động từ của overview trong nghĩa này."
+    ],
+    [
+      "pharmacy",
+      "nhà thuốc; ngành dược",
+      "a local pharmacy; pharmacy opening hours",
+      "The pharmacy is open until eight in the evening.",
+      "Nhà thuốc mở cửa đến tám giờ tối.",
+      "Pharmacy có thể chỉ cơ sở bán, cấp thuốc hoặc ngành học; pharmacist là dược sĩ. Drugstore ở Mỹ có thể bán thêm nhiều loại hàng ngoài thuốc."
+    ],
+    [
+      "projector",
+      "máy chiếu",
+      "a digital projector; connect a projector",
+      "The projector displays the slides on the front wall.",
+      "Máy chiếu hiển thị các trang trình chiếu lên bức tường phía trước.",
+      "Projector là thiết bị chiếu hình lên bề mặt, khác projection là hình hoặc quá trình chiếu; trong tài chính, projection còn là dự tính chứ không liên quan máy chiếu."
+    ],
+    [
+      "promotional",
+      "mang tính quảng bá",
+      "promotional materials; a promotional offer",
+      "The team prepared promotional materials for the exhibition.",
+      "Nhóm chuẩn bị tài liệu quảng bá cho triển lãm.",
+      "Promotional liên quan hoạt động khuyến khích quan tâm hoặc mua hàng; promotion cũng có thể là thăng chức, nhưng promotional materials thường không nói về thủ tục thăng chức."
+    ],
+    [
+      "quarterly",
+      "mỗi quý; theo quý",
+      "a quarterly report; meet quarterly",
+      "The committee meets quarterly to review progress.",
+      "Ủy ban họp mỗi quý để xem xét tiến độ.",
+      "Quarterly có thể là tính từ hoặc trạng từ, thường chỉ bốn lần một năm; a quarter là ba tháng trong năm báo cáo. Không nhầm với every four months là ba lần một năm."
+    ],
+    [
+      "realistic",
+      "thực tế; có khả năng thực hiện",
+      "a realistic goal; realistic expectations",
+      "We need a realistic budget for the renovation.",
+      "Chúng tôi cần ngân sách thực tế cho việc cải tạo.",
+      "Realistic nói kế hoạch phù hợp điều kiện hoặc hình ảnh trông như thật; real là có thật. A realistic target chưa chắc dễ đạt, chỉ là có cơ sở hợp lý để hướng tới."
+    ],
+    [
+      "reinforce",
+      "củng cố; gia cố",
+      "reinforce a structure; reinforce a message",
+      "The trainer will reinforce the lesson with practical examples.",
+      "Giảng viên sẽ củng cố bài học bằng ví dụ thực tế.",
+      "Reinforce dùng với vật thể để gia cố hoặc với ý tưởng, kỹ năng để làm mạnh hơn; reinforcement là danh từ. Không có nghĩa phải thay toàn bộ cấu trúc hiện có."
+    ],
+    [
+      "residential",
+      "thuộc khu nhà ở; để cư trú",
+      "a residential area; a residential building",
+      "The office is next to a quiet residential area.",
+      "Văn phòng nằm cạnh một khu dân cư yên tĩnh.",
+      "Residential là tính từ liên quan nhà ở; resident là người cư trú, residence là nơi cư trú. Residential course còn có thể là khóa học có chỗ ở tại nơi học."
+    ],
+    [
+      "scholarship",
+      "học bổng; hoạt động học thuật",
+      "win a scholarship; a scholarship application",
+      "She received a scholarship to study engineering.",
+      "Cô ấy nhận học bổng để học kỹ thuật.",
+      "Scholarship đếm được khi chỉ khoản hỗ trợ học tập, nhưng không đếm được khi chỉ nghiên cứu học thuật; học bổng có thể chi trả một phần hoặc toàn bộ tùy điều kiện."
+    ],
+    [
+      "seeker",
+      "người tìm kiếm",
+      "a job seeker; an information seeker",
+      "The job seeker updated her résumé before the fair.",
+      "Người tìm việc cập nhật sơ yếu lý lịch trước hội chợ.",
+      "Seeker thường đi với danh từ nêu thứ được tìm, như job seeker hoặc asylum seeker; searcher cũng là người tìm nhưng không phải mọi cụm có thể thay seeker bằng searcher."
+    ],
+    [
+      "sender",
+      "người gửi",
+      "the email sender; return to sender",
+      "The sender forgot to attach the invoice.",
+      "Người gửi quên đính kèm hóa đơn.",
+      "Sender là người hoặc hệ thống gửi thư, tin nhắn hay hàng; recipient là người nhận. Return to sender trên bưu phẩm nghĩa trả lại bên gửi, không phải gửi tiếp cho người nhận mới."
+    ],
+    [
+      "shortage",
+      "sự thiếu hụt",
+      "a shortage of staff; a water shortage",
+      "The restaurant closed early because of a staff shortage.",
+      "Nhà hàng đóng cửa sớm vì thiếu nhân viên.",
+      "Shortage thường là thiếu so với nhu cầu và đi với of; shortfall thường nhấn mạnh khoảng thiếu so với mục tiêu. Shortage khác outage là gián đoạn hoàn toàn một dịch vụ trong thời gian nhất định."
+    ],
+    [
+      "spacious",
+      "rộng rãi",
+      "a spacious room; a spacious interior",
+      "The apartment has a spacious living room.",
+      "Căn hộ có một phòng khách rộng rãi.",
+      "Spacious mô tả có nhiều khoảng trống dùng thoải mái, không chỉ kích thước tổng lớn; space là danh từ có thể chỉ không gian, spacious là tính từ chứ không viết spaceful."
+    ],
+    [
+      "temporarily",
+      "tạm thời",
+      "temporarily closed; temporarily unavailable",
+      "The entrance is temporarily closed for repairs.",
+      "Lối vào tạm đóng để sửa chữa.",
+      "Temporarily nhấn mạnh tình trạng dự kiến không kéo dài vĩnh viễn; temporary là tính từ trong a temporary closure. Temporarily closed không cho biết ngày mở lại nếu không có thông tin bổ sung."
+    ],
+    [
+      "thoroughly",
+      "kỹ lưỡng; hoàn toàn",
+      "check thoroughly; thoroughly clean",
+      "Please check the figures thoroughly before submitting the report.",
+      "Vui lòng kiểm tra các số liệu kỹ lưỡng trước khi nộp báo cáo.",
+      "Thoroughly bổ nghĩa cho hành động thực hiện đầy đủ hoặc mức độ hoàn toàn; thorough là tính từ. Không nhầm với through là xuyên qua hay throughout là khắp hoặc suốt."
+    ],
+    [
+      "towel",
+      "khăn lau; khăn tắm",
+      "a bath towel; a hand towel",
+      "A clean towel was folded beside the sink.",
+      "Một chiếc khăn sạch được gấp cạnh bồn rửa.",
+      "Towel là danh từ đếm được, với bath towel lớn để lau người và hand towel nhỏ để lau tay; napkin thường là khăn dùng khi ăn, không mặc định thay cho towel."
+    ],
+    [
+      "trash",
+      "rác",
+      "take out the trash; a trash can",
+      "Please put the trash in the container near the exit.",
+      "Vui lòng bỏ rác vào thùng gần lối ra.",
+      "Trash thường không đếm được trong tiếng Anh-Mỹ; rubbish là từ Anh-Anh gần nghĩa. Trash cũng là động từ phá hỏng hoặc chê bai mạnh, không phải nghĩa rác trong mọi câu."
+    ],
+    [
+      "unattended",
+      "không có người trông coi",
+      "unattended luggage; leave unattended",
+      "Do not leave your bag unattended in the waiting area.",
+      "Đừng để túi không có người trông trong khu chờ.",
+      "Unattended mô tả vật hoặc nơi không được giám sát, không tự có nghĩa bị bỏ rơi vĩnh viễn; unattended luggage có thể là hành lý chỉ tạm thời không có người đứng cạnh."
+    ],
+    [
+      "usage",
+      "cách dùng; mức sử dụng",
+      "energy usage; word usage",
+      "The report compares electricity usage across the three offices.",
+      "Báo cáo so sánh mức sử dụng điện ở ba văn phòng.",
+      "Usage thường là mức sử dụng nguồn lực hoặc cách dùng từ theo quy ước; use rộng hơn và vừa là danh từ vừa là động từ. Không dùng usage làm động từ thay use."
+    ],
+    [
+      "vacuum",
+      "máy hút bụi; môi trường chân không",
+      "a vacuum cleaner; a vacuum chamber",
+      "The vacuum cleaner is stored behind the kitchen door.",
+      "Máy hút bụi được cất phía sau cửa bếp.",
+      "Vacuum có thể chỉ chân không hoặc viết ngắn cho vacuum cleaner trong ngữ cảnh dọn dẹp; cũng là động từ hút bụi. Chính tả có hai chữ u liền nhau."
+    ],
+    [
+      "windy",
+      "nhiều gió",
+      "a windy day; windy conditions",
+      "The ferry was delayed by windy conditions.",
+      "Chuyến phà bị chậm do điều kiện nhiều gió.",
+      "Windy là tính từ chỉ có nhiều gió, không phải windful; wind là danh từ tương ứng. Windy với nghĩa dài dòng có thể xuất hiện trong mô tả văn phong nhưng ít gặp hơn."
+    ],
+    [
+      "wireless",
+      "máy thu thanh; không dây",
+      "a wireless set; wireless internet",
+      "The old wireless still receives the local radio station.",
+      "Chiếc máy thu thanh cũ vẫn thu được đài địa phương.",
+      "Wireless dùng như danh từ chỉ radio là cách gọi cũ, nhất là tiếng Anh-Anh; hiện nay thường gặp tính từ wireless trong kết nối không dây. Không phải mọi kết nối wireless đều là Wi-Fi."
+    ],
+    [
+      "yearly",
+      "hằng năm; theo năm",
+      "a yearly review; renew yearly",
+      "The membership must be renewed yearly.",
+      "Tư cách thành viên phải được gia hạn hằng năm.",
+      "Yearly là trạng từ trong renew yearly và tính từ trong a yearly review; annual thường là tính từ cùng nghĩa. Hằng năm không tự cho biết ngày cụ thể nếu lịch chưa được nêu."
+    ]
+  ]
+}

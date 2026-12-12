@@ -1,0 +1,447 @@
+{
+  "version": "1.0.0",
+  "sourceActivity": "6892",
+  "authorship": "Mục từ đối chiếu với Study4 ngày 09/12/2026; nghĩa, cụm từ, ví dụ, bản dịch và ghi chú do Aucora biên soạn độc lập. Chưa có kiểm định giáo viên độc lập.",
+  "words": [
+    [
+      "adapter",
+      "bộ chuyển đổi kết nối hoặc nguồn",
+      "a power adapter; a travel adapter",
+      "You need an adapter to connect this monitor.",
+      "Bạn cần bộ chuyển đổi để nối màn hình này.",
+      "Adapter là thiết bị giúp hai chuẩn kết nối/nguồn tương thích. Không phải adapter ổ cắm nào cũng đổi điện áp; kiểm thông số, không suy chức năng từ tên chung."
+    ],
+    [
+      "advisable",
+      "nên làm, được khuyên là phù hợp",
+      "advisable to book; highly advisable",
+      "It is advisable to reserve a seat before Friday.",
+      "Nên đặt chỗ trước thứ Sáu.",
+      "Advisable là tính từ trong it is advisable to V; advise là động từ, advice là danh từ. Nói nên làm không tự biến thành một quy định bắt buộc."
+    ],
+    [
+      "archive",
+      "kho lưu trữ hồ sơ; tập tài liệu lưu",
+      "a digital archive; search the archive",
+      "The archive contains reports from the last decade.",
+      "Kho lưu trữ chứa báo cáo của thập niên trước.",
+      "Archive có thể chỉ kho/tập hồ sơ và cũng có thể là động từ lưu trữ. Lưu vào archive không mặc nhiên xóa vĩnh viễn hay bảo đảm mọi tài liệu còn truy cập công khai."
+    ],
+    [
+      "artistic",
+      "thuộc nghệ thuật; có năng khiếu nghệ thuật",
+      "artistic skill; an artistic director",
+      "The artistic director selected the exhibition's theme.",
+      "Giám đốc nghệ thuật chọn chủ đề triển lãm.",
+      "Artistic mô tả nghệ thuật hoặc khả năng sáng tạo; artificial là nhân tạo, không phải cùng nghĩa. Artist là người làm nghệ thuật, artistry là kỹ năng thể hiện."
+    ],
+    [
+      "assurance",
+      "lời bảo đảm; sự tin chắc",
+      "an assurance that; quality assurance",
+      "We received an assurance that the parts would arrive today.",
+      "Chúng tôi nhận được lời bảo đảm linh kiện sẽ đến hôm nay.",
+      "Assurance là lời/sự bảo đảm; insurance là bảo hiểm. Quality assurance là hoạt động bảo đảm chất lượng, không tự khẳng định không thể có lỗi ở mọi sản phẩm."
+    ],
+    [
+      "athletic",
+      "thuộc thể thao; khỏe và nhanh nhẹn",
+      "athletic equipment; athletic ability",
+      "The school ordered new athletic equipment.",
+      "Trường đặt mua thiết bị thể thao mới.",
+      "Athletic là tính từ, athlete là vận động viên. Athletic equipment mô tả mục đích dùng, không có nghĩa thiết bị ấy tự khiến người dùng trở thành vận động viên."
+    ],
+    [
+      "attire",
+      "trang phục theo hoàn cảnh",
+      "formal attire; business attire",
+      "Formal attire is required at the evening reception.",
+      "Buổi tiệc chiêu đãi tối yêu cầu trang phục trang trọng.",
+      "Attire thường không đếm được khi nói trang phục theo một phong cách. A suit là một bộ vest đếm được; không thường nói three attires để đếm ba bộ đồ."
+    ],
+    [
+      "auditor",
+      "kiểm toán viên",
+      "an external auditor; a financial auditor",
+      "The auditor requested copies of the receipts.",
+      "Kiểm toán viên yêu cầu bản sao các biên nhận.",
+      "Auditor kiểm tra hồ sơ/quy trình theo nhiệm vụ kiểm toán; accountant ghi chép và xử lý kế toán. Hai vai trò có liên quan nhưng không phải từ đồng nghĩa hoàn toàn."
+    ],
+    [
+      "bankruptcy",
+      "tình trạng/thủ tục phá sản",
+      "file for bankruptcy; bankruptcy proceedings",
+      "The company filed for bankruptcy after months of losses.",
+      "Công ty nộp đơn xin phá sản sau nhiều tháng thua lỗ.",
+      "Bankruptcy là trạng thái/thủ tục pháp lý, không đồng nghĩa đơn giản hết tiền mặt trong ngày. File for chưa có nghĩa mọi thủ tục đã hoàn tất; đọc đúng giai đoạn được nêu."
+    ],
+    [
+      "bulk",
+      "khối lượng lớn; phần lớn",
+      "buy in bulk; the bulk of",
+      "Buying in bulk can reduce packaging costs.",
+      "Mua số lượng lớn có thể giảm chi phí đóng gói.",
+      "In bulk nghĩa mua/xử lý số lượng lớn; the bulk of lại là phần lớn của một lượng. Bulk không tự cho biết chính xác bao nhiêu món hoặc bảo đảm giá thấp hơn trong mọi trường hợp."
+    ],
+    [
+      "butter",
+      "bơ từ sữa",
+      "melted butter; a packet of butter",
+      "The recipe uses butter rather than oil.",
+      "Công thức dùng bơ thay cho dầu.",
+      "Butter thường không đếm được trong nghĩa thực phẩm, nên some butter hoặc a packet of butter. Peanut butter là bơ đậu phộng, không mặc nhiên là bơ sữa thông thường."
+    ],
+    [
+      "centimeter",
+      "xentimét, đơn vị một phần trăm mét",
+      "one centimeter; a centimeter wide",
+      "Leave a gap of one centimeter around the label.",
+      "Chừa khe rộng một xentimét quanh nhãn.",
+      "Centimeter là cách viết Mỹ; centimetre là biến thể Anh. Một centimet bằng một phần trăm mét; không nhầm centimeter với millimeter vì hai đơn vị khác nhau mười lần."
+    ],
+    [
+      "circulate",
+      "luân chuyển; phổ biến cho nhiều người",
+      "circulate a memo; circulate information",
+      "Please circulate the updated timetable to all staff.",
+      "Vui lòng phổ biến lịch cập nhật tới toàn bộ nhân viên.",
+      "Circulate có thể nhận tân ngữ khi phát tài liệu hoặc không nhận khi chất lỏng/không khí lưu thông. Circulation là danh từ; không nhầm với calculate là tính toán."
+    ],
+    [
+      "comb",
+      "chải bằng lược; rà tìm kỹ",
+      "comb your hair; comb through records",
+      "Please comb through the records for the missing entry.",
+      "Vui lòng rà kỹ hồ sơ để tìm mục bị thiếu.",
+      "Comb là động từ chải hoặc rà soát kỹ khi đi với through; cũng là chiếc lược ở nghĩa danh từ. Comb through records không có nghĩa dùng lược chải hồ sơ."
+    ],
+    [
+      "comfortably",
+      "một cách thoải mái; dễ dàng vượt mức",
+      "sit comfortably; comfortably ahead",
+      "Twenty guests can sit comfortably in this room.",
+      "Hai mươi khách có thể ngồi thoải mái trong phòng này.",
+      "Comfortably là trạng từ; comfortable là tính từ. Can sit comfortably cho biết sức chứa với mức thoải mái, có thể thấp hơn sức chứa tối đa khi kê ghế chật."
+    ],
+    [
+      "fog",
+      "sương mù",
+      "dense fog; a fog warning",
+      "Dense fog delayed the morning flights.",
+      "Sương mù dày làm chậm các chuyến bay sáng.",
+      "Fog thường không đếm được khi nói điều kiện thời tiết, còn a fog có thể chỉ một đợt/màn sương. Fog khác smoke là khói; foggy là tính từ có sương mù."
+    ],
+    [
+      "formally",
+      "một cách chính thức hoặc trang trọng",
+      "formally announce; formally dressed",
+      "The board will formally announce the decision tomorrow.",
+      "Hội đồng sẽ chính thức công bố quyết định ngày mai.",
+      "Formally có thể nói nghi thức/chính thức hoặc ăn mặc trang trọng. Formerly nghĩa trước đây, chỉ khác một phần chữ nhưng khác thông tin thời gian hoàn toàn."
+    ],
+    [
+      "gram",
+      "gam, đơn vị khối lượng",
+      "one gram; a gram of salt",
+      "Add one gram of salt to the mixture.",
+      "Thêm một gam muối vào hỗn hợp.",
+      "Gram là danh từ đếm được chỉ đơn vị; salt là chất không đếm được trong ví dụ. Không bỏ of khi nối lượng đo với chất: a gram of salt."
+    ],
+    [
+      "handbook",
+      "sổ tay hướng dẫn hoặc tra cứu",
+      "an employee handbook; a safety handbook",
+      "The handbook explains the company's leave policy.",
+      "Sổ tay giải thích quy định nghỉ phép của công ty.",
+      "Handbook là tài liệu hướng dẫn/tra cứu, thường gồm các quy tắc hoặc thông tin có cấu trúc. Notebook chủ yếu là sổ ghi chép, không mặc nhiên có hướng dẫn sẵn."
+    ],
+    [
+      "headphone",
+      "một bên tai nghe; thành phần của bộ tai nghe",
+      "a headphone jack; headphone volume",
+      "The headphone jack is beside the charging port.",
+      "Giắc tai nghe nằm cạnh cổng sạc.",
+      "Nguồn ghi headphone dạng số ít, nhưng thiết bị đội đầu thường gọi headphones hoặc a pair of headphones. Headphone vẫn tự nhiên khi bổ nghĩa danh từ như headphone jack; không dạy one headphone luôn là cả bộ."
+    ],
+    [
+      "heater",
+      "thiết bị sưởi, làm nóng",
+      "an electric heater; a water heater",
+      "The heater switches off when the room reaches the set temperature.",
+      "Máy sưởi tắt khi phòng đạt nhiệt độ đã đặt.",
+      "Heater là thiết bị tạo nhiệt; heating là hệ thống/quá trình sưởi. Water heater làm nóng nước, khác space heater sưởi không gian; đọc danh từ phụ để xác định loại."
+    ],
+    [
+      "helmet",
+      "mũ bảo hộ",
+      "a safety helmet; a bicycle helmet",
+      "Every visitor must wear a helmet on the construction site.",
+      "Mọi khách phải đội mũ bảo hộ tại công trường.",
+      "Helmet là mũ bảo vệ, không phải mọi hat đều có chức năng bảo hộ. Wear a helmet là đội mũ; không suy mọi loại helmet đáp ứng cùng tiêu chuẩn chỉ từ từ này."
+    ],
+    [
+      "hiker",
+      "người đi bộ đường dài",
+      "an experienced hiker; a group of hikers",
+      "The hiker followed the marked trail.",
+      "Người đi bộ đường dài đi theo lối có đánh dấu.",
+      "Hiker chỉ người đi bộ đường dài, thường ở thiên nhiên; hike là chuyến/việc đi. Không nhầm hitchhiker là người đi nhờ xe, dù có một phần chữ giống nhau."
+    ],
+    [
+      "homeless",
+      "không có nơi ở ổn định",
+      "homeless residents; a homeless shelter",
+      "The centre provides meals for homeless residents.",
+      "Trung tâm cung cấp bữa ăn cho người không có nơi ở ổn định.",
+      "Homeless là tính từ; the homeless có thể chỉ một nhóm người. Không gắn thêm định kiến về công việc hay hoàn cảnh cá nhân chỉ từ tình trạng nhà ở được nêu."
+    ],
+    [
+      "lighter",
+      "nhẹ hơn; sáng màu hơn",
+      "a lighter bag; a lighter shade",
+      "The lighter bag is easier to carry upstairs.",
+      "Chiếc túi nhẹ hơn dễ mang lên lầu hơn.",
+      "Lighter ở đây là so sánh hơn của light, không phải chiếc bật lửa ở nghĩa danh từ. Với shade/color nó có thể là nhạt/sáng hơn, không nói khối lượng."
+    ],
+    [
+      "loudly",
+      "với âm lượng lớn",
+      "speak loudly; laugh loudly",
+      "Please do not speak loudly near the recording room.",
+      "Vui lòng đừng nói to gần phòng thu.",
+      "Loudly là trạng từ mô tả âm lượng của hành động; loud là tính từ và cũng có một số cách dùng trạng từ. Loudly không tự hàm ý người nói tức giận."
+    ],
+    [
+      "loyalty",
+      "sự trung thành, gắn bó",
+      "customer loyalty; a loyalty programme",
+      "The new programme rewards customer loyalty.",
+      "Chương trình mới thưởng cho sự gắn bó của khách hàng.",
+      "Loyalty là danh từ, loyal là tính từ. Loyalty programme là chương trình giữ khách/quà cho khách thường xuyên, không đồng nghĩa nghĩa vụ khách phải chỉ mua một thương hiệu."
+    ],
+    [
+      "microwave",
+      "lò vi sóng; vi sóng",
+      "a microwave oven; heat in the microwave",
+      "The microwave is available in the staff kitchen.",
+      "Lò vi sóng có sẵn trong bếp nhân viên.",
+      "Microwave trong ngữ cảnh bếp thường viết ngắn cho microwave oven; còn trong kỹ thuật có thể là sóng điện từ. Nó cũng là động từ hâm bằng lò vi sóng trong câu khác."
+    ],
+    [
+      "misidentify",
+      "nhận diện hoặc xác định sai",
+      "misidentify a person; misidentify a fault",
+      "The report may misidentify the cause of the failure.",
+      "Báo cáo có thể xác định sai nguyên nhân hỏng hóc.",
+      "Mis- nói việc xác định sai, không phải thiếu xác định. Identify là nhận diện, misidentification là danh từ; nhận sai nguyên nhân không tự cho biết đó là hành vi cố ý."
+    ],
+    [
+      "neat",
+      "gọn gàng, ngăn nắp",
+      "a neat desk; neat handwriting",
+      "Keep the display neat throughout the exhibition.",
+      "Giữ khu trưng bày gọn gàng suốt triển lãm.",
+      "Neat thường mô tả trật tự/gọn hoặc cách viết rõ. Clean nhấn sạch bụi/bẩn; một bàn có thể neat nhưng chưa clean, nên không coi hai từ luôn đồng nghĩa."
+    ],
+    [
+      "nomination",
+      "sự hoặc đề cử cho vị trí/giải thưởng",
+      "a nomination for; submit a nomination",
+      "Her nomination for the award surprised the team.",
+      "Việc cô ấy được đề cử giải thưởng khiến nhóm bất ngờ.",
+      "Nomination là bước đề cử, không phải đã giành giải hoặc đã được bổ nhiệm. Nominate là động từ; nominee là người được đề cử."
+    ],
+    [
+      "officially",
+      "một cách chính thức, được cơ quan công nhận",
+      "officially open; officially confirm",
+      "The museum will officially open in June.",
+      "Bảo tàng sẽ chính thức mở cửa vào tháng Sáu.",
+      "Officially nói tình trạng công bố/công nhận chính thức. A trial opening có thể xảy ra trước officially open; không suy cơ sở chưa từng đón ai trước mốc chính thức."
+    ],
+    [
+      "outfit",
+      "bộ trang phục; một tổ chức nhỏ theo ngữ cảnh",
+      "a formal outfit; a complete outfit",
+      "She chose a formal outfit for the ceremony.",
+      "Cô ấy chọn bộ trang phục trang trọng cho buổi lễ.",
+      "Outfit ở đây là bộ quần áo phối cùng nhau, khác từng món như jacket. Trong business outfit nó có thể chỉ một cơ sở/nhóm kinh doanh; cần xét danh từ đi cùng."
+    ],
+    [
+      "pastry",
+      "bột bánh ngọt; bánh làm từ bột đó",
+      "a cheese pastry; a pastry chef",
+      "The café offers a fresh pastry with every breakfast set.",
+      "Quán có một chiếc bánh tươi trong mỗi suất ăn sáng.",
+      "Pastry không đếm được khi nói loại bột, đếm được khi nói một chiếc bánh. Pastry chef là đầu bếp bánh; không phải mọi cake hoặc bread đều được gọi pastry."
+    ],
+    [
+      "personalize",
+      "tùy chỉnh cho từng người, cá nhân hóa",
+      "personalize a message; personalize a service",
+      "You can personalize the invitation with the guest's name.",
+      "Bạn có thể cá nhân hóa thiệp mời bằng tên khách.",
+      "Personalize là điều chỉnh nội dung/thiết kế theo cá nhân. Personal là tính từ riêng tư/cá nhân, personalized là đã được chỉnh; không suy cá nhân hóa đồng nghĩa công khai dữ liệu riêng."
+    ],
+    [
+      "poorly",
+      "một cách kém, không đạt tốt",
+      "perform poorly; poorly designed",
+      "The old display was poorly lit.",
+      "Khu trưng bày cũ được chiếu sáng kém.",
+      "Poorly là trạng từ trong poorly lit/performed poorly. Poor là tính từ; poorly còn có thể là tính từ không khỏe trong tiếng Anh Anh, khác nghĩa chất lượng làm việc ở đây."
+    ],
+    [
+      "prestigious",
+      "có uy tín và được kính trọng",
+      "a prestigious award; a prestigious institution",
+      "The designer received a prestigious industry award.",
+      "Nhà thiết kế nhận giải thưởng uy tín trong ngành.",
+      "Prestigious mô tả danh tiếng/uy tín, không phải một cấp chứng nhận pháp lý riêng. Prestige là danh từ; một lời quảng cáo prestigious cần phân biệt với bằng chứng đánh giá cụ thể."
+    ],
+    [
+      "purser",
+      "nhân viên phụ trách dịch vụ/hành chính trên tàu hoặc máy bay",
+      "a ship's purser; the chief purser",
+      "The purser helped the passenger locate the cabin.",
+      "Nhân viên phụ trách dịch vụ giúp hành khách tìm khoang.",
+      "Purser thường là chức danh trên tàu, đôi khi hàng không, phụ trách giấy tờ/tiền hoặc dịch vụ hành khách theo tổ chức. Không phải đồng nghĩa mọi flight attendant hay người lái tàu."
+    ],
+    [
+      "reassure",
+      "trấn an, làm ai yên tâm trở lại",
+      "reassure a client; reassure someone that",
+      "We should reassure the client that support remains available.",
+      "Chúng ta nên trấn an khách rằng dịch vụ hỗ trợ vẫn có.",
+      "Reassure thường có người lo lắng làm tân ngữ và có thể theo that-clause. Assure nhấn bảo đảm điều gì; reassure nhấn xoa dịu sự lo, không tự chứng minh mọi rủi ro đã hết."
+    ],
+    [
+      "resume",
+      "tiếp tục lại sau gián đoạn",
+      "resume work; resume a meeting",
+      "We will resume the meeting after a short break.",
+      "Chúng tôi sẽ tiếp tục cuộc họp sau giờ nghỉ ngắn.",
+      "Resume ở đây là động từ tiếp tục và nhấn âm sau. Résumé là hồ sơ nghề nghiệp ở nghĩa danh từ, phát âm khác; không dịch resume the meeting thành hồ sơ cuộc họp."
+    ],
+    [
+      "reunion",
+      "cuộc gặp lại sau thời gian xa cách",
+      "a family reunion; a school reunion",
+      "The school reunion will take place in the old dining hall.",
+      "Buổi họp mặt cựu học sinh sẽ diễn ra ở nhà ăn cũ.",
+      "Reunion nhấn những người từng quen gặp lại; meeting là cuộc gặp/họp nói chung. Không nhầm union là tổ chức/liên minh hoặc công đoàn trong một số ngữ cảnh."
+    ],
+    [
+      "revolutionize",
+      "thay đổi căn bản cách làm",
+      "revolutionize production; revolutionize communication",
+      "The new process could revolutionize how we recycle packaging.",
+      "Quy trình mới có thể thay đổi căn bản cách chúng tôi tái chế bao bì.",
+      "Revolutionize mạnh hơn improve: nói sự thay đổi sâu rộng. Could chỉ khả năng, không chứng minh công nghệ đã tạo tác động như quảng bá; revolution là danh từ."
+    ],
+    [
+      "seafood",
+      "hải sản dùng làm thực phẩm",
+      "fresh seafood; a seafood restaurant",
+      "The restaurant serves seafood from local suppliers.",
+      "Nhà hàng phục vụ hải sản từ nhà cung cấp địa phương.",
+      "Seafood thường không đếm được khi nói nhóm thực phẩm, có thể gồm cá và động vật có vỏ. Không coi seafood tự đồng nghĩa mọi món đều có tôm hoặc phù hợp mọi chế độ ăn."
+    ],
+    [
+      "signify",
+      "biểu thị, có nghĩa là",
+      "signify a change; signify agreement",
+      "A green light can signify that the door is unlocked.",
+      "Đèn xanh có thể báo hiệu cửa đã được mở khóa.",
+      "Signify diễn đạt ý nghĩa/dấu hiệu, không phải ký tên như sign a form. Can signify phụ thuộc quy ước hệ thống; không áp màu đèn này cho mọi thiết bị."
+    ],
+    [
+      "slot",
+      "khe; khoảng thời gian được phân lịch",
+      "a time slot; a card slot",
+      "The only free slot is at three tomorrow.",
+      "Khoảng giờ trống duy nhất là ba giờ ngày mai.",
+      "Slot có thể là khe vật lý hoặc một ô thời gian. Trong free slot lịch hẹn, nó không phải khe cắm thiết bị; available slot chưa tự cho biết đã đặt giữ."
+    ],
+    [
+      "steer",
+      "lái, điều hướng hoặc dẫn dắt",
+      "steer a vehicle; steer a discussion",
+      "The chair will steer the discussion back to the budget.",
+      "Chủ tọa sẽ hướng cuộc thảo luận trở lại vấn đề ngân sách.",
+      "Steer dùng nghĩa lái xe/tàu hoặc dẫn hướng thảo luận. Steering là dạng ing/danh từ; steer a discussion không có nghĩa điều khiển người khác bằng phương tiện vật lý."
+    ],
+    [
+      "sue",
+      "khởi kiện một bên theo pháp luật",
+      "sue a company; sue for damages",
+      "The customer may sue the supplier for damages.",
+      "Khách hàng có thể khởi kiện nhà cung cấp để đòi bồi thường.",
+      "Sue là đưa yêu cầu ra tòa, khác complain là khiếu nại/phàn nàn nói chung. May sue chỉ khả năng; không khẳng định khách có căn cứ thắng hoặc tòa đã xử."
+    ],
+    [
+      "superb",
+      "rất xuất sắc, cực kỳ tốt",
+      "superb service; a superb performance",
+      "The guide gave a superb explanation of the collection.",
+      "Hướng dẫn viên giải thích bộ sưu tập rất xuất sắc.",
+      "Superb là tính từ đánh giá cao, không phải dạng so sánh nhất ngữ pháp của super. Superbly là trạng từ; a superb guide và performed superbly có vị trí khác nhau."
+    ],
+    [
+      "traditionally",
+      "theo truyền thống, từ trước tới nay",
+      "traditionally made; traditionally associated",
+      "The festival traditionally begins with a community meal.",
+      "Lễ hội theo truyền thống bắt đầu bằng bữa ăn cộng đồng.",
+      "Traditionally nói tập quán thường kéo dài qua thời gian, không phải luật buộc mọi lần đều giống nhau. Traditional là tính từ trước danh từ; tradition là danh từ."
+    ],
+    [
+      "tremendous",
+      "rất lớn về mức độ; tuyệt vời theo ngữ cảnh",
+      "tremendous effort; tremendous growth",
+      "The volunteers made a tremendous effort to prepare the hall.",
+      "Tình nguyện viên bỏ công sức rất lớn chuẩn bị hội trường.",
+      "Tremendous có thể nhấn độ lớn hoặc khen rất tốt. Tremendous noise vẫn là tiếng ồn rất lớn, không nhất thiết tích cực; tremendously là trạng từ."
+    ],
+    [
+      "underway",
+      "đang diễn ra, đã bắt đầu thực hiện",
+      "get underway; already underway",
+      "Repairs are underway in the east wing.",
+      "Việc sửa chữa đang diễn ra ở cánh phía đông.",
+      "Underway thường dùng sau be hoặc get, không có nghĩa công việc đã hoàn thành. In progress gần nghĩa; under way cũng là cách viết hai từ được dùng."
+    ],
+    [
+      "unpleasant",
+      "khó chịu, không dễ chịu",
+      "an unpleasant smell; an unpleasant experience",
+      "An unpleasant smell came from the storeroom.",
+      "Mùi khó chịu phát ra từ kho.",
+      "Unpleasant là tính từ phủ định của pleasant; có thể mô tả mùi, tình huống hoặc cách cư xử. Không tự suy nguồn gây hại sức khỏe chỉ vì một mùi được mô tả unpleasant."
+    ],
+    [
+      "violin",
+      "đàn vĩ cầm",
+      "play the violin; a violin case",
+      "She brought her violin to the rehearsal.",
+      "Cô ấy mang đàn vĩ cầm đến buổi tập.",
+      "Violin là nhạc cụ dây thường kéo bằng vĩ, khác guitar. A violin đếm một cây đàn; play the violin nói hoạt động chơi nhạc cụ theo mẫu thông dụng."
+    ],
+    [
+      "ward",
+      "khu/phòng bệnh; đơn vị hành chính theo ngữ cảnh",
+      "a hospital ward; a children's ward",
+      "The visitor asked for directions to the maternity ward.",
+      "Khách hỏi đường đến khu sản của bệnh viện.",
+      "Ward trong bệnh viện là khu/phòng dành một nhóm bệnh nhân, không đồng nghĩa cả bệnh viện. Trong địa chỉ/chính quyền có thể là phường hoặc khu bầu cử, cần xét ngữ cảnh."
+    ],
+    [
+      "worthwhile",
+      "đáng công sức hoặc thời gian bỏ ra",
+      "a worthwhile project; worthwhile to consider",
+      "The training was a worthwhile use of our afternoon.",
+      "Buổi đào tạo là cách sử dụng buổi chiều đáng công.",
+      "Worthwhile đánh giá lợi ích xứng với công/thời gian, khác worth thường cần cụm theo sau như worth the cost. Không viết worthwhile of; cách dùng của worthy cũng khác."
+    ]
+  ]
+}

@@ -16,7 +16,7 @@ export function ownershipOverlay(trial){
  edit('apps/home/lib/api.ts',"const url = new URL(req.url), store = injected ?? getStore(auth.user.id);","const url = new URL(req.url),scope=await workspace(auth.client,auth.user.id,url.searchParams.get('workspaceId')),store=injected??getStore(scope);");
  edit('apps/home/lib/api.ts','if (!(error instanceof ValidationError)) console.error(error);',"if(error instanceof AccessDenied)return send(403,{error:error.message});\n    if (!(error instanceof ValidationError)) console.error(error);");
  edit('apps/home/components/faedra.tsx',"fetch('/api/'+path,", "fetch('/api/'+path+(new URLSearchParams(location.search).get('workspaceId')?'?workspaceId='+encodeURIComponent(new URLSearchParams(location.search).get('workspaceId')!):''),");
- edit('apps/lexora/src/server-core.ts',"send(res,[store.profile(account.profileId)]);","send(res,store.profiles().filter(p=>account.readableIds.includes(p.id)));");
- edit('apps/lexora/src/server-core.ts',"path.split('/')[3]!==account.profileId","!account.readableIds.includes(path.split('/')[3])");
+ edit('apps/aucora/src/server-core.ts',"send(res,[store.profile(account.profileId)]);","send(res,store.profiles().filter(p=>account.readableIds.includes(p.id)));");
+ edit('apps/aucora/src/server-core.ts',"path.split('/')[3]!==account.profileId","!account.readableIds.includes(path.split('/')[3])");
  writeFileSync(trial+'/ownership-overlay.json',JSON.stringify({version:1,scope:'synthetic-local-only'}));
 }

@@ -27,17 +27,17 @@ export function apply(){
  assert.equal(users.length,2);
  const manifest=JSON.stringify({source:'explicit-local-5b-fixtures',users:users.map(u=>({id:u.id,learnerId:u.learnerId})).sort((a,b)=>a.id.localeCompare(b.id))});
  const digestSource=hash(manifest),source='c5000000-0000-4000-8000-000000000001';
- sql(`BEGIN;insert into core.source_instances values('${source}','lexora','explicit-local-5b-fixtures',${q(digestSource)}) on conflict do nothing;
+ sql(`BEGIN;insert into core.source_instances values('${source}','aucora','explicit-local-5b-fixtures',${q(digestSource)}) on conflict do nothing;
  do $$begin if exists(select from core.source_instances where id='${source}' and snapshot_sha256<>${q(digestSource)}) then raise exception 'Fixture source changed: restore its checkpoint instead of guessing ownership';end if;end $$;
  ${users.map(u=>{uuid(u.id);uuid(u.learnerId);assert.match(u.email,/^fixture-(alice|bob)@faedra\.test$/);return `
  insert into core.users(id) select id from auth.users where id='${u.id}' and email=${q(u.email)} and email_confirmed_at is not null on conflict do nothing;
- insert into core.user_app_access(user_id,app) select '${u.id}',app from unnest(array['home','perlora','lexora'])app on conflict do nothing;
+ insert into core.user_app_access(user_id,app) select '${u.id}',app from unnest(array['home','perlora','aucora'])app on conflict do nothing;
  insert into core.workspaces(owner_user_id) values('${u.id}') on conflict do nothing;
- insert into lexora.learners(id,owner_user_id,name) values('${u.learnerId}','${u.id}',${q('Synthetic '+u.email.split('@')[0])}) on conflict do nothing;
+ insert into aucora.learners(id,owner_user_id,name) values('${u.learnerId}','${u.id}',${q('Synthetic '+u.email.split('@')[0])}) on conflict do nothing;
  insert into core.entity_links(source_id,entity_kind,legacy_id,user_id,learner_id,proof_kind,snapshot_sha256) values('${source}','profile','${u.learnerId}','${u.id}','${u.learnerId}','explicit_fixture',${q(digestSource)}) on conflict do nothing;`;}).join('\n')}
  COMMIT;`);
  for(const user of users){
-  assert.equal(sql(`select owner_user_id::text from lexora.learners where id='${uuid(user.learnerId)}';`),user.id,'Learner already belongs to another identity');
+  assert.equal(sql(`select owner_user_id::text from aucora.learners where id='${uuid(user.learnerId)}';`),user.id,'Learner already belongs to another identity');
   const workspace=sql(`select id::text from core.workspaces where owner_user_id='${user.id}';`);uuid(workspace);
   const old=trial+'/data/home/'+user.id+'.sqlite',dest=trial+'/data/home/'+workspace+'.sqlite';
   if(existsSync(old)&&!existsSync(dest)){cpSync(old,dest);for(const suffix of ['-wal','-shm'])if(existsSync(old+suffix))cpSync(old+suffix,dest+suffix);}
@@ -57,7 +57,7 @@ export function approveClaim(input){
  assert.equal(input.snapshot.source_id,source.id);assert.equal(input.snapshot.app,source.app);
  assert.equal(input.snapshot.legacy_id,input.legacy_id);assert.equal(input.snapshot.entity_kind,input.entity_kind);
  let proof='operator_snapshot';
- if(source.app==='lexora'){
+ if(source.app==='aucora'){
   const credential=input.snapshot.credential;assert.ok(credential&&credential.salt&&credential.password_hash,'Old account proof is required');
   assert.equal(credential.username,input.legacy_username);
   assert.equal(typeof input.legacy_password,'string');assert.ok(input.legacy_password.length<=128);
@@ -75,7 +75,7 @@ export function purgeApp(job){
  if(sql(`select state from core.deletion_jobs where id='${job}' and kind='app';`)==='completed'){console.log('App purge was already completed; no data changed.');return;}
  const folder=resolve(out,'purges',job);mkdirSync(folder,{recursive:true,mode:0o700});
  const scope=JSON.parse(sql(`select core.start_app_purge('${job}');`));
- assert.equal(scope.job_id,job);uuid(scope.user_id);assert.ok(['home','perlora','lexora'].includes(scope.app));
+ assert.equal(scope.job_id,job);uuid(scope.user_id);assert.ok(['home','perlora','aucora'].includes(scope.app));
  // The running/purging state forbids cancellation/writes until a retry finishes.
  const archive=folder+'/local-before.dump';if(!existsSync(archive))writeFileSync(archive,Buffer.from(compose(['exec','-T','db','sh','-c','pg_dump -U supabase_admin -Fc -d postgres | base64 -w0']).trim(),'base64'),{mode:0o600});
  if(scope.app==='home')for(const id of scope.workspaces){
@@ -84,8 +84,8 @@ export function purgeApp(job){
    for(const suffix of ['','-wal','-shm'])rmSync(path+suffix,{force:true});
   }
  }
- if(scope.app==='lexora'){
-  const path=trial+'/data/lexora.sqlite',backup=folder+'/lexora.sqlite';
+ if(scope.app==='aucora'){
+  const path=trial+'/data/aucora.sqlite',backup=folder+'/aucora.sqlite';
   if(!existsSync(backup)){cpSync(path,backup);for(const suffix of ['-wal','-shm'])if(existsSync(path+suffix))cpSync(path+suffix,backup+suffix);}
   const db=new DatabaseSync(path);try{
    db.exec('PRAGMA foreign_keys=ON;BEGIN IMMEDIATE;');

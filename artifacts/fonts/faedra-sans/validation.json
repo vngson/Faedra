@@ -1,0 +1,50 @@
+{
+  "family": "Faedra Sans",
+  "version": "0.200 prototype",
+  "base": "Be Vietnam Pro",
+  "license": "SIL OFL 1.1",
+  "scale_x": 0.99,
+  "scale_y": 1.0,
+  "styles": {
+    "Regular": {
+      "weight": 400,
+      "a_alternates_promoted": 0,
+      "vietnamese_characters": 146,
+      "nfc_nfd_pairs": 146,
+      "encoded_characters": 459,
+      "glyphs": 537,
+      "tabular_digit_advance": 703,
+      "sha256": "8025e90517a17092edf99eb69d791db21be1892ca7b693a28797b1a90c5dc937"
+    },
+    "Medium": {
+      "weight": 500,
+      "a_alternates_promoted": 0,
+      "vietnamese_characters": 146,
+      "nfc_nfd_pairs": 146,
+      "encoded_characters": 459,
+      "glyphs": 537,
+      "tabular_digit_advance": 706,
+      "sha256": "7b729ee584e295d85c6bf5279ec9cf4a28084d43740f0d726fce42fa78bc2986"
+    },
+    "SemiBold": {
+      "weight": 600,
+      "a_alternates_promoted": 0,
+      "vietnamese_characters": 146,
+      "nfc_nfd_pairs": 146,
+      "encoded_characters": 459,
+      "glyphs": 537,
+      "tabular_digit_advance": 709,
+      "sha256": "92ab373cf3a336f627265463bdf4cfd74b3d48b00588250ebbfba4905352d69d"
+    },
+    "Bold": {
+      "weight": 700,
+      "a_alternates_promoted": 0,
+      "vietnamese_characters": 146,
+      "nfc_nfd_pairs": 146,
+      "encoded_characters": 459,
+      "glyphs": 537,
+      "tabular_digit_advance": 713,
+      "sha256": "ddcbe79617e24747a5b0457df3252107b1c8aef2ab5399291ead1a07aea3c565"
+    }
+  }
+}

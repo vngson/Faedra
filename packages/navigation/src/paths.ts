@@ -1,11 +1,11 @@
 import {application,childApplications} from '@faedra/navigation/apps';
-export function integratedPath(path: string, prefix: '/perlora' | '/lexora' | '/nodora', integrated: boolean): string {
+export function integratedPath(path: string, prefix: '/perlora' | '/aucora' | '/solora', integrated: boolean): string {
   if (!integrated || !path.startsWith('/') || path.startsWith('//') || path === prefix || path.startsWith(prefix + '/')) return path;
   return prefix + path;
 }
 
 // Scope resource URLs for rendering while leaving the stored API data unchanged.
-export function resourcePaths<T>(value:T,prefix:'/perlora'|'/lexora'|'/nodora',integrated:boolean):T {
+export function resourcePaths<T>(value:T,prefix:'/perlora'|'/aucora'|'/solora',integrated:boolean):T {
   if(!integrated)return value;
   if(typeof value==='string')return (value.startsWith('/assets/')?integratedPath(value,prefix,true):value) as T;
   if(Array.isArray(value))return value.map(item=>resourcePaths(item,prefix,true)) as T;

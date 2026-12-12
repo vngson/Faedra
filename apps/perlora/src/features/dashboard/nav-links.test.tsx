@@ -61,7 +61,7 @@ describe('Perlora workspace navigation', () => {
 });
 
 describe('shared workspace shell', () => {
-  it.each(['perlora', 'lexora'] as const)('keeps the complete Faedra sidebar while using %s', app => {
+  it.each(['perlora', 'aucora', 'solora'] as const)('keeps the complete Faedra sidebar while using %s', app => {
     const html = renderToStaticMarkup(<FaedraShell app={app}><main>Nội dung ứng dụng</main></FaedraShell>);
     const sidebar = html.match(/<aside\b[\s\S]*?<\/aside>/)?.[0] ?? '';
     const header = html.match(/<header\b[\s\S]*?<\/header>/)?.[0] ?? '';
@@ -75,7 +75,6 @@ describe('shared workspace shell', () => {
     for (const [label, href] of [
       ['Tổng quan', '/'],
       ['Lịch gia đình', '/calendar'],
-      ['Việc cần làm', '/tasks'],
       ['Sức khỏe', '/health'],
       ['Bếp & mua sắm', '/kitchen'],
       ['Nhà cửa', '/house'],
@@ -89,13 +88,15 @@ describe('shared workspace shell', () => {
       expect(headerLinks.some(link => link.href === href && link.text === label), label).toBe(false);
     }
     expect(links.some(link => link.href === '/settings' && link.text.startsWith('Cài đặt'))).toBe(true);
+    expect(links.some(link=>link.href==='/tasks')).toBe(false);
     expect(sidebar).toContain('Không gian riêng');
     expect(sidebar).toContain('Gia đình');
     expect(sidebar).toContain('<p class="faedra-frame__label">Hệ sinh thái</p>');
     expect(sidebar).toContain('aria-label="Hệ sinh thái"');
     for (const [id, label, href] of [
       ['perlora', 'Tài chính cá nhân Perlora', '/perlora/vi/dashboard'],
-      ['lexora', 'Học ngoại ngữ Lexora', '/lexora'],
+      ['aucora', 'Học ngoại ngữ Aucora', '/aucora'],
+      ['solora', 'Quản lý công việc Solora', '/solora'],
     ]) {
       expect(links.filter(link => link.href === href && link.text === label)).toEqual([
         { href, text: label, current: id === app },
@@ -104,8 +105,8 @@ describe('shared workspace shell', () => {
   });
 
   it.each([
-    ['perlora', 'Perlora', 'Quản lý tài chính cá nhân', '/assets/perlora-emblem.webp'],
-    ['lexora', 'Lexora', 'Không gian học ngoại ngữ', '/assets/lexora-emblem.webp'],
+    ['perlora', 'Perlora', 'Tài chính cá nhân', '/assets/perlora-emblem.webp'],
+    ['aucora', 'Aucora', 'Học ngoại ngữ', '/assets/aucora-emblem.webp'],
   ] as const)('provides unique topbar slots and the correct identity for %s', (app, name, caption, image) => {
     const html = renderToStaticMarkup(<FaedraShell app={app}><main>Nội dung ứng dụng</main></FaedraShell>);
     const header = html.match(/<header\b[\s\S]*?<\/header>/)?.[0] ?? '';
@@ -126,13 +127,13 @@ describe('shared workspace shell', () => {
 
 describe('one ecosystem sidebar in every app',()=>{
   it('shares all markup and logos; only the current destination changes',()=>{
-    const aside=(app:'home'|'perlora'|'lexora')=>renderToStaticMarkup(<FaedraSidebar app={app}/>).replace(/ aria-current="page"/g,'');
-    expect(aside('home')).toBe(aside('perlora'));expect(aside('home')).toBe(aside('lexora'));
-    for(const image of ['perlora-emblem.webp','lexora-emblem.webp'])expect(aside('home')).toContain(image);
+    const aside=(app:'home'|'perlora'|'aucora'|'solora')=>renderToStaticMarkup(<FaedraSidebar app={app}/>).replace(/ aria-current="page"/g,'');
+    expect(aside('home')).toBe(aside('perlora'));expect(aside('home')).toBe(aside('aucora'));expect(aside('home')).toBe(aside('solora'));
+    for(const image of ['perlora-emblem.webp','aucora-emblem.webp'])expect(aside('home')).toContain(image);
   });
   it('preserves custom app links and marks the exact Home section',()=>{
-    const html=renderToStaticMarkup(<FaedraSidebar app="home" activeSection="tasks" appLinks={[{id:'custom',name:'App riêng',url:'https://example.com',icon:'grid'}]}/>);
-    expect(html).toContain('href="/tasks" aria-current="page"');expect(html).toContain('https://example.com');expect(html).toContain('App riêng');
+    const html=renderToStaticMarkup(<FaedraSidebar app="home" activeSection="calendar" appLinks={[{id:'custom',name:'App riêng',url:'https://example.com',icon:'grid'}]}/>);
+    expect(html).toContain('href="/calendar" aria-current="page"');expect(html).toContain('https://example.com');expect(html).toContain('App riêng');
     expect(html.match(/aria-current="page"/g)).toHaveLength(1);
   });
 });

@@ -1,4 +1,5 @@
 'use client';
+import { FormActions } from '@/components/ui/form-actions';
 
 // TransferForm: dialog chuyển tiền giữa 2 account của cùng user.
 // Submit tạo 2 transactions (expense từ from + income vào to).
@@ -22,7 +23,6 @@ import {
   Dialog,
   DialogContent,
   DialogDescription,
-  DialogFooter,
   DialogHeader,
   DialogTitle,
   DialogTrigger,
@@ -95,7 +95,7 @@ export function TransferForm({ accounts, categories }: TransferFormProps) {
     setOpen(next);
   };
 
-  // Auto-close dialog khi submit thành công (useDialogFormState detect pending flip + null state).
+  // Auto-close dialog khi submit thành công (useDialogFormState nhận kết quả lưu thành công).
   // Pattern giống account-form/transaction-form: setOpen(false) trong effect để match với lifecycle
   // của useActionState. KHÔNG dùng derived isOpen = open && !closeOnSuccess — setTimeout(0) reset
   // của hook sẽ ngay lập tức đảo closeOnSuccess về false, làm isOpen flip true → dialog bật lại.
@@ -338,21 +338,7 @@ export function TransferForm({ accounts, categories }: TransferFormProps) {
             ) : null}
           </div>
 
-          <DialogFooter className="mt-6">
-            <Button
-              type="button"
-              variant="outline"
-              onClick={() => setOpen(false)}
-            >
-              {m.common_cancel()}
-            </Button>
-            <Button
-              type="submit"
-              disabled={pending || noAccounts || amountNum <= 0}
-            >
-              {pending ? m.common_saving() : m.transfer_create_btn()}
-            </Button>
-          </DialogFooter>
+          <FormActions pending={pending} disabled={noAccounts || amountNum <= 0} onCancel={() => setOpen(false)} submitLabel={m.transfer_create_btn()} />
         </form>
       </DialogContent>
     </Dialog>

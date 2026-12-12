@@ -8,7 +8,7 @@ export default async function AuthForm({ params, searchParams }: {params:Promise
   const client=await nextClient();const {data:{user}}=await client.auth.getUser();
   return <main className="trial-auth"><section className="trial-auth-card" aria-labelledby="auth-title">
     <a href="/"><img src="/assets/reference-12e5fe163e82.webp" alt="Faedra" width="96" height="96"/></a>
-    <h1 id="auth-title">{title}</h1><p className="muted">Một tài khoản cho Faedra, Perlora và Lexora.</p>
+    <h1 id="auth-title">{title}</h1><p className="muted">Một tài khoản cho Faedra, Perlora và Aucora.</p>
     {query.error&&<p role="alert">Không thể thực hiện. Kiểm tra thông tin và thử lại.</p>}
     {query.sent&&<p role="status">Nếu thông tin hợp lệ, thư khôi phục đã được gửi.</p>}
     <form method="post" action="/auth/action">
@@ -19,6 +19,6 @@ export default async function AuthForm({ params, searchParams }: {params:Promise
       <button className="primary" type="submit">{operation==='login'?'Đăng nhập':operation==='forgot'?'Gửi mã khôi phục':operation==='verify'?'Xác minh':'Lưu mật khẩu'}</button>
     </form>
     <nav aria-label="Tài khoản"><a href="/auth/login">Đăng nhập</a> · <a href="/auth/forgot">Quên mật khẩu</a> · <a href="/auth/access">Quyền và dữ liệu từng app</a></nav>
-    {user&&<><p>Đã đăng nhập: {user.email}</p><nav aria-label="Ứng dụng"><a href="/">Faedra</a> · <a href="/perlora/vi/dashboard">Perlora</a> · <a href="/lexora">Lexora</a></nav><form method="post" action="/auth/action"><input type="hidden" name="op" value="logout"/><button className="secondary" type="submit">Đăng xuất cả ba ứng dụng</button></form></>}
+    {user&&<><p>Đã đăng nhập: {user.email}</p><nav aria-label="Ứng dụng"><a href="/">Faedra</a> · <a href="/perlora/vi/dashboard">Perlora</a> · <a href="/aucora">Aucora</a></nav><form method="post" action="/auth/action"><input type="hidden" name="op" value="logout"/><button className="secondary" type="submit">Đăng xuất cả ba ứng dụng</button></form></>}
   </section></main>;
 }

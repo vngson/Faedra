@@ -1,4 +1,5 @@
 'use client';
+import { ConfirmDeleteDialog } from '@/components/ui/confirm-delete-dialog';
 
 // AccountList: client component cho phép edit/archive/delete ngay trong row.
 // Click row → navigate sang /accounts/[id] để xem chi tiết + lịch sử giao dịch.
@@ -25,16 +26,6 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { ListCard } from '@/components/ui/list-card';
-import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-} from '@/components/ui/alert-dialog';
 
 import { getIcon } from '@/features/categories/icon-catalog';
 import type { Account } from '@/types/database';
@@ -279,36 +270,18 @@ export function AccountList({ accounts }: AccountListProps) {
 
       {/* Delete confirm mount 1 lần ở root, không bên trong dropdown — tránh
           Dialog unmount khi Menu đóng. */}
-      <AlertDialog
+      <ConfirmDeleteDialog
         open={deletingAccount !== null}
         onOpenChange={(o) => {
           if (!o) setDeletingAccount(null);
         }}
-      >
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>
-              {deletingAccount
-                ? m.accounts_delete_title({ name: deletingAccount.name })
-                : m.accounts_delete_title({ name: '' })}
-            </AlertDialogTitle>
-            <AlertDialogDescription>
-              {m.accounts_delete_desc()}
-            </AlertDialogDescription>
-          </AlertDialogHeader>
-          <AlertDialogFooter>
-            <AlertDialogCancel>{m.common_cancel()}</AlertDialogCancel>
-            <AlertDialogAction
-              onClick={() => {
-                if (deletingAccount) handleDelete(deletingAccount.id);
-              }}
-              disabled={pending}
-            >
-              {pending ? m.common_deleting() : m.common_delete()}
-            </AlertDialogAction>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+        title={m.accounts_delete_title({ name: deletingAccount?.name ?? '' })}
+        description={m.accounts_delete_desc()}
+        pending={pending}
+        onConfirm={() => {
+          if (deletingAccount) handleDelete(deletingAccount.id);
+        }}
+      />
     </>
   );
 }

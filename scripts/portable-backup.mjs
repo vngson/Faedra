@@ -10,10 +10,10 @@ const sha256 = value => createHash('sha256').update(value).digest('hex');
 // Live databases that make up a complete home-to-home Faedra package.
 // Paths match scripts/family.mjs `environment()`.
 const DATABASES = [
-  ['lexora', 'apps/lexora/runtime/lexora.sqlite'],
+  ['aucora', 'apps/aucora/runtime/aucora.sqlite'],
   ['home', 'apps/home/runtime/faedra.sqlite'],
-  ['lexora-links', 'apps/lexora/runtime/faedra-links.sqlite'],
-  ['nodora', 'apps/nodora/runtime/nodora.sqlite'],
+  ['aucora-links', 'apps/aucora/runtime/faedra-links.sqlite'],
+  ['solora', 'apps/solora/runtime/solora.sqlite'],
 ];
 // Private config carried outside Git; missing files are simply skipped.
 const CONFIGS = ['apps/perlora/.env', '.test-artifacts/integration/config.json'];

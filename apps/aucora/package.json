@@ -1,0 +1,41 @@
+{
+  "name": "aucora",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.0"
+  },
+  "scripts": {
+    "start": "node server.ts --production",
+    "dev": "node server.ts",
+    "local": "node server.ts --local",
+    "lan": "node server.ts --lan",
+    "lan:firewall": "powershell -NoProfile -File scripts/enable-lan.ps1",
+    "test": "node --test tests/*.test.js",
+    "seed:accounts": "node scripts/seed-accounts.mjs",
+    "seed:family": "node scripts/seed-family.mjs",
+    "content:import": "node scripts/import-references.mjs",
+    "content:report": "node scripts/report-content.mjs",
+    "content:audit": "node scripts/audit-curriculum.mjs",
+    "build": "next build",
+    "start:lan": "node server.ts --production --lan",
+    "typecheck": "tsc --noEmit",
+    "test:next": "node --test tests/migration/*.test.mjs",
+    "start:local": "node server.ts --production --local"
+  },
+  "dependencies": {
+    "@faedra/auth": "workspace:*",
+    "@faedra/navigation": "workspace:*",
+    "next": "16.2.12",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.4",
+    "@types/react-dom": "19.2.4",
+    "typescript": "5.9.3"
+  }
+}

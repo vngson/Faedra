@@ -1,4 +1,5 @@
 'use client';
+import { ConfirmDeleteDialog } from '@/components/ui/confirm-delete-dialog';
 
 // RecurringList: danh sách quy tắc định kỳ.
 // Mobile (<md): mỗi rule là 1 card stacked theo cột:
@@ -34,16 +35,6 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
-import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-} from '@/components/ui/alert-dialog';
 
 import { getIcon } from '@/features/categories/icon-catalog';
 import type { RecurringTransaction, RecurringFrequency } from '@/types/database';
@@ -451,32 +442,18 @@ export function RecurringList({
 
       {/* Delete confirm mount 1 lần ở root, không bên trong dropdown — tránh
           Dialog unmount khi Menu đóng. */}
-      <AlertDialog
+      <ConfirmDeleteDialog
         open={deletingId !== null}
         onOpenChange={(o) => {
           if (!o) setDeletingId(null);
         }}
-      >
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>{m.recurring_delete_title()}</AlertDialogTitle>
-            <AlertDialogDescription>
-              {m.recurring_delete_desc()}
-            </AlertDialogDescription>
-          </AlertDialogHeader>
-          <AlertDialogFooter>
-            <AlertDialogCancel>{m.common_cancel()}</AlertDialogCancel>
-            <AlertDialogAction
-              onClick={() => {
-                if (deletingId) handleDelete(deletingId);
-              }}
-              disabled={pending}
-            >
-              {pending ? m.common_deleting() : m.common_delete()}
-            </AlertDialogAction>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+        title={m.recurring_delete_title()}
+        description={m.recurring_delete_desc()}
+        pending={pending}
+        onConfirm={() => {
+          if (deletingId) handleDelete(deletingId);
+        }}
+      />
     </div>
   );
 }

@@ -1,0 +1,30 @@
+{
+  "reference": "Two supplied 783×784 concept images",
+  "mockup": "faedra-type-direction.html",
+  "font": "Faedra Sans Original alpha 0.300; Be Vietnam Pro comparison",
+  "wordmark": "Original SVG lettering for this mockup; not a complete Display font",
+  "tested_css_widths": [
+    1085,
+    783,
+    390,
+    320
+  ],
+  "font_faces_loaded": 5,
+  "active_weight": 700,
+  "inactive_weight": 500,
+  "focus_retained_after_tab_activation": true,
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "font_switch": true,
+  "full_tab_counts": [
+    7,
+    5,
+    6
+  ],
+  "tools_visibility_toggle": true,
+  "document_overflow": false,
+  "browser_console_warnings_errors": [],
+  "application_changed": false
+}

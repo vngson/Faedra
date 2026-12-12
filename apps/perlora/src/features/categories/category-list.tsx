@@ -1,4 +1,5 @@
 'use client';
+import { ConfirmDeleteDialog } from '@/components/ui/confirm-delete-dialog';
 
 // CategoryList: bảng category với 2 tabs (Chi tiêu / Thu nhập).
 // Click tab → lọc table theo type tương ứng.
@@ -38,16 +39,6 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
-import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-} from '@/components/ui/alert-dialog';
 import {
   Table,
   TableBody,
@@ -322,21 +313,13 @@ export function CategoryList({ categories, onEditCategory }: CategoryListProps) 
 
       {/* Delete confirm mount 1 lần ở root (không bên trong dropdown).
           Root-level mount tránh conflict lifecycle với Base UI Menu closing. */}
-      <AlertDialog
+      <ConfirmDeleteDialog
         open={deletingCategory !== null}
         onOpenChange={(o) => {
           if (!o) setDeletingCategory(null);
         }}
-      >
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>
-              {deletingCategory
-                ? m.categories_delete_title({ name: deletingCategory.name })
-                : m.categories_delete_title({ name: '' })}
-            </AlertDialogTitle>
-            <AlertDialogDescription>
-              {deletingTotalUsage > 0 ? (
+        title={m.categories_delete_title({ name: deletingCategory?.name ?? '' })}
+        description={deletingTotalUsage > 0 ? (
                 <span className="flex items-start gap-2 text-destructive">
                   <AlertTriangle className="mt-0.5 size-4 shrink-0" />
                   <span>
@@ -346,21 +329,12 @@ export function CategoryList({ categories, onEditCategory }: CategoryListProps) 
               ) : (
                 m.categories_delete_desc()
               )}
-            </AlertDialogDescription>
-          </AlertDialogHeader>
-          <AlertDialogFooter>
-            <AlertDialogCancel>{m.common_cancel()}</AlertDialogCancel>
-            <AlertDialogAction
-              onClick={() => {
-                if (deletingCategory) handleDelete(deletingCategory.id);
-              }}
-              disabled={pending || deletingTotalUsage > 0}
-            >
-              {pending ? m.common_deleting() : m.common_delete()}
-            </AlertDialogAction>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+        pending={pending}
+        onConfirm={() => {
+          if (deletingCategory) handleDelete(deletingCategory.id);
+        }}
+        disabled={deletingTotalUsage > 0}
+      />
     </div>
   );
 }

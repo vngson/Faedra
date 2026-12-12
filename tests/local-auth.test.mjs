@@ -30,8 +30,8 @@ test('gateway accepts LAN/loopback only and rejects forged context and cross-ori
 }));
 
 test('returnTo permits app routes but rejects external, encoded and normalized redirects', () => {
-  for (const path of ['/', '/tasks', '/family', '/nodora', '/nodora/inbox', '/perlora/vi/dashboard?month=2026-12', '/lexora#path', '/lexora/practice', '/lexora/resources/en-found-01']) assert.equal(safeLocalReturnTo(path), path);
-  for (const path of ['https://evil.example', '//evil.example', '/\\evil.example', '/%2f%2fevil.example', '/%252f%252fevil', '/perlora/../../auth/action', '/perlora%0aLocation:evil', '/auth/action', '/api/backup', '/lexora/../private']) assert.equal(safeLocalReturnTo(path), '/');
+  for (const path of ['/', '/tasks', '/family', '/solora', '/solora/inbox', '/perlora/vi/dashboard?month=2026-12', '/aucora#path', '/aucora/practice', '/aucora/resources/en-found-01']) assert.equal(safeLocalReturnTo(path), path);
+  for (const path of ['https://evil.example', '//evil.example', '/\\evil.example', '/%2f%2fevil.example', '/%252f%252fevil', '/perlora/../../auth/action', '/perlora%0aLocation:evil', '/auth/action', '/api/backup', '/aucora/../private']) assert.equal(safeLocalReturnTo(path), '/');
 });
 
 test('session cookies preserve chunking, require server-verified owner and ignore legacy sessions', async () => {

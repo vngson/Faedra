@@ -1,0 +1,27 @@
+{
+  "family": "Faedra Sans",
+  "version": "0.300 original alpha",
+  "glyphs": 310,
+  "encoded": 299,
+  "masters": [
+    300,
+    400,
+    600,
+    800
+  ],
+  "stem_targets": {
+    "300": 62,
+    "400": 76,
+    "600": 104,
+    "800": 132
+  },
+  "metrics": {
+    "upem": 1000,
+    "cap_height": 720,
+    "x_height": 550,
+    "ascender": 950,
+    "descender": -250
+  },
+  "provenance": "No external font outlines used; see scripts/outlines.py.",
+  "production_ready": false
+}

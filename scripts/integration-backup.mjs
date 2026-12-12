@@ -40,10 +40,10 @@ export async function createSqliteCheckpoint() {
   const directory = resolve(root, '.test-artifacts/integration/checkpoints', stamp);
   mkdirSync(directory, { recursive: true, mode: 0o700 });
   const manifest = { createdAt: new Date().toISOString(), databases: [], configurations: [] };
-  const databases = [['home', 'apps/home/runtime/faedra.sqlite'], ['lexora', 'apps/lexora/runtime/lexora.sqlite']];
-  if (existsSync(resolve(root,'apps/nodora/runtime/nodora.sqlite'))) databases.push(['nodora','apps/nodora/runtime/nodora.sqlite']);
-  const links = 'apps/lexora/runtime/faedra-links.sqlite';
-  if (existsSync(resolve(root, links))) databases.push(['lexora-links', links]);
+  const databases = [['home', 'apps/home/runtime/faedra.sqlite'], ['aucora', 'apps/aucora/runtime/aucora.sqlite']];
+  if (existsSync(resolve(root,'apps/solora/runtime/solora.sqlite'))) databases.push(['solora','apps/solora/runtime/solora.sqlite']);
+  const links = 'apps/aucora/runtime/faedra-links.sqlite';
+  if (existsSync(resolve(root, links))) databases.push(['aucora-links', links]);
   for (const [name, relative] of databases) {
     const sourcePath = resolve(root, relative), destination = resolve(directory, name + '.sqlite');
     if (!existsSync(sourcePath)) throw Error(`Missing source database: ${relative}`);

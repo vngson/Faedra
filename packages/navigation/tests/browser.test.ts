@@ -14,17 +14,17 @@ test('registered apps have unique URL prefixes, identities, ports and usable scr
 });
 test('titles follow the same hierarchy for screen, app and ecosystem',()=>{
   assert.equal(browserTitle('home','Việc cần làm'),'Việc cần làm · Faedra');
-  assert.equal(browserTitle('lexora','Bài học'),'Bài học · Lexora | Faedra');
+  assert.equal(browserTitle('aucora','Bài học'),'Bài học · Aucora | Faedra');
   assert.equal(titleForPath('perlora','/perlora/vi/transactions'),'Giao dịch · Perlora | Faedra');
   assert.equal(titleForPath('perlora','/en/accounts/123',false),'Tài khoản · Perlora | Faedra');
-  assert.equal(browserTitle('lexora','Lexora'),'Lexora | Faedra');
+  assert.equal(browserTitle('aucora','Aucora'),'Aucora | Faedra');
 });
 test('old hash bookmarks resolve within their app; detail routes and unknown screens are bounded',()=>{
-  assert.equal(screenFromUrl('lexora','/lexora','#practice'),'practice');
-  assert.equal(screenUrl('lexora','resources/en-found-01'),'/lexora/resources/en-found-01');
+  assert.equal(screenFromUrl('aucora','/aucora','#practice'),'practice');
+  assert.equal(screenUrl('aucora','resources/en-found-01'),'/aucora/resources/en-found-01');
   assert.equal(screenFromUrl('home','/','#family'),'family');
-  assert.equal(screenFromUrl('home','/lexora','#home'),null);
-  assert.equal(screenFromUrl('lexora','/perlora','#home'),null);
-  for(const route of ['constructor','__proto__','practice/extra','resources/../secret','resources/%2fsecret','https://example.com']){assert.equal(validScreen('lexora',route),false);assert.throws(()=>screenUrl('lexora',route));}
-  assert.equal(screenFromUrl('lexora','/lexora/missing'),null);
+  assert.equal(screenFromUrl('home','/aucora','#home'),null);
+  assert.equal(screenFromUrl('aucora','/perlora','#home'),null);
+  for(const route of ['constructor','__proto__','practice/extra','resources/../secret','resources/%2fsecret','https://example.com']){assert.equal(validScreen('aucora',route),false);assert.throws(()=>screenUrl('aucora',route));}
+  assert.equal(screenFromUrl('aucora','/aucora/missing'),null);
 });

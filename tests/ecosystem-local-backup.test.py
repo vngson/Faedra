@@ -70,7 +70,7 @@ class BackupTests(unittest.TestCase):
     def trial_metadata(self):
         source = self.root / 'trial'
         source.mkdir()
-        values = {'prepared.json': {'prepared_utc': '2026-12-04T10:00:00Z', 'synthetic_users': 2, 'no_production_data_copied': True}, 'ownership-overlay.json': {'version': 1, 'scope': 'synthetic-local-only'}, 'home-postgres-overlay.json': {'version': 1, 'scope': 'local-fixture-home-only'}, 'lexora-postgres-overlay.json': {'version': 1, 'scope': 'synthetic-local-only'}}
+        values = {'prepared.json': {'prepared_utc': '2026-12-04T10:00:00Z', 'synthetic_users': 2, 'no_production_data_copied': True}, 'ownership-overlay.json': {'version': 1, 'scope': 'synthetic-local-only'}, 'home-postgres-overlay.json': {'version': 1, 'scope': 'local-fixture-home-only'}, 'aucora-postgres-overlay.json': {'version': 1, 'scope': 'synthetic-local-only'}}
         for name, data in values.items():
             (source / name).write_text(json.dumps(data))
         return source, values

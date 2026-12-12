@@ -25,7 +25,7 @@ export function createFamilyGateway({port=4173,ports=Object.fromEntries(applicat
       failures.set(peer,{count:(previous?.count??0)+1,at:previous?.at??now});
     }
     const headers={...req.headers};
-    for(const name of Object.keys(headers))if(/^x-(faedra|lexora|perlora|forwarded)-/.test(name)||name==='forwarded')delete headers[name];
+    for(const name of Object.keys(headers))if(/^x-(faedra|aucora|perlora|forwarded)-/.test(name)||name==='forwarded')delete headers[name];
     Object.assign(headers,{host,'x-forwarded-host':host,'x-forwarded-proto':'http','x-forwarded-for':peer,'x-faedra-gateway':gatewayKey,'x-faedra-peer':peer});
     headers.cookie=String(req.headers.cookie??'').split(';').filter(c=>{const name=c.trim().split('=')[0];return isLocalCookie(name)||name==='PARAGLIDE_LOCALE';}).join('; ');
     delete headers.connection;delete headers.upgrade;
@@ -54,7 +54,7 @@ export function createFamilyGateway({port=4173,ports=Object.fromEntries(applicat
     if(!application)return deny();
     const app=application.id;
     const headers={...req.headers};
-    for(const name of Object.keys(headers))if(/^x-(faedra|lexora|perlora|forwarded)-/.test(name)||name==='forwarded')delete headers[name];
+    for(const name of Object.keys(headers))if(/^x-(faedra|aucora|perlora|forwarded)-/.test(name)||name==='forwarded')delete headers[name];
     Object.assign(headers,{host,'x-faedra-gateway':gatewayKey,'x-faedra-peer':peer});
     headers.cookie=String(req.headers.cookie??'').split(';').filter(c=>isLocalCookie(c.trim().split('=')[0])).join('; ');
     const upstream=upstreamRequest({hostname:'127.0.0.1',port:ports[app],path,method:'GET',headers});

@@ -16,7 +16,7 @@ Backup ngoài Git, quyền thư mục gốc `0700`:
 
 Các tệp source backup có chứa `.env`, dữ liệu người dùng hoặc thông tin tài khoản được giữ trong thư mục riêng tư này, không đưa vào repo. Báo cáo trong Git chỉ ghi số lượng, kết quả và đường dẫn bằng chứng.
 
-Theo xác nhận của chủ dự án: máy hiện tại là máy công ty; dữ liệu Lexora trên máy nhà nằm ngoài phạm vi đợt này và sẽ xử lý sau. Không diễn giải database máy công ty thành bản sao dữ liệu máy nhà. Chưa kiểm kê localStorage/trình duyệt hoặc sao lưu thiết bị ở nhà.
+Theo xác nhận của chủ dự án: máy hiện tại là máy công ty; dữ liệu Aucora trên máy nhà nằm ngoài phạm vi đợt này và sẽ xử lý sau. Không diễn giải database máy công ty thành bản sao dữ liệu máy nhà. Chưa kiểm kê localStorage/trình duyệt hoặc sao lưu thiết bị ở nhà.
 
 ## Kiểm kê source và Git
 
@@ -24,13 +24,13 @@ Theo xác nhận của chủ dự án: máy hiện tại là máy công ty; dữ
 | --- | --- | --- | --- | --- |
 | Faedra | `dev` | `31317bb14329e2b85be73a330e660b0dcd20a03d` | Hai file đã sửa: kế hoạch công nghệ và ecosystem.json | 22 |
 | Perlora | `feat/perlora-red-gold` | `d10ef8b61790df8e215210977fd78133eebbe219` | Sạch | 1.116 |
-| Lexora | `dev` | `7408320731a4fde261a055ea7bda15ca315e6523` | Sạch | 752 |
+| Aucora | `dev` | `7408320731a4fde261a055ea7bda15ca315e6523` | Sạch | 752 |
 
 - Mỗi app có `history.bundle`, kiểm tra bundle, clone thành bare repo độc lập và `git fsck --full` đạt; commit nguồn truy cập được trong bản clone.
 - `source.tar.gz` chứa working tree thực tế, gồm file ignored có giá trị như `.env` và tài liệu. Có manifest SHA-256 từng tệp, bản patch staged/unstaged và danh mục ignored/untracked.
 - Đã giải nén vào `restored/<app>` và đối chiếu hash toàn bộ source. Không có symlink trong source snapshot.
 - Không đưa `node_modules`, `.next`, runtime SQLite hoặc cache sinh ra vào source archive; SQLite có backup riêng. Thư mục bị loại ghi trong manifest, không bị xóa ở nguồn.
-- Quan sát cuối đợt: Faedra/Lexora giữ nguyên các tệp nguồn đã kiểm kê. Perlora có thay đổi đồng thời ở `package.json` (thêm `predev: pnpm paraglide:compile`) và file sinh `src/paraglide/messages/_index.js`; giữ nguyên, lưu thêm checkpoint trong `perlora/source-current-checkpoint/`. Không ghi đè các thay đổi này.
+- Quan sát cuối đợt: Faedra/Aucora giữ nguyên các tệp nguồn đã kiểm kê. Perlora có thay đổi đồng thời ở `package.json` (thêm `predev: pnpm paraglide:compile`) và file sinh `src/paraglide/messages/_index.js`; giữ nguyên, lưu thêm checkpoint trong `perlora/source-current-checkpoint/`. Không ghi đè các thay đổi này.
 - Bản dependency phục hồi của Perlora dùng để chạy kiểm tra, không phải một phần source archive. Lockfile và cấu hình package được giữ trong backup source.
 
 Bằng chứng: `inventory-summary.json`, `<app>/git-inventory.json`, `<app>/source-manifest.json`, `<app>/source-restoration.json`, `source-final-verification.json`.
@@ -42,8 +42,8 @@ Chạy trên source giải nén trong thư mục backup; không dùng dữ liệ
 | Phạm vi | Kết quả |
 | --- | --- |
 | Faedra `node --test tests/faedra.test.mjs` | 3/3 đạt |
-| Lexora `node --test tests/*.test.js` | 57/57 đạt |
-| Lexora content audit | 125 bài, 1.160 câu, 7.038 phép kiểm chấm bài; 0 lỗi tự động |
+| Aucora `node --test tests/*.test.js` | 57/57 đạt |
+| Aucora content audit | 125 bài, 1.160 câu, 7.038 phép kiểm chấm bài; 0 lỗi tự động |
 | Perlora Vitest | 50 test files, 209/209 tests đạt sau sinh Paraglide |
 | Perlora ESLint | Đạt |
 | Perlora production build | Đạt sau sinh Paraglide và dùng dependency trong bản thử |
@@ -68,9 +68,9 @@ Giữ cả log lần lỗi và lần đạt tại `logs/`; lệnh, thời điể
 
 Bằng chứng: `faedra/data/faedra.sqlite`, `faedra/data/api-backup.json`, `faedra/data/database-verification.json`, `restoration-smoke.json`.
 
-## Lexora — Backup và phục hồi máy công ty đạt
+## Aucora — Backup và phục hồi máy công ty đạt
 
-- Nguồn: `runtime/lexora.sqlite` tại `/home/sonvn/Documents/Source/Lexora`.
+- Nguồn: `runtime/aucora.sqlite` tại `/home/sonvn/Documents/Source/Aucora`.
 - Dùng `scripts/backup.mjs` có sẵn để backup và restore vào đường dẫn mới.
 - `integrity_check`, `foreign_key_check`, schema và hash mọi bảng khớp giữa nguồn/backup/phục hồi; không đổi database nguồn.
 - Hiện có 1 hồ sơ, 0 tài khoản, 0 session, 0 lượt học, 0 completion, 0 thẻ SRS; 17 content packs, 125 bài, 1.160 câu, 1.182 lexemes, 242 passages. Bảng dictionary/reference hiện chưa có dữ liệu nhập.
@@ -78,7 +78,7 @@ Bằng chứng: `faedra/data/faedra.sqlite`, `faedra/data/api-backup.json`, `fae
 - Mở HTTP bằng DB phục hồi với `seed:false`: hồ sơ, state, danh sách bài và API backup đạt; phát bytes WAV đúng header, PDF/MP3 byte-range trả 206 đúng.
 - Test suite kiểm thêm nhập dữ liệu/từ điển, auth, phân quyền hồ sơ, LAN, backup không ghi đè, SRS và idempotency trên dữ liệu thử.
 
-Bằng chứng: `lexora/data/lexora.sqlite`, `lexora/data/api-backup.json`, `lexora/data/database-verification.json`, source manifests và `restoration-smoke.json`.
+Bằng chứng: `aucora/data/aucora.sqlite`, `aucora/data/api-backup.json`, `aucora/data/database-verification.json`, source manifests và `restoration-smoke.json`.
 
 Chưa xác minh tiến độ hoặc tài khoản trên máy nhà; đó là phạm vi đã được chủ dự án để lại sau.
 

@@ -24,7 +24,7 @@ try{
  await switchBackend('sqlite');await startHome();for(let i=0;i<2;i++)await browsers[i].login(users[i]);const[a,b]=browsers;
  const first=await family(),empty=await family();fixtureId=first.workspace;emptyId=empty.workspace;
  const token=await rpc(0,'invite_member',{p_family:first.family,p_email:users[1].email,p_role:'member'});await rpc(1,'accept_invite',{p_token:token});
- const fixture={version:1,tasks:Array.from({length:1005},(_,i)=>({id:'task-'+String(i).padStart(4,'0'),title:'Công việc tiếng Việt '+i,note:'Ghi chú 🏡',due:i%2?'0000-02-29':'2026-12-31',done:i%3===0,createdAt:'2026-12-01T00:00:00.000Z'})),apps:[{id:'lexora',name:'Lexora',description:'Tùy chỉnh',url:'http://localhost:8080/lexora',icon:'book',createdAt:'2026-12-01T00:00:00.000Z'},{id:'custom',name:'Liên kết riêng',description:'Unicode 🏡',url:'https://example.test/a?x=1#home',icon:'heart',createdAt:'2026-12-02T00:00:00.000Z'}]};
+ const fixture={version:1,tasks:Array.from({length:1005},(_,i)=>({id:'task-'+String(i).padStart(4,'0'),title:'Công việc tiếng Việt '+i,note:'Ghi chú 🏡',due:i%2?'0000-02-29':'2026-12-31',done:i%3===0,createdAt:'2026-12-01T00:00:00.000Z'})),apps:[{id:'aucora',name:'Aucora',description:'Tùy chỉnh',url:'http://localhost:8080/aucora',icon:'book',createdAt:'2026-12-01T00:00:00.000Z'},{id:'custom',name:'Liên kết riêng',description:'Unicode 🏡',url:'https://example.test/a?x=1#home',icon:'heart',createdAt:'2026-12-02T00:00:00.000Z'}]};
  const path=id=>trial+'/data/home/'+id+'.sqlite';for(const[id,snapshot]of[[fixtureId,fixture],[emptyId,{version:1,tasks:[],apps:[]}]]){const store=createStore(path(id));store.restore(snapshot);store.close();}
  const api=(suffix,id=fixtureId)=>'/api/'+suffix+'?workspaceId='+id;
  compare(await a.call(api('backup')),fixture);const beforeFileHash=createHash('sha256').update(readFileSync(path(fixtureId))).digest('hex');
@@ -33,9 +33,9 @@ try{
  const originalPG=postgresSnapshots();await switchBackend('postgres');await startHome();compare(postgresSnapshots(),originalPG);report.cutover_idempotent=true;
  const task=await a.call(api('tasks'),{title:'  Thêm sau chuyển  ',note:'  ghi chú  ',due:'2028-02-29'});assert.ok(task.id);
  await b.call(api('tasks/'+task.id),{title:'Đã sửa',note:'cùng gia đình',due:'',done:true},'PUT');await a.call(api('tasks/task-0000'),undefined,'DELETE');
- const app=await a.call(api('apps'),{name:'Mới',url:'https://example.test',icon:'unknown'});await a.call(api('apps/'+app.id),{name:'Đổi tên',description:'x',url:'http://localhost:8080/',icon:'home'},'PUT');await a.call(api('apps/lexora'),undefined,'DELETE');
+ const app=await a.call(api('apps'),{name:'Mới',url:'https://example.test',icon:'unknown'});await a.call(api('apps/'+app.id),{name:'Đổi tên',description:'x',url:'http://localhost:8080/',icon:'home'},'PUT');await a.call(api('apps/aucora'),undefined,'DELETE');
  await a.call(api('tasks/missing'),{title:'Không tồn tại'},'PUT',404);await a.call(api('tasks/missing'),undefined,'DELETE',404);
- const expected=await a.call(api('backup'));assert.equal(expected.tasks.length,1005);assert.equal(expected.tasks.find(t=>t.id===task.id).title,'Đã sửa');assert.equal(expected.tasks.find(t=>t.id===task.id).done,true);assert.ok(!expected.tasks.some(t=>t.id==='task-0000'));assert.ok(!expected.apps.some(t=>t.id==='lexora'));
+ const expected=await a.call(api('backup'));assert.equal(expected.tasks.length,1005);assert.equal(expected.tasks.find(t=>t.id===task.id).title,'Đã sửa');assert.equal(expected.tasks.find(t=>t.id===task.id).done,true);assert.ok(!expected.tasks.some(t=>t.id==='task-0000'));assert.ok(!expected.apps.some(t=>t.id==='aucora'));
  const shadow=createStore(':memory:');shadow.restore(expected);compare(shadow.snapshot(),expected);shadow.close();
  for(const invalid of [{...expected,tasks:[{...expected.tasks[0],due:'2026-02-29'}]}, {...expected,tasks:[expected.tasks[0],expected.tasks[0]]}, {...expected,apps:[{...expected.apps[0],url:'javascript:alert(1)'}]}]){await a.call(api('restore'),invalid,'POST',400);compare(await a.call(api('backup')),expected);}
  await rest(0,'faedra','rpc/restore_snapshot',{p_workspace:fixtureId,p_snapshot:{version:1,tasks:[expected.tasks[0],expected.tasks[0]],apps:[]}},409);compare(await a.call(api('backup')),expected);
@@ -60,7 +60,7 @@ try{
  if exists(select from faedra.stores s join core.workspaces w on w.id=s.workspace_id where w.owner_user_id='${users[0].id}') then raise exception 'Personal Home store survived purge';end if;
  if not exists(select from faedra.stores where workspace_id='${fixtureId}') then raise exception 'Shared Home store was purged';end if;
  if (select count(*) from auth.users)<>identities then raise exception 'Auth identity changed';end if;
- if (select status from core.user_app_access where user_id='${users[0].id}' and app='perlora')<>'active' or (select status from core.user_app_access where user_id='${users[0].id}' and app='lexora')<>'active' then raise exception 'Another app state changed';end if;
+ if (select status from core.user_app_access where user_id='${users[0].id}' and app='perlora')<>'active' or (select status from core.user_app_access where user_id='${users[0].id}' and app='aucora')<>'active' then raise exception 'Another app state changed';end if;
  end $$;rollback;`);report.operator_home_purge_scoped_without_identity_or_shared_data_loss=true;
  compare(JSON.parse(readFileSync('.test-artifacts/phase5b/processes.json')).filter(p=>p.name!=='home'),beforeProcesses);report.other_trial_pids_unchanged=true;report.fixture_snapshot_sha256=snapshotHash(expected);
 }finally{

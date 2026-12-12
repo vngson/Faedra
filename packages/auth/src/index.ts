@@ -39,7 +39,7 @@ export function safeReturnTo(value: unknown, fallback = '/') {
     const decoded = decodeURIComponent(value);
     if (/[\\\r\n\x00-\x20]/.test(decoded) || decoded.startsWith('//') || /%[0-9a-f]{2}/i.test(decoded)) return fallback;
     const url = new URL(value, TRIAL_ORIGIN);
-    if (url.origin !== TRIAL_ORIGIN || url.username || url.password || !(url.pathname === '/' || /^\/(perlora|lexora)(\/|$)/.test(url.pathname) || ['/auth/reset','/auth/access'].includes(url.pathname))) return fallback;
+    if (url.origin !== TRIAL_ORIGIN || url.username || url.password || !(url.pathname === '/' || /^\/(perlora|aucora)(\/|$)/.test(url.pathname) || ['/auth/reset','/auth/access'].includes(url.pathname))) return fallback;
     return url.pathname + url.search + url.hash;
   } catch { return fallback; }
 }
@@ -70,7 +70,7 @@ export function cookieHeaders(changes: CookieChange[]) {
   return changes.map(c => serializeCookieHeader(c.name,c.value,{...c.options,...cookieOptions}));
 }
 
-// The custom Lexora server verifies Auth, then signs the exact request for its Next adapter.
+// The custom Aucora server verifies Auth, then signs the exact request for its Next adapter.
 export function signContext(user: User | null, cookie: string, path: string, access?:{profileId:string;readableIds:string[]}) {
   const payload = Buffer.from(JSON.stringify({ id:user?.id ?? null, at:Date.now(), path, access })).toString('base64url');
   return payload + '.' + createHmac('sha256',trialConfig().gatewayKey).update(cookie).update('\0').update(payload).digest('base64url');

@@ -8,8 +8,8 @@ test('local lifecycle trusts exact recorded process identity and rejects malform
  for(const rows of[[{...row,name:'unknown'}],[row,row],[{...row,port:4173}],[{...row,cwd:root+'/apps/home'}],[{...row,pid:-1}],[{...row,token:'no'}]])assert.throws(()=>processState(rows,()=>null));
 });
 test('local resume requires prepared trial, fixed origins and ownership; it never recreates it',()=>{
- const config={FAEDRA_AUTH_TRIAL:'1',FAEDRA_OWNERSHIP_TRIAL:'1',FAEDRA_TRIAL_ORIGIN:'http://localhost:8080',NEXT_PUBLIC_SUPABASE_URL:'http://127.0.0.1:55431',FAEDRA_TRIAL_DATA_ROOT:work+'/data',LEXORA_DATABASE_PATH:work+'/data/lexora.sqlite'};
+ const config={FAEDRA_AUTH_TRIAL:'1',FAEDRA_OWNERSHIP_TRIAL:'1',FAEDRA_TRIAL_ORIGIN:'http://localhost:8080',NEXT_PUBLIC_SUPABASE_URL:'http://127.0.0.1:55431',FAEDRA_TRIAL_DATA_ROOT:work+'/data',AUCORA_DATABASE_PATH:work+'/data/aucora.sqlite'};
  assert.doesNotThrow(()=>assertPrepared(config,true,true));
  for(const[prepared,built]of[[false,false],[true,false],[false,true]])assert.throws(()=>assertPrepared(config,prepared,built));
- for(const changed of[{FAEDRA_OWNERSHIP_TRIAL:'0'},{FAEDRA_AUTH_TRIAL:'0'},{FAEDRA_TRIAL_ORIGIN:'https://example.test'},{NEXT_PUBLIC_SUPABASE_URL:'https://example.supabase.co'},{FAEDRA_TRIAL_DATA_ROOT:'/tmp'},{LEXORA_DATABASE_PATH:root+'/apps/lexora/runtime/lexora.sqlite'}])assert.throws(()=>assertPrepared({...config,...changed},true,true));
+ for(const changed of[{FAEDRA_OWNERSHIP_TRIAL:'0'},{FAEDRA_AUTH_TRIAL:'0'},{FAEDRA_TRIAL_ORIGIN:'https://example.test'},{NEXT_PUBLIC_SUPABASE_URL:'https://example.supabase.co'},{FAEDRA_TRIAL_DATA_ROOT:'/tmp'},{AUCORA_DATABASE_PATH:root+'/apps/aucora/runtime/aucora.sqlite'}])assert.throws(()=>assertPrepared({...config,...changed},true,true));
 });

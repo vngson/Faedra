@@ -20,6 +20,6 @@ tmp/
 
 # Reproducible local reports and UI exports
 apps/perlora/reports/
-apps/lexora/mockups/
+apps/aucora/mockups/
 mockups/faedra-ui-mockup.html
 .impeccable/

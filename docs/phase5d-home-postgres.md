@@ -1,6 +1,6 @@
 # Đợt 5D — Home PostgreSQL trên bản thử local
 
-Ngày 04/12/2026. Phạm vi: Home của bản thử `http://localhost:8080`, backend trực tiếp `127.0.0.1:14173`; chỉ fixture của Supabase local `127.0.0.1:55431`. Bản chính Home `4173`, Perlora `3456`, Lexora `5173` giữ nguyên. Không chuyển dữ liệu thật, không sửa source/Git Perlora và Lexora gốc.
+Ngày 04/12/2026. Phạm vi: Home của bản thử `http://localhost:8080`, backend trực tiếp `127.0.0.1:14173`; chỉ fixture của Supabase local `127.0.0.1:55431`. Bản chính Home `4173`, Perlora `3456`, Aucora `5173` giữ nguyên. Không chuyển dữ liệu thật, không sửa source/Git Perlora và Aucora gốc.
 
 ## Thay đổi
 
@@ -22,7 +22,7 @@ Ngày 04/12/2026. Phạm vi: Home của bản thử `http://localhost:8080`, bac
 - Rollback sau ghi giữ task/app mới, chỉnh sửa, mục đã xóa, workspace mở mới và danh sách app cố ý để trống. Ghi thêm sau rollback rồi chuyển lại PostgreSQL vẫn khớp. Chạy cutover lặp lại không nạp lại SQLite cũ.
 - Purge Home theo workspace cá nhân, giữ workspace chung và identity; transaction kiểm thử được rollback.
 - Build Next.js và TypeScript riêng Home đạt. 13 test hiện có đạt; hồi quy SSO, refresh/PKCE/recovery, media và ownership của ba app đạt.
-- Chromium: tạo/sửa/toggle/tìm task, lịch, xóa/hoàn tác, cài đặt và backup có workspace; desktop 1365×900, mobile 390×844 không tràn ngang; không lỗi JS/HTTP. Điều hướng Perlora và Lexora, đăng nhập/đăng xuất chung đạt.
+- Chromium: tạo/sửa/toggle/tìm task, lịch, xóa/hoàn tác, cài đặt và backup có workspace; desktop 1365×900, mobile 390×844 không tràn ngang; không lỗi JS/HTTP. Điều hướng Perlora và Aucora, đăng nhập/đăng xuất chung đạt.
 - Dump Supabase local phục hồi vào container PostgreSQL `--network none`: 52 bảng khớp count/hash, schema, policy, function, trigger, extension, constraint và index. Kiểm tra RLS sau phục hồi. Dump và hash nguồn dùng cùng exported MVCC snapshot, tránh lệch khi app/test còn ghi.
 
 Báo cáo riêng tại `.test-artifacts/phase5d/check.json`, `browser.json`, ảnh desktop/mobile, `protected-after.json`; báo cáo phục hồi trong `.test-artifacts/phase5a/restore-*/report.json`. Đây là artifact local bị ignore, không chứa trong source commit. Test không tự chạy migration lên dịch vụ online.
@@ -55,7 +55,7 @@ pnpm home:trial:cutover
 pnpm home:trial:start
 ```
 
-Mỗi lần chuyển: xác minh stack/fixture và token PID → dừng Home trial → checkpoint → đóng băng backend → xuất/nhập → so sánh toàn bộ snapshot → đổi trạng thái và env → khởi động Home bằng lệnh riêng. Perlora, Lexora và gateway trial không bị đổi PID. Các tiến trình thật không bị gửi signal.
+Mỗi lần chuyển: xác minh stack/fixture và token PID → dừng Home trial → checkpoint → đóng băng backend → xuất/nhập → so sánh toàn bộ snapshot → đổi trạng thái và env → khởi động Home bằng lệnh riêng. Perlora, Aucora và gateway trial không bị đổi PID. Các tiến trình thật không bị gửi signal.
 
 Rollback ghi ra bộ SQLite mới rồi so sánh, lưu bộ cũ vào checkpoint, mới thay thư mục hoạt động. Không chép ngược file SQLite cũ đè lên dữ liệu mới; không dùng whole-database restore để rollback riêng Home vì sẽ quay lui dữ liệu các app khác.
 
@@ -65,4 +65,4 @@ Nếu lỗi trước đối chiếu xong: backend giữ trạng thái frozen và
 
 ## Giới hạn
 
-5D hoàn tất trong phạm vi **bản thử local**. Bản chính Home vẫn SQLite. Chưa chạy chuyển dữ liệu thật, triển khai online hoặc migration Lexora PostgreSQL. Các hồ sơ gia đình minh họa trong thiết kế vẫn là minh họa; quyền thực dựa trên workspace/ownership 5C. Không coi checkpoint toàn Supabase là bản sao lưu dữ liệu thật hoặc cam kết phục hồi môi trường online.
+5D hoàn tất trong phạm vi **bản thử local**. Bản chính Home vẫn SQLite. Chưa chạy chuyển dữ liệu thật, triển khai online hoặc migration Aucora PostgreSQL. Các hồ sơ gia đình minh họa trong thiết kế vẫn là minh họa; quyền thực dựa trên workspace/ownership 5C. Không coi checkpoint toàn Supabase là bản sao lưu dữ liệu thật hoặc cam kết phục hồi môi trường online.

@@ -66,7 +66,7 @@ def copy_tree(source, destination):
 
 
 def copy_trial_metadata(source, destination):
-    markers = {'ownership-overlay.json': 'synthetic-local-only', 'home-postgres-overlay.json': 'local-fixture-home-only', 'lexora-postgres-overlay.json': 'synthetic-local-only'}
+    markers = {'ownership-overlay.json': 'synthetic-local-only', 'home-postgres-overlay.json': 'local-fixture-home-only', 'aucora-postgres-overlay.json': 'synthetic-local-only'}
     for name in ['prepared.json', *markers]:
         path = source / name
         assert path.is_file() and not path.is_symlink(), 'Required trial metadata missing or unsafe: ' + name
@@ -111,9 +111,9 @@ def local_guard():
     config = json.loads((TRIAL / 'trial-env.json').read_text())
     assert config['FAEDRA_AUTH_TRIAL'] == '1' and config['FAEDRA_OWNERSHIP_TRIAL'] == '1'
     assert config['NEXT_PUBLIC_SUPABASE_URL'] == 'http://127.0.0.1:55431'
-    for app in ['HOME', 'LEXORA']:
+    for app in ['HOME', 'AUCORA']:
         assert config['FAEDRA_' + app + '_BACKEND'] == 'postgres', '5F backup requires both migrated trial backends'
-    for schema in ['faedra', 'lexora_data']:
+    for schema in ['faedra', 'aucora_data']:
         assert sql(f"select backend='postgres' and not frozen from {schema}.backend_state where id=true;") == 't'
     if sql("select to_regclass('storage.objects') is not null;") == 't':
         assert sql('select count(*) from storage.objects;') == '0', 'Storage objects need their own bytes backup; refusing incomplete local bundle'
@@ -172,20 +172,20 @@ def create():
     initial_ledger = sql('select coalesce(json_agg(t order by version),\'[]\') from core.schema_migrations t;')
     database_report = restore_database()
     shutil.copytree(database_report['artifact_directory'], folder / 'database')
-    for source, destination in [(ROOT / 'scripts', 'code/scripts'), (ROOT / 'tests', 'code/tests'), (ROOT / 'infra', 'code/infra'), (ROOT / 'docs', 'code/docs'), (ROOT / 'packages/auth', 'code/packages/auth'), *[(TRIAL / 'apps' / app, 'workspace/apps/' + app) for app in ['home', 'perlora', 'lexora']], (TRIAL / 'packages', 'workspace/packages')]:
+    for source, destination in [(ROOT / 'scripts', 'code/scripts'), (ROOT / 'tests', 'code/tests'), (ROOT / 'infra', 'code/infra'), (ROOT / 'docs', 'code/docs'), (ROOT / 'packages/auth', 'code/packages/auth'), *[(TRIAL / 'apps' / app, 'workspace/apps/' + app) for app in ['home', 'perlora', 'aucora']], (TRIAL / 'packages', 'workspace/packages')]:
         copy_tree(source, folder / destination)
     copy_trial_metadata(TRIAL, folder / 'workspace')
     verify_migration_sources(folder / 'code/infra/supabase/migrations', json.loads(initial_ledger))
     for name in ['package.json', 'pnpm-lock.yaml', 'pnpm-workspace.yaml']:
         shutil.copyfile(TRIAL / name, folder / 'workspace' / name)
         shutil.copyfile(ROOT / name, folder / 'code' / name)
-    secrets = {'trial-env.json': TRIAL / 'trial-env.json', 'supabase.env': ROOT / 'infra/supabase/.env', 'lexora-database.json': ROOT / '.test-artifacts/phase5e/database.json', 'lexora-operator.json': ROOT / '.test-artifacts/phase5e/operator.json'}
+    secrets = {'trial-env.json': TRIAL / 'trial-env.json', 'supabase.env': ROOT / 'infra/supabase/.env', 'aucora-database.json': ROOT / '.test-artifacts/phase5e/database.json', 'aucora-operator.json': ROOT / '.test-artifacts/phase5e/operator.json'}
     for name, source in secrets.items():
         target = folder / 'private' / name
         target.parent.mkdir(exist_ok=True, mode=0o700)
         shutil.copyfile(source, target)
         target.chmod(0o600)
-    build_ids = {app: (TRIAL / 'apps' / app / '.next/BUILD_ID').read_text().strip() for app in ['home', 'perlora', 'lexora']}
+    build_ids = {app: (TRIAL / 'apps' / app / '.next/BUILD_ID').read_text().strip() for app in ['home', 'perlora', 'aucora']}
     (folder / 'build-identities.json').write_text(json.dumps({'node': subprocess.check_output(['node', '--version'], text=True).strip(), 'build_ids': build_ids, 'build_output_included': False, 'requires_rebuild_and_dependency_install': True}, indent=2))
     (folder / 'migration-ledger.json').write_text(initial_ledger)
     (folder / 'processes-at-backup.json').write_text((ROOT / '.test-artifacts/phase5b/processes.json').read_text())

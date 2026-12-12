@@ -14,11 +14,11 @@ const root=resolve(dirname(fileURLToPath(import.meta.url)),'..'),directory=resol
 function readConfig(workspace=root){const file=resolve(workspace,'.test-artifacts/integration/config.json');if(!existsSync(file))throw Error('Chạy pnpm family:configure --owner-email <email Perlora> trước.');return JSON.parse(readFileSync(file,'utf8'));}
 export function environment(workspace=root){
   const config=readConfig(workspace),source=parseEnv(readFileSync(resolve(workspace,'apps/perlora/.env'),'utf8'));
-  for(const file of ['apps/home/runtime/faedra.sqlite','apps/lexora/runtime/lexora.sqlite']){
+  for(const file of ['apps/home/runtime/faedra.sqlite','apps/aucora/runtime/aucora.sqlite']){
     const path=resolve(workspace,file);
     if(!existsSync(path)||!statSync(path).isFile()||statSync(path).size===0)throw Error(`Chưa có dữ liệu ${file}. Phục hồi checkpoint trước khi chạy; không tự tạo database rỗng.`);
   }
-  const env={...process.env,FAEDRA_INTEGRATED:'1',NEXT_PUBLIC_FAEDRA_INTEGRATED:'1',FAEDRA_OWNER_ID:config.ownerId,FAEDRA_GATEWAY_KEY:config.gatewayKey,NEXT_PUBLIC_SUPABASE_URL:source.NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_ANON_KEY:source.NEXT_PUBLIC_SUPABASE_ANON_KEY,FAEDRA_DATABASE_PATH:resolve(workspace,'apps/home/runtime/faedra.sqlite'),LEXORA_DATABASE_PATH:resolve(workspace,'apps/lexora/runtime/lexora.sqlite'),FAEDRA_LINKS_PATH:resolve(workspace,'apps/lexora/runtime/faedra-links.sqlite'),NEXT_TELEMETRY_DISABLED:'1'};
+  const env={...process.env,FAEDRA_INTEGRATED:'1',NEXT_PUBLIC_FAEDRA_INTEGRATED:'1',FAEDRA_OWNER_ID:config.ownerId,FAEDRA_GATEWAY_KEY:config.gatewayKey,NEXT_PUBLIC_SUPABASE_URL:source.NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_ANON_KEY:source.NEXT_PUBLIC_SUPABASE_ANON_KEY,FAEDRA_DATABASE_PATH:resolve(workspace,'apps/home/runtime/faedra.sqlite'),AUCORA_DATABASE_PATH:resolve(workspace,'apps/aucora/runtime/aucora.sqlite'),FAEDRA_LINKS_PATH:resolve(workspace,'apps/aucora/runtime/faedra-links.sqlite'),NEXT_TELEMETRY_DISABLED:'1'};
   localConfig(env);return env;
 }
 const busy=port=>new Promise(resolve=>{const socket=connect({host:'127.0.0.1',port});const done=result=>{socket.destroy();resolve(result);};socket.once('connect',()=>done(true));socket.once('error',()=>done(false));socket.setTimeout(1000,()=>done(false));});
@@ -54,7 +54,7 @@ if(action==='configure'){
   function stop(){if(stopping)return;stopping=true;gateway?.close();for(const child of children){if(process.platform==='win32'&&child.pid)spawnSync('taskkill',['/PID',String(child.pid),'/T','/F'],{windowsHide:true,stdio:'ignore'});else child.kill('SIGTERM');}}
   for(const signal of ['SIGINT','SIGTERM'])process.once(signal,stop);
   for(const [app,number] of applications.map(app=>[app.id,app.port])){
-    const args=app==='lexora'?['server.ts','--local',...(!development?['--production']:[])]:['node_modules/next/dist/bin/next',...(development?['dev','--webpack']:['start']),'--hostname','127.0.0.1','-p',String(number)];
+    const args=app==='aucora'?['server.ts','--local',...(!development?['--production']:[])]:['node_modules/next/dist/bin/next',...(development?['dev','--webpack']:['start']),'--hostname','127.0.0.1','-p',String(number)];
     const child=spawn(process.execPath,args,{cwd:resolve(root,'apps',app),env:{...env,PORT:String(number),NODE_ENV:development?'development':'production'},windowsHide:true,stdio:['ignore','pipe','pipe']});children.add(child);
     for(const stream of [child.stdout,child.stderr])stream.on('data',data=>process.stdout.write(`[${app}] ${data}`));
     child.on('error',error=>{console.error(error.message);process.exitCode=1;stop();});child.on('exit',code=>{children.delete(child);if(!stopping){console.error(app+' đã dừng ('+code+').');process.exitCode=1;stop();}});

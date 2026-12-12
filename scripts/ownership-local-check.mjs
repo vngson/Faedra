@@ -20,7 +20,7 @@ const mode=process.argv[2]??'db';
 if(mode==='db'){
  assert.equal((await rest(a.access_token,'core','users')).length,1);
  assert.equal(sql("select has_table_privilege('authenticated','public.accounts','TRUNCATE') or has_table_privilege('authenticated','public.accounts','TRIGGER');"),'f');
- for(const [schema,table]of [['core','users'],['core','user_app_access'],['core','memberships'],['core','workspaces'],['lexora','learners'],['lexora','learner_access'],['core','entity_links'],['core','deletion_jobs']]){
+ for(const [schema,table]of [['core','users'],['core','user_app_access'],['core','memberships'],['core','workspaces'],['aucora','learners'],['aucora','learner_access'],['core','entity_links'],['core','deletion_jobs']]){
   const mutation={users:{status:'suspended'},user_app_access:{status:'deleted'},memberships:{role:'owner'},workspaces:{status:'deleted'},learners:{owner_user_id:bob.id},learner_access:{role:'guardian'},entity_links:{user_id:bob.id},deletion_jobs:{state:'completed'}}[table];
   assert.equal(sql(`select has_table_privilege('authenticated','${schema}.${table}','INSERT,UPDATE,DELETE');`),'f');
   const filter=table==='users'?'id':['workspaces','learners'].includes(table)?'owner_user_id':'user_id';
@@ -76,8 +76,8 @@ if(mode==='db'){
  }
  report.learner_viewer_guardian_and_revocation=true;
  const source=randomUUID(),legacy='synthetic-legacy-account',password='Legacy-'+randomUUID(),salt=randomBytes(16).toString('hex');
- const snapshot={source_id:source,app:'lexora',entity_kind:'account',legacy_id:legacy,credential:{username:'legacy-alice',salt,password_hash:scryptSync(password,salt,64).toString('hex')}};
- sql(`insert into core.source_instances values('${source}','lexora',${q('synthetic-'+source)},${q(hash(JSON.stringify(snapshot)))});`);
+ const snapshot={source_id:source,app:'aucora',entity_kind:'account',legacy_id:legacy,credential:{username:'legacy-alice',salt,password_hash:scryptSync(password,salt,64).toString('hex')}};
+ sql(`insert into core.source_instances values('${source}','aucora',${q('synthetic-'+source)},${q(hash(JSON.stringify(snapshot)))});`);
  const input={source_id:source,user_id:alice.id,learner_id:alice.learnerId,entity_kind:'account',legacy_id:legacy,snapshot,operator_confirmed:true,legacy_username:'legacy-alice',legacy_password:password};
  try{
   assert.throws(()=>approveClaim({...input,operator_confirmed:false}));assert.throws(()=>approveClaim({...input,legacy_password:'wrong'}));assert.throws(()=>approveClaim({...input,snapshot:{...snapshot,legacy_id:'changed'}}));
@@ -90,14 +90,14 @@ if(mode==='db'){
   const changed=approveClaim(input);sql(`update core.source_instances set snapshot_sha256=repeat('a',64) where id='${source}';`);await rpc(a,'claim_legacy',{p_token:changed.token},400);
  }finally{sql(`delete from core.claim_tickets where source_id='${source}';delete from core.entity_links where source_id='${source}';delete from core.source_instances where id='${source}';`);}
  report.explicit_legacy_password_and_operator_snapshot_proof=true;report.claim_wrong_user_replay_expiry_collision_and_changed_snapshot_denied=true;
- for(const app of ['home','lexora','perlora']){
+ for(const app of ['home','aucora','perlora']){
   await rpc(a,'request_app_deletion',{p_app:app,p_confirmation:'DELETE FAEDRA'},403);
   await rpc(a,'request_app_deletion',{p_app:app,p_confirmation:null},403);
   const job=await rpc(a,'request_app_deletion',{p_app:app,p_confirmation:'DELETE '+app.toUpperCase()});
   try{
    assert.equal(await rpc(a,'has_app_access',{p_app:app}),false);assert.equal(await rpc(b,'has_app_access',{p_app:app}),true);
    assert.equal(sql(`select count(*) from auth.users where id='${alice.id}';`),'1');
-   for(const otherApp of ['home','lexora','perlora'].filter(x=>x!==app))assert.equal(await rpc(a,'has_app_access',{p_app:otherApp}),true);
+   for(const otherApp of ['home','aucora','perlora'].filter(x=>x!==app))assert.equal(await rpc(a,'has_app_access',{p_app:otherApp}),true);
    if(app==='perlora'){
     assert.deepEqual(await rest(a.access_token,'public','accounts?select=id'),[]);
     await rest(a.access_token,'public','rpc/seed_default_categories_for',{method:'POST',body:{p_user_id:alice.id},status:403});
@@ -109,7 +109,7 @@ if(mode==='db'){
  await rpc(a,'request_account_deletion',{p_confirmation:null},403);
  const accountJob=await rpc(a,'request_account_deletion',{p_confirmation:'DELETE FAEDRA'});
  try{
-  for(const app of ['home','perlora','lexora'])assert.equal(await rpc(a,'has_app_access',{p_app:app}),false);
+  for(const app of ['home','perlora','aucora'])assert.equal(await rpc(a,'has_app_access',{p_app:app}),false);
   assert.deepEqual(await rest(a.access_token,'public','accounts?select=id'),[]);
   assert.equal(sql(`select count(*) from auth.users where id='${alice.id}';`),'1');
   await rpc(b,'restore_app',{p_app:'perlora'},400);
@@ -154,26 +154,26 @@ if(mode==='db'){
  for(const role of ['viewer','guardian']){
   await rpc(a,'set_learner_access',{p_learner:alice.learnerId,p_user:bob.id,p_role:role});
   try{
-   const before=await first.request('/lexora/api/profiles/'+alice.learnerId+'/state');
-   await second.request('/lexora/api/profiles/'+alice.learnerId+'/state');
-   await second.request('/lexora/api/profiles/'+alice.learnerId+'/preferences',{method:'PUT',body:before.preferences,status:role==='guardian'?200:403});
+   const before=await first.request('/aucora/api/profiles/'+alice.learnerId+'/state');
+   await second.request('/aucora/api/profiles/'+alice.learnerId+'/state');
+   await second.request('/aucora/api/profiles/'+alice.learnerId+'/preferences',{method:'PUT',body:before.preferences,status:role==='guardian'?200:403});
   }finally{await rpc(a,'set_learner_access',{p_learner:alice.learnerId,p_user:bob.id,p_role:role,p_active:false});}
-  await second.request('/lexora/api/profiles/'+alice.learnerId+'/state',{status:403});
+  await second.request('/aucora/api/profiles/'+alice.learnerId+'/state',{status:403});
  }
  await rpc(b,'set_learner_access',{p_learner:bob.learnerId,p_user:alice.id,p_role:'guardian'});
- sql(`update lexora.learners set status='deleted' where id='${alice.learnerId}';`);
- try{assert.equal((await first.request('/lexora/api/auth/me')).account.profileId,bob.learnerId);assert.equal((await first.request('/lexora/api/profiles')).length,1);}
- finally{sql(`update lexora.learners set status='active' where id='${alice.learnerId}';`);await rpc(b,'set_learner_access',{p_learner:bob.learnerId,p_user:alice.id,p_role:'guardian',p_active:false});}
+ sql(`update aucora.learners set status='deleted' where id='${alice.learnerId}';`);
+ try{assert.equal((await first.request('/aucora/api/auth/me')).account.profileId,bob.learnerId);assert.equal((await first.request('/aucora/api/profiles')).length,1);}
+ finally{sql(`update aucora.learners set status='active' where id='${alice.learnerId}';`);await rpc(b,'set_learner_access',{p_learner:bob.learnerId,p_user:alice.id,p_role:'guardian',p_active:false});}
  await first.request('/auth/access-api',{method:'POST',body:{action:'delete-app',app:'perlora',confirmation:'DELETE PERLORA',password:'wrong'},status:403});
  await first.request('/auth/access-api',{method:'POST',body:{action:'delete-app',app:'perlora',confirmation:'DELETE PERLORA',password:config.LOCAL_FIXTURE_PASSWORD}});
  try{
   await first.request('/perlora/api/trial-session',{status:403});assert.equal((await first.request('/auth/me')).id,alice.id);
-  await first.request('/api/state');await first.request('/lexora/api/profiles');await second.request('/perlora/api/trial-session');
+  await first.request('/api/state');await first.request('/aucora/api/profiles');await second.request('/perlora/api/trial-session');
  }finally{await first.request('/auth/access-api',{method:'POST',body:{action:'restore-app',app:'perlora',password:config.LOCAL_FIXTURE_PASSWORD}});}
  await first.request('/auth/access-api',{method:'POST',body:{action:'delete-account',confirmation:'DELETE FAEDRA',password:config.LOCAL_FIXTURE_PASSWORD}});
- try{for(const path of ['/api/state','/perlora/api/trial-session','/lexora/api/profiles'])await first.request(path,{status:403});await first.request('/auth/access-api');}
+ try{for(const path of ['/api/state','/perlora/api/trial-session','/aucora/api/profiles'])await first.request(path,{status:403});await first.request('/auth/access-api');}
  finally{await first.request('/auth/access-api',{method:'POST',body:{action:'restore-account',password:config.LOCAL_FIXTURE_PASSWORD}});}
- for(const path of ['/api/state','/perlora/api/trial-session','/lexora/api/profiles'])await first.request(path);
+ for(const path of ['/api/state','/perlora/api/trial-session','/aucora/api/profiles'])await first.request(path);
  report.workspace_isolation_and_scoped_restore=true;report.family_membership_revocation_checked_per_request=true;report.learner_viewer_write_denied_guardian_explicit=true;report.guardian_without_own_learner_supported=true;report.app_delete_preserves_shared_session_other_apps=true;report.account_delete_restore_proof_and_existing_session_gates=true;
  writeFileSync(out+'/http-check.json',JSON.stringify(report,null,2)+'\n',{mode:0o600});console.log(JSON.stringify(report,null,2));
 }else throw Error('Use db or http');

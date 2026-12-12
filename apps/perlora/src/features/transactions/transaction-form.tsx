@@ -1,4 +1,5 @@
 'use client';
+import { FormActions } from '@/components/ui/form-actions';
 
 // TransactionForm: dialog tạo/sửa giao dịch.
 // - Loại (income/expense/transfer) → filter category tương ứng (transfer = no category)
@@ -19,7 +20,6 @@ import {
   Dialog,
   DialogContent,
   DialogDescription,
-  DialogFooter,
   DialogHeader,
   DialogTitle,
   DialogTrigger,
@@ -467,18 +467,7 @@ export function TransactionForm({
             </div>
           </div>
 
-          <DialogFooter className="mt-6">
-            <Button
-              type="button"
-              variant="outline"
-              onClick={() => setOpen(false)}
-            >
-              {m.common_cancel()}
-            </Button>
-            <Button type="submit" disabled={pending || accounts.length === 0}>
-              {pending ? m.common_saving() : isEdit ? m.common_update() : m.common_create()}
-            </Button>
-          </DialogFooter>
+          <FormActions pending={pending} disabled={accounts.length === 0} onCancel={() => setOpen(false)} submitLabel={isEdit ? m.common_update() : m.common_create()} />
         </form>
       </DialogContent>
     </Dialog>

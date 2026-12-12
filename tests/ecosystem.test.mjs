@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const exec = promisify(execFile);
 const cwd = fileURLToPath(new URL('..', import.meta.url));
-const envForPort = port => ({ ...process.env, FAEDRA_PORT: String(port), PERLORA_PORT: String(port), LEXORA_PORT: String(port), NODORA_PORT: String(port) });
+const envForPort = port => ({ ...process.env, FAEDRA_PORT: String(port), PERLORA_PORT: String(port), AUCORA_PORT: String(port), SOLORA_PORT: String(port) });
 
 test('launcher rejects invalid port overrides before starting any app', async () => {
   await assert.rejects(exec(process.execPath, ['scripts/ecosystem.mjs'], { cwd, env: envForPort('invalid') }), error => {

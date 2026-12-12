@@ -16,7 +16,7 @@ export async function createPostgresStore(client:SupabaseClient,workspaceId:stri
   return data as T;
  }
  const createdAt=new Date().toISOString();
- const defaults:Snapshot={version:1,tasks:[],apps:[{id:'perlora',name:'Perlora',description:'Thu chi, ngân sách và tài chính cá nhân.',url:'http://localhost:8080/perlora/vi/dashboard',icon:'wallet',createdAt},{id:'lexora',name:'Lexora',description:'Tiếng Anh và tiếng Trung, theo nhịp học của bạn.',url:'http://localhost:8080/lexora',icon:'book',createdAt}]};
+ const defaults:Snapshot={version:1,tasks:[],apps:[{id:'perlora',name:'Perlora',description:'Thu chi, ngân sách và tài chính cá nhân.',url:'http://localhost:8080/perlora/vi/dashboard',icon:'wallet',createdAt},{id:'aucora',name:'Aucora',description:'Tiếng Anh và tiếng Trung, theo nhịp học của bạn.',url:'http://localhost:8080/aucora',icon:'book',createdAt}]};
  await call('restore_snapshot',{p_snapshot:defaults,p_initialize:true});
  return{
   snapshot:()=>call<Snapshot>('snapshot',{}),

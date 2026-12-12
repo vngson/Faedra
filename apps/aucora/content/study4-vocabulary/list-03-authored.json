@@ -1,0 +1,447 @@
+{
+  "version": "1.0.0",
+  "sourceActivity": "6796",
+  "authorship": "Ví dụ, bản dịch và ghi chú do Aucora biên soạn độc lập, đối chiếu danh mục mục từ 09/12/2026.",
+  "words": [
+    [
+      "aisle",
+      "lối đi giữa các dãy ghế hoặc kệ",
+      "an aisle seat",
+      "Keep the aisle clear while passengers are boarding.",
+      "Giữ lối đi thông thoáng khi hành khách đang lên.",
+      "Aisle là khoảng đi giữa các hàng; island là đảo và phát âm khác. Lối ở giữa kệ siêu thị hay ghế máy bay đều có thể là aisle; không phải mọi lối vào đều là aisle."
+    ],
+    [
+      "architect",
+      "kiến trúc sư",
+      "an experienced architect",
+      "The architect designed a wider entrance for the library.",
+      "Kiến trúc sư thiết kế lối vào rộng hơn cho thư viện.",
+      "Architect chỉ người; architecture là ngành hoặc phong cách kiến trúc. Engineer là kỹ sư; nhiệm vụ có thể phối hợp nhưng không đồng nhất hai nghề."
+    ],
+    [
+      "baggage",
+      "hành lý",
+      "baggage claim",
+      "Your baggage will arrive on Belt 2.",
+      "Hành lý của bạn sẽ đến ở băng chuyền số 2.",
+      "Baggage thường không đếm được, như luggage: two pieces of baggage. Baggage claim là khu nhận hành lý; không phải quầy mua vé hay cửa khởi hành."
+    ],
+    [
+      "banquet",
+      "tiệc chiêu đãi trang trọng",
+      "a banquet hall",
+      "The banquet will follow the award ceremony.",
+      "Tiệc chiêu đãi sẽ diễn ra sau lễ trao giải.",
+      "Banquet là bữa tiệc nhiều người theo dịp, không phải hội nghị chỉ vì cùng khách sạn. Follow trong câu chỉ xảy ra sau; không đảo thành tiệc diễn ra trước lễ."
+    ],
+    [
+      "beverage",
+      "đồ uống",
+      "a hot beverage",
+      "Each meal includes one non-alcoholic beverage.",
+      "Mỗi suất ăn có một đồ uống không cồn.",
+      "Beverage là từ tương đối trang trọng dùng trên thực đơn/thông báo; drink là cách nói thường dùng. Không tự hiểu mọi beverage đều có cồn."
+    ],
+    [
+      "bulletin",
+      "bản tin hoặc thông báo ngắn",
+      "a staff bulletin",
+      "The bulletin lists the dates of all training sessions.",
+      "Bản tin liệt kê ngày của mọi buổi đào tạo.",
+      "Bulletin thường ngắn, thông báo sự kiện/cập nhật. Bulletin board là bảng thông báo. Không nhầm với brochure giới thiệu sản phẩm hay booklet là cuốn mỏng."
+    ],
+    [
+      "calendar",
+      "lịch ngày tháng",
+      "a shared calendar",
+      "Please add the inspection date to the shared calendar.",
+      "Hãy thêm ngày kiểm tra vào lịch dùng chung.",
+      "Calendar là lịch tổ chức ngày/tháng; timetable là bảng giờ hoạt động cụ thể. A calendar entry là mục được ghi vào lịch, không phải lối vào."
+    ],
+    [
+      "certificate",
+      "giấy chứng nhận",
+      "a completion certificate",
+      "You will receive a certificate after completing the course.",
+      "Bạn sẽ nhận giấy chứng nhận sau khi hoàn tất khóa học.",
+      "Certificate là tài liệu chứng nhận; certification thường là quá trình hoặc tư cách được chứng nhận. Không coi giấy chứng nhận khóa học là điểm thi chính thức nếu không nêu vậy."
+    ],
+    [
+      "click",
+      "nhấp chuột hoặc bấm chọn",
+      "click a button",
+      "Please click the blue button to confirm your booking.",
+      "Hãy bấm nút màu xanh để xác nhận đặt chỗ.",
+      "Click nhận tân ngữ trực tiếp hoặc click on đều gặp. Double-click là nhấp hai lần. Bấm xác nhận có thể hoàn tất thao tác; phải đọc nút làm gì trước khi bấm."
+    ],
+    [
+      "closet",
+      "tủ âm tường hoặc buồng chứa đồ nhỏ",
+      "a storage closet",
+      "Extra chairs are kept in the closet near the stairs.",
+      "Ghế dự phòng được cất trong tủ chứa gần cầu thang.",
+      "Closet thường là khoang/tủ chứa, nhất là quần áo hoặc đồ dùng; drawer là ngăn kéo. Không nhầm với close là đóng, gần hoặc kết thúc."
+    ],
+    [
+      "container",
+      "vật chứa, thùng hoặc hộp chứa",
+      "a storage container",
+      "Put the used batteries in the marked container.",
+      "Cho pin đã dùng vào thùng được đánh dấu.",
+      "Container chỉ chức năng chứa, có thể nhỏ hoặc là công-ten-nơ vận tải. Contain là động từ chứa. Câu mẫu không nói mọi loại rác đều bỏ chung vào đây."
+    ],
+    [
+      "convenience",
+      "sự thuận tiện",
+      "for your convenience",
+      "For your convenience, the form is available online.",
+      "Để thuận tiện cho bạn, mẫu đơn có sẵn trên mạng.",
+      "Convenience là danh từ, convenient là tính từ. At your convenience nghĩa là vào lúc thuận tiện cho bạn, không phải ngay lập tức. Convenience store là cửa hàng tiện lợi."
+    ],
+    [
+      "copier",
+      "máy sao chụp",
+      "an office copier",
+      "The copier can scan both sides of a page.",
+      "Máy sao chụp có thể quét cả hai mặt của một trang.",
+      "Copier trong văn phòng thường là photocopier. Copy là bản sao hoặc động từ sao chép. Không nhầm với người biên tập copywriter, là công việc viết nội dung."
+    ],
+    [
+      "departure",
+      "sự hoặc giờ khởi hành",
+      "a departure time",
+      "The departure has been delayed by thirty minutes.",
+      "Giờ khởi hành đã bị lùi ba mươi phút.",
+      "Departure là danh từ, depart là động từ. Arrival là đến; delayed departure không tự cho biết giờ đến chính xác nếu không có thời gian hành trình."
+    ],
+    [
+      "dial",
+      "bấm/quay số điện thoại",
+      "dial a number",
+      "Please dial zero to contact the hotel operator.",
+      "Vui lòng bấm số không để gặp tổng đài khách sạn.",
+      "Dial là động từ thao tác số gọi, cũng có thể là mặt số/núm điều khiển. Trong câu điện thoại phải chọn nghĩa phù hợp; không nhầm với dialogue là hội thoại."
+    ],
+    [
+      "distractor",
+      "phương án nhiễu",
+      "a plausible distractor",
+      "This distractor repeats a word but changes the speaker's meaning.",
+      "Phương án nhiễu này lặp một từ nhưng đổi ý người nói.",
+      "Distractor trong bài thi là phương án sai dễ gây phân tâm. Một phương án có từ giống bản nghe không vì thế mà đúng; cần kiểm tra quan hệ nghĩa và thông tin cuối."
+    ],
+    [
+      "donation",
+      "khoản quyên góp",
+      "make a donation",
+      "Your donation will help the library buy new books.",
+      "Khoản quyên góp của bạn sẽ giúp thư viện mua sách mới.",
+      "Donation là tiền/vật được cho để hỗ trợ; donate là động từ, donor là người cho. Không mặc định donation là tiền mua hàng hoặc khoản phải hoàn lại."
+    ],
+    [
+      "drawer",
+      "ngăn kéo",
+      "a desk drawer",
+      "The spare keys are in the top drawer.",
+      "Chìa khóa dự phòng nằm trong ngăn kéo trên cùng.",
+      "Drawer là phần có thể kéo ra của bàn/tủ; cabinet là cả tủ. Top drawer là ngăn trên, không phải trên mặt bàn. Chữ cuối drawer không đọc như draw-er tách cứng."
+    ],
+    [
+      "eligible",
+      "đủ điều kiện",
+      "eligible for a discount",
+      "Students are eligible for a discount with valid identification.",
+      "Sinh viên đủ điều kiện giảm giá khi có giấy tờ hợp lệ.",
+      "Eligible for + danh từ hoặc eligible to + động từ. Eligible không có nghĩa chắc chắn đã được duyệt: vẫn cần làm thủ tục và đáp ứng điều kiện nêu trong văn bản."
+    ],
+    [
+      "expire",
+      "hết hạn",
+      "a ticket expires",
+      "The offer will expire at midnight on Sunday.",
+      "Ưu đãi sẽ hết hạn lúc nửa đêm Chủ nhật.",
+      "Expire là động từ nội động: the ticket expires, không cần tân ngữ. Expiration là danh từ. Không nhầm expiry date với ngày bắt đầu có hiệu lực."
+    ],
+    [
+      "feedback",
+      "ý kiến phản hồi",
+      "give feedback",
+      "We use your feedback to improve the booking process.",
+      "Chúng tôi dùng phản hồi của bạn để cải thiện quy trình đặt chỗ.",
+      "Feedback thường không đếm được: some feedback, không dùng feedbacks trong nghĩa chung này. Feedback có thể tích cực hoặc tiêu cực; không mặc nhiên là lời phàn nàn."
+    ],
+    [
+      "fitness",
+      "thể lực, tình trạng khỏe mạnh",
+      "a fitness centre",
+      "The hotel has a fitness room beside the pool.",
+      "Khách sạn có phòng tập thể lực cạnh hồ bơi.",
+      "Fitness ở đây liên quan vận động/thể lực, không phải mọi khía cạnh sức khỏe. Fit là tính từ vừa vặn hoặc khỏe; phải xem nghĩa trong câu cụ thể."
+    ],
+    [
+      "folder",
+      "bìa hoặc thư mục chứa tài liệu",
+      "a project folder",
+      "Save the signed contract in the project folder.",
+      "Lưu hợp đồng đã ký trong thư mục dự án.",
+      "Folder có thể là bìa giấy hoặc thư mục máy tính. File là tệp hoặc hồ sơ; một folder có thể chứa nhiều file. Save trong ngữ cảnh máy tính là lưu lại."
+    ],
+    [
+      "gym",
+      "phòng hoặc nơi tập thể dục",
+      "a gym membership",
+      "The gym opens an hour before the first class.",
+      "Phòng tập mở cửa một giờ trước buổi học đầu.",
+      "Gym là dạng thường dùng của gymnasium. Không nhầm gym với game. Opens before class không nói lớp học bắt đầu vào giờ nào nếu chỉ cho khoảng tương đối."
+    ],
+    [
+      "highway",
+      "đường lớn, xa lộ",
+      "a major highway",
+      "The highway connects the industrial park with the port.",
+      "Xa lộ nối khu công nghiệp với cảng.",
+      "Highway là đường lớn liên vùng; không phải mọi highway đều là đường thu phí hoặc cao tốc kiểm soát lối vào. Toll road mới trực tiếp nêu có thu phí."
+    ],
+    [
+      "hungry",
+      "đói",
+      "feel hungry",
+      "If you are hungry, the cafeteria is still open.",
+      "Nếu bạn đói, nhà ăn vẫn đang mở.",
+      "Hungry là tính từ sau be/feel hoặc trước danh từ; hunger là danh từ. Không dùng hungrily sau feel nếu đang mô tả trạng thái của người."
+    ],
+    [
+      "inconvenience",
+      "sự bất tiện",
+      "cause inconvenience",
+      "We apologize for any inconvenience during the renovation.",
+      "Chúng tôi xin lỗi về mọi bất tiện trong khi cải tạo.",
+      "Inconvenience là danh từ hoặc động từ; inconvenient là tính từ. Apologize for + việc gây bất tiện. Câu xin lỗi không tự có nghĩa công ty đã đồng ý bồi thường."
+    ],
+    [
+      "indoor",
+      "ở trong nhà",
+      "an indoor pool",
+      "The indoor pool remains open during the winter.",
+      "Bể bơi trong nhà vẫn mở vào mùa đông.",
+      "Indoor là tính từ trước danh từ; indoors thường là trạng từ: exercise indoors. Không viết indoors pool trong cụm đang học."
+    ],
+    [
+      "ingredient",
+      "nguyên liệu thành phần",
+      "a main ingredient",
+      "The label lists every ingredient used in the sauce.",
+      "Nhãn liệt kê mọi nguyên liệu dùng trong nước xốt.",
+      "Ingredient là thứ tham gia tạo món ăn/sản phẩm; recipe là công thức cách làm. Instructions là hướng dẫn, không phải danh sách thành phần."
+    ],
+    [
+      "inspect",
+      "kiểm tra kỹ",
+      "inspect a machine",
+      "A specialist will inspect the lift before it reopens.",
+      "Chuyên gia sẽ kiểm tra thang máy trước khi mở lại.",
+      "Inspect là động từ; inspection là danh từ và inspector là người kiểm tra. Sau will dùng inspect nguyên mẫu, không dùng inspection chỉ vì có cùng gốc."
+    ],
+    [
+      "inspection",
+      "cuộc hoặc việc kiểm tra",
+      "a safety inspection",
+      "The inspection revealed a fault in the alarm system.",
+      "Cuộc kiểm tra phát hiện lỗi trong hệ thống báo động.",
+      "Inspection là một quá trình/đợt kiểm tra có thể đếm được. Inspect là hành động; inspector chỉ người. Revealed a fault nghĩa là phát hiện, không nói đã sửa xong."
+    ],
+    [
+      "itinerary",
+      "lịch trình chuyến đi",
+      "a travel itinerary",
+      "Your itinerary includes the hotel address and flight times.",
+      "Lịch trình có địa chỉ khách sạn và giờ bay.",
+      "Itinerary thường liệt kê các chặng/sự kiện của chuyến đi. Ticket là vé chứng minh quyền đi, không thay thế toàn bộ itinerary. Kiểm tra ngày và múi giờ khi so sánh lịch."
+    ],
+    [
+      "lab",
+      "phòng thí nghiệm",
+      "a research lab",
+      "Visitors must wear protective glasses in the lab.",
+      "Khách phải đeo kính bảo hộ trong phòng thí nghiệm.",
+      "Lab là dạng rút gọn của laboratory. Không nhầm với label là nhãn. Trong câu này must nêu yêu cầu, không phải lựa chọn tự nguyện."
+    ],
+    [
+      "mechanic",
+      "thợ sửa máy hoặc ô tô",
+      "a car mechanic",
+      "The mechanic found a loose cable under the engine cover.",
+      "Thợ sửa phát hiện dây lỏng dưới nắp động cơ.",
+      "Mechanic là người sửa/chăm sóc máy; mechanical là tính từ, mechanism là cơ cấu. Một phát hiện lỗi không có nghĩa xe đã đủ điều kiện chạy lại."
+    ],
+    [
+      "merger",
+      "sự sáp nhập doanh nghiệp",
+      "a proposed merger",
+      "The merger will combine the two sales departments.",
+      "Việc sáp nhập sẽ hợp nhất hai bộ phận bán hàng.",
+      "Merger là danh từ sự hợp nhất; merge là động từ. Merger khác acquisition là mua lại, dù kết quả tổ chức có thể liên quan. Proposed nghĩa là được đề xuất, chưa chắc hoàn tất."
+    ],
+    [
+      "mini",
+      "loại nhỏ, cỡ nhỏ",
+      "a mini version",
+      "The mini projector fits in a laptop bag.",
+      "Máy chiếu loại nhỏ đặt vừa trong túi máy tính.",
+      "Mini dùng như yếu tố/cách mô tả cỡ nhỏ trong nhiều cụm. Nó không có nghĩa miễn phí hay ít chức năng trong mọi trường hợp; cần đọc thông số thực tế."
+    ],
+    [
+      "photocopy",
+      "sao chụp; bản sao chụp",
+      "photocopy a document",
+      "Could you photocopy both sides of this card?",
+      "Bạn có thể sao chụp cả hai mặt thẻ này không?",
+      "Photocopy có thể là động từ hoặc danh từ. Photocopier là máy; photography là nhiếp ảnh. Both sides cần sao đủ hai mặt, không phải hai bản cùng một mặt."
+    ],
+    [
+      "provider",
+      "bên cung cấp dịch vụ hoặc hàng hóa",
+      "a service provider",
+      "Contact your internet provider if the connection fails.",
+      "Liên hệ nhà cung cấp internet nếu kết nối bị lỗi.",
+      "Provider là người/tổ chức cung cấp; provide là động từ. Recipient là bên nhận. Không suy provider là nhà sản xuất vì có thể chỉ phân phối hoặc cung ứng dịch vụ."
+    ],
+    [
+      "recipient",
+      "người hoặc bên nhận",
+      "the recipient of a letter",
+      "Please check the recipient's address before sending the parcel.",
+      "Hãy kiểm tra địa chỉ người nhận trước khi gửi bưu kiện.",
+      "Recipient là bên nhận, sender là bên gửi. Receipt là biên nhận hoặc sự nhận được; hai từ giống đầu chữ nhưng không thay được vai trò người nhận."
+    ],
+    [
+      "recycle",
+      "tái chế",
+      "recycle paper",
+      "We recycle clean paper separately from food waste.",
+      "Chúng tôi tái chế giấy sạch riêng với rác thực phẩm.",
+      "Recycle là xử lý để dùng lại vật liệu, reuse là dùng lại sản phẩm. Không mặc định mọi loại rác được bỏ vào cùng thùng tái chế; câu mẫu nêu phân loại."
+    ],
+    [
+      "renew",
+      "gia hạn hoặc làm mới hiệu lực",
+      "renew a subscription",
+      "You can renew the membership before it expires.",
+      "Bạn có thể gia hạn tư cách thành viên trước khi hết hạn.",
+      "Renew thường áp dụng hợp đồng, giấy phép, gói đăng ký. Renewal là danh từ. Renew không tự nói thời hạn hoặc chi phí gia hạn bằng mức cũ."
+    ],
+    [
+      "renovate",
+      "cải tạo, sửa sang",
+      "renovate an office",
+      "The owner plans to renovate the empty shop.",
+      "Chủ sở hữu dự định cải tạo cửa hàng đang trống.",
+      "Renovate là động từ, renovation là danh từ. Relocate là chuyển địa điểm. Cải tạo một cửa hàng không tự có nghĩa cửa hàng đó chuyển sang tòa nhà khác."
+    ],
+    [
+      "respondent",
+      "người trả lời khảo sát",
+      "survey respondents",
+      "Each respondent selected one preferred delivery time.",
+      "Mỗi người trả lời khảo sát chọn một giờ giao hàng ưa thích.",
+      "Respondent thường là người trả lời một khảo sát/bảng hỏi; response là câu trả lời. Trong ngữ cảnh pháp lý nghĩa có thể khác, bài này dùng nghĩa khảo sát."
+    ],
+    [
+      "rewrite",
+      "viết lại",
+      "rewrite a paragraph",
+      "Please rewrite the opening paragraph in simpler language.",
+      "Hãy viết lại đoạn mở đầu bằng ngôn ngữ dễ hiểu hơn.",
+      "Rewrite là viết lại nội dung, không phải chỉ đọc lại. Proofread là soát lỗi; copy là chép. Sau please dùng dạng nguyên mẫu rewrite."
+    ],
+    [
+      "sandwich",
+      "bánh mì kẹp",
+      "a cheese sandwich",
+      "The café offers a sandwich and a drink for one price.",
+      "Quán bán một bánh mì kẹp và một đồ uống với giá gộp.",
+      "Sandwich là danh từ đếm được; a sandwich, two sandwiches. Offer ở đây là bán/cung cấp gói, không nhất thiết miễn phí dù có từ includes."
+    ],
+    [
+      "shortly",
+      "sắp, không lâu nữa; ngay sau đó",
+      "shortly after arrival",
+      "The revised schedule will be available shortly.",
+      "Lịch chỉnh sửa sẽ sớm có sẵn.",
+      "Shortly chỉ khoảng thời gian ngắn so với mốc, không xác định chính xác số phút. Shortly after là ít lâu sau; shortly before là ngay trước, cần đọc cả cụm."
+    ],
+    [
+      "snack",
+      "đồ ăn nhẹ",
+      "a light snack",
+      "A snack is provided during the afternoon break.",
+      "Đồ ăn nhẹ được cung cấp trong giờ nghỉ chiều.",
+      "Snack là khẩu phần nhỏ giữa bữa, không đồng nghĩa bữa chính đầy đủ. Không suy được món cụ thể từ snack nếu thông báo không ghi."
+    ],
+    [
+      "soccer",
+      "bóng đá",
+      "a soccer match",
+      "The soccer match will start after the awards ceremony.",
+      "Trận bóng đá sẽ bắt đầu sau lễ trao giải.",
+      "Soccer là cách gọi bóng đá thường gặp ở Mỹ, football thường dùng ở Anh nhưng có nghĩa khác ở Mỹ. Không suy môn bóng bầu dục từ soccer."
+    ],
+    [
+      "submission",
+      "hồ sơ hoặc bài nộp; việc nộp",
+      "a submission deadline",
+      "Late submission may delay the approval process.",
+      "Nộp muộn có thể làm chậm quy trình phê duyệt.",
+      "Submission là danh từ, submit là động từ. Submission deadline là hạn nộp, không phải ngày nhận kết quả. May delay là có thể chậm, chưa khẳng định bị từ chối."
+    ],
+    [
+      "sunny",
+      "có nắng",
+      "a sunny afternoon",
+      "We expect a sunny afternoon after the morning rain.",
+      "Chúng tôi dự báo chiều có nắng sau cơn mưa sáng.",
+      "Sunny là tính từ; sunshine là danh từ ánh nắng. Sunny không tự bảo đảm nóng; nhiệt độ cần thông tin riêng trong bản tin."
+    ],
+    [
+      "sweater",
+      "áo len hoặc áo chui đầu",
+      "a wool sweater",
+      "Bring a sweater because the meeting room can be cool.",
+      "Mang áo len vì phòng họp có thể mát lạnh.",
+      "Sweater thường tương ứng jumper trong Anh ngữ. Sweat là mồ hôi hoặc động từ đổ mồ hôi, không phải áo. Can be cool nói khả năng/tình trạng thường gặp."
+    ],
+    [
+      "tenant",
+      "người thuê bất động sản",
+      "a new tenant",
+      "The tenant must notify the owner before leaving.",
+      "Người thuê phải thông báo chủ sở hữu trước khi rời đi.",
+      "Tenant thuê và sử dụng nhà/đất/văn phòng; landlord là người cho thuê. Customer thuê một món đồ không nhất thiết là tenant."
+    ],
+    [
+      "unreal",
+      "không thực, phi thực",
+      "an unreal situation",
+      "The unreal figures were removed from the sample report.",
+      "Các số liệu không thực đã bị loại khỏi báo cáo mẫu.",
+      "Unreal nói không có thật hoặc có cảm giác khó tin; unrealistic là thiếu thực tế/khó thực hiện. Không dùng unreal để mặc nhiên thay cho inaccurate là không chính xác."
+    ],
+    [
+      "warehouse",
+      "kho hàng",
+      "a distribution warehouse",
+      "The warehouse stores spare parts for local factories.",
+      "Kho chứa linh kiện dự phòng cho các nhà máy địa phương.",
+      "Warehouse thường là nơi lưu trữ hàng quy mô lớn; showroom để trưng bày, factory để sản xuất. Một địa điểm chứa hàng không tự là cửa hàng cho khách mua trực tiếp."
+    ],
+    [
+      "workplace",
+      "nơi làm việc",
+      "workplace safety",
+      "The workplace has separate areas for meetings and repairs.",
+      "Nơi làm việc có khu riêng cho họp và sửa chữa.",
+      "Workplace là địa điểm/môi trường làm việc, workforce là toàn bộ lực lượng lao động. Không nhầm work placement là đợt thực tập hoặc bố trí việc."
+    ]
+  ]
+}

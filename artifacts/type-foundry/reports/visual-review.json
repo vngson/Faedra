@@ -1,0 +1,43 @@
+{
+  "scope": "Internal original Sans alpha handoff, not production approval",
+  "review_disposition": "ship internal alpha after focus fix; source-reviewed",
+  "independent_review": {
+    "visual_and_source": "completed",
+    "focus_finding": "resolved in template and generated specimen by source review",
+    "runtime_focus_retest": "not completed: CUA transport closed"
+  },
+  "browser_observed": {
+    "fonts_loaded": 5,
+    "desktop_css_width": 1085,
+    "desktop_nav_apps": [
+      "Perlora",
+      "Aucora",
+      "Solora"
+    ],
+    "active_weight": 700,
+    "inactive_weight": 500,
+    "editable_text_and_32px_600": "passed",
+    "reset_to_14px_400": "passed",
+    "glyph_inspector_accented_glyph": "passed",
+    "dark_mode": "passed",
+    "mobile_css_width": 330,
+    "mobile_theme": "dark",
+    "mobile_app": "Aucora",
+    "mobile_tools_fit": true,
+    "mobile_horizontal_page_overflow": false,
+    "mobile_nav_scroll": "intentional; last tab visible"
+  },
+  "browser_limitations": [
+    "Further mobile-light/320px checks interrupted by CUA connection failure.",
+    "Final focus fix not runtime re-tested.",
+    "Temporary viewport reset and tab close could not be confirmed after transport closed."
+  ],
+  "images": [
+    "raster-proof.png",
+    "specimen-desktop.jpg",
+    "specimen-comparison.jpg",
+    "specimen-dark.jpg",
+    "specimen-mobile-dark.jpg"
+  ],
+  "production_ready": false
+}

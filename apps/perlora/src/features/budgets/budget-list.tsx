@@ -1,4 +1,5 @@
 'use client';
+import { ConfirmDeleteDialog } from '@/components/ui/confirm-delete-dialog';
 
 // BudgetList: list ngân sách theo tháng + progress bar spent/limit.
 // - Mỗi card: icon category, tên category, hạn mức, đã chi, progress bar.
@@ -10,16 +11,6 @@ import { AlertTriangle, Target, Trash2 } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import { EmptyState } from '@/components/ui/empty-state';
-import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-} from '@/components/ui/alert-dialog';
 
 import { getIcon } from '@/features/categories/icon-catalog';
 import type { Budget } from '@/types/database';
@@ -253,32 +244,18 @@ export function BudgetList({ budgets, categories }: BudgetListProps) {
 
       {/* Delete confirm mount 1 lần ở root, không bên trong dropdown — tránh
           Dialog unmount khi Menu đóng. */}
-      <AlertDialog
+      <ConfirmDeleteDialog
         open={deletingId !== null}
         onOpenChange={(o) => {
           if (!o) setDeletingId(null);
         }}
-      >
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>{m.budgets_delete_title()}</AlertDialogTitle>
-            <AlertDialogDescription>
-              {m.budgets_delete_desc()}
-            </AlertDialogDescription>
-          </AlertDialogHeader>
-          <AlertDialogFooter>
-            <AlertDialogCancel>{m.common_cancel()}</AlertDialogCancel>
-            <AlertDialogAction
-              onClick={() => {
-                if (deletingId) handleDelete(deletingId);
-              }}
-              disabled={pending}
-            >
-              {pending ? m.common_deleting() : m.common_delete()}
-            </AlertDialogAction>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+        title={m.budgets_delete_title()}
+        description={m.budgets_delete_desc()}
+        pending={pending}
+        onConfirm={() => {
+          if (deletingId) handleDelete(deletingId);
+        }}
+      />
     </div>
   );
 }

@@ -1,0 +1,447 @@
+{
+  "version": "1.0.0",
+  "sourceActivity": "6874",
+  "authorship": "Independently authored Vietnamese explanations and original English examples; headword order follows the Study4 catalog.",
+  "words": [
+    [
+      "amenity",
+      "tiện nghi",
+      "hotel amenity; modern amenity",
+      "Free wireless internet is a popular amenity at the hotel.",
+      "Internet không dây miễn phí là một tiện nghi được ưa chuộng tại khách sạn.",
+      "Amenity là một tiện ích đem lại thoải mái như hồ bơi hoặc mạng; amenities là số nhiều, không tự bao gồm mọi tiện ích nếu chỉ nêu một mục."
+    ],
+    [
+      "approximate",
+      "xấp xỉ, gần đúng",
+      "approximate cost; approximate number",
+      "Please give us an approximate cost before preparing the final quote.",
+      "Vui lòng cho chúng tôi chi phí ước lượng trước khi lập báo giá cuối.",
+      "Approximate là tính từ đứng trước danh từ; approximately là trạng từ trước số, nên dùng approximately fifty chứ không approximate fifty trong văn chuẩn."
+    ],
+    [
+      "await",
+      "chờ đợi",
+      "await approval; await delivery",
+      "We await approval from the finance department before ordering.",
+      "Chúng tôi chờ phê duyệt từ phòng tài chính trước khi đặt hàng.",
+      "Await là ngoại động từ nhận tân ngữ trực tiếp, không thêm for; wait for approval đúng nhưng await for approval không phải cấu trúc chuẩn."
+    ],
+    [
+      "barbecue",
+      "tiệc nướng; nướng ngoài trời",
+      "barbecue party; barbecue grill",
+      "The company will hold a barbecue in the courtyard on Friday.",
+      "Công ty sẽ tổ chức tiệc nướng trong sân vào thứ Sáu.",
+      "Barbecue có thể là bữa ăn, thiết bị hoặc động từ nướng; a barbecue thường chỉ một sự kiện ăn uống, không nhất thiết là một nhà hàng."
+    ],
+    [
+      "beginner",
+      "người mới bắt đầu",
+      "complete beginner; beginner class",
+      "The evening class is suitable for a complete beginner.",
+      "Lớp tối phù hợp với người hoàn toàn mới bắt đầu.",
+      "Beginner là danh từ chỉ người, còn beginning là sự khởi đầu; beginners' course hướng tới người mới, không phải lớp nâng cao dù diễn ra buổi tối."
+    ],
+    [
+      "biology",
+      "sinh học",
+      "biology course; marine biology",
+      "The museum offers a workshop on marine biology.",
+      "Bảo tàng tổ chức buổi học về sinh học biển.",
+      "Biology là tên môn học thường không đếm được; biologist là nhà sinh học, biological là tính từ, chú ý chọn đúng hậu tố theo vị trí câu."
+    ],
+    [
+      "blanket",
+      "chăn",
+      "warm blanket; blanket coverage",
+      "Each overnight passenger receives a pillow and a blanket.",
+      "Mỗi hành khách đi qua đêm nhận một gối và một chăn.",
+      "Blanket là chăn trong ngữ cảnh tàu xe hoặc phòng ngủ; nghĩa tính từ trong blanket ban là lệnh cấm bao trùm, không liên quan vật dụng giữ ấm."
+    ],
+    [
+      "chairperson",
+      "chủ tọa, chủ tịch",
+      "committee chairperson; elect a chairperson",
+      "The chairperson opened the meeting by reviewing the agenda.",
+      "Chủ tọa mở cuộc họp bằng cách xem lại chương trình.",
+      "Chairperson là danh từ trung tính chỉ người chủ trì hội đồng hoặc cuộc họp; chair cũng có thể dùng như chức danh, không chỉ chiếc ghế."
+    ],
+    [
+      "charitable",
+      "thuộc từ thiện, hào phóng",
+      "charitable organization; charitable donation",
+      "The store donates unsold coats to a charitable organization.",
+      "Cửa hàng tặng áo khoác chưa bán được cho tổ chức từ thiện.",
+      "Charitable là tính từ bổ nghĩa organization hoặc donation; charity là danh từ việc từ thiện hay một tổ chức, không nhầm hai loại từ trong chỗ trống."
+    ],
+    [
+      "checkup",
+      "cuộc khám kiểm tra",
+      "annual checkup; medical checkup",
+      "Employees can book an annual checkup through the company clinic.",
+      "Nhân viên có thể đặt khám sức khỏe hằng năm qua phòng khám công ty.",
+      "Checkup viết liền là danh từ một lần khám kiểm tra; check up on viết rời là kiểm tra tình hình của ai hoặc việc gì, khác khám bệnh cụ thể."
+    ],
+    [
+      "cooler",
+      "thùng giữ lạnh; thiết bị làm mát",
+      "water cooler; insulated cooler",
+      "Keep the drinks in a cooler until the picnic begins.",
+      "Hãy giữ đồ uống trong thùng lạnh đến khi buổi dã ngoại bắt đầu.",
+      "Cooler có thể là thùng giữ lạnh hoặc máy làm mát, cũng là dạng so sánh của cool; a cooler có mạo từ thường là vật dụng chứ không là nhiệt độ."
+    ],
+    [
+      "crane",
+      "cần cẩu; chim sếu",
+      "construction crane; operate a crane",
+      "The crane lifted the steel beam onto the upper floor.",
+      "Cần cẩu nâng thanh thép lên tầng trên.",
+      "Crane là cần cẩu trong xây dựng và chim sếu trong tự nhiên; các từ beam, lift hoặc wetland giúp phân biệt nghĩa khi nghe mô tả cảnh."
+    ],
+    [
+      "dealership",
+      "đại lý bán hàng",
+      "car dealership; authorized dealership",
+      "The dealership offers test drives on Saturday afternoons.",
+      "Đại lý bán xe cho lái thử vào chiều thứ Bảy.",
+      "Dealership thường là cơ sở được phép bán một nhãn hàng, đặc biệt xe; dealer là người hoặc công ty bán, không phải tên địa điểm theo cùng cấu trúc."
+    ],
+    [
+      "dependable",
+      "đáng tin cậy",
+      "dependable service; dependable employee",
+      "We need a dependable supplier who can meet weekly deadlines.",
+      "Chúng tôi cần nhà cung cấp đáng tin cậy đáp ứng hạn hằng tuần.",
+      "Dependable khen có thể trông cậy vào kết quả ổn định; dependent nghĩa phụ thuộc, hai từ cùng gốc nhưng không cùng nghĩa trong mô tả nhân viên."
+    ],
+    [
+      "disconnect",
+      "ngắt kết nối",
+      "disconnect from; disconnect the power",
+      "Disconnect the appliance from the power supply before cleaning it.",
+      "Hãy ngắt thiết bị khỏi nguồn điện trước khi vệ sinh.",
+      "Disconnect something from something nêu thứ bị ngắt và nguồn nối; switch off chỉ tắt công tắc, không luôn bảo đảm đã tách thiết bị khỏi điện."
+    ],
+    [
+      "dispose",
+      "xử lý, thải bỏ",
+      "dispose of waste; dispose of equipment",
+      "Please dispose of used batteries at an approved collection point.",
+      "Vui lòng thải pin đã dùng tại điểm thu gom được chấp thuận.",
+      "Dispose of là cụm cần giới từ of khi nói vứt hoặc xử lý thứ gì; không dùng dispose batteries đơn lẻ theo nghĩa này trong tiếng Anh chuẩn."
+    ],
+    [
+      "disrupt",
+      "làm gián đoạn",
+      "disrupt service; disrupt operations",
+      "Heavy snow may disrupt train services tomorrow.",
+      "Tuyết dày có thể làm gián đoạn dịch vụ tàu ngày mai.",
+      "Disrupt làm hoạt động bình thường bị xáo trộn; disruption là danh từ, và may disrupt diễn tả khả năng chứ chưa xác nhận mọi chuyến đã hủy."
+    ],
+    [
+      "dynamic",
+      "năng động; thay đổi liên tục",
+      "dynamic team; dynamic environment",
+      "The role suits someone who enjoys a dynamic working environment.",
+      "Vai trò phù hợp với người thích môi trường làm việc năng động.",
+      "Dynamic tả môi trường thay đổi hoặc người có sức hoạt động; static là tương đối cố định, không chỉ trái nghĩa với vui vẻ hoặc buồn chán."
+    ],
+    [
+      "enthusiastically",
+      "một cách nhiệt tình",
+      "respond enthusiastically; enthusiastically support",
+      "The staff enthusiastically welcomed the new recycling program.",
+      "Nhân viên nhiệt tình đón nhận chương trình tái chế mới.",
+      "Enthusiastically là trạng từ bổ nghĩa hành động đón nhận hoặc tham gia; enthusiastic là tính từ mô tả người, enthusiasm là danh từ sự nhiệt tình."
+    ],
+    [
+      "environmentally",
+      "về mặt môi trường",
+      "environmentally friendly; environmentally responsible",
+      "The company uses environmentally friendly packaging for all shipments.",
+      "Công ty dùng bao bì thân thiện môi trường cho mọi lô hàng.",
+      "Environmentally thường đi với friendly hoặc responsible để nêu khía cạnh môi trường; environmental là tính từ như environmental policy, không thay lẫn trực tiếp."
+    ],
+    [
+      "escalator",
+      "thang cuốn",
+      "take the escalator; escalator maintenance",
+      "Take the escalator to the second-floor ticket office.",
+      "Hãy đi thang cuốn lên quầy vé tầng hai.",
+      "Escalator là cầu thang chuyển động, elevator là buồng thang nâng; trong hướng dẫn đường đi cần phân biệt vì vị trí và cách sử dụng khác nhau."
+    ],
+    [
+      "exotic",
+      "lạ, có nguồn gốc xa",
+      "exotic fruit; exotic destination",
+      "The market sells exotic fruit imported from tropical regions.",
+      "Chợ bán trái cây lạ nhập từ vùng nhiệt đới.",
+      "Exotic nhấn mạnh khác lạ với người nói và thường từ nơi xa; không tự có nghĩa quý hiếm, nguy hiểm hoặc đắt đỏ trong mọi ngữ cảnh."
+    ],
+    [
+      "fabric",
+      "vải",
+      "cotton fabric; fabric sample",
+      "The designer selected a durable fabric for the office chairs.",
+      "Nhà thiết kế chọn vải bền để bọc ghế văn phòng.",
+      "Fabric là chất liệu vải, thường không đếm được khi nói chung; a fabric hoặc fabrics dùng cho loại vải, không phải nhà máy là factory."
+    ],
+    [
+      "freelance",
+      "làm nghề tự do",
+      "freelance writer; work freelance",
+      "She works as a freelance editor for several publishers.",
+      "Cô ấy làm biên tập tự do cho một số nhà xuất bản.",
+      "Freelance có thể là tính từ hoặc trạng từ nói làm theo hợp đồng từng việc; không tự có nghĩa thất nghiệp hoặc không có chuyên môn ổn định."
+    ],
+    [
+      "generalization",
+      "sự khái quát hóa",
+      "broad generalization; make a generalization",
+      "The report warns against making a generalization from only three interviews.",
+      "Báo cáo cảnh báo không nên khái quát hóa từ chỉ ba cuộc phỏng vấn.",
+      "Generalization suy rộng từ trường hợp riêng sang nhóm rộng; một mẫu nhỏ có thể không đủ chứng cứ, khác summary chỉ tóm lại nội dung đã có."
+    ],
+    [
+      "grill",
+      "vỉ nướng; nướng trên vỉ",
+      "grill vegetables; outdoor grill",
+      "We will grill vegetables for guests who do not eat meat.",
+      "Chúng tôi sẽ nướng rau cho khách không ăn thịt.",
+      "Grill làm chín bằng nhiệt trực tiếp trên vỉ hoặc dưới nguồn nhiệt; fry dùng dầu trong chảo, nên không đổi phương pháp tùy ý trong công thức."
+    ],
+    [
+      "guidance",
+      "sự hướng dẫn",
+      "expert guidance; guidance on",
+      "New staff receive guidance on handling customer complaints.",
+      "Nhân viên mới nhận hướng dẫn về xử lý khiếu nại khách hàng.",
+      "Guidance thường không đếm được, nên dùng some guidance hoặc a piece of guidance; guide là người hoặc tài liệu hướng dẫn cụ thể có thể đếm."
+    ],
+    [
+      "gum",
+      "kẹo cao su; nhựa dính",
+      "chewing gum; gum disease",
+      "Please put used chewing gum in the waste bin.",
+      "Vui lòng bỏ kẹo cao su đã nhai vào thùng rác.",
+      "Gum trong chewing gum thường không đếm được, đếm bằng a piece; gums số nhiều trong nha khoa chỉ nướu răng, không liên quan đồ ăn."
+    ],
+    [
+      "habitual",
+      "theo thói quen",
+      "habitual behavior; habitual lateness",
+      "Habitual lateness can affect the whole team's schedule.",
+      "Việc thường xuyên đi trễ có thể ảnh hưởng lịch của cả nhóm.",
+      "Habitual mô tả hành vi thành thói quen lặp nhiều lần; occasional chỉ thỉnh thoảng, nên habitual lateness không phải một lần đến muộn tình cờ."
+    ],
+    [
+      "hesitant",
+      "do dự",
+      "hesitant about; hesitant to do",
+      "The client was hesitant to sign before reading the revised terms.",
+      "Khách hàng do dự ký trước khi đọc điều khoản sửa đổi.",
+      "Hesitant to do hoặc hesitant about something nói chưa sẵn sàng quyết định; không đồng nghĩa refused vì người đó có thể đồng ý sau khi được giải thích."
+    ],
+    [
+      "indicator",
+      "dấu hiệu, chỉ báo",
+      "economic indicator; indicator light",
+      "The indicator light turns green when the battery is fully charged.",
+      "Đèn chỉ báo chuyển xanh khi pin được sạc đầy.",
+      "Indicator là vật hoặc số liệu cho biết trạng thái; không nhất thiết nguyên nhân của trạng thái, nên chỉ báo kinh tế không đồng nghĩa yếu tố gây biến động."
+    ],
+    [
+      "individually",
+      "riêng từng người hoặc vật",
+      "individually wrapped; assess individually",
+      "Each sample is individually wrapped to prevent contamination.",
+      "Mỗi mẫu được gói riêng để tránh nhiễm bẩn.",
+      "Individually nhấn mạnh từng đơn vị tách riêng; individually wrapped không có nghĩa bán lẻ riêng từng gói nếu đề chưa nêu cách bán."
+    ],
+    [
+      "internationally",
+      "trên phạm vi quốc tế",
+      "internationally recognized; trade internationally",
+      "The architect is internationally recognized for low-energy buildings.",
+      "Kiến trúc sư được quốc tế công nhận về công trình dùng ít năng lượng.",
+      "Internationally là trạng từ bổ nghĩa recognized hoặc operate; international là tính từ trước danh từ như international company, không thay nhau trực tiếp."
+    ],
+    [
+      "invaluable",
+      "vô cùng quý giá",
+      "invaluable advice; invaluable experience",
+      "Her knowledge of local regulations proved invaluable during the move.",
+      "Hiểu biết của cô ấy về quy định địa phương cực kỳ hữu ích khi chuyển cơ sở.",
+      "Invaluable nghĩa giá trị lớn đến khó định lượng, không phải không có giá trị; worthless mới là vô giá trị, tiền tố in ở đây dễ gây hiểu nhầm."
+    ],
+    [
+      "junior",
+      "cấp dưới, ít thâm niên",
+      "junior analyst; junior to",
+      "A junior analyst will prepare the initial sales summary.",
+      "Một chuyên viên phân tích cấp dưới sẽ lập bản tổng hợp doanh số ban đầu.",
+      "Junior nói cấp bậc thấp hoặc ít kinh nghiệm hơn, không luôn là tuổi trẻ; junior to someone dùng to thay vì than trong cấu trúc so sánh cấp bậc."
+    ],
+    [
+      "lifestyle",
+      "lối sống",
+      "healthy lifestyle; active lifestyle",
+      "Flexible hours help employees maintain a healthier lifestyle.",
+      "Giờ linh hoạt giúp nhân viên duy trì lối sống lành mạnh hơn.",
+      "Lifestyle là cách sống tổng thể gồm thói quen và lựa chọn; lifetime là cả đời hoặc tuổi thọ, không dùng thay khi nói chế độ ăn hay vận động."
+    ],
+    [
+      "likewise",
+      "tương tự, cũng vậy",
+      "likewise affected; do likewise",
+      "The first branch extended its hours, and the second did likewise.",
+      "Chi nhánh đầu kéo dài giờ mở cửa và chi nhánh thứ hai cũng vậy.",
+      "Likewise kết nối một hành động hoặc trạng thái tương tự điều trước; otherwise là nếu không hoặc theo cách khác, không cùng quan hệ ý nghĩa."
+    ],
+    [
+      "messenger",
+      "người chuyển tin, đưa thư",
+      "bike messenger; send a messenger",
+      "A messenger delivered the signed documents to the bank.",
+      "Người chuyển phát mang hồ sơ đã ký tới ngân hàng.",
+      "Messenger là người hoặc ứng dụng chuyển tin, message là nội dung tin nhắn; trong câu có delivered documents thường nói người mang tài liệu vật lý."
+    ],
+    [
+      "morale",
+      "tinh thần tập thể",
+      "staff morale; boost morale",
+      "Regular feedback helped improve staff morale during the reorganization.",
+      "Phản hồi thường xuyên giúp nâng tinh thần nhân viên trong quá trình tái tổ chức.",
+      "Morale nói sự tự tin và tinh thần của một nhóm, thường không đếm được; moral là đạo đức hoặc bài học, không phải trạng thái tinh thần tập thể."
+    ],
+    [
+      "orchestra",
+      "dàn nhạc giao hưởng",
+      "symphony orchestra; orchestra conductor",
+      "The orchestra will rehearse in the main hall this afternoon.",
+      "Dàn nhạc sẽ tập tại hội trường chính chiều nay.",
+      "Orchestra gồm nhiều nhạc công và nhóm nhạc cụ, conductor là người chỉ huy; không dùng orchestra để gọi riêng một nhạc trưởng hay một nhạc cụ."
+    ],
+    [
+      "organizational",
+      "thuộc tổ chức",
+      "organizational structure; organizational skills",
+      "The role requires strong organizational skills and attention to detail.",
+      "Vai trò đòi hỏi kỹ năng tổ chức tốt và chú ý chi tiết.",
+      "Organizational skills là khả năng sắp xếp công việc, còn organizational structure nói cơ cấu của tổ chức; cùng tính từ nhưng cụm danh từ quyết định nghĩa."
+    ],
+    [
+      "outlook",
+      "triển vọng, quan điểm",
+      "economic outlook; positive outlook",
+      "The sales outlook improved after the company signed two large contracts.",
+      "Triển vọng bán hàng cải thiện sau khi công ty ký hai hợp đồng lớn.",
+      "Outlook có thể chỉ triển vọng tương lai hoặc cách nhìn của một người; outlook for sales không phải doanh số đã đạt, mà là kỳ vọng sắp tới."
+    ],
+    [
+      "paperback",
+      "sách bìa mềm",
+      "paperback edition; paperback novel",
+      "The paperback edition costs less than the hardcover version.",
+      "Bản bìa mềm có giá thấp hơn bản bìa cứng.",
+      "Paperback nói kiểu đóng bìa, không phải sách điện tử; nội dung có thể giống hardcover nhưng giá và thời điểm phát hành không nhất thiết giống nhau."
+    ],
+    [
+      "physics",
+      "vật lý học",
+      "physics teacher; study physics",
+      "The engineer studied physics before specializing in renewable energy.",
+      "Kỹ sư học vật lý trước khi chuyên về năng lượng tái tạo.",
+      "Physics có tận cùng s nhưng là tên môn học thường đi với động từ số ít; physicist là người nghiên cứu, physical là tính từ khác nghĩa."
+    ],
+    [
+      "pole",
+      "cột, sào; cực",
+      "flag pole; utility pole",
+      "Workers replaced the damaged pole beside the entrance.",
+      "Công nhân thay cột bị hỏng cạnh lối vào.",
+      "Pole là cột hoặc cực Trái Đất tùy ngữ cảnh; không nhầm poll là cuộc khảo sát, dù hai từ có thể nghe giống nhau trong nhiều giọng."
+    ],
+    [
+      "puzzle",
+      "câu đố; làm bối rối",
+      "solve a puzzle; jigsaw puzzle",
+      "The museum gives children a puzzle to solve during the tour.",
+      "Bảo tàng đưa cho trẻ một câu đố để giải trong chuyến tham quan.",
+      "Puzzle là danh từ câu đố hoặc động từ khiến khó hiểu; puzzled mô tả người bối rối, puzzling mô tả điều khó hiểu, chú ý đuôi phân từ."
+    ],
+    [
+      "rebate",
+      "khoản hoàn lại sau mua",
+      "cash rebate; claim a rebate",
+      "Buyers can claim a rebate after submitting the purchase receipt.",
+      "Người mua có thể yêu cầu hoàn lại tiền sau khi nộp biên lai mua hàng.",
+      "Rebate thường nhận lại sau khi thanh toán và làm thủ tục; discount thường giảm ngay giá mua, nên thời điểm tiết kiệm tiền có thể khác nhau."
+    ],
+    [
+      "recur",
+      "tái diễn",
+      "recur regularly; recur after repairs",
+      "Contact support if the same error should recur after the update.",
+      "Hãy liên hệ hỗ trợ nếu lỗi tương tự tái diễn sau cập nhật.",
+      "Recur là nội động từ nghĩa xảy ra lại, không cần tân ngữ; recurring problem là lỗi lặp lại, không chứng tỏ lỗi chưa từng được sửa tạm thời."
+    ],
+    [
+      "reflexive",
+      "phản thân, mang tính phản xạ",
+      "reflexive pronoun; reflexive action",
+      "In this sentence, yourself is a reflexive pronoun.",
+      "Trong câu này, yourself là đại từ phản thân.",
+      "Reflexive pronoun như myself hoặc themselves thường quay lại cùng chủ thể; không dùng myself thay I làm chủ ngữ chỉ để khiến câu có vẻ trang trọng."
+    ],
+    [
+      "snowy",
+      "có tuyết",
+      "snowy weather; snowy mountain",
+      "The driver reduced speed on the snowy road.",
+      "Lái xe giảm tốc trên con đường phủ tuyết.",
+      "Snowy là tính từ có tuyết hoặc phủ tuyết; snow là danh từ hay động từ, snowing nhấn mạnh tuyết đang rơi chứ không chỉ còn tuyết trên đường."
+    ],
+    [
+      "steak",
+      "miếng thịt bít tết",
+      "grilled steak; steak dinner",
+      "The chef served the steak with roasted vegetables.",
+      "Đầu bếp phục vụ bít tết cùng rau nướng.",
+      "Steak là miếng thịt cắt dày, thường bò nhưng có thể cá; stake là tiền cược hoặc cọc, phát âm tương tự nhưng nghĩa khác hoàn toàn."
+    ],
+    [
+      "sticker",
+      "nhãn dán",
+      "price sticker; parking sticker",
+      "Attach the parking sticker to the inside of the windshield.",
+      "Hãy dán nhãn đỗ xe vào mặt trong kính chắn gió.",
+      "Sticker có lớp dính để gắn lên bề mặt; label có thể là nhãn thông tin dưới nhiều dạng, nên mọi sticker là vật dán nhưng không phải mọi label đều dán."
+    ],
+    [
+      "telecommunication",
+      "viễn thông",
+      "telecommunication network; telecommunication services",
+      "The company provides telecommunication services to remote villages.",
+      "Công ty cung cấp dịch vụ viễn thông cho các làng xa.",
+      "Telecommunication là việc truyền thông tin qua khoảng cách bằng phương tiện điện tử; dạng telecommunications cũng rất phổ biến khi nói ngành hoặc hệ thống dịch vụ."
+    ],
+    [
+      "timely",
+      "kịp thời",
+      "timely response; timely delivery",
+      "A timely warning allowed the warehouse staff to protect the stock.",
+      "Cảnh báo kịp thời giúp nhân viên kho bảo vệ hàng.",
+      "Timely là tính từ dù kết thúc bằng ly, như a timely response; không thay freely như trạng từ thông thường và không nhất thiết nghĩa đúng giờ hẹn chính xác."
+    ],
+    [
+      "uncomfortable",
+      "không thoải mái",
+      "uncomfortable chair; uncomfortable with",
+      "The passengers felt uncomfortable in the overheated waiting room.",
+      "Hành khách thấy khó chịu trong phòng chờ quá nóng.",
+      "Uncomfortable có thể nói thể chất hoặc tâm lý như uncomfortable with a decision; discomfort là danh từ, không dùng uncomfortable như tên cảm giác."
+    ]
+  ]
+}

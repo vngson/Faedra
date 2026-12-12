@@ -6,7 +6,7 @@ const failures=new Map<string,{count:number;at:number}>();
 function linkLegacy(headers:Headers,body:string){
   headers.set('content-type','application/json');headers.set('content-length',String(Buffer.byteLength(body)));
   return new Promise<{ok:boolean;cookies:string[]}>((resolve,reject)=>{
-    const req=internalRequest({hostname:'127.0.0.1',port:15173,path:'/lexora/api/faedra/link',method:'POST',headers:Object.fromEntries(headers)},res=>{
+    const req=internalRequest({hostname:'127.0.0.1',port:15173,path:'/aucora/api/faedra/link',method:'POST',headers:Object.fromEntries(headers)},res=>{
       res.resume();res.once('end',()=>resolve({ok:res.statusCode===200,cookies:res.headers['set-cookie']??[]}));
     });
     req.setTimeout(15000,()=>req.destroy(Error('Link timeout')));req.once('error',reject);req.end(body);
@@ -21,7 +21,7 @@ export async function POST(request:Request){
   if(request.body)for await(const chunk of request.body as unknown as AsyncIterable<Uint8Array>){size+=chunk.length;if(size>8192)return new Response(null,{status:413});chunks.push(chunk);}
   const form=new URLSearchParams(Buffer.concat(chunks).toString('utf8')),op=form.get('op'),returnTo=safeLocalReturnTo(form.get('returnTo'));
   if(!['login','logout','link'].includes(op??''))return new Response(null,{status:400});
-  const destination=op==='link'?'/auth/link-lexora':'/auth/login';
+  const destination=op==='link'?'/auth/link-aucora':'/auth/login';
   const target=(path:string)=>NextResponse.redirect(new URL(path,gateway.origin),303);
   try{
     const session=await requestLocalSession(request.headers);
@@ -39,10 +39,10 @@ export async function POST(request:Request){
         if(error||data.user?.id!==localConfig().ownerId){await session.client.auth.signOut({scope:'local'});response=target(destination+'?error=1');}
         else{response=target(returnTo);failures.delete(gateway.peer);}
       }else{
-        if(!session.user)return target('/auth/login?returnTo=/lexora');
+        if(!session.user)return target('/auth/login?returnTo=/aucora');
         const headers=new Headers(request.headers);headers.set('cookie',session.cookie);
         const result=await linkLegacy(headers,JSON.stringify({username:form.get('username'),password:form.get('password')}));
-        response=result.ok?target('/lexora'):target(destination+'?error=1');if(result.ok)failures.delete(gateway.peer);
+        response=result.ok?target('/aucora'):target(destination+'?error=1');if(result.ok)failures.delete(gateway.peer);
         linkedCookies=result.cookies.filter(cookie=>cookie.startsWith(LOCAL_COOKIE_NAME+'=')||cookie.startsWith(LOCAL_COOKIE_NAME+'.')||cookie.startsWith(LOCAL_COOKIE_NAME+'-'));
       }
       for(const c of localCookieHeaders(session.changes))response.headers.append('Set-Cookie',c);

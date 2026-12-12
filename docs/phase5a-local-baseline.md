@@ -52,14 +52,14 @@ Schema/cấu hình được đọc từ cloud qua TLS trong transaction read-onl
 | `pg_cron` / cron.job trên cloud | Chưa cài / không có bảng job |
 | Trigger trên `auth.users` cloud | Không có tại thời điểm đọc |
 | Storage cloud | Bucket receipts private, 0 object tại thời điểm đọc |
-| Home/Lexora | Chỉ lưu schema SQLite hiện hành, không nhập vào PostgreSQL |
+| Home/Aucora | Chỉ lưu schema SQLite hiện hành, không nhập vào PostgreSQL |
 
 Artifact có thể review trong repo:
 
 - `infra/supabase/baseline/20261204000000_perlora_public.sql`: schema public lấy từ archive đã phục hồi ở giai đoạn 4, sau khi đối chiếu catalog cloud hiện tại khớp; gồm owner/grants/RLS/RPC/trigger, **không có COPY/INSERT dữ liệu**. Không chạy file này lên project Perlora hiện tại.
 - `infra/supabase/baseline/manifest.json`: thời điểm, SHA256 SQL, catalog public, columns/constraints/indexes/enums và quyết định xử lý drift.
 - `infra/supabase/baseline/catalog.sql`: truy vấn metadata chỉ đọc để đối chiếu.
-- `infra/supabase/baseline/sqlite-schemas.json`: sqlite_master/schema version Home và Lexora, không có record. Nguồn vẫn là SQLite chính trong monorepo.
+- `infra/supabase/baseline/sqlite-schemas.json`: sqlite_master/schema version Home và Aucora, không có record. Nguồn vẫn là SQLite chính trong monorepo.
 
 Giữ nguyên CRLF bên trong function body của nguồn; `.gitattributes` riêng file baseline ngăn Git tự đổi byte. Thứ tự phần tử ACL được chuẩn hóa khi so restore, giữ đủ role/grantor/grant option. Column position là thứ tự **cột còn hiển thị**, không phải số attnum vật lý có khoảng trống do từng xóa cột; không tái tạo cột đã xóa.
 
@@ -68,7 +68,7 @@ Giữ nguyên CRLF bên trong function body của nguồn; `.gitattributes` riê
 1. Source Perlora có migration `consent_records`, `data_export_requests`, nhưng cloud không có hai bảng này. Baseline 5A giữ đúng sáu bảng thực tế. Không áp lại toàn bộ thư mục migration app. Hai tính năng audit này cần migration bổ sung được review riêng khi triển khai, không được coi là đã có trên cloud.
 2. Source có hướng dẫn cron purge và trigger xóa Storage khi xóa Auth user, nhưng cloud hiện chưa cài pg_cron và không có trigger Auth user. Không tạo chúng trên local chỉ để khớp source. Trước 5C phải thiết kế xóa app khác với xóa identity toàn hệ sinh thái; các đường gọi xóa trong code cũng cần rà lại.
 3. GoTrue local tự quản lý schema Auth theo image ghim và có thể có bảng mới hơn cloud; Storage schema nền trong image cũng không phải bản tương đương Storage API production. Chốt tương đương schema nghiệp vụ public và danh sách phụ thuộc trước, không ghi đè schema do Supabase quản lý để ép toàn platform giống nhau.
-4. Tài khoản/profiles/financial accounts là các khái niệm khác nhau. Không tạo `core`, workspace, family hoặc mapping user thật ở 5A; đó là đợt 5C. Lexora máy nhà vẫn chưa được thu thập, theo phạm vi đã hoãn của người dùng.
+4. Tài khoản/profiles/financial accounts là các khái niệm khác nhau. Không tạo `core`, workspace, family hoặc mapping user thật ở 5A; đó là đợt 5C. Aucora máy nhà vẫn chưa được thu thập, theo phạm vi đã hoãn của người dùng.
 
 Không có Management API token/dashboard export trong phạm vi này nên chưa sao chép cấu hình SMTP/provider/templates/Site URL cloud hoặc toàn bộ cấu hình hạ tầng. Local dùng cấu hình riêng rõ ràng; đây là hạng mục phải kiểm kê trước cutover Auth/online, không được mặc định từ schema PostgreSQL.
 

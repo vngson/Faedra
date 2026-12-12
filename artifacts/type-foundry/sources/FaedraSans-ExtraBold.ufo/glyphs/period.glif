@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="period" format="2">
+  <advance width="240"/>
+  <unicode hex="002E"/>
+  <outline>
+    <contour>
+      <point x="125.368" y="-30.045" type="line"/>
+      <point x="130.709" y="-29.474" type="line"/>
+      <point x="135.995" y="-28.525" type="line"/>
+      <point x="141.2" y="-27.199" type="line"/>
+      <point x="146.296" y="-25.504" type="line"/>
+      <point x="151.257" y="-23.447" type="line"/>
+      <point x="156.058" y="-21.039" type="line"/>
+      <point x="160.675" y="-18.294" type="line"/>
+      <point x="165.084" y="-15.227" type="line"/>
+      <point x="169.264" y="-11.855" type="line"/>
+      <point x="173.194" y="-8.194" type="line"/>
+      <point x="176.855" y="-4.264" type="line"/>
+      <point x="180.227" y="-0.084" type="line"/>
+      <point x="183.294" y="4.325" type="line"/>
+      <point x="186.039" y="8.942" type="line"/>
+      <point x="188.447" y="13.743" type="line"/>
+      <point x="190.504" y="18.704" type="line"/>
+      <point x="192.199" y="23.8" type="line"/>
+      <point x="193.525" y="29.005" type="line"/>
+      <point x="194.474" y="34.291" type="line"/>
+      <point x="195.045" y="39.632" type="line"/>
+      <point x="195.24" y="45.0" type="line"/>
+      <point x="195.045" y="50.368" type="line"/>
+      <point x="194.474" y="55.709" type="line"/>
+      <point x="193.525" y="60.995" type="line"/>
+      <point x="192.199" y="66.2" type="line"/>
+      <point x="190.504" y="71.296" type="line"/>
+      <point x="188.447" y="76.257" type="line"/>
+      <point x="186.039" y="81.058" type="line"/>
+      <point x="183.294" y="85.675" type="line"/>
+      <point x="180.227" y="90.084" type="line"/>
+      <point x="176.855" y="94.264" type="line"/>
+      <point x="173.194" y="98.194" type="line"/>
+      <point x="169.264" y="101.855" type="line"/>
+      <point x="165.084" y="105.227" type="line"/>
+      <point x="160.675" y="108.294" type="line"/>
+      <point x="156.058" y="111.039" type="line"/>
+      <point x="151.257" y="113.447" type="line"/>
+      <point x="146.296" y="115.504" type="line"/>
+      <point x="141.2" y="117.199" type="line"/>
+      <point x="135.995" y="118.525" type="line"/>
+      <point x="130.709" y="119.474" type="line"/>
+      <point x="125.368" y="120.045" type="line"/>
+      <point x="120.0" y="120.24" type="line"/>
+      <point x="114.632" y="120.045" type="line"/>
+      <point x="109.291" y="119.474" type="line"/>
+      <point x="104.005" y="118.525" type="line"/>
+      <point x="98.8" y="117.199" type="line"/>
+      <point x="93.704" y="115.504" type="line"/>
+      <point x="88.743" y="113.447" type="line"/>
+      <point x="83.942" y="111.039" type="line"/>
+      <point x="79.325" y="108.294" type="line"/>
+      <point x="74.916" y="105.227" type="line"/>
+      <point x="70.736" y="101.855" type="line"/>
+      <point x="66.806" y="98.194" type="line"/>
+      <point x="63.145" y="94.264" type="line"/>
+      <point x="59.773" y="90.084" type="line"/>
+      <point x="56.706" y="85.675" type="line"/>
+      <point x="53.961" y="81.058" type="line"/>
+      <point x="51.553" y="76.257" type="line"/>
+      <point x="49.496" y="71.296" type="line"/>
+      <point x="47.801" y="66.2" type="line"/>
+      <point x="46.475" y="60.995" type="line"/>
+      <point x="45.526" y="55.709" type="line"/>
+      <point x="44.955" y="50.368" type="line"/>
+      <point x="44.76" y="45.0" type="line"/>
+      <point x="44.955" y="39.632" type="line"/>
+      <point x="45.526" y="34.291" type="line"/>
+      <point x="46.475" y="29.005" type="line"/>
+      <point x="47.801" y="23.8" type="line"/>
+      <point x="49.496" y="18.704" type="line"/>
+      <point x="51.553" y="13.743" type="line"/>
+      <point x="53.961" y="8.942" type="line"/>
+      <point x="56.706" y="4.325" type="line"/>
+      <point x="59.773" y="-0.084" type="line"/>
+      <point x="63.145" y="-4.264" type="line"/>
+      <point x="66.806" y="-8.194" type="line"/>
+      <point x="70.736" y="-11.855" type="line"/>
+      <point x="74.916" y="-15.227" type="line"/>
+      <point x="79.325" y="-18.294" type="line"/>
+      <point x="83.942" y="-21.039" type="line"/>
+      <point x="88.743" y="-23.447" type="line"/>
+      <point x="93.704" y="-25.504" type="line"/>
+      <point x="98.8" y="-27.199" type="line"/>
+      <point x="104.005" y="-28.525" type="line"/>
+      <point x="109.291" y="-29.474" type="line"/>
+      <point x="114.632" y="-30.045" type="line"/>
+      <point x="120.0" y="-30.24" type="line"/>
+    </contour>
+  </outline>
+</glyph>

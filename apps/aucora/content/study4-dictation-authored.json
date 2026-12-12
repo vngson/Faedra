@@ -1,0 +1,952 @@
+[
+  {
+    "title": "Đổi phòng họp",
+    "text": "The planning meeting has moved to Room 304. Please bring the revised sales report. We will begin at half past nine.",
+    "translation": "Cuộc họp lập kế hoạch chuyển sang phòng 304. Mang báo cáo bán hàng đã sửa; bắt đầu lúc chín giờ rưỡi.",
+    "focus": [
+      "moved",
+      "revised",
+      "begin"
+    ]
+  },
+  {
+    "title": "Thẻ khách",
+    "text": "All visitors must collect a badge at reception. The badge must remain visible inside the building. Please return it before you leave.",
+    "translation": "Khách nhận thẻ tại lễ tân, đeo ở nơi dễ thấy trong tòa nhà và trả trước khi rời đi.",
+    "focus": [
+      "badge",
+      "visible",
+      "return"
+    ]
+  },
+  {
+    "title": "Lịch sửa máy",
+    "text": "The copier will be unavailable on Wednesday morning. A technician is replacing a damaged part. Use the printer on the second floor instead.",
+    "translation": "Máy sao chụp không dùng được sáng thứ Tư vì thay linh kiện; dùng máy in tầng hai.",
+    "focus": [
+      "unavailable",
+      "replacing",
+      "instead"
+    ]
+  },
+  {
+    "title": "Giao hàng",
+    "text": "Your shipment is expected tomorrow afternoon. The driver will call thirty minutes before arrival. Someone must be available to sign for the boxes.",
+    "translation": "Lô hàng dự kiến chiều mai, tài xế gọi trước ba mươi phút và cần người ký nhận.",
+    "focus": [
+      "shipment",
+      "before",
+      "sign"
+    ]
+  },
+  {
+    "title": "Bữa trưa",
+    "text": "The cafeteria is introducing a new vegetarian menu. The dishes will be available from next Monday. You can send your feedback to the catering team.",
+    "translation": "Nhà ăn thêm thực đơn chay từ thứ Hai tới; gửi góp ý cho nhóm phục vụ ăn uống.",
+    "focus": [
+      "vegetarian",
+      "available",
+      "feedback"
+    ]
+  },
+  {
+    "title": "Hồ sơ ứng tuyển",
+    "text": "Applicants should submit their documents by Friday. Shortlisted candidates will receive an email next week. Interviews will take place at our central office.",
+    "translation": "Nộp hồ sơ trước hạn thứ Sáu; ứng viên vào danh sách được email tuần tới và phỏng vấn tại văn phòng trung tâm.",
+    "focus": [
+      "submit",
+      "candidates",
+      "interviews"
+    ]
+  },
+  {
+    "title": "Sửa đặt phòng",
+    "text": "I need to change my hotel reservation. Our flight now arrives on Tuesday evening. Could you keep the room for one additional night?",
+    "translation": "Khách muốn sửa đặt phòng vì chuyến bay đến tối thứ Ba và ở thêm một đêm.",
+    "focus": [
+      "reservation",
+      "arrives",
+      "additional"
+    ]
+  },
+  {
+    "title": "Quên ô",
+    "text": "An umbrella was found near the main entrance. The owner can collect it from the security desk. Please describe its colour before taking it.",
+    "translation": "Ô được tìm gần cửa chính; chủ đồ nhận tại bàn bảo vệ và mô tả màu để xác nhận.",
+    "focus": [
+      "umbrella",
+      "security",
+      "describe"
+    ]
+  },
+  {
+    "title": "Xe đưa đón",
+    "text": "The airport shuttle leaves every twenty minutes. Tickets can be purchased from the machine outside. Keep your receipt until the end of the journey.",
+    "translation": "Xe đưa đón sân bay chạy mỗi hai mươi phút, mua vé ở máy bên ngoài và giữ biên nhận hết chuyến.",
+    "focus": [
+      "shuttle",
+      "purchased",
+      "receipt"
+    ]
+  },
+  {
+    "title": "Gia hạn hội viên",
+    "text": "Your membership expires at the end of this month. Renew online to avoid an interruption. The current discount applies to annual plans only.",
+    "translation": "Hội viên hết hạn cuối tháng; gia hạn trực tuyến và ưu đãi chỉ cho gói năm.",
+    "focus": [
+      "membership",
+      "interruption",
+      "annual"
+    ]
+  },
+  {
+    "title": "Hội thảo chuyên đề",
+    "text": "The workshop includes a practical writing exercise. Participants should bring a laptop and a charger. Printed handouts will be provided on arrival.",
+    "translation": "Buổi thực hành có bài viết; mang máy tính cùng sạc, tài liệu in được phát khi đến.",
+    "focus": [
+      "practical",
+      "charger",
+      "handouts"
+    ]
+  },
+  {
+    "title": "Thông báo hóa đơn",
+    "text": "We have not received payment for the attached invoice. Please check the amount with your accountant. Contact us if you need another copy.",
+    "translation": "Chưa nhận thanh toán hóa đơn kèm theo; kiểm tra số tiền với kế toán hoặc xin bản sao.",
+    "focus": [
+      "payment",
+      "accountant",
+      "copy"
+    ]
+  },
+  {
+    "title": "Đồ thất lạc",
+    "text": "A blue suitcase has been left beside the lift. Please do not move it yourself. Notify a member of the station staff immediately.",
+    "translation": "Va li xanh bị để cạnh thang máy; không tự chuyển mà báo ngay nhân viên ga.",
+    "focus": [
+      "suitcase",
+      "yourself",
+      "notify"
+    ]
+  },
+  {
+    "title": "Đường vòng",
+    "text": "The bridge will be closed for an inspection. Drivers should follow the temporary diversion signs. The route adds approximately ten minutes to the trip.",
+    "translation": "Cầu đóng để kiểm tra, tài xế theo biển đường vòng tạm và hành trình thêm khoảng mười phút.",
+    "focus": [
+      "inspection",
+      "diversion",
+      "approximately"
+    ]
+  },
+  {
+    "title": "Hẹn nha sĩ",
+    "text": "This is a reminder about your appointment tomorrow. Please arrive fifteen minutes before the scheduled time. Bring your identification and any relevant documents.",
+    "translation": "Nhắc lịch hẹn ngày mai; đến sớm mười lăm phút và mang giấy tờ cần thiết.",
+    "focus": [
+      "reminder",
+      "scheduled",
+      "identification"
+    ]
+  },
+  {
+    "title": "Đổi hàng",
+    "text": "You may exchange this item within fourteen days. The original packaging must be undamaged. Please bring proof of purchase to the service counter.",
+    "translation": "Đổi hàng trong mười bốn ngày, bao bì nguyên vẹn và có chứng từ mua.",
+    "focus": [
+      "exchange",
+      "packaging",
+      "purchase"
+    ]
+  },
+  {
+    "title": "Triển lãm",
+    "text": "The exhibition opens to the public on Saturday. Admission is free for children under twelve. The guided tour starts beside the information desk.",
+    "translation": "Triển lãm mở thứ Bảy, trẻ dưới mười hai miễn phí và tour bắt đầu cạnh bàn thông tin.",
+    "focus": [
+      "exhibition",
+      "admission",
+      "guided"
+    ]
+  },
+  {
+    "title": "Bãi xe",
+    "text": "Parking spaces near the warehouse are reserved for deliveries. Staff should use the underground car park. The access code has not changed.",
+    "translation": "Bãi gần kho dành giao hàng; nhân viên đậu dưới hầm bằng mã cũ.",
+    "focus": [
+      "reserved",
+      "underground",
+      "access"
+    ]
+  },
+  {
+    "title": "Chuyến tàu chậm",
+    "text": "The train to Westport is running twenty minutes late. Passengers should remain on Platform 6. We apologize for the inconvenience.",
+    "translation": "Tàu đi Westport chậm hai mươi phút, khách chờ ở sân ga 6; có lời xin lỗi.",
+    "focus": [
+      "running",
+      "remain",
+      "inconvenience"
+    ]
+  },
+  {
+    "title": "Khóa đào tạo mới",
+    "text": "Our training programme has been extended by one day. The additional session covers customer complaints. Attendance is required for all new employees.",
+    "translation": "Đào tạo thêm một ngày về khiếu nại khách; mọi nhân viên mới phải dự.",
+    "focus": [
+      "extended",
+      "complaints",
+      "attendance"
+    ]
+  },
+  {
+    "title": "Thư viện",
+    "text": "The library is changing its weekend opening hours. It will close at five instead of six. Books can still be returned through the outside slot.",
+    "translation": "Thư viện cuối tuần đóng năm giờ thay vì sáu; vẫn trả sách qua khe bên ngoài.",
+    "focus": [
+      "weekend",
+      "instead",
+      "returned"
+    ]
+  },
+  {
+    "title": "Gói đăng ký báo",
+    "text": "Your newspaper subscription will renew automatically. To cancel, contact us before the renewal date. Previous issues are available in the online archive.",
+    "translation": "Báo tự gia hạn, muốn hủy phải liên hệ trước ngày gia hạn; số cũ trong kho trực tuyến.",
+    "focus": [
+      "subscription",
+      "cancel",
+      "archive"
+    ]
+  },
+  {
+    "title": "Đường truyền mạng",
+    "text": "The internet connection may be interrupted this evening. Engineers are upgrading equipment in the area. Normal service should resume before midnight.",
+    "translation": "Mạng có thể gián đoạn tối nay do nâng thiết bị; dự kiến hoạt động lại trước nửa đêm.",
+    "focus": [
+      "interrupted",
+      "upgrading",
+      "resume"
+    ]
+  },
+  {
+    "title": "Họp trực tuyến",
+    "text": "The video conference link is in your calendar invitation. Test your microphone before joining the call. Please keep it muted when you are not speaking.",
+    "translation": "Link họp trong lịch mời; thử micro trước khi vào và tắt tiếng khi không nói.",
+    "focus": [
+      "invitation",
+      "microphone",
+      "muted"
+    ]
+  },
+  {
+    "title": "Khách đến sớm",
+    "text": "Your guests have arrived earlier than expected. They are waiting in the lobby. Could you ask someone to meet them there?",
+    "translation": "Khách đến sớm và đang chờ sảnh; nhờ người xuống đón.",
+    "focus": [
+      "earlier",
+      "waiting",
+      "meet"
+    ]
+  },
+  {
+    "title": "Mẫu đăng ký",
+    "text": "Complete all sections of the application form. An incomplete submission cannot be processed. Remember to add your signature on the final page.",
+    "translation": "Điền mọi phần vì hồ sơ thiếu không xử lý được; ký trang cuối.",
+    "focus": [
+      "sections",
+      "incomplete",
+      "signature"
+    ]
+  },
+  {
+    "title": "Quầy thông tin",
+    "text": "The information counter has moved to the ground floor. It is now opposite the main staircase. Staff can help you with ticket changes there.",
+    "translation": "Quầy thông tin chuyển xuống tầng trệt đối diện cầu thang chính và hỗ trợ đổi vé.",
+    "focus": [
+      "counter",
+      "opposite",
+      "changes"
+    ]
+  },
+  {
+    "title": "Bản dịch",
+    "text": "The translation will be ready on Thursday. We are checking the technical terms one final time. Thank you for allowing us the extra day.",
+    "translation": "Bản dịch xong thứ Năm; đang kiểm tra thuật ngữ lần cuối và cảm ơn vì thêm ngày.",
+    "focus": [
+      "translation",
+      "technical",
+      "allowing"
+    ]
+  },
+  {
+    "title": "Hàng thay thế",
+    "text": "We can send a replacement at no extra charge. Please confirm your current delivery address. You do not need to return the faulty item.",
+    "translation": "Gửi đồ thay miễn phí thêm; xác nhận địa chỉ và không cần trả món lỗi.",
+    "focus": [
+      "replacement",
+      "current",
+      "faulty"
+    ]
+  },
+  {
+    "title": "Nghỉ phép",
+    "text": "The supervisor is on vacation until next Tuesday. Urgent requests should be sent to her assistant. Routine matters can wait until she returns.",
+    "translation": "Giám sát nghỉ đến thứ Ba, việc gấp gửi trợ lý còn việc thường có thể chờ.",
+    "focus": [
+      "vacation",
+      "urgent",
+      "routine"
+    ]
+  },
+  {
+    "title": "Cửa hàng đóng sớm",
+    "text": "The shop will close early for the annual stock count. Online orders will not be affected. Collection services will restart the following morning.",
+    "translation": "Cửa hàng đóng sớm để kiểm kê năm, đơn trực tuyến không ảnh hưởng, nhận hàng mở lại sáng sau.",
+    "focus": [
+      "annual",
+      "affected",
+      "following"
+    ]
+  },
+  {
+    "title": "Chuyển văn phòng",
+    "text": "Our new office is three blocks from the station. The old telephone number will remain active. Please update the address in your records.",
+    "translation": "Văn phòng mới cách ga ba dãy phố, giữ số điện thoại và yêu cầu sửa địa chỉ.",
+    "focus": [
+      "blocks",
+      "remain",
+      "records"
+    ]
+  },
+  {
+    "title": "Buổi giới thiệu",
+    "text": "The product preview is limited to registered guests. Your confirmation email serves as your entry pass. Doors open thirty minutes before the presentation.",
+    "translation": "Buổi xem trước chỉ cho khách đăng ký, dùng email xác nhận vào cửa và mở trước ba mươi phút.",
+    "focus": [
+      "preview",
+      "confirmation",
+      "presentation"
+    ]
+  },
+  {
+    "title": "Kiểm tra an toàn",
+    "text": "Inspect the protective equipment before each shift. Report any damage to your supervisor. Never use a ladder with a missing step.",
+    "translation": "Kiểm tra bảo hộ đầu ca, báo hỏng và không dùng thang thiếu bậc.",
+    "focus": [
+      "protective",
+      "damage",
+      "ladder"
+    ]
+  },
+  {
+    "title": "Tổ chức tiệc",
+    "text": "The banquet hall can accommodate eighty people. We can arrange additional seating on the terrace. Please confirm the final number by Wednesday.",
+    "translation": "Sảnh tiệc chứa tám mươi người, có thể thêm chỗ ở sân hiên và cần chốt số thứ Tư.",
+    "focus": [
+      "accommodate",
+      "additional",
+      "confirm"
+    ]
+  },
+  {
+    "title": "Lịch nhận lương",
+    "text": "This month's payments will arrive one day later. The bank is closed for a public holiday. Your payslip will still be available online as usual.",
+    "translation": "Lương đến chậm một ngày vì ngân hàng nghỉ lễ; phiếu lương vẫn có trực tuyến như thường.",
+    "focus": [
+      "payments",
+      "holiday",
+      "payslip"
+    ]
+  },
+  {
+    "title": "Đặt món ăn",
+    "text": "Please tell us about any dietary requirements. The chef can prepare an alternative dish. We need this information before the event begins.",
+    "translation": "Báo nhu cầu ăn uống để đầu bếp chuẩn bị món thay thế trước sự kiện.",
+    "focus": [
+      "dietary",
+      "alternative",
+      "information"
+    ]
+  },
+  {
+    "title": "Phòng trống",
+    "text": "We have one vacancy on the morning course. The place will be offered to the next person on the waiting list. No additional application is needed.",
+    "translation": "Khóa sáng trống một chỗ, dành người tiếp theo trong danh sách chờ và không cần đơn mới.",
+    "focus": [
+      "vacancy",
+      "offered",
+      "application"
+    ]
+  },
+  {
+    "title": "Thay lịch tập",
+    "text": "Tonight's fitness class will begin at seven thirty. The instructor has been delayed by traffic. The changing rooms will remain open until nine.",
+    "translation": "Lớp tập tối bắt đầu bảy giờ rưỡi do giảng viên kẹt xe; phòng thay đồ mở đến chín.",
+    "focus": [
+      "fitness",
+      "delayed",
+      "changing"
+    ]
+  },
+  {
+    "title": "Hồ sơ mật",
+    "text": "These files contain confidential customer information. Do not leave them on an unattended desk. Store them in the locked cabinet after use.",
+    "translation": "Hồ sơ có dữ liệu khách mật, không để trên bàn vắng người và cất tủ khóa sau dùng.",
+    "focus": [
+      "confidential",
+      "unattended",
+      "cabinet"
+    ]
+  },
+  {
+    "title": "Thẻ giảm giá",
+    "text": "This voucher is valid for a single purchase. It cannot be combined with other discounts. The expiry date is printed on the back.",
+    "translation": "Phiếu dùng một lần mua, không kết hợp ưu đãi khác và hạn dùng in mặt sau.",
+    "focus": [
+      "voucher",
+      "combined",
+      "expiry"
+    ]
+  },
+  {
+    "title": "Gửi thư",
+    "text": "Please use the updated letterhead for external correspondence. The old address is no longer correct. Recycle any unused copies of the previous design.",
+    "translation": "Dùng giấy tiêu đề mới khi gửi thư ra ngoài, địa chỉ cũ không đúng và tái chế bản cũ chưa dùng.",
+    "focus": [
+      "letterhead",
+      "address",
+      "unused"
+    ]
+  },
+  {
+    "title": "Hành lý xách tay",
+    "text": "Each passenger may bring one small bag into the cabin. Larger items must be checked in. The weight limit is shown on your ticket.",
+    "translation": "Mỗi khách mang một túi nhỏ vào khoang, đồ lớn phải ký gửi và giới hạn cân trên vé.",
+    "focus": [
+      "cabin",
+      "checked",
+      "weight"
+    ]
+  },
+  {
+    "title": "Báo cáo cuối kỳ",
+    "text": "The report should compare this quarter with the previous one. Include a short explanation of any major changes. Please send the draft before Friday's meeting.",
+    "translation": "Báo cáo so sánh quý này với quý trước, giải thích thay đổi lớn và gửi nháp trước cuộc họp thứ Sáu.",
+    "focus": [
+      "compare",
+      "explanation",
+      "draft"
+    ]
+  },
+  {
+    "title": "Trả lại thiết bị",
+    "text": "All borrowed equipment must be returned by noon. Please remove your personal files first. The technician will check each device before storage.",
+    "translation": "Trả thiết bị mượn chậm nhất trưa, xóa file cá nhân trước và kỹ thuật viên kiểm trước khi cất.",
+    "focus": [
+      "borrowed",
+      "personal",
+      "storage"
+    ]
+  },
+  {
+    "title": "Tuyển tình nguyện viên",
+    "text": "The museum is looking for weekend volunteers. No previous experience is necessary. Successful applicants will attend a short orientation session.",
+    "translation": "Bảo tàng cần tình nguyện cuối tuần không cần kinh nghiệm; người trúng tuyển dự buổi làm quen.",
+    "focus": [
+      "volunteers",
+      "experience",
+      "orientation"
+    ]
+  },
+  {
+    "title": "Lối vào thay đổi",
+    "text": "The front doors are being repaired this week. Please enter through the side entrance. A temporary sign will direct you to reception.",
+    "translation": "Cửa trước sửa tuần này, dùng lối bên và theo biển tạm tới lễ tân.",
+    "focus": [
+      "repaired",
+      "entrance",
+      "temporary"
+    ]
+  },
+  {
+    "title": "Sửa địa chỉ email",
+    "text": "Your message was sent to an outdated email address. Please use the address listed on our website. We apologize for the delay in responding.",
+    "translation": "Thư gửi nhầm địa chỉ cũ; dùng địa chỉ trên web và xin lỗi vì trả lời chậm.",
+    "focus": [
+      "outdated",
+      "listed",
+      "responding"
+    ]
+  },
+  {
+    "title": "Hẹn giao lắp",
+    "text": "Installation is included in the purchase price. Our team will contact you to arrange a convenient time. Please keep the area clear before they arrive.",
+    "translation": "Giá mua gồm lắp đặt, nhóm sẽ hẹn giờ thuận tiện và cần dọn trống khu vực trước khi đến.",
+    "focus": [
+      "installation",
+      "convenient",
+      "clear"
+    ]
+  },
+  {
+    "title": "Quà hội nghị",
+    "text": "Each participant will receive a reusable water bottle. You can collect yours beside the registration desk. Please show your conference badge.",
+    "translation": "Mỗi người dự nhận bình nước dùng lại tại bàn cạnh đăng ký khi xuất trình thẻ hội nghị.",
+    "focus": [
+      "reusable",
+      "registration",
+      "badge"
+    ]
+  },
+  {
+    "title": "Kiểm kê kho",
+    "text": "The inventory system shows only six units remaining. We should order more before the weekend. Our supplier requires two working days for delivery.",
+    "translation": "Tồn kho còn sáu chiếc; đặt thêm trước cuối tuần vì nhà cung cấp cần hai ngày làm việc.",
+    "focus": [
+      "inventory",
+      "order",
+      "supplier"
+    ]
+  },
+  {
+    "title": "Thời tiết xấu",
+    "text": "Heavy rain is expected throughout the afternoon. The outdoor performance has been moved inside. Your original ticket will still be accepted.",
+    "translation": "Dự báo mưa cả chiều, diễn ngoài trời chuyển vào trong và vẫn dùng vé cũ.",
+    "focus": [
+      "throughout",
+      "performance",
+      "accepted"
+    ]
+  },
+  {
+    "title": "Lịch học phí",
+    "text": "The course fee must be paid before the first class. A monthly payment plan is also available. Contact the office to discuss that option.",
+    "translation": "Trả học phí trước buổi đầu, có lựa chọn trả hàng tháng và liên hệ văn phòng để bàn.",
+    "focus": [
+      "fee",
+      "monthly",
+      "option"
+    ]
+  },
+  {
+    "title": "Hỗ trợ khách hàng",
+    "text": "We are experiencing a high volume of calls. Your call will be answered in the order received. Thank you for your patience.",
+    "translation": "Đang có nhiều cuộc gọi, trả lời theo thứ tự đến và cảm ơn đã kiên nhẫn.",
+    "focus": [
+      "experiencing",
+      "order",
+      "patience"
+    ]
+  },
+  {
+    "title": "Khu vực yên tĩnh",
+    "text": "Please keep conversations quiet in this area. Meeting rooms are available for group discussions. You can reserve one using the reception tablet.",
+    "translation": "Nói nhỏ trong khu này; họp nhóm dùng phòng có thể đặt bằng máy tính bảng ở lễ tân.",
+    "focus": [
+      "conversations",
+      "discussions",
+      "reserve"
+    ]
+  },
+  {
+    "title": "Bản in sai",
+    "text": "A printing error affected the date on page four. The correct date is the eighteenth of May. All other details in the brochure remain unchanged.",
+    "translation": "Trang bốn in sai ngày, ngày đúng mười tám tháng Năm, các chi tiết khác không đổi.",
+    "focus": [
+      "error",
+      "eighteenth",
+      "unchanged"
+    ]
+  },
+  {
+    "title": "Mã đặt chỗ",
+    "text": "Please quote your booking reference in all messages. It helps us locate your reservation quickly. You can find the code at the top of the confirmation.",
+    "translation": "Nêu mã đặt chỗ trong mọi thư để tìm nhanh; mã nằm đầu xác nhận.",
+    "focus": [
+      "quote",
+      "locate",
+      "confirmation"
+    ]
+  },
+  {
+    "title": "Cuộc khảo sát",
+    "text": "The survey should take no more than five minutes. Your responses will be kept anonymous. The closing date is next Friday.",
+    "translation": "Khảo sát tối đa năm phút, giữ ẩn danh và đóng thứ Sáu tới.",
+    "focus": [
+      "survey",
+      "responses",
+      "closing"
+    ]
+  },
+  {
+    "title": "Hướng dẫn tham quan",
+    "text": "The guided tour lasts approximately ninety minutes. Comfortable shoes are recommended. The final stop is the recently renovated gallery.",
+    "translation": "Tour dài khoảng chín mươi phút, nên mang giày thoải mái và kết thúc ở phòng tranh mới sửa.",
+    "focus": [
+      "approximately",
+      "recommended",
+      "renovated"
+    ]
+  },
+  {
+    "title": "Vật liệu mới",
+    "text": "The new packaging uses less plastic than before. It can be recycled with ordinary paper. Please remove the adhesive label first.",
+    "translation": "Bao bì mới dùng ít nhựa hơn, tái chế với giấy thường sau khi bóc nhãn dính.",
+    "focus": [
+      "packaging",
+      "recycled",
+      "adhesive"
+    ]
+  },
+  {
+    "title": "Thông báo bảo trì",
+    "text": "Scheduled maintenance will start at ten this evening. The booking website will be unavailable for two hours. Existing reservations will not be changed.",
+    "translation": "Bảo trì từ mười giờ tối làm web ngừng hai giờ, không đổi đặt chỗ đã có.",
+    "focus": [
+      "maintenance",
+      "unavailable",
+      "existing"
+    ]
+  },
+  {
+    "title": "Họp nhóm dự án",
+    "text": "Please review the agenda before joining the meeting. We will focus on unresolved delivery issues. Bring any recent feedback from clients.",
+    "translation": "Xem chương trình họp trước, tập trung vấn đề giao hàng chưa giải quyết và mang phản hồi mới.",
+    "focus": [
+      "agenda",
+      "unresolved",
+      "clients"
+    ]
+  },
+  {
+    "title": "Chứng nhận hoàn tất",
+    "text": "Certificates will be issued after attendance is verified. Please check the spelling of your name. Corrections must be requested within one week.",
+    "translation": "Phát chứng nhận sau xác minh tham dự, kiểm tên và yêu cầu sửa trong một tuần.",
+    "focus": [
+      "issued",
+      "spelling",
+      "corrections"
+    ]
+  },
+  {
+    "title": "Thay bóng đèn",
+    "text": "A member of the maintenance team will replace the lights. The hallway will remain accessible during the work. Please follow any instructions from staff.",
+    "translation": "Nhân viên bảo trì thay đèn, hành lang vẫn đi được và cần theo hướng dẫn.",
+    "focus": [
+      "maintenance",
+      "accessible",
+      "instructions"
+    ]
+  },
+  {
+    "title": "Thư nhắc trả sách",
+    "text": "Our records show that one book is overdue. You can renew it if nobody else has requested it. Otherwise, please return it as soon as possible.",
+    "translation": "Có một sách quá hạn; gia hạn nếu không ai đặt, ngược lại trả sớm.",
+    "focus": [
+      "records",
+      "renew",
+      "otherwise"
+    ]
+  },
+  {
+    "title": "Gửi chuyển phát",
+    "text": "Express delivery is available for an additional fee. Orders received before noon will be dispatched today. Later orders will leave tomorrow morning.",
+    "translation": "Giao nhanh mất phí thêm; đơn trước trưa gửi hôm nay còn đơn muộn gửi sáng mai.",
+    "focus": [
+      "express",
+      "dispatched",
+      "later"
+    ]
+  },
+  {
+    "title": "Đề xuất cải tiến",
+    "text": "Your suggestion has been passed to the facilities team. They will assess the cost next week. We will notify you when a decision has been made.",
+    "translation": "Đề xuất chuyển cho nhóm cơ sở vật chất, đánh giá chi phí tuần tới và báo khi quyết định.",
+    "focus": [
+      "suggestion",
+      "assess",
+      "decision"
+    ]
+  },
+  {
+    "title": "Hẹn phỏng vấn",
+    "text": "Your interview has been scheduled for Thursday morning. Please confirm whether this time is convenient. Let us know if you need directions to the office.",
+    "translation": "Phỏng vấn hẹn sáng thứ Năm; xác nhận thuận tiện và báo nếu cần chỉ đường.",
+    "focus": [
+      "interview",
+      "whether",
+      "directions"
+    ]
+  },
+  {
+    "title": "Phí bãi xe",
+    "text": "The first hour of parking is free for customers. Additional hours are charged at the standard rate. Keep your shopping receipt for validation.",
+    "translation": "Khách miễn giờ đậu đầu, giờ thêm tính giá thường và giữ biên nhận để xác nhận.",
+    "focus": [
+      "parking",
+      "charged",
+      "validation"
+    ]
+  },
+  {
+    "title": "Bàn giao ca",
+    "text": "The evening team will arrive at six. Please leave a written summary of unfinished tasks. Report any urgent issues directly to the supervisor.",
+    "translation": "Ca tối đến sáu giờ; để tóm tắt việc chưa xong và báo việc gấp thẳng giám sát.",
+    "focus": [
+      "evening",
+      "unfinished",
+      "directly"
+    ]
+  },
+  {
+    "title": "Thay thực đơn",
+    "text": "Several ingredients are unavailable this week. The chef has prepared a temporary menu. The regular selection should return on Monday.",
+    "translation": "Tuần này thiếu nguyên liệu nên có thực đơn tạm, dự kiến thứ Hai trở lại bình thường.",
+    "focus": [
+      "ingredients",
+      "prepared",
+      "selection"
+    ]
+  },
+  {
+    "title": "Sản phẩm thử",
+    "text": "The demonstration model is for display purposes only. A new unit will be delivered to your address. Assembly instructions are included in the box.",
+    "translation": "Máy mẫu chỉ trưng bày, giao chiếc mới tới địa chỉ và hướng dẫn lắp trong hộp.",
+    "focus": [
+      "demonstration",
+      "delivered",
+      "assembly"
+    ]
+  },
+  {
+    "title": "Nộp báo cáo chi phí",
+    "text": "Please attach a receipt for every expense. Claims without supporting documents may be returned. The monthly deadline is the twenty-fifth.",
+    "translation": "Đính kèm biên nhận mỗi chi phí; thiếu chứng từ có thể bị trả và hạn hàng tháng ngày hai mươi lăm.",
+    "focus": [
+      "attach",
+      "supporting",
+      "deadline"
+    ]
+  },
+  {
+    "title": "Lịch hoạt động lễ",
+    "text": "Our office will be closed on the public holiday. Online services will continue as usual. We will respond to messages on the next working day.",
+    "translation": "Văn phòng đóng dịp lễ, dịch vụ mạng bình thường và trả lời vào ngày làm việc sau.",
+    "focus": [
+      "holiday",
+      "continue",
+      "respond"
+    ]
+  },
+  {
+    "title": "Thay người hướng dẫn",
+    "text": "A different instructor will lead tomorrow's session. The location and starting time are unchanged. Please bring the materials from the previous class.",
+    "translation": "Mai đổi người dạy, giữ nơi và giờ; mang tài liệu buổi trước.",
+    "focus": [
+      "different",
+      "unchanged",
+      "materials"
+    ]
+  },
+  {
+    "title": "Cửa kiểm soát",
+    "text": "Your access card has been activated. Hold it against the reader beside the door. Contact security if the red light remains on.",
+    "translation": "Thẻ đã kích hoạt, đưa sát máy đọc cạnh cửa và liên hệ bảo vệ nếu đèn đỏ còn sáng.",
+    "focus": [
+      "activated",
+      "reader",
+      "remains"
+    ]
+  },
+  {
+    "title": "Dời sự kiện",
+    "text": "The outdoor concert has been postponed due to strong winds. A new date will be announced shortly. Tickets will remain valid for the rescheduled event.",
+    "translation": "Hòa nhạc hoãn vì gió mạnh, sắp báo ngày mới và giữ hiệu lực vé.",
+    "focus": [
+      "postponed",
+      "announced",
+      "rescheduled"
+    ]
+  },
+  {
+    "title": "Đặt chỗ nhóm",
+    "text": "Groups of ten or more receive a reduced rate. Payment must be made in a single transaction. Separate receipts can be issued upon request.",
+    "translation": "Nhóm từ mười được giá giảm; thanh toán một giao dịch, có thể xin biên nhận riêng.",
+    "focus": [
+      "reduced",
+      "transaction",
+      "separate"
+    ]
+  },
+  {
+    "title": "Tài liệu tải về",
+    "text": "The handbook is available in three languages. Choose the version you need before downloading. A printed copy can be requested from reception.",
+    "translation": "Sổ tay có ba ngôn ngữ, chọn bản cần tải và có thể xin bản in từ lễ tân.",
+    "focus": [
+      "handbook",
+      "version",
+      "requested"
+    ]
+  },
+  {
+    "title": "Cuộc gọi xác nhận",
+    "text": "I am calling to confirm tomorrow's delivery. Our driver expects to arrive between two and four. Please call us if nobody will be available.",
+    "translation": "Gọi xác nhận giao mai trong khoảng hai đến bốn; gọi lại nếu không có ai nhận.",
+    "focus": [
+      "confirm",
+      "between",
+      "available"
+    ]
+  },
+  {
+    "title": "Ngày làm việc đầu",
+    "text": "New staff should meet in the training room at eight. Bring the documents mentioned in your welcome email. Lunch will be provided in the cafeteria.",
+    "translation": "Nhân viên mới tập trung phòng đào tạo lúc tám, mang giấy tờ email dặn và ăn trưa nhà ăn.",
+    "focus": [
+      "training",
+      "documents",
+      "provided"
+    ]
+  },
+  {
+    "title": "Thông tin chuyến bay",
+    "text": "Your departure gate has changed to Gate 12. Boarding will begin in fifteen minutes. Please proceed to the gate with your passport ready.",
+    "translation": "Đổi cửa khởi hành sang 12, lên máy bay sau mười lăm phút và chuẩn bị hộ chiếu.",
+    "focus": [
+      "departure",
+      "boarding",
+      "proceed"
+    ]
+  },
+  {
+    "title": "Thử hệ thống báo động",
+    "text": "We will test the alarm at eleven this morning. The sound will last approximately thirty seconds. You do not need to leave the building during the test.",
+    "translation": "Thử báo động lúc mười một, dài khoảng ba mươi giây và không cần ra khỏi tòa nhà khi thử.",
+    "focus": [
+      "alarm",
+      "approximately",
+      "during"
+    ]
+  },
+  {
+    "title": "Nhận hàng tại quầy",
+    "text": "Your order is ready for collection. Please bring the confirmation number and identification. The collection desk closes at seven this evening.",
+    "translation": "Đơn sẵn nhận, mang mã xác nhận và giấy tờ; quầy đóng bảy giờ tối.",
+    "focus": [
+      "collection",
+      "confirmation",
+      "evening"
+    ]
+  },
+  {
+    "title": "Đổi ghế ngồi",
+    "text": "We can offer an aisle seat on the earlier flight. There is no additional charge for the change. Please confirm your choice before noon.",
+    "translation": "Có ghế lối đi chuyến sớm hơn, đổi không thu thêm và cần xác nhận trước trưa.",
+    "focus": [
+      "aisle",
+      "additional",
+      "choice"
+    ]
+  },
+  {
+    "title": "Vấn đề âm thanh",
+    "text": "The microphone near the window is not working. Please use the one at the centre of the table. A replacement cable is on its way.",
+    "translation": "Micro cạnh cửa sổ hỏng, dùng chiếc giữa bàn; dây thay đang chuyển đến.",
+    "focus": [
+      "microphone",
+      "centre",
+      "replacement"
+    ]
+  },
+  {
+    "title": "Bảng phân công",
+    "text": "The revised schedule is displayed beside the staff entrance. Check your assigned shift carefully. Changes should be discussed with the team leader.",
+    "translation": "Lịch mới ở cạnh cửa nhân viên; kiểm ca được phân và bàn thay đổi với trưởng nhóm.",
+    "focus": [
+      "revised",
+      "assigned",
+      "discussed"
+    ]
+  },
+  {
+    "title": "Thông tin bảo hành",
+    "text": "This repair is covered by your warranty. You will not be charged for parts or labour. Please allow three working days for completion.",
+    "translation": "Sửa thuộc bảo hành nên không tính linh kiện/công, cần ba ngày làm việc.",
+    "focus": [
+      "covered",
+      "labour",
+      "completion"
+    ]
+  },
+  {
+    "title": "Khách đăng ký muộn",
+    "text": "Late registrations will be accepted until Thursday. We cannot guarantee printed materials for these participants. Digital copies will be available to everyone.",
+    "translation": "Nhận đăng ký muộn tới thứ Năm, không chắc đủ tài liệu in nhưng ai cũng có bản số.",
+    "focus": [
+      "registrations",
+      "guarantee",
+      "digital"
+    ]
+  },
+  {
+    "title": "Lịch nghỉ nhân viên",
+    "text": "Please submit your holiday requests by the end of March. Approval depends on staffing requirements. Do not make travel bookings until your leave is confirmed.",
+    "translation": "Nộp xin nghỉ cuối tháng Ba, duyệt tùy nhân sự và chưa đặt chuyến đi khi chưa xác nhận.",
+    "focus": [
+      "holiday",
+      "staffing",
+      "confirmed"
+    ]
+  },
+  {
+    "title": "Chọn phương thức gửi",
+    "text": "The documents can be sent electronically or by post. Email is faster and does not incur a handling fee. Let us know which method you prefer.",
+    "translation": "Gửi điện tử hoặc bưu điện; email nhanh không phí xử lý, báo phương thức muốn.",
+    "focus": [
+      "electronically",
+      "incur",
+      "method"
+    ]
+  },
+  {
+    "title": "Đếm số người dự",
+    "text": "We need the final attendance figures today. The room arrangement depends on the number of participants. Please include any guests in your reply.",
+    "translation": "Cần số dự cuối hôm nay để xếp phòng, tính cả khách trong phản hồi.",
+    "focus": [
+      "attendance",
+      "arrangement",
+      "include"
+    ]
+  },
+  {
+    "title": "Kết thúc buổi học",
+    "text": "Today's session is now complete. Please save your work before switching off the computers. The next class will review the questions raised today.",
+    "translation": "Buổi học xong, lưu bài trước khi tắt máy và buổi sau ôn các câu hỏi hôm nay.",
+    "focus": [
+      "complete",
+      "switching",
+      "raised"
+    ]
+  },
+  {
+    "title": "Xác nhận nhận thư",
+    "text": "We have received your completed registration form. A member of our team will contact you within two working days. Please keep the reference number for future enquiries.",
+    "translation": "Đã nhận đơn đầy đủ, nhóm sẽ liên hệ trong hai ngày làm việc và cần giữ mã cho lần hỏi sau.",
+    "focus": [
+      "received",
+      "within",
+      "reference"
+    ]
+  },
+  {
+    "title": "Đóng quầy cuối ngày",
+    "text": "The service counter will close in ten minutes. Customers already waiting will still be served. New requests can be submitted online at any time.",
+    "translation": "Quầy đóng sau mười phút, người đang chờ vẫn được phục vụ; yêu cầu mới có thể nộp trực tuyến mọi lúc.",
+    "focus": [
+      "counter",
+      "waiting",
+      "submitted"
+    ]
+  }
+]

@@ -11,9 +11,9 @@ test('family refuses missing or empty databases without creating or replacing ex
   put('apps/perlora/.env','NEXT_PUBLIC_SUPABASE_URL=https://example.supabase.co\nNEXT_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_test\nSUPABASE_SERVICE_ROLE_KEY=private-only-to-perlora\n');
   assert.throws(()=>environment(root),/Phục hồi checkpoint/);
   assert.equal(existsSync(join(root,'apps/home/runtime/faedra.sqlite')),false);
-  const home=put('apps/home/runtime/faedra.sqlite','existing home'),lexora=put('apps/lexora/runtime/lexora.sqlite','');
-  assert.throws(()=>environment(root),/Phục hồi checkpoint/);assert.equal(readFileSync(home,'utf8'),'existing home');assert.equal(readFileSync(lexora,'utf8'),'');
-  writeFileSync(lexora,'existing learning');const config=environment(root);
-  assert.equal(config.FAEDRA_DATABASE_PATH,home);assert.equal(config.LEXORA_DATABASE_PATH,lexora);assert.equal(config.FAEDRA_INTEGRATED,'1');
-  assert.notEqual(config.SUPABASE_SERVICE_ROLE_KEY,'private-only-to-perlora');assert.equal(readFileSync(lexora,'utf8'),'existing learning');
+  const home=put('apps/home/runtime/faedra.sqlite','existing home'),aucora=put('apps/aucora/runtime/aucora.sqlite','');
+  assert.throws(()=>environment(root),/Phục hồi checkpoint/);assert.equal(readFileSync(home,'utf8'),'existing home');assert.equal(readFileSync(aucora,'utf8'),'');
+  writeFileSync(aucora,'existing learning');const config=environment(root);
+  assert.equal(config.FAEDRA_DATABASE_PATH,home);assert.equal(config.AUCORA_DATABASE_PATH,aucora);assert.equal(config.FAEDRA_INTEGRATED,'1');
+  assert.notEqual(config.SUPABASE_SERVICE_ROLE_KEY,'private-only-to-perlora');assert.equal(readFileSync(aucora,'utf8'),'existing learning');
 });

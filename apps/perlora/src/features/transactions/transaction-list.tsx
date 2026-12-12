@@ -1,4 +1,5 @@
 'use client';
+import { ConfirmDeleteDialog } from '@/components/ui/confirm-delete-dialog';
 
 // TransactionList: bảng giao dịch.
 // - Group theo ngày (occurred_at)
@@ -31,16 +32,6 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
-import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-} from '@/components/ui/alert-dialog';
 
 import { getIcon } from '@/features/categories/icon-catalog';
 import type { Transaction } from '@/types/database';
@@ -397,32 +388,18 @@ export function TransactionList({
       />
 
       {/* Delete confirm — render 1 lần ở root để tránh bị Base UI Menu đóng gây unmount */}
-      <AlertDialog
+      <ConfirmDeleteDialog
         open={deletingTransaction !== null}
         onOpenChange={(o) => {
           if (!o) setDeletingTransaction(null);
         }}
-      >
-        <AlertDialogContent>
-          <AlertDialogHeader>
-            <AlertDialogTitle>{deletingTransaction?.operation_id ? m.transactions_operation_delete_title() : m.transactions_delete_title()}</AlertDialogTitle>
-            <AlertDialogDescription>
-              {deletingTransaction?.operation_id ? m.transactions_operation_delete_desc() : m.transactions_delete_desc()}
-            </AlertDialogDescription>
-          </AlertDialogHeader>
-          <AlertDialogFooter>
-            <AlertDialogCancel>{m.common_cancel()}</AlertDialogCancel>
-            <AlertDialogAction
-              onClick={() => {
-                if (deletingTransaction) handleDelete(deletingTransaction.id);
-              }}
-              disabled={pending}
-            >
-              {pending ? m.common_deleting() : m.common_delete()}
-            </AlertDialogAction>
-          </AlertDialogFooter>
-        </AlertDialogContent>
-      </AlertDialog>
+        title={deletingTransaction?.operation_id ? m.transactions_operation_delete_title() : m.transactions_delete_title()}
+        description={deletingTransaction?.operation_id ? m.transactions_operation_delete_desc() : m.transactions_delete_desc()}
+        pending={pending}
+        onConfirm={() => {
+          if (deletingTransaction) handleDelete(deletingTransaction.id);
+        }}
+      />
     </div>
   );
 }

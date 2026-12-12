@@ -5,7 +5,7 @@ import{safeReturnTo,trialConfig,requireGateway,signContext,readContext,isTrialCo
 const env={FAEDRA_AUTH_TRIAL:'1',FAEDRA_TRIAL_ORIGIN:'http://localhost:8080',NEXT_PUBLIC_SUPABASE_URL:'http://127.0.0.1:55431',FAEDRA_TRIAL_GATEWAY_KEY:'a'.repeat(64),NEXT_PUBLIC_SUPABASE_ANON_KEY:'e30.'+Buffer.from(JSON.stringify({iss:'faedra-local-5a',role:'anon',exp:4102444800})).toString('base64url')+'.test',FAEDRA_TRIAL_USERS:JSON.stringify([{id:'11111111-1111-4111-8111-111111111111',email:'fixture-alice@faedra.test',learnerId:'21111111-1111-4111-8111-111111111111'},{id:'12222222-2222-4222-8222-222222222222',email:'fixture-bob@faedra.test',learnerId:'22222222-2222-4222-8222-222222222222'}])};
 test('returnTo stays in app allowlist, including encoded and normalized attacks',()=>{
  for(const value of ['//evil.test','/\\evil.test','https://evil.test','/perlora/../../evil','/%2f%2fevil','/%252f%252fevil','/perlora%0d%0aLocation:evil','/api/backup','/auth/action'])assert.equal(safeReturnTo(value),'/',value);
- for(const value of ['/','/perlora/vi/dashboard?x=1','/lexora#home','/auth/reset','/auth/access'])assert.equal(safeReturnTo(value),value);
+ for(const value of ['/','/perlora/vi/dashboard?x=1','/aucora#home','/auth/reset','/auth/access'])assert.equal(safeReturnTo(value),value);
 });
 test('trial config cannot target production or an unclaimed account',()=>{
  assert.equal(trialConfig(env).users.length,2);
