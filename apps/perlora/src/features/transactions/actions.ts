@@ -17,6 +17,7 @@ import type { Category } from '@/types/database';
 export type ActionState = {
   error?: string;
   fieldErrors?: Record<string, string[]>;
+  transaction?: TransactionListResult['rows'][number];
 } | null;
 
 async function requireUser() {
@@ -86,7 +87,7 @@ export async function createTransaction(
   const referenceError = await validateTransactionReferences(supabase, user.id, data);
   if (referenceError) return { error: referenceError };
 
-  const { error } = await supabase.from('transactions').insert({
+  const { data: transaction, error } = await supabase.from('transactions').insert({
     user_id: user.id,
     account_id: data.account_id,
     category_id: data.category_id ?? null,
@@ -94,7 +95,7 @@ export async function createTransaction(
     amount: data.amount,
     occurred_at: data.occurred_at,
     note: data.note ?? null,
-  });
+  }).select('*, account:accounts!inner(id, name, currency_code, color, icon_name), category:categories(id, name, icon_name, color, type)').single();
 
   if (error) {
     if (error.code === '23514') {
@@ -104,12 +105,8 @@ export async function createTransaction(
     return { error: m.common_save_failed() };
   }
 
-  revalidatePath('/transactions');
-  revalidatePath('/dashboard');
-  revalidatePath('/budgets');
-  revalidatePath('/categories');
-  revalidatePath('/accounts');
-  return null;
+  // Return the committed row before starting the expensive page revalidation.
+  return { transaction: transaction as TransactionListResult['rows'][number] };
 }
 
 export async function updateTransaction(
@@ -190,7 +187,7 @@ export async function deleteTransaction(id: string): Promise<void> {
   revalidatePath('/accounts');
 }
 
-interface ListFilters {
+export interface ListFilters {
   month?: string; // YYYY-MM; nếu thiếu thì tất cả
   account_id?: string;
   category_id?: string;

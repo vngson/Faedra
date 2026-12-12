@@ -4,7 +4,8 @@
 // - Loại (income/expense/transfer) → filter category tương ứng (transfer = no category)
 // - Select account + category + amount + date + note
 // Submit qua Server Action, hiển thị lỗi qua useActionState + form shake animation.
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { startTransition, useEffect, useMemo, useRef, useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { Plus, Pencil } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
@@ -34,7 +35,7 @@ import {
 import { getIcon } from '@/features/categories/icon-catalog';
 import { useDialogFormState } from '@/lib/hooks/use-dialog-form-state';
 import { browserPreferenceStorage, readEntryPreferences, saveEntryPreferences, type EntryTemplate } from './entry-preferences';
-import { useTransactionPreferenceUser } from './preference-scope';
+import { useSavedTransactions, useTransactionPreferenceUser } from './preference-scope';
 import { formatCurrency } from '@/lib/format';
 import { todayIso } from '@/lib/date';
 import { notify } from '@/lib/toast';
@@ -87,6 +88,8 @@ export function TransactionForm({
   onOpenChange,
 }: TransactionFormProps) {
   const isEdit = !!transaction;
+  const savedTransactions = useSavedTransactions();
+  const router = useRouter();
   const preferenceUser = useTransactionPreferenceUser();
   const [preferences, setPreferences] = useState(() => readEntryPreferences(browserPreferenceStorage(), preferenceUser));
   const submitted = useRef<EntryTemplate | null>(null);
@@ -148,7 +151,10 @@ export function TransactionForm({
         if (!isEdit && submitted.current) {
           setPreferences(saveEntryPreferences(browserPreferenceStorage(), preferenceUser, submitted.current));
         }
+        if (state?.transaction) savedTransactions.add(state.transaction);
         setOpen(false);
+        // Reads are request-scoped; refresh them without delaying the saved row or dialog.
+        if (!isEdit) startTransition(() => router.refresh());
         notify.success(isEdit ? m.transactions_update_toast() : m.transactions_create_toast());
       });
     }

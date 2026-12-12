@@ -209,6 +209,7 @@ async function TransactionsMonthView({
 
       <TransactionList
         transactions={txnResult.rows}
+        filters={{ month, type: typeFilter, q: qFilter, ...filters, offset: (page - 1) * PAGE_SIZE, limit: PAGE_SIZE }}
         accounts={accounts}
         categories={categories}
         isFiltered={isFiltered}

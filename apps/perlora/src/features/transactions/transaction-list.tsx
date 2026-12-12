@@ -6,7 +6,7 @@
 //   note (nếu có), số tiền (+ cho income, − cho expense, ⇄ cho transfer)
 // - Dropdown action: sửa + xoá
 // Màu trạng thái giúp phân biệt các loại giao dịch.
-import { useMemo, useState, useTransition } from 'react';
+import { useEffect, useMemo, useState, useTransition } from 'react';
 import {
   ArrowDownLeft,
   ArrowUpRight,
@@ -47,7 +47,9 @@ import type { Transaction } from '@/types/database';
 import { OperationDialog } from './operation-dialog';
 import { groupTransactions } from './operations';
 import { TransactionForm } from './transaction-form';
-import { deleteTransaction } from './actions';
+import { deleteTransaction, type ListFilters } from './actions';
+import { useSavedTransactions } from './preference-scope';
+import { mergeSavedTransactions } from './saved-transactions';
 import { notify } from '@/lib/toast';
 import { formatCurrency, getNumberLocale } from '@/lib/format';
 import * as m from '@/paraglide/messages';
@@ -84,6 +86,7 @@ const TYPE_META: Record<
 
 interface TransactionListProps {
   transactions: Row[];
+  filters?: ListFilters;
   accounts: AccountLite[];
   categories: CategoryLite[];
   /** Đang trong chế độ filter (chip type hoặc search)? */
@@ -94,12 +97,17 @@ interface TransactionListProps {
 
 
 export function TransactionList({
-  transactions,
+  transactions: serverTransactions,
+  filters = {},
   accounts,
   categories,
   isFiltered = false,
   clearHref = '/transactions',
 }: TransactionListProps) {
+  const saved = useSavedTransactions();
+  const transactions = mergeSavedTransactions(serverTransactions, saved.rows, filters);
+  const acknowledge = saved.acknowledge;
+  useEffect(() => { acknowledge(serverTransactions.map(row => row.id)); }, [serverTransactions, acknowledge]);
   const [pending, startTransition] = useTransition();
   const [operationTransaction, setOperationTransaction] = useState<Transaction | null>(null);
   // Lưu cả object (không chỉ id) để lookup không bị stale khi list re-render.

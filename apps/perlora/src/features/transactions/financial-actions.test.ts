@@ -26,6 +26,7 @@ const { responses, queries, writes, db, getUser } = vi.hoisted(() => {
 vi.mock('@/lib/supabase/server', () => ({ createClient: async () => db, getUser }));
 vi.mock('next/cache', () => ({ revalidatePath: vi.fn() }));
 
+import { revalidatePath } from 'next/cache';
 import { createTransfer } from '@/features/transfer/actions';
 import { createWithdrawal } from '@/features/withdrawal/actions';
 import { createTransaction, deleteTransaction, getTransactionOperation, updateTransaction } from './actions';
@@ -167,7 +168,10 @@ describe('operation ownership and whole-group mutations', () => {
     responses.set('accounts', [ok(source)]);
     responses.set('categories', [ok({ id: CAT, type: 'expense' })]);
     const form = ordinary(); form.set('operation_id', OP); form.set('operation_role', 'movement');
-    expect(await createTransaction(null, form)).toBeNull();
+    const saved = { id: A, amount: 20, note: 'Lunch' };
+    responses.set('transactions', [ok(saved)]);
+    expect(await createTransaction(null, form)).toEqual({ transaction: saved });
+    expect(revalidatePath).not.toHaveBeenCalled();
     expect(writes[0].data).not.toHaveProperty('operation_id');
     expect(writes[0].data).not.toHaveProperty('operation_role');
   });
@@ -213,5 +217,17 @@ describe('movement mock edge cases', () => {
     expect((await createTransfer(null, transfer()))?.error).toBeTruthy();
     expect(writes).toHaveLength(1);
     expect(posted()).toHaveLength(2);
+  });
+});
+
+describe('save confirmation', () => {
+  it('does not return a row or refresh pages when insertion fails', async () => {
+    responses.set('accounts', [ok(source)]);
+    responses.set('categories', [ok({ id: CAT, type: 'expense' })]);
+    responses.set('transactions', [{ data: null, error: { code: '23514', message: 'Rejected' } }]);
+    const result = await createTransaction(null, ordinary());
+    expect(result?.error).toBeTruthy();
+    expect(result?.transaction).toBeUndefined();
+    expect(revalidatePath).not.toHaveBeenCalled();
   });
 });
