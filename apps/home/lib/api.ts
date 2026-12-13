@@ -5,6 +5,7 @@ import { requestLocalSession, requireLocalGateway } from '@faedra/auth/local';
 type Store = ReturnType<typeof createStore>;
 const cached = globalThis as typeof globalThis & { faedraStore?: Store };
 export function getStore() {
+  if(cached.faedraStore&&!cached.faedraStore.saveFamily){cached.faedraStore.close();delete cached.faedraStore;}
   return cached.faedraStore ??= createStore(process.env.FAEDRA_DATABASE_PATH || resolve(process.cwd(), 'runtime/faedra.sqlite'));
 }
 export async function handleApi(req: Request, injected?: Store): Promise<Response> {
@@ -34,6 +35,10 @@ export async function handleApi(req: Request, injected?: Store): Promise<Respons
       }
       let input: unknown;
       try { input = JSON.parse(Buffer.concat(chunks).toString('utf8')); } catch { return send(400, {error:'JSON không hợp lệ.'}); }
+      if (req.method==='PUT'&&url.pathname==='/api/family'){
+        const saved=store.saveFamily(input);
+        return saved?send(200,saved):send(409,{error:'Cây gia đình đã thay đổi ở nơi khác. Tải lại trang trước khi sửa tiếp.'});
+      }
       if (req.method === 'POST' && url.pathname === '/api/restore') {store.restore(input); return send(200, store.snapshot());}
       if (match && ((req.method === 'POST' && !match[2]) || (req.method === 'PUT' && match[2]))) {
         const id = kind === 'tasks' ? store.saveTask(input, match[2]) : store.saveApp(input, match[2]);

@@ -1,1 +1,111 @@
 .faedra-auth{min-height:100dvh;display:grid;place-items:center;padding:28px 16px;background:var(--canvas)}.faedra-auth-card{width:100%;max-width:440px;padding:32px;background:var(--paper);border:1px solid var(--line);border-radius:14px}.faedra-auth-card>a:first-child{display:inline-flex;margin-bottom:18px}.faedra-auth-card h1{font-family:var(--serif);font-size:30px;margin-bottom:12px;line-height:1.2}.faedra-auth-card p{color:var(--muted);font-size:14px;line-height:1.6;margin:12px 0 20px}.faedra-auth-card label{display:block;font-size:14px;font-weight:600;margin:16px 0}.faedra-auth-card input{display:block;width:100%;min-height:46px;margin-top:7px;padding:10px 12px;border:1px solid #d6c2b6;border-radius:8px;background:#fff;font:inherit}.faedra-auth-card form>.primary{width:100%;margin-top:5px}.faedra-auth-card .faedra-auth-error{color:var(--accent)}.faedra-auth-card nav{display:flex;gap:8px;flex-wrap:wrap}
+
+/* Shared sign-in: curved panel sweep inspired by the supplied animation. */
+.auth-scene{--auth-accent:var(--accent);--auth-deep:var(--accent-dark);--auth-text:var(--ink);--auth-muted:var(--muted);--auth-surface:var(--paper);--auth-line:var(--line);display:flex;flex-direction:column;justify-content:center;gap:26px;padding:36px 24px;background:var(--canvas);color:var(--auth-text)}
+.auth-home{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:700;letter-spacing:-1px}
+.auth-home img{object-fit:contain}
+.auth-stage{position:relative;isolation:isolate;display:grid;grid-template-columns:1fr 1fr;width:min(100%,1000px);min-height:590px;overflow:hidden;border:1px solid var(--auth-line);border-radius:24px;background:var(--auth-surface);animation:auth-arrive .7s ease both}
+.auth-login{grid-column:2;display:flex;align-items:center;min-width:0;padding:54px 48px;transition:transform .85s cubic-bezier(.65,0,.2,1),opacity .3s .25s,visibility 0s .25s}
+.auth-scene .faedra-auth-card{max-width:none;padding:0;border:0;border-radius:0;background:none}
+.auth-scene .faedra-auth-card>a:first-child{display:none}
+.auth-scene .faedra-auth-card h1{font-family:inherit;font-size:30px;font-weight:700;letter-spacing:-1px;line-height:1.2}
+.auth-scene .faedra-auth-card p{color:var(--auth-muted);margin:14px 0 28px}
+.auth-scene .faedra-auth-card label{margin:20px 0;font-size:13px}
+.auth-scene .faedra-auth-card input{min-height:50px;background:var(--auth-surface);color:var(--auth-text);border-color:var(--auth-line);border-radius:8px;padding:12px 14px;transition:border-color .2s,box-shadow .2s}
+.auth-scene .faedra-auth-card input:focus{outline:2px solid var(--auth-accent);outline-offset:2px}
+.auth-scene .faedra-auth-card .primary{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:8px;background:var(--auth-accent);color:#fff;font-weight:650}
+.auth-scene .faedra-auth-card .primary:hover{background:var(--auth-deep)}
+.auth-scene .faedra-auth-card .faedra-auth-error{padding:12px 14px;border-left:3px solid #b42c32;background:#fff0f0;color:#92232a;font-size:13px}
+.auth-welcome{position:absolute;inset:0 auto 0 0;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:28px;width:50%;padding:64px 60px;overflow:hidden;background:linear-gradient(145deg,#b64b35 0%,#a32c24 55%,#641e19 100%);color:#fff;border-radius:0 46% 38% 0;transition:transform .85s cubic-bezier(.65,0,.2,1),border-radius .85s cubic-bezier(.65,0,.2,1)}
+.auth-welcome-copy{position:relative;z-index:1;animation:auth-copy .6s .15s both}
+.auth-eyebrow{display:block;margin-bottom:24px;font-size:11px;font-weight:700;letter-spacing:2.6px}
+.auth-welcome h2{font-size:clamp(30px,3.4vw,44px);line-height:1.15;letter-spacing:-1.5px;font-weight:600}
+.auth-welcome p{max-width:250px;margin-top:20px;font-size:14px;line-height:1.8;color:#fff4e9}
+.auth-switch{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:36px;min-height:46px;padding:10px 20px;border:1px solid #edc77d;border-radius:30px;color:#fff;font-size:13px;font-weight:600;background:transparent;cursor:pointer}
+.auth-switch:hover{background:#ffffff1a}
+.auth-stage:has(.auth-toggle:focus-visible) .auth-switch{outline:3px solid #fff;outline-offset:5px}
+.auth-switch>span{align-items:center;gap:36px}.auth-switch>span>span{font-size:20px;line-height:1}
+.auth-orbit{position:absolute;width:410px;height:410px;left:-245px;top:-210px;pointer-events:none;background:#edc77d;opacity:.15;mask-image:url('/assets/dong-son-pattern.webp');mask-mode:luminance;mask-size:contain;mask-position:center;mask-repeat:no-repeat}
+.auth-about{position:absolute;inset:0 auto 0 0;display:flex;flex-direction:column;justify-content:center;width:50%;padding:54px 48px;opacity:0;visibility:hidden;transform:translateX(35%);transition:transform .85s cubic-bezier(.65,0,.2,1),opacity .35s,visibility 0s .4s}
+.auth-about .auth-eyebrow{color:var(--auth-accent);letter-spacing:1.8px}
+.auth-about h2{font-size:30px;line-height:1.3;letter-spacing:-1px}
+.auth-about p{margin-top:22px;font-size:14px;line-height:1.8;color:var(--auth-muted)}
+.auth-about ul{display:grid;gap:12px;margin:28px 0 0;padding:0;list-style:none;font-size:13px}
+.auth-about li:before{content:'✓';margin-right:12px;color:var(--auth-accent);font-weight:700}
+.auth-stage:has(.auth-toggle:checked) .auth-welcome{transform:translateX(100%);border-radius:46% 0 0 38%}
+.auth-stage:has(.auth-toggle:checked) .auth-login{transform:translateX(-100%);opacity:0;visibility:hidden;transition:transform .85s cubic-bezier(.65,0,.2,1),opacity .25s,visibility 0s .3s}
+.auth-stage:has(.auth-toggle:checked) .auth-about{opacity:1;visibility:visible;transform:translateX(0);transition:transform .85s cubic-bezier(.65,0,.2,1),opacity .4s .35s,visibility 0s}
+.auth-footnote{font-size:12px;letter-spacing:.2px;color:var(--auth-muted);text-align:center}
+@keyframes auth-arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes auth-copy{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+html.dark .auth-scene .faedra-auth-card .faedra-auth-error{background:#44262e;color:#ffb5ba}
+html.dark .auth-scene .faedra-auth-card .primary{background:#a32c24;color:#fff4e9}
+html.dark .auth-scene .faedra-auth-card .primary:hover{background:#802019}
+@media(max-width:760px){
+ .auth-scene{padding:24px 16px;gap:20px}
+ .auth-stage{display:block;min-height:740px;max-width:480px;border-radius:20px}
+ .auth-welcome{inset:0 0 auto;width:100%;height:270px;padding:32px;border-radius:0 0 38% 5%;gap:18px}
+ .auth-welcome h2{font-size:32px;letter-spacing:-1px}
+ .auth-welcome p{max-width:270px;margin-top:12px;font-size:13px;line-height:1.6}
+ .auth-welcome .auth-eyebrow{display:none}
+ .auth-switch{min-height:44px;padding:8px 18px}
+ .auth-login{padding:310px 28px 36px;transform:none}
+ .auth-scene .faedra-auth-card h1{font-size:27px}
+ .auth-about{inset:270px 0 0;width:100%;padding:36px 28px;transform:translateY(24px)}
+ .auth-about h2{font-size:27px}
+ .auth-about .auth-eyebrow{margin-bottom:18px}
+ .auth-stage:has(.auth-toggle:checked) .auth-welcome{transform:none;border-radius:0 0 5% 38%}
+ .auth-stage:has(.auth-toggle:checked) .auth-login{transform:none}
+ .auth-stage:has(.auth-toggle:checked) .auth-about{transform:translateY(0)}
+}
+@media(prefers-reduced-motion:reduce){
+ .auth-scene *,.auth-scene *:before{animation:none!important;transition:none!important}
+}
+
+.auth-toggle{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.auth-copy-about{display:none}
+.auth-switch>.auth-copy-login{display:flex}
+.auth-stage:has(.auth-toggle:checked) .auth-copy-login{display:none}
+.auth-stage:has(.auth-toggle:checked) .auth-welcome-copy.auth-copy-about{display:block}
+.auth-stage:has(.auth-toggle:checked) .auth-switch>.auth-copy-about{display:flex}
+.auth-copy-pending{display:none}
+.auth-loader{display:block;width:38px;height:38px;margin-bottom:28px;border:2px solid #ffffff40;border-top-color:#edc77d;border-radius:50%;animation:auth-loading .9s linear infinite}
+.auth-stage[data-submitting] .auth-welcome{width:100%;transform:none;border-radius:0;align-items:center;text-align:center;transition:width .7s cubic-bezier(.65,0,.2,1),border-radius .7s}
+.auth-stage[data-submitting] :is(.auth-copy-login,.auth-copy-about,.auth-switch){display:none}
+.auth-stage[data-submitting] .auth-copy-pending{display:block}
+.auth-stage[data-submitting] .auth-copy-pending p{max-width:none}
+.auth-stage[data-submitting] .auth-loader{margin-inline:auto}
+.auth-stage[data-submitting] .auth-login{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
+@keyframes auth-loading{to{transform:rotate(360deg)}}
+@media(max-width:760px){.auth-stage[data-submitting] .auth-welcome{height:100%;transition:height .7s cubic-bezier(.65,0,.2,1),border-radius .7s}}
+
+/* Faedra — Lacquer Gate. Preserve the original horizontal panel choreography. */
+.auth-scene{gap:25px;background:radial-gradient(ellipse at 50% 0%,#fffaf2 0%,var(--canvas) 65%)}
+html.dark .auth-scene{background:var(--canvas)}
+.auth-stage{--sweep-duration:760ms;--sweep-ease:cubic-bezier(.65,0,.22,1);min-height:610px;border-radius:20px;box-shadow:0 18px 60px #60291e0b;animation:auth-arrive .45s cubic-bezier(.2,.75,.2,1) both}
+.auth-welcome{padding:48px 58px;gap:26px;isolation:isolate;background:linear-gradient(125deg,#962e25 0%,#81231e 58%,#641d19 100%);border-radius:0 36px 36px 0;transition:transform var(--sweep-duration) var(--sweep-ease),border-radius var(--sweep-duration) var(--sweep-ease),width var(--sweep-duration) var(--sweep-ease);box-shadow:8px 0 28px #57201615}
+.auth-welcome:before{content:'';position:absolute;inset:14px;pointer-events:none;border:1px solid #edc77d38;border-radius:5px 24px 24px 5px;z-index:0;transition:border-radius var(--sweep-duration) var(--sweep-ease)}
+.auth-welcome:after{content:'';position:absolute;top:0;bottom:0;right:0;width:4px;background:linear-gradient(180deg,transparent 3%,#edc77d99 27%,#edc77ddd 55%,#edc77d55 85%,transparent 98%);pointer-events:none;transition:opacity .25s}
+.auth-orbit{width:560px;height:560px;left:auto;right:-245px;top:auto;bottom:-265px;opacity:.22;transform:rotate(-12deg);transition:transform var(--sweep-duration) var(--sweep-ease),opacity .4s;z-index:0}
+.auth-welcome-copy{max-width:100%;animation:auth-copy .35s .08s both}
+.auth-welcome .auth-eyebrow{display:flex;align-items:center;gap:10px;color:#edc77d;margin-bottom:22px;font-size:10px;letter-spacing:.22em;font-weight:600}
+.auth-welcome .auth-eyebrow:before{content:'';width:26px;height:1px;background:#edc77d;flex:none}
+.auth-welcome h2{font-family:var(--serif);font-size:clamp(36px,4vw,52px);font-weight:400;line-height:1.08;letter-spacing:-1.3px;color:#fff5e5}
+.auth-welcome p{max-width:290px;margin-top:20px;color:#f1d8c5;font-size:14px;line-height:1.8}
+.auth-switch{min-height:46px;width:170px;justify-content:center;border:1px solid #edc77d80;border-radius:8px;padding:10px 14px;background:#ffffff08;color:#ffebce;font-size:13px;transition:background .18s,border-color .18s;}
+.auth-switch>span{justify-content:space-between;gap:12px;width:100%}.auth-switch:hover{background:#edc77d18;border-color:#edc77d}
+.auth-plate-bottom{position:absolute;bottom:34px;left:58px;display:flex;align-items:center;gap:10px;color:#edc77da6;font-size:10px;letter-spacing:.11em;pointer-events:none}.auth-plate-bottom:before{content:'';width:22px;height:1px;background:#edc77d66}
+.auth-stage:has(.auth-toggle:checked) .auth-welcome{transform:translateX(100%);border-radius:36px 0 0 36px;box-shadow:-8px 0 28px #57201615}
+.auth-stage:has(.auth-toggle:checked) .auth-welcome:before{border-radius:24px 5px 5px 24px}
+.auth-stage:has(.auth-toggle:checked) .auth-welcome:after{right:auto;left:0}
+.auth-stage:has(.auth-toggle:checked) .auth-orbit{transform:rotate(18deg) translate(-24px,-12px)}
+.auth-login{padding:54px 52px;transition:transform var(--sweep-duration) var(--sweep-ease),opacity .25s .28s,visibility 0s .28s}
+.auth-about{padding:54px 52px;transform:translateX(22%);transition:transform var(--sweep-duration) var(--sweep-ease),opacity .24s,visibility 0s .3s}
+.auth-stage:has(.auth-toggle:checked) .auth-login{transform:translateX(-100%);transition:transform var(--sweep-duration) var(--sweep-ease),opacity .24s,visibility 0s .24s}
+.auth-stage:has(.auth-toggle:checked) .auth-about{transition:transform var(--sweep-duration) var(--sweep-ease),opacity .35s .22s,visibility 0s}
+.auth-scene .faedra-auth-card h1{font-size:29px;letter-spacing:-.8px}
+.auth-scene .faedra-auth-card input{border-radius:9px}.auth-scene .faedra-auth-card .primary{border-radius:9px;letter-spacing:.01em}
+.auth-stage[data-submitting] .auth-welcome{width:100%;transform:none;border-radius:0;transition:width var(--sweep-duration) var(--sweep-ease),transform var(--sweep-duration) var(--sweep-ease),border-radius var(--sweep-duration) var(--sweep-ease)}
+.auth-stage[data-submitting] .auth-welcome:before{border-radius:8px}.auth-stage[data-submitting] .auth-welcome:after{opacity:0}.auth-stage[data-submitting] .auth-orbit{transform:translate(-70px,-20px) rotate(18deg);opacity:.16}.auth-stage[data-submitting] .auth-plate-bottom{left:50%;transform:translateX(-50%)}
+@media(max-width:760px){.auth-stage{min-height:740px;border-radius:18px}.auth-welcome{height:270px;padding:30px;gap:18px;border-radius:0 0 24px 24px}.auth-welcome:before{inset:9px;border-radius:4px 4px 17px 17px}.auth-welcome:after{width:auto;height:2px;top:auto;left:0;right:0;bottom:0;background:linear-gradient(90deg,transparent,#edc77daa,transparent)}.auth-welcome h2{font-size:34px}.auth-welcome p{font-size:13px;max-width:245px;margin-top:12px;line-height:1.55}.auth-welcome .auth-eyebrow{display:none}.auth-plate-bottom{display:none}.auth-orbit{width:380px;height:380px;right:-180px;bottom:-155px;opacity:.2}.auth-switch{width:150px;min-height:42px}.auth-login{padding:310px 28px 36px;transform:none}.auth-about{padding:36px 28px;transform:translateY(16px)}.auth-stage:has(.auth-toggle:checked) .auth-welcome{transform:none;border-radius:0 0 24px 24px}.auth-stage:has(.auth-toggle:checked) .auth-welcome:before{border-radius:4px 4px 17px 17px}.auth-stage:has(.auth-toggle:checked) .auth-login{transform:none}.auth-stage:has(.auth-toggle:checked) .auth-about{transform:translateY(0)}.auth-stage[data-submitting] .auth-welcome{height:100%;width:100%;border-radius:0;transition:height var(--sweep-duration) var(--sweep-ease),border-radius var(--sweep-duration) var(--sweep-ease)}}
+@media(prefers-reduced-motion:reduce){.auth-scene *,.auth-scene *:before,.auth-scene *:after{animation:none!important;transition:none!important}}

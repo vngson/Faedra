@@ -12,7 +12,7 @@ export async function proxy(request: NextRequest) {
   if(process.env.FAEDRA_INTEGRATED==='1'){
     const path=request.nextUrl.pathname;
     const authPage=path.startsWith('/auth/')&&path!=='/auth/action';
-    const publicPath=path==='/auth/action'||path.startsWith('/_next/')||/\.(css|webp|png|svg|ttf|ico)$/.test(path);
+    const publicPath=path==='/auth/action'||path==='/auth-feedback.js'||path.startsWith('/_next/')||/\.(css|webp|png|svg|ttf|ico)$/.test(path);
     if(!publicPath){
       try { session=await requestLocalSession(request.headers); }
       catch { return NextResponse.json({error:'Chưa kết nối được dịch vụ đăng nhập.'},{status:503}); }

@@ -23,3 +23,34 @@
 @media(max-width:650px){.task-tools{gap:0}.task-tools .icon-btn{width:28px}.task-status{font-size:10px;padding:4px 5px}.task{gap:5px}.task-body b{font-size:13px}.task-body small{font-size:11px}.app-management{flex-wrap:wrap}.detail-toolbar input{width:100%}.setting-fact{flex-wrap:wrap}.backup-actions{flex-direction:column}.backup-actions>*{width:100%;text-align:center}}
 /* Leave room for the shared appearance control on narrow phones. */
 @media(max-width:380px){.topbar{padding-inline:10px}.top-actions{gap:4px}.mobile-lockup{gap:6px}.mobile-lockup .brand-emblem{width:32px;height:30px}.mobile-lockup b{font-size:22px}}
+
+/* Native account popover: outside click, Escape and keyboard focus use browser behavior. */
+.profile[popovertarget]{anchor-name:--faedra-account}
+.account-menu{position:fixed;inset:76px 24px auto auto;width:min(290px,calc(100vw - 32px));margin:0;padding:20px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #37282414}
+@supports(top:anchor(bottom)){.account-menu{position-anchor:--faedra-account;inset:auto;top:anchor(bottom);right:anchor(right);margin-top:10px}}
+.account-menu h2{font-family:inherit;font-size:15px;letter-spacing:0}
+.account-email{margin:6px 0 16px;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.account-menu nav a,.account-menu button{display:flex;align-items:center;width:100%;min-height:44px;padding:10px 12px;border-radius:7px;text-align:left;font-size:14px}
+.account-menu nav a:hover{background:var(--soft)}
+.account-menu form{margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+.account-menu form button{color:var(--accent);font-weight:600}
+.account-menu form button:hover{background:var(--soft)}
+
+/* Quiet motion for the shared home; no animation delays interaction or data updates. */
+@media(prefers-reduced-motion:no-preference){
+ .faedra-frame .greeting{animation:faedra-reveal .35s ease-out both}
+ .faedra-frame #homePanel:not([hidden])>.overview{animation:faedra-reveal .45s .06s ease-out backwards}
+ .faedra-frame #homePanel:not([hidden])>.connected-section{animation:faedra-reveal .45s .12s ease-out backwards}
+ .faedra-frame #homePanel:not([hidden])>.dashboard{animation:faedra-reveal .45s .18s ease-out backwards}
+ .faedra-frame #homePanel:not([hidden])>.modules-section{animation:faedra-reveal .45s .24s ease-out backwards}
+ .faedra-frame #detailPanel:not([hidden]) .detail-card{animation:faedra-reveal .3s ease-out}
+ .faedra-frame :is(.app-card,.module){transition:transform .2s ease,border-color .2s ease,background-color .2s ease,box-shadow .2s ease}
+ .account-menu:popover-open,.faedra-frame #notifications:not([hidden]){animation:faedra-menu .18s ease-out}
+ :is(#editor,#confirm-dialog,#searchDialog)[open]{animation:faedra-reveal .2s ease-out}
+ #taskProgress{transition:width .4s ease}
+ @media(hover:hover) and (pointer:fine){
+  .faedra-frame :is(.app-card,.module):hover{transform:translateY(-3px)}
+ }
+}
+@keyframes faedra-reveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes faedra-menu{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
